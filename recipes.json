@@ -472729,5 +472729,3358 @@
       "milch",
       "fisch"
     ]
+  },
+  {
+    "id": "rec_6729",
+    "title": "Rinderhack-Champignon-Pfanne mit Spiegelei und Petersilie",
+    "calories": 360,
+    "protein": 25,
+    "carbs": 1,
+    "fiber": 2,
+    "fat": 28,
+    "servingSizeGrams": 225,
+    "prepTimeMinutes": 15,
+    "suitableMealTypes": [
+      "breakfast",
+      "snack"
+    ],
+    "timeOfDay": [
+      "morning",
+      "afternoon"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_6729_gp3_rinderhack_champignon_pfanne_spiegelei_petersilie.jpg",
+    "ingredients": [
+      {
+        "name": "Rinderhack (15 % Fett)",
+        "amount": "80 g"
+      },
+      {
+        "name": "Braune Champignons",
+        "amount": "5 Stück"
+      },
+      {
+        "name": "Eier",
+        "amount": "1 Stück (Größe M)"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Petersilie, Paprikapulver",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Champignons in Scheiben schneiden und Petersilie hacken.",
+      "Rinderhack in der Hälfte vom Olivenöl 4 Minuten krümelig braten, Champignons zugeben und 4 Minuten mitbraten, mit Paprikapulver und Salz würzen.",
+      "Eine Mulde formen, restliches Öl hineingeben und das Ei als Spiegelei 3 Minuten braten.",
+      "Mit Petersilie und Pfeffer bestreuen und in der Pfanne servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "keto",
+      "low-carb",
+      "paleo"
+    ],
+    "allergens": [
+      "ei"
+    ]
+  },
+  {
+    "id": "rec_6730",
+    "title": "Hähnchenleber mit Rührei, Rucola und Walnüssen",
+    "calories": 455,
+    "protein": 32,
+    "carbs": 3,
+    "fiber": 1,
+    "fat": 35,
+    "servingSizeGrams": 255,
+    "prepTimeMinutes": 12,
+    "suitableMealTypes": [
+      "breakfast",
+      "snack"
+    ],
+    "timeOfDay": [
+      "morning",
+      "afternoon"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_6730_gp3_haehnchenleber_ruehrei_rucola_walnuesse.jpg",
+    "ingredients": [
+      {
+        "name": "Hähnchenleber",
+        "amount": "90 g"
+      },
+      {
+        "name": "Eier",
+        "amount": "2 Stück (Größe M)"
+      },
+      {
+        "name": "Rucola",
+        "amount": "1 Handvoll"
+      },
+      {
+        "name": "Walnüsse",
+        "amount": "4 Hälften"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1 EL knapp"
+      },
+      {
+        "name": "Majoran, Pfeffer",
+        "amount": "1/2 TL"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Hähnchenleber putzen und halbieren, Walnüsse grob hacken.",
+      "Leber in der Hälfte vom Olivenöl pro Seite 2 Minuten braten, mit Majoran würzen, erst danach salzen und herausnehmen.",
+      "Eier verquirlen und im restlichen Öl unter Rühren 2 Minuten cremig stocken lassen.",
+      "Rucola auf einen Teller geben, Rührei und Leber darauf anrichten, mit Walnüssen und Pfeffer bestreuen."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "keto",
+      "low-carb",
+      "paleo"
+    ],
+    "allergens": [
+      "ei",
+      "schalenfruechte"
+    ]
+  },
+  {
+    "id": "rec_6731",
+    "title": "Wachtelbrust mit Avocado, Ei und Feldsalat",
+    "calories": 420,
+    "protein": 31,
+    "carbs": 2,
+    "fiber": 5,
+    "fat": 31,
+    "servingSizeGrams": 265,
+    "prepTimeMinutes": 15,
+    "suitableMealTypes": [
+      "breakfast",
+      "snack"
+    ],
+    "timeOfDay": [
+      "morning",
+      "afternoon"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_6731_gp3_wachtelbrust_avocado_ei_feldsalat.jpg",
+    "ingredients": [
+      {
+        "name": "Wachtelbrust",
+        "amount": "2 Stück"
+      },
+      {
+        "name": "Avocado",
+        "amount": "1/3 Stück"
+      },
+      {
+        "name": "Eier (hart gekocht)",
+        "amount": "1 Stück"
+      },
+      {
+        "name": "Feldsalat",
+        "amount": "1 Handvoll"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1 EL knapp"
+      },
+      {
+        "name": "Thymian, Zitronenabrieb",
+        "amount": "1/2 TL"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Wachtelbrüste mit Thymian und Salz würzen und in 2 Teelöffeln Olivenöl pro Seite 3 Minuten braten.",
+      "Ei pellen und vierteln, Avocado in Spalten schneiden.",
+      "Feldsalat mit dem restlichen Öl und Zitronenabrieb mischen.",
+      "Wachtelbrust in Scheiben schneiden und mit Ei und Avocado auf dem Salat anrichten, mit Pfeffer bestreuen."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "keto",
+      "low-carb",
+      "paleo"
+    ],
+    "allergens": [
+      "ei"
+    ]
+  },
+  {
+    "id": "rec_6732",
+    "title": "Rotbarsch mit Rührei, Spinat und Pinienkernen",
+    "calories": 475,
+    "protein": 36,
+    "carbs": 3,
+    "fiber": 2,
+    "fat": 36,
+    "servingSizeGrams": 315,
+    "prepTimeMinutes": 15,
+    "suitableMealTypes": [
+      "breakfast",
+      "snack"
+    ],
+    "timeOfDay": [
+      "morning",
+      "afternoon"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_6732_gp3_rotbarsch_ruehrei_spinat_pinienkerne.jpg",
+    "ingredients": [
+      {
+        "name": "Rotbarschfilet",
+        "amount": "1 kleines Filet"
+      },
+      {
+        "name": "Eier",
+        "amount": "2 Stück (Größe M)"
+      },
+      {
+        "name": "Babyspinat",
+        "amount": "2 Handvoll"
+      },
+      {
+        "name": "Pinienkerne",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Muskat, Zitronenabrieb",
+        "amount": "1/2 TL"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Pinienkerne in einer Pfanne ohne Fett 2 Minuten rösten und herausnehmen.",
+      "Rotbarschfilet salzen und in der Hälfte vom Olivenöl pro Seite 3 Minuten braten, mit Zitronenabrieb bestreuen und warm halten.",
+      "Spinat im restlichen Öl 1 Minute zusammenfallen lassen, Eier mit Muskat verquirlen, zugeben und unter Rühren 2 Minuten stocken lassen.",
+      "Spinat-Rührei mit dem Fisch anrichten und mit Pinienkernen und Pfeffer bestreuen."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "keto",
+      "low-carb",
+      "paleo",
+      "pescetarisch",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "ei",
+      "fisch",
+      "schalenfruechte"
+    ]
+  },
+  {
+    "id": "rec_6733",
+    "title": "Gebratene Sardinen mit Avocado und Ei",
+    "calories": 435,
+    "protein": 29,
+    "carbs": 2,
+    "fiber": 5,
+    "fat": 33,
+    "servingSizeGrams": 255,
+    "prepTimeMinutes": 15,
+    "suitableMealTypes": [
+      "breakfast",
+      "snack"
+    ],
+    "timeOfDay": [
+      "morning",
+      "afternoon"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_6733_gp3_gebratene_sardinen_avocado_ei.jpg",
+    "ingredients": [
+      {
+        "name": "Sardinenfilets (frisch)",
+        "amount": "4 Filets"
+      },
+      {
+        "name": "Avocado",
+        "amount": "1/3 Stück"
+      },
+      {
+        "name": "Eier",
+        "amount": "1 Stück (Größe M)"
+      },
+      {
+        "name": "Rucola",
+        "amount": "1 Handvoll"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Zitronensaft, Chiliflocken",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Sardinenfilets trocken tupfen, salzen und in 1 Teelöffel Olivenöl pro Seite 2 Minuten braten.",
+      "Im restlichen Öl das Ei als Spiegelei 3 Minuten braten.",
+      "Avocado in Scheiben schneiden und mit Zitronensaft beträufeln.",
+      "Rucola, Avocado, Sardinen und Spiegelei anrichten und mit Chiliflocken und Pfeffer bestreuen."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "keto",
+      "low-carb",
+      "paleo",
+      "pescetarisch"
+    ],
+    "allergens": [
+      "ei",
+      "fisch"
+    ]
+  },
+  {
+    "id": "rec_6734",
+    "title": "Wildlachs mit Brokkoli-Rührei und Kürbiskernen",
+    "calories": 505,
+    "protein": 37,
+    "carbs": 4,
+    "fiber": 3,
+    "fat": 37,
+    "servingSizeGrams": 285,
+    "prepTimeMinutes": 15,
+    "suitableMealTypes": [
+      "breakfast",
+      "snack"
+    ],
+    "timeOfDay": [
+      "morning",
+      "afternoon"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_6734_gp3_wildlachs_brokkoli_ruehrei_kuerbiskerne.jpg",
+    "ingredients": [
+      {
+        "name": "Wildlachsfilet",
+        "amount": "1 kleines Filet"
+      },
+      {
+        "name": "Eier",
+        "amount": "2 Stück (Größe M)"
+      },
+      {
+        "name": "Brokkoli",
+        "amount": "4 kleine Röschen"
+      },
+      {
+        "name": "Kürbiskerne",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Dill, Zitronensaft",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Brokkoli in sehr kleine Röschen teilen.",
+      "Wildlachsfilet salzen und in der Hälfte vom Olivenöl pro Seite 3 Minuten braten, mit Zitronensaft beträufeln.",
+      "Brokkoli im restlichen Öl 3 Minuten braten, verquirlte Eier zugeben und unter Rühren 2 Minuten stocken lassen.",
+      "Lachs mit dem Brokkoli-Rührei anrichten und mit Kürbiskernen, Dill und Pfeffer bestreuen."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "keto",
+      "low-carb",
+      "paleo",
+      "pescetarisch",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "ei",
+      "fisch"
+    ]
+  },
+  {
+    "id": "rec_6735",
+    "title": "Heringsfilet mit Ei, Feldsalat und Walnüssen",
+    "calories": 440,
+    "protein": 28,
+    "carbs": 2,
+    "fiber": 2,
+    "fat": 36,
+    "servingSizeGrams": 220,
+    "prepTimeMinutes": 15,
+    "suitableMealTypes": [
+      "breakfast",
+      "snack"
+    ],
+    "timeOfDay": [
+      "morning",
+      "afternoon"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_6735_gp3_heringsfilet_ei_feldsalat_walnuesse.jpg",
+    "ingredients": [
+      {
+        "name": "Hering (filetiert)",
+        "amount": "2 kleine Filets"
+      },
+      {
+        "name": "Eier (hart gekocht)",
+        "amount": "1 Stück"
+      },
+      {
+        "name": "Feldsalat",
+        "amount": "1 Handvoll"
+      },
+      {
+        "name": "Walnüsse",
+        "amount": "5 Hälften"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Dill, Zitronensaft",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Heringsfilets trocken tupfen, salzen und in 1 Teelöffel Olivenöl pro Seite 3 Minuten braten.",
+      "Ei pellen und in Scheiben schneiden, Walnüsse grob hacken.",
+      "Feldsalat mit restlichem Öl, Zitronensaft und Dill mischen.",
+      "Hering, Ei und Walnüsse auf dem Salat anrichten und pfeffern."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "keto",
+      "low-carb",
+      "paleo",
+      "pescetarisch",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "ei",
+      "fisch",
+      "schalenfruechte"
+    ]
+  },
+  {
+    "id": "rec_6736",
+    "title": "Hähnchenschenkel mit Zucchini-Rührei und Kürbiskernen",
+    "calories": 485,
+    "protein": 36,
+    "carbs": 3,
+    "fiber": 2,
+    "fat": 36,
+    "servingSizeGrams": 325,
+    "prepTimeMinutes": 15,
+    "suitableMealTypes": [
+      "breakfast",
+      "snack"
+    ],
+    "timeOfDay": [
+      "morning",
+      "afternoon"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_6736_gp3_haehnchenschenkel_zucchini_ruehrei_kuerbiskerne.jpg",
+    "ingredients": [
+      {
+        "name": "Hähnchenschenkelfilet (ohne Haut)",
+        "amount": "1 kleines Filet"
+      },
+      {
+        "name": "Eier",
+        "amount": "2 Stück (Größe M)"
+      },
+      {
+        "name": "Zucchini",
+        "amount": "1/2 Stück"
+      },
+      {
+        "name": "Kürbiskerne",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Paprikapulver (edelsüß), Schnittlauch",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Hähnchenschenkelfilet in Würfel schneiden, mit Paprikapulver und Salz würzen und in der Hälfte vom Olivenöl 6 Minuten rundum braten.",
+      "Zucchini grob raspeln und im restlichen Öl 3 Minuten braten.",
+      "Eier verquirlen, zur Zucchini geben und unter Rühren 2 Minuten stocken lassen.",
+      "Hähnchen mit dem Rührei anrichten und mit Kürbiskernen und Schnittlauch bestreuen."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "keto",
+      "low-carb",
+      "paleo",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "ei"
+    ]
+  },
+  {
+    "id": "rec_6737",
+    "title": "Gefüllte Eier mit Thunfischcreme und Kapern",
+    "calories": 360,
+    "protein": 26,
+    "carbs": 3,
+    "fiber": 1,
+    "fat": 26,
+    "servingSizeGrams": 250,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "breakfast",
+      "snack"
+    ],
+    "timeOfDay": [
+      "morning",
+      "afternoon"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_6737_gp3_gefuellte_eier_thunfischcreme_kapern.jpg",
+    "ingredients": [
+      {
+        "name": "Eier (hart gekocht)",
+        "amount": "2 Stück"
+      },
+      {
+        "name": "Thunfisch (in Wasser, abgetropft)",
+        "amount": "40 g"
+      },
+      {
+        "name": "Mayonnaise",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Frischkäse (Doppelrahmstufe)",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Kapern",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Gurke",
+        "amount": "1/5 Stück"
+      },
+      {
+        "name": "Schnittlauch, Pfeffer",
+        "amount": "1 EL"
+      }
+    ],
+    "instructions": [
+      "Eier pellen, längs halbieren und das Eigelb herauslösen.",
+      "Eigelb mit Thunfisch, Mayonnaise und Frischkäse mit einer Gabel cremig zerdrücken und mit Pfeffer würzen.",
+      "Creme in die Eiweißhälften füllen und mit Kapern und Schnittlauch belegen.",
+      "Gurke in Scheiben schneiden und zu den gefüllten Eiern servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "keto",
+      "low-carb",
+      "pescetarisch"
+    ],
+    "allergens": [
+      "milch",
+      "ei",
+      "fisch",
+      "sulfite"
+    ]
+  },
+  {
+    "id": "rec_6738",
+    "title": "Putenbrust-Gurken-Teller mit Erdbeeren und Mandeln",
+    "calories": 245,
+    "protein": 25,
+    "carbs": 7,
+    "fiber": 4,
+    "fat": 12,
+    "servingSizeGrams": 265,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "breakfast",
+      "snack"
+    ],
+    "timeOfDay": [
+      "morning",
+      "afternoon"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_6738_gp3_putenbrust_gurken_teller_erdbeeren_mandeln.jpg",
+    "ingredients": [
+      {
+        "name": "Putenbrustfilet (dünn geschnitten)",
+        "amount": "1 dünnes Filet"
+      },
+      {
+        "name": "Gurke",
+        "amount": "1/4 Stück"
+      },
+      {
+        "name": "Erdbeeren",
+        "amount": "6 Stück"
+      },
+      {
+        "name": "Mandeln",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Zitronensaft, Thymian",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Putenbrust mit Thymian und Salz würzen und im Olivenöl pro Seite 2 bis 3 Minuten braten.",
+      "Gurke in Scheiben schneiden, Erdbeeren halbieren und Mandeln grob hacken.",
+      "Pute in Streifen schneiden und mit Gurke und Erdbeeren anrichten, mit Zitronensaft beträufeln und mit Mandeln und Pfeffer bestreuen."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "kalorienarm",
+      "low-carb",
+      "mediterran",
+      "paleo",
+      "low-fodmap",
+      "quick-win"
+    ],
+    "allergens": [
+      "schalenfruechte"
+    ]
+  },
+  {
+    "id": "rec_6739",
+    "title": "Hähnchen-Nektarinen-Teller mit Rucola",
+    "calories": 265,
+    "protein": 26,
+    "carbs": 10,
+    "fiber": 3,
+    "fat": 13,
+    "servingSizeGrams": 245,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "breakfast",
+      "snack"
+    ],
+    "timeOfDay": [
+      "morning",
+      "afternoon"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_6739_gp3_haehnchen_nektarinen_teller_rucola.jpg",
+    "ingredients": [
+      {
+        "name": "Hähnchenbrustfilet",
+        "amount": "1 kleines Filet"
+      },
+      {
+        "name": "Nektarine",
+        "amount": "1 Stück"
+      },
+      {
+        "name": "Rucola",
+        "amount": "1 Handvoll"
+      },
+      {
+        "name": "Walnüsse",
+        "amount": "3 Hälften"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Basilikum, Pfeffer",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Hähnchenbrust waagerecht halbieren, salzen und im Olivenöl pro Seite 3 Minuten braten.",
+      "Nektarine in Spalten schneiden und Walnüsse grob brechen.",
+      "Rucola auf einen Teller geben, Hähnchen in Scheiben schneiden und mit Nektarine, Walnüssen, Basilikum und Pfeffer anrichten."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "kalorienarm",
+      "low-carb",
+      "mediterran",
+      "paleo",
+      "quick-win"
+    ],
+    "allergens": [
+      "schalenfruechte"
+    ]
+  },
+  {
+    "id": "rec_6740",
+    "title": "Eier-Brokkoli-Pfanne mit Walnüssen",
+    "calories": 345,
+    "protein": 25,
+    "carbs": 7,
+    "fiber": 4,
+    "fat": 24,
+    "servingSizeGrams": 305,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "breakfast",
+      "snack"
+    ],
+    "timeOfDay": [
+      "morning",
+      "afternoon"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_6740_gp3_eier_brokkoli_pfanne_walnuesse.jpg",
+    "ingredients": [
+      {
+        "name": "Eier",
+        "amount": "2 Stück (Größe M)"
+      },
+      {
+        "name": "Eiklar",
+        "amount": "2 Eiklar"
+      },
+      {
+        "name": "Brokkoli",
+        "amount": "8 kleine Röschen"
+      },
+      {
+        "name": "Walnüsse",
+        "amount": "3 Hälften"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Schnittlauch, Muskat",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Brokkoli in sehr kleine Röschen teilen und im Olivenöl zugedeckt 4 Minuten garen.",
+      "Eier mit Eiklar, Muskat und Salz verquirlen, über den Brokkoli gießen und unter Rühren 2 Minuten stocken lassen.",
+      "Mit gehackten Walnüssen, Schnittlauch und Pfeffer bestreuen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "glutenfrei",
+      "laktosefrei",
+      "kalorienarm",
+      "low-carb",
+      "paleo",
+      "quick-win"
+    ],
+    "allergens": [
+      "ei",
+      "schalenfruechte"
+    ]
+  },
+  {
+    "id": "rec_6741",
+    "title": "Skyr-Schale mit Räucherlachs, Gurke und Pumpernickelwürfeln",
+    "calories": 230,
+    "protein": 27,
+    "carbs": 18,
+    "fiber": 3,
+    "fat": 5,
+    "servingSizeGrams": 315,
+    "prepTimeMinutes": 7,
+    "suitableMealTypes": [
+      "breakfast",
+      "snack"
+    ],
+    "timeOfDay": [
+      "morning",
+      "afternoon"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_6741_gp3_skyr_schale_raeucherlachs_gurke_pumpernickel.jpg",
+    "ingredients": [
+      {
+        "name": "Skyr",
+        "amount": "150 g"
+      },
+      {
+        "name": "Räucherlachs",
+        "amount": "2 Scheiben"
+      },
+      {
+        "name": "Gurke",
+        "amount": "1/3 Stück"
+      },
+      {
+        "name": "Pumpernickel",
+        "amount": "1/2 Scheibe"
+      },
+      {
+        "name": "Dill, Pfeffer",
+        "amount": "1 EL"
+      }
+    ],
+    "instructions": [
+      "Skyr mit Dill und Pfeffer glatt rühren und in eine Schale geben.",
+      "Gurke würfeln, Pumpernickel in kleine Würfel schneiden und Räucherlachs in Streifen zupfen.",
+      "Gurke, Lachs und Pumpernickel auf dem Skyr verteilen und mit Dill bestreuen."
+    ],
+    "dietTags": [
+      "kalorienarm",
+      "low-carb",
+      "pescetarisch",
+      "quick-win"
+    ],
+    "allergens": [
+      "gluten",
+      "milch",
+      "fisch"
+    ]
+  },
+  {
+    "id": "rec_6742",
+    "title": "Sauerteigbrot mit Sardinen, Tomate und Rucola",
+    "calories": 255,
+    "protein": 19,
+    "carbs": 27,
+    "fiber": 3,
+    "fat": 7,
+    "servingSizeGrams": 240,
+    "prepTimeMinutes": 7,
+    "suitableMealTypes": [
+      "breakfast",
+      "snack"
+    ],
+    "timeOfDay": [
+      "morning",
+      "afternoon"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_6742_gp3_sauerteigbrot_sardinen_tomate_rucola.jpg",
+    "ingredients": [
+      {
+        "name": "Sauerteigbrot",
+        "amount": "1 Scheibe"
+      },
+      {
+        "name": "Sardinen (in eigenem Saft, abgetropft)",
+        "amount": "1/2 Dose"
+      },
+      {
+        "name": "Tomate",
+        "amount": "1 Stück"
+      },
+      {
+        "name": "Rucola",
+        "amount": "1 kleine Handvoll"
+      },
+      {
+        "name": "Zitronenabrieb, Thymian",
+        "amount": "1/2 TL"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Sauerteigbrot im Toaster 2 Minuten rösten.",
+      "Tomate in Scheiben schneiden, Sardinen abtropfen lassen und grob zerteilen.",
+      "Brot mit Rucola, Tomatenscheiben und Sardinen belegen, mit Zitronenabrieb, Thymian, Salz und Pfeffer würzen."
+    ],
+    "dietTags": [
+      "laktosefrei",
+      "kalorienarm",
+      "pescetarisch",
+      "quick-win"
+    ],
+    "allergens": [
+      "gluten",
+      "fisch"
+    ]
+  },
+  {
+    "id": "rec_6743",
+    "title": "Gurken-Kefir-Kaltschale mit Krabben",
+    "calories": 175,
+    "protein": 19,
+    "carbs": 12,
+    "fiber": 1,
+    "fat": 5,
+    "servingSizeGrams": 410,
+    "prepTimeMinutes": 8,
+    "suitableMealTypes": [
+      "breakfast",
+      "snack"
+    ],
+    "timeOfDay": [
+      "morning",
+      "afternoon"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_6743_gp3_gurken_kefir_kaltschale_krabben.jpg",
+    "ingredients": [
+      {
+        "name": "Kefir",
+        "amount": "200 ml"
+      },
+      {
+        "name": "Gurke",
+        "amount": "1/2 Stück"
+      },
+      {
+        "name": "Nordseekrabben (gegart, geschält)",
+        "amount": "60 g"
+      },
+      {
+        "name": "Dill, Limettenabrieb",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Zwei Drittel der Gurke grob schneiden und mit Kefir, Dill, Salz und Pfeffer fein pürieren.",
+      "Restliche Gurke in kleine Würfel schneiden.",
+      "Kaltschale in eine Schale füllen, Nordseekrabben und Gurkenwürfel darauf geben und mit Limettenabrieb bestreuen."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "kalorienarm",
+      "low-carb",
+      "pescetarisch",
+      "quick-win"
+    ],
+    "allergens": [
+      "milch",
+      "krebstiere",
+      "sulfite"
+    ]
+  },
+  {
+    "id": "rec_6744",
+    "title": "Zander-Häppchen mit Gurke, Karotte und Dill",
+    "calories": 215,
+    "protein": 24,
+    "carbs": 7,
+    "fiber": 2,
+    "fat": 10,
+    "servingSizeGrams": 290,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "breakfast",
+      "snack"
+    ],
+    "timeOfDay": [
+      "morning",
+      "afternoon"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_6744_gp3_zander_haeppchen_gurke_karotte_dill.jpg",
+    "ingredients": [
+      {
+        "name": "Zanderfilet (ohne Haut)",
+        "amount": "1 kleines Filet"
+      },
+      {
+        "name": "Gurke",
+        "amount": "1/3 Stück"
+      },
+      {
+        "name": "Karotte",
+        "amount": "1 kleine"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "2 TL knapp"
+      },
+      {
+        "name": "Dill, Pfeffer",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Zanderfilet in mundgerechte Stücke schneiden, salzen und im Olivenöl 5 Minuten rundum braten.",
+      "Gurke in Scheiben schneiden und Karotte in feine Streifen hobeln.",
+      "Fischstücke auf Gurke und Karotte anrichten und mit Dill und Pfeffer bestreuen."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "kalorienarm",
+      "low-carb",
+      "mediterran",
+      "paleo",
+      "pescetarisch",
+      "low-fodmap",
+      "quick-win"
+    ],
+    "allergens": [
+      "fisch"
+    ]
+  },
+  {
+    "id": "rec_6745",
+    "title": "Thunfisch-Eier-Teller mit Karotte und Erdbeeren",
+    "calories": 240,
+    "protein": 23,
+    "carbs": 10,
+    "fiber": 4,
+    "fat": 11,
+    "servingSizeGrams": 290,
+    "prepTimeMinutes": 8,
+    "suitableMealTypes": [
+      "breakfast",
+      "snack"
+    ],
+    "timeOfDay": [
+      "morning",
+      "afternoon"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_6745_gp3_thunfisch_eier_teller_karotte_erdbeeren.jpg",
+    "ingredients": [
+      {
+        "name": "Thunfisch (in Wasser, abgetropft)",
+        "amount": "1/2 Dose"
+      },
+      {
+        "name": "Eier (hart gekocht)",
+        "amount": "1 Stück"
+      },
+      {
+        "name": "Karotte",
+        "amount": "1 kleine"
+      },
+      {
+        "name": "Erdbeeren",
+        "amount": "6 Stück"
+      },
+      {
+        "name": "Römersalatblätter",
+        "amount": "2 Blätter"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Zitronenabrieb, Thymian",
+        "amount": "1/2 TL"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Ei pellen und vierteln, Karotte raspeln und Erdbeeren halbieren.",
+      "Thunfisch mit Olivenöl, Zitronenabrieb, Salz und Pfeffer locker zerpflücken.",
+      "Salatblätter auf einen Teller legen und Thunfisch, Ei, Karotte und Erdbeeren darauf anrichten, mit Thymian bestreuen."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "kalorienarm",
+      "low-carb",
+      "mediterran",
+      "paleo",
+      "pescetarisch",
+      "low-fodmap",
+      "quick-win"
+    ],
+    "allergens": [
+      "ei",
+      "fisch"
+    ]
+  },
+  {
+    "id": "rec_6746",
+    "title": "Nordseekrabben mit Melone, Gurke und Limette",
+    "calories": 175,
+    "protein": 18,
+    "carbs": 10,
+    "fiber": 1,
+    "fat": 6,
+    "servingSizeGrams": 275,
+    "prepTimeMinutes": 7,
+    "suitableMealTypes": [
+      "breakfast",
+      "snack"
+    ],
+    "timeOfDay": [
+      "morning",
+      "afternoon"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_6746_gp3_nordseekrabben_melone_gurke_limette.jpg",
+    "ingredients": [
+      {
+        "name": "Nordseekrabben (gegart, geschält)",
+        "amount": "90 g"
+      },
+      {
+        "name": "Melone",
+        "amount": "1 Spalte"
+      },
+      {
+        "name": "Gurke",
+        "amount": "1/4 Stück"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Minze, Limettensaft",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Melone und Gurke in kleine Würfel schneiden.",
+      "Nordseekrabben mit Olivenöl, Limettensaft, Salz und Pfeffer mischen.",
+      "Melone und Gurke in eine Schale geben, Nordseekrabben darauf verteilen und mit gehackter Minze bestreuen."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "kalorienarm",
+      "low-carb",
+      "mediterran",
+      "paleo",
+      "pescetarisch",
+      "low-fodmap",
+      "quick-win"
+    ],
+    "allergens": [
+      "krebstiere",
+      "sulfite"
+    ]
+  },
+  {
+    "id": "rec_6747",
+    "title": "Heidelbeer-Hafer-Schale mit laktosefreiem Quark",
+    "calories": 300,
+    "protein": 25,
+    "carbs": 30,
+    "fiber": 8,
+    "fat": 7,
+    "servingSizeGrams": 285,
+    "prepTimeMinutes": 5,
+    "suitableMealTypes": [
+      "breakfast",
+      "snack"
+    ],
+    "timeOfDay": [
+      "morning",
+      "afternoon"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_6747_gp3_heidelbeer_hafer_schale_laktosefreier_quark.jpg",
+    "ingredients": [
+      {
+        "name": "Laktosefreier Quark",
+        "amount": "150 g"
+      },
+      {
+        "name": "Haferflocken",
+        "amount": "2 EL"
+      },
+      {
+        "name": "Heidelbeeren",
+        "amount": "1 Handvoll"
+      },
+      {
+        "name": "Kürbiskerne",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Zimt",
+        "amount": "1 Prise"
+      }
+    ],
+    "instructions": [
+      "Quark mit Zimt glatt rühren und in eine Schale geben.",
+      "Haferflocken in einer Pfanne ohne Fett 2 Minuten rösten.",
+      "Heidelbeeren, Haferflocken und Kürbiskerne auf dem Quark verteilen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "kalorienarm",
+      "low-fodmap",
+      "quick-win"
+    ],
+    "allergens": [
+      "gluten",
+      "milch"
+    ]
+  },
+  {
+    "id": "rec_6748",
+    "title": "Seehecht mit Oliven, Paprika und Zitronenöl",
+    "calories": 250,
+    "protein": 23,
+    "carbs": 6,
+    "fiber": 3,
+    "fat": 15,
+    "servingSizeGrams": 265,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "breakfast",
+      "snack"
+    ],
+    "timeOfDay": [
+      "morning",
+      "afternoon"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_6748_gp3_seehecht_oliven_paprika_zitronenoel.jpg",
+    "ingredients": [
+      {
+        "name": "Seehechtfilet",
+        "amount": "1 Filet"
+      },
+      {
+        "name": "Paprika",
+        "amount": "1/2 rote"
+      },
+      {
+        "name": "Schwarze Oliven (entsteint)",
+        "amount": "6 Stück"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Oregano, Zitronensaft",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Paprika in feine Streifen schneiden und Oliven halbieren.",
+      "Seehechtfilet salzen und in der Hälfte vom Olivenöl pro Seite 3 Minuten braten, Paprika daneben mitbraten.",
+      "Restliches Olivenöl mit Zitronensaft und Oregano verrühren.",
+      "Fisch mit Paprika und Oliven anrichten und mit dem Zitronenöl beträufeln."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "kalorienarm",
+      "low-carb",
+      "mediterran",
+      "paleo",
+      "pescetarisch",
+      "low-fodmap",
+      "quick-win"
+    ],
+    "allergens": [
+      "fisch"
+    ]
+  },
+  {
+    "id": "rec_6749",
+    "title": "Eiweiß-Rührei mit Tomate, Zucchini und Oregano",
+    "calories": 175,
+    "protein": 22,
+    "carbs": 7,
+    "fiber": 3,
+    "fat": 7,
+    "servingSizeGrams": 405,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "breakfast",
+      "snack"
+    ],
+    "timeOfDay": [
+      "morning",
+      "afternoon"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_6749_gp3_eiweiss_ruehrei_tomate_zucchini_oregano.jpg",
+    "ingredients": [
+      {
+        "name": "Eiklar",
+        "amount": "6 Eiklar"
+      },
+      {
+        "name": "Tomate",
+        "amount": "1 große"
+      },
+      {
+        "name": "Zucchini",
+        "amount": "1/2 Stück"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Oregano, Chiliflocken",
+        "amount": "1/2 TL"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Zucchini und Tomate in kleine Würfel schneiden.",
+      "Zucchini im Olivenöl 3 Minuten braten, Tomate zugeben und 2 Minuten mitgaren.",
+      "Eiklar mit Salz und Oregano verquirlen, zugeben und unter Rühren 2 Minuten stocken lassen.",
+      "Mit Chiliflocken und Pfeffer bestreuen und servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "glutenfrei",
+      "laktosefrei",
+      "kalorienarm",
+      "low-carb",
+      "mediterran",
+      "paleo",
+      "low-fodmap",
+      "volumenreich",
+      "quick-win"
+    ],
+    "allergens": [
+      "ei"
+    ]
+  },
+  {
+    "id": "rec_6750",
+    "title": "Halloumi-Wassermelonen-Salat mit Minze",
+    "calories": 325,
+    "protein": 17,
+    "carbs": 14,
+    "fiber": 1,
+    "fat": 23,
+    "servingSizeGrams": 305,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_6750_gp3_halloumi_wassermelonen_salat_minze.jpg",
+    "ingredients": [
+      {
+        "name": "Halloumi (mit mikrobiellem Lab)",
+        "amount": "2 Scheiben"
+      },
+      {
+        "name": "Wassermelone",
+        "amount": "1 Spalte"
+      },
+      {
+        "name": "Gurke",
+        "amount": "1/5 Stück"
+      },
+      {
+        "name": "Rucola",
+        "amount": "1 kleine Handvoll"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Minze, Limettensaft",
+        "amount": "1 EL"
+      }
+    ],
+    "instructions": [
+      "Halloumi in Scheiben schneiden und in einer Grillpfanne ohne Fett pro Seite 2 Minuten grillen.",
+      "Wassermelone und Gurke in Würfel schneiden.",
+      "Rucola, Melone und Gurke mit Olivenöl und Limettensaft mischen, Halloumi darauf legen und mit Minze bestreuen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "glutenfrei",
+      "kalorienarm",
+      "low-carb",
+      "quick-win"
+    ],
+    "allergens": [
+      "milch"
+    ]
+  },
+  {
+    "id": "rec_6751",
+    "title": "Tempeh-Streifen mit Spitzkohl und Limette",
+    "calories": 325,
+    "protein": 22,
+    "carbs": 18,
+    "fiber": 8,
+    "fat": 19,
+    "servingSizeGrams": 320,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_6751_gp3_tempeh_streifen_spitzkohl_limette.jpg",
+    "ingredients": [
+      {
+        "name": "Tempeh",
+        "amount": "100 g"
+      },
+      {
+        "name": "Spitzkohl",
+        "amount": "1/4 Kopf"
+      },
+      {
+        "name": "Karotte",
+        "amount": "1/2 Stück"
+      },
+      {
+        "name": "Sojasauce",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Rapsöl",
+        "amount": "2 TL knapp"
+      },
+      {
+        "name": "Limettensaft, Chiliflocken",
+        "amount": "1 EL"
+      }
+    ],
+    "instructions": [
+      "Tempeh in dünne Streifen schneiden, Spitzkohl in feine Streifen und Karotte in Stifte schneiden.",
+      "Tempeh im Rapsöl 4 Minuten knusprig braten und an den Rand schieben.",
+      "Spitzkohl und Karotte zugeben und 3 Minuten unter Rühren braten.",
+      "Mit Sojasauce, Limettensaft und Chiliflocken abschmecken und servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "laktosefrei",
+      "kalorienarm",
+      "low-carb",
+      "low-gi",
+      "quick-win"
+    ],
+    "allergens": [
+      "gluten",
+      "soja"
+    ]
+  },
+  {
+    "id": "rec_6752",
+    "title": "Hähnchen-Bruschetta mit Tomate und Basilikum",
+    "calories": 325,
+    "protein": 25,
+    "carbs": 33,
+    "fiber": 4,
+    "fat": 10,
+    "servingSizeGrams": 270,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_6752_gp3_haehnchen_bruschetta_tomate_basilikum.jpg",
+    "ingredients": [
+      {
+        "name": "Sauerteigbrot",
+        "amount": "1 große Scheibe"
+      },
+      {
+        "name": "Hähnchenbrustfilet",
+        "amount": "1 kleines Filet"
+      },
+      {
+        "name": "Tomate",
+        "amount": "1 große"
+      },
+      {
+        "name": "Knoblauch",
+        "amount": "1 Zehe"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "2 TL knapp"
+      },
+      {
+        "name": "Basilikum, Pfeffer",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Hähnchenbrust waagerecht halbieren, salzen und in der Hälfte vom Olivenöl pro Seite 3 Minuten braten.",
+      "Sauerteigbrot rösten und mit der halbierten Knoblauchzehe einreiben.",
+      "Tomate würfeln, mit restlichem Olivenöl, Salz und gehacktem Basilikum mischen.",
+      "Hähnchen in Streifen schneiden, mit den Tomaten auf dem Sauerteigbrot verteilen und pfeffern."
+    ],
+    "dietTags": [
+      "laktosefrei",
+      "kalorienarm",
+      "quick-win"
+    ],
+    "allergens": [
+      "gluten"
+    ]
+  },
+  {
+    "id": "rec_6753",
+    "title": "Kichererbsen-Tomaten-Topf mit pochiertem Ei",
+    "calories": 320,
+    "protein": 18,
+    "carbs": 28,
+    "fiber": 10,
+    "fat": 15,
+    "servingSizeGrams": 370,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_6753_gp3_kichererbsen_tomaten_topf_pochiertes_ei.jpg",
+    "ingredients": [
+      {
+        "name": "Kichererbsen (gegart, abgetropft)",
+        "amount": "1/2 Dose"
+      },
+      {
+        "name": "Passierte Tomaten",
+        "amount": "150 g"
+      },
+      {
+        "name": "Eier",
+        "amount": "1 Stück (Größe M)"
+      },
+      {
+        "name": "Babyspinat",
+        "amount": "1 Handvoll"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Kreuzkümmel, Petersilie",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Kichererbsen im Olivenöl mit Kreuzkümmel 2 Minuten anbraten.",
+      "Passierte Tomaten zugeben, salzen und 2 Minuten köcheln lassen, dann Spinat unterrühren.",
+      "Eine Mulde formen, das Ei hineinschlagen und zugedeckt 4 Minuten pochieren.",
+      "Mit Petersilie und Pfeffer bestreuen und im Topf servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "glutenfrei",
+      "laktosefrei",
+      "kalorienarm",
+      "ballaststoffreich",
+      "mediterran",
+      "low-gi",
+      "quick-win"
+    ],
+    "allergens": [
+      "ei"
+    ]
+  },
+  {
+    "id": "rec_6754",
+    "title": "Hähnchen-Gurken-Salat mit Glasnudeln und Erdnüssen",
+    "calories": 365,
+    "protein": 28,
+    "carbs": 34,
+    "fiber": 3,
+    "fat": 12,
+    "servingSizeGrams": 365,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_6754_gp3_haehnchen_gurken_salat_glasnudeln_erdnuesse.jpg",
+    "ingredients": [
+      {
+        "name": "Hähnchenbrustfilet",
+        "amount": "1 kleines Filet"
+      },
+      {
+        "name": "Glasnudeln (ungekocht)",
+        "amount": "30 g"
+      },
+      {
+        "name": "Gurke",
+        "amount": "1/3 Stück"
+      },
+      {
+        "name": "Karotte",
+        "amount": "1/2 Stück"
+      },
+      {
+        "name": "Erdnüsse (ungesalzen)",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Sojasauce",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Rapsöl",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Limettensaft, Koriander",
+        "amount": "1 EL"
+      }
+    ],
+    "instructions": [
+      "Glasnudeln mit kochendem Wasser übergießen, 5 Minuten ziehen lassen, abgießen und kalt abspülen.",
+      "Hähnchen in dünne Streifen schneiden und im Rapsöl 4 Minuten braten.",
+      "Gurke und Karotte in feine Streifen schneiden und mit Nudeln, Sojasauce und Limettensaft mischen.",
+      "Hähnchen darauf verteilen und mit gehackten Erdnüssen und Koriander bestreuen."
+    ],
+    "dietTags": [
+      "laktosefrei",
+      "low-fodmap",
+      "quick-win"
+    ],
+    "allergens": [
+      "gluten",
+      "soja",
+      "erdnuss"
+    ]
+  },
+  {
+    "id": "rec_6755",
+    "title": "Putenhack in Salatblättern mit Karotte und Limette",
+    "calories": 225,
+    "protein": 26,
+    "carbs": 6,
+    "fiber": 3,
+    "fat": 10,
+    "servingSizeGrams": 280,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_6755_gp3_putenhack_salatblaetter_karotte_limette.jpg",
+    "ingredients": [
+      {
+        "name": "Putenhack",
+        "amount": "110 g"
+      },
+      {
+        "name": "Römersalatblätter",
+        "amount": "4 Blätter"
+      },
+      {
+        "name": "Karotte",
+        "amount": "1 kleine"
+      },
+      {
+        "name": "Radieschen",
+        "amount": "3 Stück"
+      },
+      {
+        "name": "Fischsauce",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Sesamöl (geröstet)",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Limettensaft, Koriander",
+        "amount": "1 EL"
+      }
+    ],
+    "instructions": [
+      "Putenhack im Sesamöl 5 Minuten krümelig braten und mit Fischsauce und Limettensaft würzen.",
+      "Karotte raspeln und Radieschen in feine Stifte schneiden.",
+      "Hack in die Salatblätter füllen, mit Karotte, Radieschen und Koriander belegen."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "kalorienarm",
+      "low-carb",
+      "low-fodmap",
+      "quick-win"
+    ],
+    "allergens": [
+      "fisch",
+      "sesam"
+    ]
+  },
+  {
+    "id": "rec_6756",
+    "title": "Tofu-Rührei mit Zucchini, Karotte und Schnittlauch",
+    "calories": 340,
+    "protein": 28,
+    "carbs": 9,
+    "fiber": 5,
+    "fat": 21,
+    "servingSizeGrams": 345,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_6756_gp3_tofu_ruehrei_zucchini_karotte_schnittlauch.jpg",
+    "ingredients": [
+      {
+        "name": "Tofu (natur, fest)",
+        "amount": "180 g"
+      },
+      {
+        "name": "Zucchini",
+        "amount": "1/2 Stück"
+      },
+      {
+        "name": "Karotte",
+        "amount": "1/2 Stück"
+      },
+      {
+        "name": "Hefeflocken",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Rapsöl",
+        "amount": "2 TL knapp"
+      },
+      {
+        "name": "Kurkuma, Schnittlauch",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Zucchini und Karotte grob raspeln.",
+      "Gemüse im Rapsöl 3 Minuten braten.",
+      "Tofu mit den Fingern hineinbröseln, mit Kurkuma, Hefeflocken und Salz würzen und 4 Minuten unter Rühren braten.",
+      "Mit Schnittlauch und Pfeffer bestreuen und servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "glutenfrei",
+      "laktosefrei",
+      "kalorienarm",
+      "low-carb",
+      "low-fodmap",
+      "quick-win"
+    ],
+    "allergens": [
+      "soja"
+    ]
+  },
+  {
+    "id": "rec_6757",
+    "title": "Römersalat-Schiffchen mit Rinderhack und Radieschen",
+    "calories": 220,
+    "protein": 26,
+    "carbs": 4,
+    "fiber": 2,
+    "fat": 12,
+    "servingSizeGrams": 285,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_6757_gp3_roemersalat_schiffchen_rinderhack_radieschen.jpg",
+    "ingredients": [
+      {
+        "name": "Rinderhack (mager)",
+        "amount": "110 g"
+      },
+      {
+        "name": "Römersalatblätter",
+        "amount": "4 Blätter"
+      },
+      {
+        "name": "Radieschen",
+        "amount": "4 Stück"
+      },
+      {
+        "name": "Gurke",
+        "amount": "1/5 Stück"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Kreuzkümmel, Paprikapulver",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Rinderhack im Olivenöl 5 Minuten krümelig braten und mit Kreuzkümmel, Paprikapulver und Salz würzen.",
+      "Radieschen in Scheiben schneiden und Gurke würfeln.",
+      "Hack in die Salatblätter füllen, mit Radieschen und Gurke belegen und pfeffern."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "kalorienarm",
+      "low-carb",
+      "paleo",
+      "low-fodmap",
+      "quick-win"
+    ],
+    "allergens": []
+  },
+  {
+    "id": "rec_6758",
+    "title": "Hähnchen-Kiwi-Salat mit Endivie und Pekannüssen",
+    "calories": 300,
+    "protein": 28,
+    "carbs": 10,
+    "fiber": 5,
+    "fat": 15,
+    "servingSizeGrams": 305,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_6758_gp3_haehnchen_kiwi_salat_endivie_pekannuesse.jpg",
+    "ingredients": [
+      {
+        "name": "Hähnchenbrustfilet",
+        "amount": "1 Filet"
+      },
+      {
+        "name": "Kiwi",
+        "amount": "1 große"
+      },
+      {
+        "name": "Endivie",
+        "amount": "4 Blätter"
+      },
+      {
+        "name": "Gurke",
+        "amount": "1/6 Stück"
+      },
+      {
+        "name": "Pekannüsse",
+        "amount": "4 Hälften"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Zitronensaft, Pfeffer",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Hähnchenbrust waagerecht halbieren, salzen und im Olivenöl pro Seite 3 Minuten braten.",
+      "Kiwi schälen und in Scheiben schneiden, Endivie in Streifen schneiden und Gurke würfeln.",
+      "Salat mit Zitronensaft mischen, Hähnchen in Scheiben darauf legen und mit Kiwi und Pekannüssen belegen, pfeffern."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "kalorienarm",
+      "low-carb",
+      "mediterran",
+      "paleo",
+      "low-fodmap",
+      "quick-win"
+    ],
+    "allergens": [
+      "schalenfruechte"
+    ]
+  },
+  {
+    "id": "rec_6759",
+    "title": "Entenbrust-Streifen mit Pak Choi und Orange",
+    "calories": 260,
+    "protein": 23,
+    "carbs": 9,
+    "fiber": 3,
+    "fat": 15,
+    "servingSizeGrams": 335,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_6759_gp3_entenbrust_streifen_pak_choi_orange.jpg",
+    "ingredients": [
+      {
+        "name": "Entenbrust (ohne Haut)",
+        "amount": "110 g"
+      },
+      {
+        "name": "Pak Choi",
+        "amount": "2 kleine"
+      },
+      {
+        "name": "Orange",
+        "amount": "1/2 Stück"
+      },
+      {
+        "name": "Ingwer (frisch)",
+        "amount": "1 Stück (1 cm)"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "2 TL knapp"
+      },
+      {
+        "name": "Koriander, Chiliflocken",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Entenbrust in dünne Streifen schneiden, Pak Choi längs vierteln, Ingwer reiben und Orange filetieren.",
+      "Entenstreifen im Olivenöl 3 Minuten scharf anbraten, salzen und herausnehmen.",
+      "Pak Choi mit Ingwer 3 Minuten braten, Ente und Orangenfilets unterheben.",
+      "Mit Koriander und Chiliflocken bestreuen und servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "kalorienarm",
+      "low-carb",
+      "paleo",
+      "low-fodmap",
+      "quick-win"
+    ],
+    "allergens": []
+  },
+  {
+    "id": "rec_6760",
+    "title": "Schollenfilet mit Zucchini-Karotten-Gemüse",
+    "calories": 225,
+    "protein": 26,
+    "carbs": 7,
+    "fiber": 3,
+    "fat": 10,
+    "servingSizeGrams": 340,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_6760_gp3_schollenfilet_zucchini_karotten_gemuese.jpg",
+    "ingredients": [
+      {
+        "name": "Schollenfilet",
+        "amount": "2 Filets"
+      },
+      {
+        "name": "Zucchini",
+        "amount": "1/2 Stück"
+      },
+      {
+        "name": "Karotte",
+        "amount": "1 kleine"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "2 TL knapp"
+      },
+      {
+        "name": "Dill, Zitronensaft",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Zucchini und Karotte in dünne Stifte schneiden und in der Hälfte vom Olivenöl 4 Minuten braten, salzen.",
+      "Schollenfilets salzen und im restlichen Öl pro Seite 2 Minuten braten.",
+      "Fisch auf dem Gemüse anrichten, mit Zitronensaft beträufeln und mit Dill und Pfeffer bestreuen."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "kalorienarm",
+      "low-carb",
+      "mediterran",
+      "paleo",
+      "pescetarisch",
+      "low-fodmap",
+      "quick-win"
+    ],
+    "allergens": [
+      "fisch"
+    ]
+  },
+  {
+    "id": "rec_6761",
+    "title": "Räucherlachs-Eierpfanne mit Pak Choi und Zitrone",
+    "calories": 315,
+    "protein": 27,
+    "carbs": 4,
+    "fiber": 2,
+    "fat": 21,
+    "servingSizeGrams": 325,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_6761_gp3_raeucherlachs_eierpfanne_pak_choi_zitrone.jpg",
+    "ingredients": [
+      {
+        "name": "Räucherlachs",
+        "amount": "3 Scheiben"
+      },
+      {
+        "name": "Eier",
+        "amount": "2 Stück (Größe M)"
+      },
+      {
+        "name": "Pak Choi",
+        "amount": "1 kleiner"
+      },
+      {
+        "name": "Tomate",
+        "amount": "1/2 Stück"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Schnittlauch, Zitronenabrieb",
+        "amount": "1 EL"
+      }
+    ],
+    "instructions": [
+      "Pak Choi in Streifen schneiden und Tomate würfeln.",
+      "Pak Choi im Olivenöl 3 Minuten braten, Tomate zugeben.",
+      "Eier verquirlen, darüber gießen und 3 Minuten bei mittlerer Hitze stocken lassen.",
+      "Räucherlachs in Streifen darauf verteilen und mit Schnittlauch und Zitronenabrieb bestreuen."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "kalorienarm",
+      "low-carb",
+      "pescetarisch",
+      "low-fodmap",
+      "quick-win"
+    ],
+    "allergens": [
+      "ei",
+      "fisch"
+    ]
+  },
+  {
+    "id": "rec_6762",
+    "title": "Garnelen mit Zucchininudeln und Feta",
+    "calories": 275,
+    "protein": 25,
+    "carbs": 7,
+    "fiber": 3,
+    "fat": 16,
+    "servingSizeGrams": 390,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_6762_gp3_garnelen_zucchininudeln_feta.jpg",
+    "ingredients": [
+      {
+        "name": "Garnelen (roh, geschält)",
+        "amount": "10 Stück"
+      },
+      {
+        "name": "Zucchini",
+        "amount": "1 Stück"
+      },
+      {
+        "name": "Kirschtomaten",
+        "amount": "4 Stück"
+      },
+      {
+        "name": "Feta",
+        "amount": "30 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "2 TL knapp"
+      },
+      {
+        "name": "Zitronenabrieb, Chiliflocken",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Zucchini mit einem Spiralschneider zu Nudeln schneiden und Kirschtomaten halbieren.",
+      "Garnelen im Olivenöl 3 Minuten braten, salzen und mit Chiliflocken würzen.",
+      "Zucchininudeln und Tomaten zugeben und 2 Minuten schwenken.",
+      "Mit zerbröseltem Feta und Zitronenabrieb bestreuen."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "kalorienarm",
+      "low-carb",
+      "pescetarisch",
+      "low-fodmap",
+      "volumenreich",
+      "quick-win"
+    ],
+    "allergens": [
+      "milch",
+      "krebstiere",
+      "sulfite"
+    ]
+  },
+  {
+    "id": "rec_6763",
+    "title": "Tilapia mit Gurken-Tomaten-Salsa und Reiswaffeln",
+    "calories": 280,
+    "protein": 29,
+    "carbs": 18,
+    "fiber": 2,
+    "fat": 11,
+    "servingSizeGrams": 315,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_6763_gp3_tilapia_gurken_tomaten_salsa_reiswaffeln.jpg",
+    "ingredients": [
+      {
+        "name": "Tilapia",
+        "amount": "1 Filet"
+      },
+      {
+        "name": "Gurke",
+        "amount": "1/4 Stück"
+      },
+      {
+        "name": "Tomate",
+        "amount": "1 kleine"
+      },
+      {
+        "name": "Reiswaffeln",
+        "amount": "2 Stück"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "2 TL knapp"
+      },
+      {
+        "name": "Limettensaft, Koriander",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Tilapiafilet salzen und in der Hälfte vom Olivenöl pro Seite 3 Minuten braten.",
+      "Gurke und Tomate fein würfeln und mit restlichem Öl, Limettensaft, Koriander und Salz mischen.",
+      "Fisch mit der Salsa anrichten und die Reiswaffeln dazu servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "kalorienarm",
+      "low-carb",
+      "mediterran",
+      "pescetarisch",
+      "low-fodmap",
+      "quick-win"
+    ],
+    "allergens": [
+      "fisch"
+    ]
+  },
+  {
+    "id": "rec_6764",
+    "title": "Hirschmedaillons mit Rotkohlsalat und Birne",
+    "calories": 310,
+    "protein": 28,
+    "carbs": 12,
+    "fiber": 4,
+    "fat": 16,
+    "servingSizeGrams": 270,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_6764_gp3_hirschmedaillons_rotkohlsalat_birne.jpg",
+    "ingredients": [
+      {
+        "name": "Hirschsteak",
+        "amount": "2 Medaillons"
+      },
+      {
+        "name": "Rotkohl",
+        "amount": "80 g"
+      },
+      {
+        "name": "Birne",
+        "amount": "1/2 Stück"
+      },
+      {
+        "name": "Walnüsse",
+        "amount": "3 Hälften"
+      },
+      {
+        "name": "Apfelessig",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "2 TL knapp"
+      },
+      {
+        "name": "Thymian, Pfeffer",
+        "amount": "1/2 TL"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Rotkohl sehr fein hobeln, mit Apfelessig, der Hälfte vom Olivenöl und Salz kräftig verkneten.",
+      "Birne in dünne Spalten schneiden und mit gehackten Walnüssen unter den Kohl heben.",
+      "Hirschmedaillons mit Thymian und Salz würzen und im restlichen Öl pro Seite 2 bis 3 Minuten braten.",
+      "Fleisch kurz ruhen lassen, aufschneiden und mit dem Salat anrichten, pfeffern."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "kalorienarm",
+      "low-carb",
+      "paleo",
+      "quick-win"
+    ],
+    "allergens": [
+      "schalenfruechte",
+      "sulfite"
+    ]
+  },
+  {
+    "id": "rec_6765",
+    "title": "Putenstreifen mit Mango, Gurke und Chili",
+    "calories": 255,
+    "protein": 30,
+    "carbs": 13,
+    "fiber": 2,
+    "fat": 10,
+    "servingSizeGrams": 290,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_6765_gp3_putenstreifen_mango_gurke_chili.jpg",
+    "ingredients": [
+      {
+        "name": "Putenbrust (in Streifen)",
+        "amount": "120 g"
+      },
+      {
+        "name": "Mango",
+        "amount": "1/3 Stück"
+      },
+      {
+        "name": "Gurke",
+        "amount": "1/4 Stück"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "2 TL knapp"
+      },
+      {
+        "name": "Limettensaft, Chiliflocken",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Putenbrust salzen und im Olivenöl 5 Minuten goldbraun braten.",
+      "Mango und Gurke in Würfel schneiden und mit Limettensaft mischen.",
+      "Pute mit dem Mango-Gurken-Salat anrichten und mit Chiliflocken bestreuen."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "kalorienarm",
+      "low-carb",
+      "mediterran",
+      "paleo",
+      "quick-win"
+    ],
+    "allergens": []
+  },
+  {
+    "id": "rec_6766",
+    "title": "Rinderstreifen mit Blumenkohlreis und Paprika",
+    "calories": 275,
+    "protein": 26,
+    "carbs": 8,
+    "fiber": 5,
+    "fat": 15,
+    "servingSizeGrams": 340,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_6766_gp3_rinderstreifen_blumenkohlreis_paprika.jpg",
+    "ingredients": [
+      {
+        "name": "Rindersteak (in dünnen Streifen)",
+        "amount": "100 g"
+      },
+      {
+        "name": "Blumenkohl (fein gerieben)",
+        "amount": "1/4 Kopf"
+      },
+      {
+        "name": "Paprika",
+        "amount": "1/2 rote"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Kreuzkümmel, Petersilie",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Rinderstreifen in der Hälfte vom Olivenöl 2 Minuten scharf anbraten, salzen und herausnehmen.",
+      "Paprika würfeln und im restlichen Öl 2 Minuten braten.",
+      "Blumenkohl und Kreuzkümmel zugeben und 4 Minuten unter Rühren braten.",
+      "Rindfleisch unterheben, mit Petersilie und Pfeffer bestreuen."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "kalorienarm",
+      "low-carb",
+      "paleo",
+      "quick-win"
+    ],
+    "allergens": []
+  },
+  {
+    "id": "rec_6767",
+    "title": "Miesmuscheln in Tomatensud mit Sauerteigbrot",
+    "calories": 300,
+    "protein": 23,
+    "carbs": 31,
+    "fiber": 3,
+    "fat": 10,
+    "servingSizeGrams": 350,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_6767_gp3_miesmuscheln_tomatensud_sauerteigbrot.jpg",
+    "ingredients": [
+      {
+        "name": "Miesmuscheln (ausgelöst)",
+        "amount": "150 g"
+      },
+      {
+        "name": "Passierte Tomaten",
+        "amount": "150 g"
+      },
+      {
+        "name": "Knoblauch",
+        "amount": "1 Zehe"
+      },
+      {
+        "name": "Sauerteigbrot",
+        "amount": "1 Scheibe"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Petersilie, Zitronensaft",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Knoblauch hacken und im Olivenöl 1 Minute andünsten.",
+      "Passierte Tomaten zugeben, salzen und 3 Minuten köcheln lassen.",
+      "Miesmuscheln einrühren und 3 Minuten darin erhitzen, mit Zitronensaft und Petersilie abschmecken.",
+      "Sauerteigbrot rösten und zum Muscheltopf servieren."
+    ],
+    "dietTags": [
+      "laktosefrei",
+      "kalorienarm",
+      "mediterran",
+      "pescetarisch",
+      "quick-win"
+    ],
+    "allergens": [
+      "gluten",
+      "weichtiere"
+    ]
+  },
+  {
+    "id": "rec_6768",
+    "title": "Seeteufel mit Tomaten-Kapern-Salat und Couscous",
+    "calories": 310,
+    "protein": 24,
+    "carbs": 26,
+    "fiber": 5,
+    "fat": 11,
+    "servingSizeGrams": 355,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_6768_gp3_seeteufel_tomaten_kapern_salat_couscous.jpg",
+    "ingredients": [
+      {
+        "name": "Seeteufelfilet",
+        "amount": "1 Filet"
+      },
+      {
+        "name": "Vollkorncouscous",
+        "amount": "35 g"
+      },
+      {
+        "name": "Wasser",
+        "amount": "55 ml"
+      },
+      {
+        "name": "Tomate",
+        "amount": "1 große"
+      },
+      {
+        "name": "Kapern",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "2 TL knapp"
+      },
+      {
+        "name": "Oregano, Zitronensaft",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Vollkorncouscous mit 55 ml kochendem Wasser übergießen, salzen und 5 Minuten zugedeckt quellen lassen.",
+      "Seeteufel in Medaillons schneiden, salzen und in der Hälfte vom Olivenöl pro Seite 3 Minuten braten.",
+      "Tomate würfeln und mit Kapern, restlichem Öl, Oregano und Zitronensaft mischen.",
+      "Vollkorncouscous auflockern und mit dem Fisch und dem Salat anrichten."
+    ],
+    "dietTags": [
+      "laktosefrei",
+      "kalorienarm",
+      "mediterran",
+      "pescetarisch",
+      "quick-win"
+    ],
+    "allergens": [
+      "gluten",
+      "fisch",
+      "sulfite"
+    ]
+  },
+  {
+    "id": "rec_6769",
+    "title": "Räucherforellen-Salat mit Apfel, Fenchel und Joghurt",
+    "calories": 205,
+    "protein": 25,
+    "carbs": 13,
+    "fiber": 4,
+    "fat": 5,
+    "servingSizeGrams": 290,
+    "prepTimeMinutes": 8,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_6769_gp3_raeucherforellen_salat_apfel_fenchel_joghurt.jpg",
+    "ingredients": [
+      {
+        "name": "Räucherforellenfilet",
+        "amount": "1 Filet"
+      },
+      {
+        "name": "Apfel",
+        "amount": "1/2 Stück"
+      },
+      {
+        "name": "Fenchel",
+        "amount": "1/3 Knolle"
+      },
+      {
+        "name": "Joghurt (1,5 % Fett)",
+        "amount": "3 EL"
+      },
+      {
+        "name": "Dill, Zitronensaft",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Fenchel und Apfel in sehr dünne Scheiben hobeln und sofort mit Zitronensaft mischen.",
+      "Joghurt mit Dill, Salz und Pfeffer verrühren.",
+      "Räucherforellenfilet in Stücke zupfen und mit dem Fenchel-Apfel-Salat anrichten, Joghurt darüber geben."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "kalorienarm",
+      "low-carb",
+      "pescetarisch",
+      "quick-win"
+    ],
+    "allergens": [
+      "milch",
+      "fisch"
+    ]
+  },
+  {
+    "id": "rec_6770",
+    "title": "Oktopus-Salat mit Paprika, Gurke und Zitrone",
+    "calories": 230,
+    "protein": 21,
+    "carbs": 9,
+    "fiber": 2,
+    "fat": 12,
+    "servingSizeGrams": 300,
+    "prepTimeMinutes": 8,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_6770_gp3_oktopus_salat_paprika_gurke_zitrone.jpg",
+    "ingredients": [
+      {
+        "name": "Oktopus (gegart)",
+        "amount": "130 g"
+      },
+      {
+        "name": "Paprika",
+        "amount": "1/2 gelbe"
+      },
+      {
+        "name": "Gurke",
+        "amount": "1/4 Stück"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Petersilie, Zitronensaft",
+        "amount": "2 EL"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Oktopus in mundgerechte Stücke schneiden.",
+      "Paprika und Gurke würfeln, Petersilie hacken.",
+      "Alles mit Olivenöl, Zitronensaft, Salz und Pfeffer mischen und 2 Minuten ziehen lassen."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "kalorienarm",
+      "low-carb",
+      "mediterran",
+      "paleo",
+      "pescetarisch",
+      "low-fodmap",
+      "quick-win"
+    ],
+    "allergens": [
+      "weichtiere"
+    ]
+  },
+  {
+    "id": "rec_6771",
+    "title": "Schellfisch mit Brokkoli und Mandelblättchen",
+    "calories": 310,
+    "protein": 36,
+    "carbs": 6,
+    "fiber": 6,
+    "fat": 15,
+    "servingSizeGrams": 300,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_6771_gp3_schellfisch_brokkoli_mandelblaettchen.jpg",
+    "ingredients": [
+      {
+        "name": "Schellfischfilet",
+        "amount": "1 Filet"
+      },
+      {
+        "name": "Brokkoli",
+        "amount": "1/2 kleiner Kopf"
+      },
+      {
+        "name": "Mandelblättchen",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "2 TL knapp"
+      },
+      {
+        "name": "Paprikapulver (edelsüß), Zitronensaft",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Brokkoli in Röschen teilen und in der Hälfte vom Olivenöl zugedeckt 5 Minuten braten, salzen.",
+      "Schellfischfilet mit Paprikapulver und Salz würzen und im restlichen Öl pro Seite 3 Minuten braten.",
+      "Mandelblättchen in der Pfanne 1 Minute rösten.",
+      "Fisch mit Brokkoli anrichten, mit Zitronensaft beträufeln und mit Mandeln bestreuen."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "kalorienarm",
+      "low-carb",
+      "mediterran",
+      "paleo",
+      "pescetarisch",
+      "quick-win"
+    ],
+    "allergens": [
+      "fisch",
+      "schalenfruechte"
+    ]
+  },
+  {
+    "id": "rec_6772",
+    "title": "Räuchertofu-Gemüse-Spieße mit Hummus",
+    "calories": 310,
+    "protein": 21,
+    "carbs": 11,
+    "fiber": 5,
+    "fat": 20,
+    "servingSizeGrams": 305,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner",
+      "snack"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening",
+      "afternoon"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_6772_gp3_raeuchertofu_gemuese_spiesse_hummus.jpg",
+    "ingredients": [
+      {
+        "name": "Räuchertofu",
+        "amount": "100 g"
+      },
+      {
+        "name": "Paprika",
+        "amount": "1/3 rote"
+      },
+      {
+        "name": "Zucchini",
+        "amount": "1/4 Stück"
+      },
+      {
+        "name": "Kirschtomaten",
+        "amount": "4 Stück"
+      },
+      {
+        "name": "Hummus",
+        "amount": "2 EL"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1 TL knapp"
+      },
+      {
+        "name": "Oregano, Pfeffer",
+        "amount": "1/2 TL"
+      }
+    ],
+    "instructions": [
+      "Räuchertofu, Paprika und Zucchini in Würfel schneiden und abwechselnd mit den Kirschtomaten auf Spieße stecken.",
+      "Spieße mit Olivenöl bestreichen und in einer Grillpfanne 6 Minuten rundum grillen.",
+      "Mit Oregano und Pfeffer bestreuen und mit Hummus servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "glutenfrei",
+      "laktosefrei",
+      "kalorienarm",
+      "low-carb",
+      "mediterran",
+      "quick-win"
+    ],
+    "allergens": [
+      "soja",
+      "sesam"
+    ]
+  },
+  {
+    "id": "rec_6773",
+    "title": "Hüttenkäse-Schale mit Erdbeeren, Gurke und Pistazien",
+    "calories": 200,
+    "protein": 22,
+    "carbs": 12,
+    "fiber": 3,
+    "fat": 7,
+    "servingSizeGrams": 300,
+    "prepTimeMinutes": 5,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner",
+      "snack"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening",
+      "afternoon"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_6773_gp3_huettenkaese_schale_erdbeeren_gurke_pistazien.jpg",
+    "ingredients": [
+      {
+        "name": "Hüttenkäse",
+        "amount": "150 g"
+      },
+      {
+        "name": "Erdbeeren",
+        "amount": "6 Stück"
+      },
+      {
+        "name": "Gurke",
+        "amount": "1/5 Stück"
+      },
+      {
+        "name": "Pistazien",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Basilikum, Pfeffer",
+        "amount": "1 TL"
+      }
+    ],
+    "instructions": [
+      "Erdbeeren vierteln, Gurke würfeln und Pistazien grob hacken.",
+      "Hüttenkäse in eine Schale geben.",
+      "Erdbeeren, Gurke und Pistazien darauf verteilen und mit Basilikum und Pfeffer bestreuen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "glutenfrei",
+      "kalorienarm",
+      "low-carb",
+      "quick-win"
+    ],
+    "allergens": [
+      "milch",
+      "schalenfruechte"
+    ]
+  },
+  {
+    "id": "rec_6774",
+    "title": "Garnelen-Spieße mit Gurken-Ananas-Salsa",
+    "calories": 190,
+    "protein": 21,
+    "carbs": 10,
+    "fiber": 1,
+    "fat": 7,
+    "servingSizeGrams": 255,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner",
+      "snack"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening",
+      "afternoon"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_6774_gp3_garnelen_spiesse_gurken_ananas_salsa.jpg",
+    "ingredients": [
+      {
+        "name": "Garnelen (roh, geschält)",
+        "amount": "10 Stück"
+      },
+      {
+        "name": "Gurke",
+        "amount": "1/4 Stück"
+      },
+      {
+        "name": "Ananas",
+        "amount": "1 Scheibe"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Limettensaft, Koriander",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Garnelen auf Spieße stecken, salzen und im Olivenöl pro Seite 2 Minuten braten.",
+      "Gurke und Ananas fein würfeln und mit Limettensaft und Koriander mischen.",
+      "Spieße mit der Salsa anrichten und pfeffern."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "kalorienarm",
+      "low-carb",
+      "mediterran",
+      "paleo",
+      "pescetarisch",
+      "low-fodmap",
+      "quick-win"
+    ],
+    "allergens": [
+      "krebstiere",
+      "sulfite"
+    ]
+  },
+  {
+    "id": "rec_6775",
+    "title": "Feta-Gurken-Salat mit Eiern und Kürbiskernen",
+    "calories": 375,
+    "protein": 23,
+    "carbs": 7,
+    "fiber": 2,
+    "fat": 28,
+    "servingSizeGrams": 300,
+    "prepTimeMinutes": 8,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner",
+      "snack"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening",
+      "afternoon"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_6775_gp3_feta_gurken_salat_eier_kuerbiskerne.jpg",
+    "ingredients": [
+      {
+        "name": "Eier (hart gekocht)",
+        "amount": "2 Stück"
+      },
+      {
+        "name": "Feta",
+        "amount": "35 g"
+      },
+      {
+        "name": "Gurke",
+        "amount": "1/3 Stück"
+      },
+      {
+        "name": "Karotte",
+        "amount": "1/2 kleine"
+      },
+      {
+        "name": "Kürbiskerne",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Dill, Zitronensaft",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Eier pellen und achteln, Gurke würfeln und Karotte raspeln.",
+      "Gurke und Karotte mit Olivenöl, Zitronensaft, Dill, Salz und Pfeffer mischen.",
+      "Eier und zerbröselten Feta darauf verteilen und mit Kürbiskernen bestreuen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "glutenfrei",
+      "keto",
+      "low-carb",
+      "low-fodmap",
+      "quick-win"
+    ],
+    "allergens": [
+      "milch",
+      "ei"
+    ]
+  },
+  {
+    "id": "rec_6776",
+    "title": "Bergkäse-Walnuss-Happen mit Radieschen",
+    "calories": 250,
+    "protein": 13,
+    "carbs": 3,
+    "fiber": 2,
+    "fat": 21,
+    "servingSizeGrams": 150,
+    "prepTimeMinutes": 5,
+    "suitableMealTypes": [
+      "snack"
+    ],
+    "timeOfDay": [
+      "afternoon"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_6776_gp3_bergkaese_walnuss_happen_radieschen.jpg",
+    "ingredients": [
+      {
+        "name": "Bergkäse (vegetarisch, mit mikrobiellem Lab)",
+        "amount": "2 Scheiben"
+      },
+      {
+        "name": "Walnüsse",
+        "amount": "5 Hälften"
+      },
+      {
+        "name": "Radieschen",
+        "amount": "5 Stück"
+      },
+      {
+        "name": "Gurke",
+        "amount": "1 Stück (5 cm)"
+      },
+      {
+        "name": "Schnittlauch, Pfeffer",
+        "amount": "1 EL"
+      }
+    ],
+    "instructions": [
+      "Bergkäse in kleine Würfel schneiden und Walnüsse halbieren.",
+      "Radieschen und Gurke in dicke Scheiben schneiden.",
+      "Käse und Walnüsse auf den Gemüsescheiben anrichten und mit Schnittlauch und Pfeffer bestreuen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "glutenfrei",
+      "kalorienarm",
+      "keto",
+      "low-carb",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "milch",
+      "schalenfruechte"
+    ]
+  },
+  {
+    "id": "rec_6777",
+    "title": "Gebackene Zucchini-Taler mit Hartkäse-Kruste",
+    "calories": 275,
+    "protein": 18,
+    "carbs": 3,
+    "fiber": 2,
+    "fat": 21,
+    "servingSizeGrams": 240,
+    "prepTimeMinutes": 20,
+    "suitableMealTypes": [
+      "snack"
+    ],
+    "timeOfDay": [
+      "afternoon"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_6777_gp3_gebackene_zucchini_taler_hartkaese_kruste.jpg",
+    "ingredients": [
+      {
+        "name": "Zucchini",
+        "amount": "2/3 Stück"
+      },
+      {
+        "name": "Vegetarischer Hartkäse (Parmesan-Art)",
+        "amount": "2 EL"
+      },
+      {
+        "name": "Eier",
+        "amount": "1 Stück (Größe M)"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "2 TL knapp"
+      },
+      {
+        "name": "Thymian, Pfeffer",
+        "amount": "1/2 TL"
+      }
+    ],
+    "instructions": [
+      "Backofen auf 220 Grad vorheizen und Zucchini in 1 cm dicke Scheiben schneiden.",
+      "Ei mit Olivenöl, Thymian und Pfeffer verquirlen und die Zucchinischeiben darin wenden.",
+      "Scheiben auf ein Blech mit Backpapier legen, mit Hartkäse bestreuen und 12 Minuten goldbraun backen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "glutenfrei",
+      "kalorienarm",
+      "keto",
+      "low-carb",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "milch",
+      "ei"
+    ]
+  },
+  {
+    "id": "rec_6778",
+    "title": "Cheddar-Paprika-Happen mit Mandeln",
+    "calories": 250,
+    "protein": 13,
+    "carbs": 5,
+    "fiber": 3,
+    "fat": 19,
+    "servingSizeGrams": 150,
+    "prepTimeMinutes": 5,
+    "suitableMealTypes": [
+      "snack"
+    ],
+    "timeOfDay": [
+      "afternoon"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_6778_gp3_cheddar_paprika_happen_mandeln.jpg",
+    "ingredients": [
+      {
+        "name": "Cheddar (mit mikrobiellem Lab)",
+        "amount": "35 g"
+      },
+      {
+        "name": "Paprika",
+        "amount": "1/3 gelbe"
+      },
+      {
+        "name": "Mandeln",
+        "amount": "1 kleine Handvoll"
+      },
+      {
+        "name": "Gurke",
+        "amount": "1 Stück (5 cm)"
+      },
+      {
+        "name": "Paprikapulver (geräuchert)",
+        "amount": "1 Prise"
+      }
+    ],
+    "instructions": [
+      "Cheddar in Würfel schneiden.",
+      "Paprika und Gurke in mundgerechte Stücke schneiden.",
+      "Käse, Gemüse und Mandeln auf einem Teller anrichten und mit geräuchertem Paprikapulver bestreuen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "glutenfrei",
+      "kalorienarm",
+      "keto",
+      "low-carb",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "milch",
+      "schalenfruechte"
+    ]
+  },
+  {
+    "id": "rec_6779",
+    "title": "Makrelen-Frischkäse-Creme mit Selleriesticks",
+    "calories": 215,
+    "protein": 13,
+    "carbs": 4,
+    "fiber": 3,
+    "fat": 16,
+    "servingSizeGrams": 190,
+    "prepTimeMinutes": 8,
+    "suitableMealTypes": [
+      "snack"
+    ],
+    "timeOfDay": [
+      "afternoon"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_6779_gp3_makrelen_frischkaese_creme_selleriesticks.jpg",
+    "ingredients": [
+      {
+        "name": "Makrele (geräuchert, ohne Haut)",
+        "amount": "1/2 Filet"
+      },
+      {
+        "name": "Frischkäse (Doppelrahmstufe)",
+        "amount": "2 EL"
+      },
+      {
+        "name": "Sellerie",
+        "amount": "2 Stangen"
+      },
+      {
+        "name": "Meerrettich (frisch gerieben)",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Zitronensaft, Dill",
+        "amount": "1 TL"
+      }
+    ],
+    "instructions": [
+      "Makrele mit einer Gabel fein zerpflücken.",
+      "Mit Frischkäse, Meerrettich, Zitronensaft und Dill zu einer Creme verrühren.",
+      "Sellerie in Sticks schneiden und mit der Creme servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "kalorienarm",
+      "keto",
+      "low-carb",
+      "pescetarisch"
+    ],
+    "allergens": [
+      "milch",
+      "fisch",
+      "sellerie",
+      "sulfite"
+    ]
   }
 ]
