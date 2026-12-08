@@ -134772,5 +134772,895 @@
       "Krem peynir, bayır turpu, limon suyu ve dereotuyla karıştırarak krema yapın.",
       "Sap kerevizi çubuklar halinde kesin ve kremayla servis edin."
     ]
+  },
+  {
+    "id": "rec_6780",
+    "title": "Avokadolu roka salatası ve fındıklı çıtır ördek göğsü",
+    "ingredients": [
+      "Ördek göğsü (derili)",
+      "Avokado",
+      "Roka",
+      "Fındık",
+      "Zeytinyağı",
+      "Limon suyu, kekik",
+      "Tuz, karabiber"
+    ],
+    "instructions": [
+      "Ördek göğsünün derisini baklava şeklinde çizin, tuzlayın ve kekikle ovun.",
+      "Ördek göğsünü derili tarafı alta gelecek şekilde soğuk tavaya koyun, 8 dakika çıtır kızartın, çevirip 5 dakika daha pişirin, sonra 5 dakika dinlendirin.",
+      "Fındıkları tavada kısaca kavurun ve iri doğrayın, avokadoyu küp doğrayın.",
+      "Roka ve avokadoyu zeytinyağı, limon suyu ve karabiberle karıştırın.",
+      "Ördek göğsünü dilimleyin, salatanın üzerine dizin ve fındık serpin."
+    ]
+  },
+  {
+    "id": "rec_6781",
+    "title": "Ekmeksiz avokado, salatalık ve marul yapraklı dana köftesi",
+    "ingredients": [
+      "Dana kıyma (%15 yağlı)",
+      "Avokado",
+      "Salatalık",
+      "Marul yaprakları",
+      "Zeytinyağı",
+      "Toz kırmızı biber, kekik otu",
+      "Tuz, karabiber"
+    ],
+    "instructions": [
+      "Dana kıymayı toz kırmızı biber, kekik otu, tuz ve karabiberle yoğurun ve 2 yassı köfte şekli verin.",
+      "Köfteleri zeytinyağında her yüzü 4 dakika pişirin.",
+      "Avokadoyu dilimler hâlinde, salatalığı halka hâlinde kesin.",
+      "Marul yapraklarını tabağa yerleştirin, köfte, avokado ve salatalığı üzerine dizin."
+    ]
+  },
+  {
+    "id": "rec_6782",
+    "title": "Meyveli ve cevizli avokado hindistan cevizi kreması",
+    "ingredients": [
+      "Avokado",
+      "Hindistan cevizi sütü (tam yağlı)",
+      "Chia tohumu",
+      "Ahududu",
+      "Ceviz",
+      "Misket limonu suyu, tarçın"
+    ],
+    "instructions": [
+      "Avokadoyu hindistan cevizi sütü, misket limonu suyu ve tarçınla pürüzsüz olana kadar püre yapın.",
+      "Chia tohumlarını karıştırın ve kremayı 10 dakika şişmeye bırakın.",
+      "Cevizleri iri doğrayın.",
+      "Kremayı küçük bir kâseye alın, ahududu ve cevizle süsleyin."
+    ]
+  },
+  {
+    "id": "rec_6783",
+    "title": "Salatalık naneli salata ve çam fıstıklı kuzu köftesi",
+    "ingredients": [
+      "Kuzu kıyma",
+      "Yumurta",
+      "Salatalık",
+      "Çam fıstığı",
+      "Zeytinyağı",
+      "Nane, kimyon",
+      "Tuz, karabiber"
+    ],
+    "instructions": [
+      "Kuzu kıymayı yumurta, kimyon, tuz ve karabiberle yoğurun ve 4 küçük köfte şekli verin.",
+      "Köfteleri zeytinyağının yarısında her yüzü 4 dakika pişirin.",
+      "Çam fıstıklarını yağsız tavada altın rengi olana kadar kavurun.",
+      "Salatalığı ince dilimleyin, kalan zeytinyağı, nane ve tuzla karıştırın.",
+      "Köfteleri salatalık naneli salatayla servis edin ve çam fıstığı serpin."
+    ]
+  },
+  {
+    "id": "rec_6784",
+    "title": "Avokado salatalık tartarı üzerinde uskumru filetosu",
+    "ingredients": [
+      "Uskumru filetosu (taze)",
+      "Avokado",
+      "Salatalık",
+      "Zeytinyağı",
+      "Dereotu, misket limonu suyu",
+      "Tuz, karabiber"
+    ],
+    "instructions": [
+      "Avokado ve salatalığı ince küp doğrayın, misket limonu suyu, dereotu, tuz ve karabiberle karıştırın.",
+      "Uskumru filetosunu tuzlayın ve zeytinyağında derili tarafı 4 dakika kızartın, çevirip 1 dakika daha pişirin.",
+      "Tartarı tabağın ortasına yerleştirin ve uskumru filetosunu üzerine koyun."
+    ]
+  },
+  {
+    "id": "rec_6785",
+    "title": "Yeşil kuşkonmaz ve avokado misket limonu kremalı ton balığı biftek",
+    "ingredients": [
+      "Ton balığı biftek",
+      "Yeşil kuşkonmaz",
+      "Avokado",
+      "Çam fıstığı",
+      "Zeytinyağı",
+      "Misket limonu suyu, kişniş",
+      "Tuz, karabiber"
+    ],
+    "instructions": [
+      "Avokadoyu misket limonu suyu, kişniş, zeytinyağının yarısı ve tuzla ezerek krema yapın.",
+      "Yeşil kuşkonmazı kalan zeytinyağında 5 dakika kızartın ve alın.",
+      "Ton balığını tuzlayın ve aynı tavada her yüzü 1 dakika yüksek ateşte pişirin, çam fıstıklarını kısaca yanında kavurun.",
+      "Ton balığını dilimleyin, kuşkonmaz, avokado misket limonu kreması ve çam fıstığıyla servis edin."
+    ]
+  },
+  {
+    "id": "rec_6786",
+    "title": "Yaprak ıspanak ve misket limonlu hindistan cevizi sütünde karides",
+    "ingredients": [
+      "Karides (çiğ, ayıklanmış)",
+      "Hindistan cevizi sütü (tam yağlı)",
+      "Yaprak ıspanak",
+      "Hindistan cevizi yağı",
+      "Zencefil, misket limonu suyu",
+      "Tuz, karabiber"
+    ],
+    "instructions": [
+      "Zencefili ince rendeleyin.",
+      "Karidesleri hindistan cevizi yağında 2 dakika soteleyin ve zencefili kısaca birlikte kavurun.",
+      "Hindistan cevizi sütünü ekleyin, yaprak ıspanağı ilave edin ve ıspanak sönene kadar 3 dakika pişirin.",
+      "Misket limonu suyu, tuz ve karabiberle tatlandırıp bir kâsede servis edin."
+    ]
+  },
+  {
+    "id": "rec_6787",
+    "title": "Bademli kabuklu alabalık ve yaprak ıspanak",
+    "ingredients": [
+      "Alabalık filetosu",
+      "Öğütülmüş badem",
+      "Yaprak ıspanak",
+      "Zeytinyağı",
+      "Maydanoz, limon suyu",
+      "Tuz, karabiber"
+    ],
+    "instructions": [
+      "Alabalık filetolarını tuzlayın ve et tarafını öğütülmüş bademe bastırın.",
+      "Filetoları zeytinyağının üçte ikisinde bademli tarafı 3 dakika altın rengi olana kadar kızartın, çevirip 2 dakika daha pişirin.",
+      "Yaprak ıspanağı kalan zeytinyağında 2 dakika söndürün ve tuzlayın.",
+      "Alabalığı ıspanağın üzerine yerleştirin, maydanoz ve limon suyu gezdirin."
+    ]
+  },
+  {
+    "id": "rec_6788",
+    "title": "Fındık ve limonlu kabak üzerinde tarak",
+    "ingredients": [
+      "Tarak (ayıklanmış)",
+      "Kabak",
+      "Fındık",
+      "Zeytinyağı",
+      "Limon suyu, kekik",
+      "Tuz, karabiber"
+    ],
+    "instructions": [
+      "Kabağı ince dilimleyin ve fındıkları iri doğrayın.",
+      "Kabağı zeytinyağının yarısında kekikle 4 dakika kızartın, tuzlayın ve tabağa yayın.",
+      "Tarakları kurulayın ve kalan zeytinyağında her yüzü 1 dakika altın rengi olana kadar kızartın.",
+      "Fındıkları tavada kısaca kavurun, tarakları kabakların üzerine koyun, fındık serpin, limon suyu ve karabiberle tatlandırın."
+    ]
+  },
+  {
+    "id": "rec_6789",
+    "title": "Şeftali, kırmızı biber ve fesleğenli hindi şeritleri",
+    "ingredients": [
+      "Hindi göğüs filetosu",
+      "Şeftali",
+      "Kırmızı biber",
+      "Zeytinyağı",
+      "Fesleğen, karabiber",
+      "Tuz, karabiber"
+    ],
+    "instructions": [
+      "Hindi göğüs filetosunu şeritler hâlinde kesin, tuzlayın ve zeytinyağında 5 dakika her yanını pişirin.",
+      "Şeftaliyi dilimler hâlinde, biberi ince şeritler hâlinde kesin.",
+      "Hindi şeritlerini şeftali ve biberle dizin, fesleğen ve karabiber serpin."
+    ]
+  },
+  {
+    "id": "rec_6790",
+    "title": "Yaban mersini ve kuzu marullu karaca madalyonları",
+    "ingredients": [
+      "Karaca madalyonları",
+      "Yaban mersini",
+      "Kuzu marulu",
+      "Zeytinyağı",
+      "Kekik, karabiber",
+      "Tuz, karabiber"
+    ],
+    "instructions": [
+      "Karaca madalyonlarını tuzlayın, kekikle ovun ve zeytinyağında her yüzü 2 dakika pişirin, sonra 2 dakika dinlendirin.",
+      "Yaban mersinlerini tavadaki pişirme suyunda 1 dakika çevirin.",
+      "Kuzu marulunu tabağa yayın, madalyonları dilimleyip üzerine koyun, yaban mersinlerini üzerine dökün ve karabiber serpin."
+    ]
+  },
+  {
+    "id": "rec_6791",
+    "title": "Biberli kabak ıspanak üzerinde sahanda yumurta",
+    "ingredients": [
+      "Yumurta",
+      "Kabak",
+      "Yaprak ıspanak",
+      "Zeytinyağı",
+      "Pul biber, frenk soğanı",
+      "Tuz, karabiber"
+    ],
+    "instructions": [
+      "Kabağı iri rendeleyin ve zeytinyağında 3 dakika soteleyin, yaprak ıspanağı ekleyip söndürün ve tuzlayın.",
+      "2 çukur açın, yumurtaları içine kırın ve kapağı kapalı 4 dakika pişirin.",
+      "Pul biber, frenk soğanı ve karabiber serpip tavada servis edin."
+    ]
+  },
+  {
+    "id": "rec_6792",
+    "title": "Misket limonu ve kajulu tavuklu papaya salatası",
+    "ingredients": [
+      "Tavuk göğüs filetosu",
+      "Papaya",
+      "Salatalık",
+      "Kaju",
+      "Zeytinyağı",
+      "Misket limonu suyu, nane",
+      "Tuz, karabiber"
+    ],
+    "instructions": [
+      "Tavuk göğüs filetosunu ince şeritler hâlinde kesin, tuzlayın ve zeytinyağında 5 dakika pişirin.",
+      "Papayayı soyun, çekirdeklerini çıkarın ve küp doğrayın, salatalığı dilimleyin, kajuları iri doğrayın.",
+      "Papaya ve salatalığı misket limonu suyu ve naneyle karıştırın, tavuğu üzerine koyun ve kaju serpin."
+    ]
+  },
+  {
+    "id": "rec_6793",
+    "title": "Turp ve dereotlu süzme lor üzerinde füme somon",
+    "ingredients": [
+      "Süzme lor peyniri",
+      "Füme somon",
+      "Turp",
+      "Salatalık",
+      "Dereotu, karabiber"
+    ],
+    "instructions": [
+      "Turpları dilimleyin, salatalığı ince çubuklar hâlinde kesin.",
+      "Süzme lor peynirini bir kâseye alın, turp ve salatalığı üzerine dağıtın.",
+      "Füme somonu şeritler hâlinde ayırıp üzerine koyun, dereotu ve karabiber serpin."
+    ]
+  },
+  {
+    "id": "rec_6794",
+    "title": "Alabalıklı bayır turpu lorlu ve elmalı gevrek ekmek",
+    "ingredients": [
+      "Gevrek ekmek (çavdar)",
+      "Füme alabalık filetosu",
+      "Yağsız lor",
+      "Bayır turpu (taze rendelenmiş)",
+      "Elma",
+      "Salatalık",
+      "Frenk soğanı, karabiber"
+    ],
+    "instructions": [
+      "Yağsız loru bayır turpu, frenk soğanı ve karabiberle karıştırın.",
+      "Elma ve salatalığı ince dilimleyin, füme alabalık filetosunu parçalara ayırın.",
+      "Gevrek ekmeğe loru sürün, elma, salatalık ve alabalıkla kaplayın."
+    ]
+  },
+  {
+    "id": "rec_6795",
+    "title": "Ton balığı kreması, domates ve salatalıklı pirinç patlağı",
+    "ingredients": [
+      "Pirinç patlağı",
+      "Ton balığı (suda, süzülmüş)",
+      "Skyr",
+      "Domates",
+      "Salatalık",
+      "Limon suyu, kekik otu",
+      "Tuz, karabiber"
+    ],
+    "instructions": [
+      "Ton balığını skyr, limon suyu, kekik otu, tuz ve karabiberle karıştırarak krema yapın.",
+      "Domates ve salatalığı dilimleyin.",
+      "Pirinç patlaklarına ton balığı kremasını sürün, domates ve salatalıkla kaplayın."
+    ]
+  },
+  {
+    "id": "rec_6796",
+    "title": "Papaya misket limonu salsalı ve kabak çekirdekli çipura filetosu",
+    "ingredients": [
+      "Çipura filetosu",
+      "Papaya",
+      "Salatalık",
+      "Kabak çekirdeği",
+      "Zeytinyağı",
+      "Misket limonu suyu, kişniş",
+      "Tuz, karabiber"
+    ],
+    "instructions": [
+      "Papaya ve salatalığı ince küp doğrayın, misket limonu suyu, kişniş ve tuzla karıştırarak salsa yapın.",
+      "Çipura filetosunu tuzlayın ve zeytinyağında derili tarafı 3 dakika kızartın, çevirip 1 dakika daha pişirin.",
+      "Filetoyu salsayla servis edin, kabak çekirdeği ve karabiber serpin."
+    ]
+  },
+  {
+    "id": "rec_6797",
+    "title": "Portakallı kuzu marulu salatası ve cevizli kömür balığı",
+    "ingredients": [
+      "Kömür balığı filetosu",
+      "Portakal",
+      "Kuzu marulu",
+      "Ceviz",
+      "Zeytinyağı",
+      "Limon suyu, maydanoz",
+      "Tuz, karabiber"
+    ],
+    "instructions": [
+      "Kömür balığı filetosunu tuzlayın ve zeytinyağında her yüzü 3 dakika pişirin.",
+      "Portakalı soyup dilimleyin, cevizleri iri doğrayın.",
+      "Kuzu marulunu portakalla tabağa dizin, kömür balığını üzerine koyun, ceviz, limon suyu ve maydanozla tamamlayın."
+    ]
+  },
+  {
+    "id": "rec_6798",
+    "title": "Roka, domates ve limonlu kalamar",
+    "ingredients": [
+      "Kalamar halkaları",
+      "Domates",
+      "Roka",
+      "Zeytinyağı",
+      "Limon suyu, karabiber",
+      "Tuz, karabiber"
+    ],
+    "instructions": [
+      "Kalamar halkalarını kurulayın ve kızgın zeytinyağında 2 dakika yüksek ateşte pişirin, tuzlayın.",
+      "Domatesi küp doğrayın ve rokayla birlikte tabağa yayın.",
+      "Kalamarı üzerine dizin, limon suyu ve karabiberle tatlandırın."
+    ]
+  },
+  {
+    "id": "rec_6799",
+    "title": "Kabak ve misket limonlu somon alabalığı",
+    "ingredients": [
+      "Somon alabalığı filetosu",
+      "Kabak",
+      "Zeytinyağı",
+      "Misket limonu suyu, dereotu",
+      "Tuz, karabiber"
+    ],
+    "instructions": [
+      "Kabağı yarım ay şeklinde kesin, zeytinyağının yarısında 4 dakika soteleyin ve tuzlayın.",
+      "Somon alabalığı filetosunu tuzlayın ve kalan zeytinyağında derili tarafı 3 dakika kızartın, çevirip 1 dakika daha pişirin.",
+      "Kabakla servis edin, misket limonu suyu, dereotu ve karabiberle tatlandırın."
+    ]
+  },
+  {
+    "id": "rec_6800",
+    "title": "Ispanak, yaban mersini ve pekan cevizli somon",
+    "ingredients": [
+      "Somon filetosu",
+      "Yaprak ıspanak",
+      "Yaban mersini",
+      "Salatalık",
+      "Pekan cevizi",
+      "Limon suyu, karabiber",
+      "Tuz, karabiber"
+    ],
+    "instructions": [
+      "Somon filetosunu tuzlayın ve yağsız tavada derili tarafı 4 dakika kızartın, çevirip 2 dakika daha pişirin.",
+      "Salatalığı dilimleyin ve yaprak ıspanak ve yaban mersiniyle tabağa yayın.",
+      "Somonu parçalara ayırıp salatanın üzerine koyun, pekan cevizi serpin, limon suyu ve karabiberle tatlandırın."
+    ]
+  },
+  {
+    "id": "rec_6801",
+    "title": "Domatesli paneer ıspanak tavası",
+    "ingredients": [
+      "Paneer peyniri",
+      "Yaprak ıspanak",
+      "Domates",
+      "Zeytinyağı",
+      "Garam masala, zencefil",
+      "Tuz, karabiber"
+    ],
+    "instructions": [
+      "Paneer ve domatesi küp doğrayın, zencefili ince rendeleyin.",
+      "Paneeri zeytinyağında 3 dakika altın rengi olana kadar kızartın, zencefil ve garam masalayı kısaca birlikte kavurun.",
+      "Domates ve yaprak ıspanağı ekleyin ve ıspanak sönene kadar 3 dakika pişirin, tuz ve karabiber ekleyin."
+    ]
+  },
+  {
+    "id": "rec_6802",
+    "title": "Beyaz peynir, salatalık ve limonlu nohut kâsesi",
+    "ingredients": [
+      "Nohut (konserve, süzülmüş)",
+      "Beyaz peynir",
+      "Kırmızı biber",
+      "Salatalık",
+      "Zeytinyağı",
+      "Maydanoz, limon suyu",
+      "Tuz, karabiber"
+    ],
+    "instructions": [
+      "Nohutları durulayın ve süzün.",
+      "Biber ve salatalığı küp doğrayın, nohut, zeytinyağı, limon suyu, maydanoz, tuz ve karabiberle karıştırın.",
+      "Beyaz peyniri üzerine ufalayın ve servis edin."
+    ]
+  },
+  {
+    "id": "rec_6803",
+    "title": "Dana şeritleri ve brokolili soba eriştesi",
+    "ingredients": [
+      "Soba eriştesi (pişmemiş)",
+      "Dana but",
+      "Brokoli",
+      "Soya sosu",
+      "Susam yağı",
+      "Zencefil, susam"
+    ],
+    "instructions": [
+      "Soba eriştesini brokoliyle kaynar suda 4 dakika pişirin ve süzün.",
+      "Dana butu ince şeritler hâlinde kesin ve susam yağında rendelenmiş zencefille 2 dakika yüksek ateşte pişirin.",
+      "Erişte ve brokoliyi ekleyin, soya sosuyla çevirin ve susam serpin."
+    ]
+  },
+  {
+    "id": "rec_6804",
+    "title": "Tavuk göğsü ve şeker bezelyeli gnocchi",
+    "ingredients": [
+      "Gnocchi (soğuk raf)",
+      "Tavuk göğüs filetosu",
+      "Şeker bezelyesi",
+      "Zeytinyağı",
+      "Adaçayı, karabiber",
+      "Tuz, karabiber"
+    ],
+    "instructions": [
+      "Tavuk göğüs filetosunu küp doğrayın ve şeker bezelyelerini çapraz ikiye bölün.",
+      "Tavuğu zeytinyağında 3 dakika kızartın, gnocchi ve şeker bezelyelerini ekleyip 5 dakika altın rengi olana kadar kızartın.",
+      "Adaçayını ekleyin, kısaca kavurun ve tuz ve karabiberle tatlandırın."
+    ]
+  },
+  {
+    "id": "rec_6805",
+    "title": "Pak choi ve kırmızı biberli çıtır tofu",
+    "ingredients": [
+      "Tofu (sade)",
+      "Pak choi",
+      "Kırmızı biber",
+      "Soya sosu",
+      "Kanola yağı",
+      "Zencefil, frenk soğanı"
+    ],
+    "instructions": [
+      "Tofuyu küp, pak choiyi şeritler ve biberi ince şeritler hâlinde kesin, zencefili ince rendeleyin.",
+      "Tofuyu kanola yağında 4 dakika her yanını çıtır kızartın, pak choi, biber ve zencefili ekleyip 3 dakika daha pişirin.",
+      "Soya sosuyla söndürün ve frenk soğanı serpin."
+    ]
+  },
+  {
+    "id": "rec_6806",
+    "title": "Kabaklı hindi şişleri ve otlu yoğurt",
+    "ingredients": [
+      "Hindi göğüs filetosu",
+      "Kabak",
+      "Sade yoğurt (laktozsuz, %1,5 yağlı)",
+      "Beyaz peynir",
+      "Zeytinyağı",
+      "Kekik otu, limon suyu",
+      "Tuz, karabiber"
+    ],
+    "instructions": [
+      "Hindi göğüs filetosu ve kabağı parçalara kesin ve sırayla şişlere dizin.",
+      "Şişleri tuzlayın ve ızgara tavada zeytinyağıyla 7 dakika her yanını pişirin.",
+      "Beyaz peyniri sade yoğurda ufalayın, kekik otu, limon suyu ve karabiberle karıştırıp şişlerle servis edin."
+    ]
+  },
+  {
+    "id": "rec_6807",
+    "title": "Kırmızı biberli dana şişleri ve salatalık salatası",
+    "ingredients": [
+      "Dana but",
+      "Kırmızı biber",
+      "Salatalık",
+      "Zeytinyağı",
+      "Toz kırmızı biber, kimyon",
+      "Tuz, karabiber"
+    ],
+    "instructions": [
+      "Dana butu ve biberi parçalara kesin, sırayla şişlere dizin ve toz kırmızı biber, kimyon ve tuzla tatlandırın.",
+      "Şişleri ızgara tavada zeytinyağının yarısıyla 6 dakika her yanını pişirin.",
+      "Salatalığı ince dilimleyin, kalan zeytinyağı, tuz ve karabiberle karıştırıp şişlerle servis edin."
+    ]
+  },
+  {
+    "id": "rec_6808",
+    "title": "Pak choi ve havuçlu tavuk but şeritleri",
+    "ingredients": [
+      "Derisiz tavuk but filetosu",
+      "Pak choi",
+      "Havuç",
+      "Susam yağı",
+      "Acı biber, misket limonu suyu",
+      "Tuz, karabiber"
+    ],
+    "instructions": [
+      "Tavuk but filetosunu şeritler hâlinde kesin, pak choiyi uzunlamasına dörde bölün, havucu çubuklar hâlinde kesin.",
+      "Tavuğu susam yağında 4 dakika kızartın, havucu ekleyip 2 dakika daha pişirin.",
+      "Pak choiyi ekleyin, 2 dakika daha pişirin ve acı biber, misket limonu suyu ve tuzla tatlandırın."
+    ]
+  },
+  {
+    "id": "rec_6809",
+    "title": "Kabak ve otlu tavşan filetosu",
+    "ingredients": [
+      "Tavşan filetosu",
+      "Kabak",
+      "Kiraz domates",
+      "Zeytinyağı",
+      "Kekik, biberiye",
+      "Tuz, karabiber"
+    ],
+    "instructions": [
+      "Tavşan filetolarını tuzlayın, kekik ve biberiyeyle ovun, kabağı dilimleyin.",
+      "Filetoları zeytinyağının yarısında 6 dakika her yanını pişirin ve kısa süre dinlendirin.",
+      "Kabak ve kiraz domatesleri kalan zeytinyağında 3 dakika kızartın, tuzlayın ve dilimlenmiş tavşanla servis edin."
+    ]
+  },
+  {
+    "id": "rec_6810",
+    "title": "Salatalık, sarı biber ve naneli kuzu biftek",
+    "ingredients": [
+      "Kuzu but bifteği",
+      "Salatalık",
+      "Kırmızı biber",
+      "Turp",
+      "Zeytinyağı",
+      "Nane, limon suyu",
+      "Tuz, karabiber"
+    ],
+    "instructions": [
+      "Kuzu but bifteğini tuzlayın ve kızgın tavada zeytinyağının yarısıyla her yüzü 3 dakika pişirin, kısa süre dinlendirin.",
+      "Salatalık ve biberi küp doğrayın, turpları dilimleyin ve hepsini kalan zeytinyağı, limon suyu, nane ve tuzla karıştırın.",
+      "Kuzu bifteğini dilimleyin, salatayla servis edin ve karabiber serpin."
+    ]
+  },
+  {
+    "id": "rec_6811",
+    "title": "Ispanak, domates ve limonlu yağ ile alabalık türü filetosu",
+    "ingredients": [
+      "Kutup alabalığı filetosu",
+      "Yaprak ıspanak",
+      "Kiraz domates",
+      "Zeytinyağı",
+      "Limon kabuğu rendesi, fesleğen",
+      "Tuz, karabiber"
+    ],
+    "instructions": [
+      "Zeytinyağını limon kabuğu rendesi ve fesleğenle karıştırın.",
+      "Filetoyu tuzlayın ve limonlu yağın yarısında derili tarafı 4 dakika kızartın, çevirip 1 dakika daha pişirin.",
+      "Kiraz domatesleri ikiye bölün ve yaprak ıspanakla tavada 2 dakika çevirin, tuzlayın.",
+      "Balığı sebzelerin üzerine yerleştirin ve kalan limonlu yağı gezdirin."
+    ]
+  },
+  {
+    "id": "rec_6812",
+    "title": "Ilık cam erişte üzerinde salatalık şeritli susamlı somon",
+    "ingredients": [
+      "Somon filetosu",
+      "Cam erişte (pişmemiş)",
+      "Salatalık",
+      "Havuç",
+      "Soya sosu",
+      "Susam",
+      "Misket limonu suyu, kişniş"
+    ],
+    "instructions": [
+      "Cam eriştelerin üzerine kaynar su dökün, 5 dakika bekletin ve süzün.",
+      "Somon filetosunu küp doğrayın ve yağsız tavada 4 dakika her yanını pişirin.",
+      "Salatalık ve havucu ince şeritler hâlinde kesin, cam erişte, soya sosu, misket limonu suyu ve kişnişle karıştırın.",
+      "Somonu üzerine dağıtın ve susam serpin."
+    ]
+  },
+  {
+    "id": "rec_6813",
+    "title": "Pirinç eriştesi, acı biber ve misket limonlu morina",
+    "ingredients": [
+      "Morina fileto",
+      "Pirinç eriştesi (pişmemiş)",
+      "Pak choi",
+      "Havuç",
+      "Kanola yağı",
+      "Acı biber, misket limonu suyu",
+      "Tuz, karabiber"
+    ],
+    "instructions": [
+      "Pirinç eriştelerinin üzerine kaynar su dökün, 5 dakika bekletin ve süzün.",
+      "Morina filetosunu büyük parçalara kesin, tuzlayın ve kanola yağında 4 dakika pişirip alın.",
+      "Pak choiyi şeritler, havucu çubuklar hâlinde kesin ve aynı tavada 2 dakika soteleyin, pirinç eriştelerini ekleyin.",
+      "Acı biber ve misket limonu suyuyla tatlandırın ve morinayı üzerine koyun."
+    ]
+  },
+  {
+    "id": "rec_6814",
+    "title": "Domates ve fesleğenli polenta üzerinde mercan balığı",
+    "ingredients": [
+      "Mercan balığı filetosu",
+      "Polenta (hazır)",
+      "Su",
+      "Kiraz domates",
+      "Kabak",
+      "Zeytinyağı",
+      "Fesleğen, karabiber",
+      "Tuz, karabiber"
+    ],
+    "instructions": [
+      "160 ml suyu biraz tuzla kaynatın, polentayı karıştırarak ekleyin ve kısık ateşte 3 dakika pişirin.",
+      "Mercan balığı filetosunu tuzlayın ve zeytinyağında her yüzü 2 dakika pişirin.",
+      "Kiraz domatesleri ikiye bölün, kabağı küp doğrayın ve aynı tavada 2 dakika çevirin.",
+      "Polentayı tabağa alın, balık ve sebzeleri üzerine dizin, fesleğen ve karabiber serpin."
+    ]
+  },
+  {
+    "id": "rec_6815",
+    "title": "Yeşil kuşkonmaz ve limonlu bademli tavuk göğsü",
+    "ingredients": [
+      "Tavuk göğüs filetosu",
+      "Yeşil kuşkonmaz",
+      "Badem dilimleri",
+      "Zeytinyağı",
+      "Limon suyu, kekik",
+      "Tuz, karabiber"
+    ],
+    "instructions": [
+      "Tavuk göğüs filetosunu inceltin, tuzlayın ve zeytinyağının yarısında her yüzü 3 dakika pişirin.",
+      "Yeşil kuşkonmazı kalan zeytinyağında kekikle 4 dakika kızartın.",
+      "Badem dilimlerini kısaca kavurun ve limon suyu gezdirin.",
+      "Tavuğu dilimleyin ve kuşkonmaz ve limonlu bademle servis edin."
+    ]
+  },
+  {
+    "id": "rec_6816",
+    "title": "Alabaş elma salatası ve cevizli dana biftek",
+    "ingredients": [
+      "Dana biftek (but)",
+      "Alabaş",
+      "Elma",
+      "Ceviz",
+      "Zeytinyağı",
+      "Hardal, maydanoz",
+      "Tuz, karabiber"
+    ],
+    "instructions": [
+      "Dana bifteği tuzlayın ve kızgın tavada her yüzü 3 dakika pişirin, 2 dakika dinlendirin.",
+      "Alabaş ve elmayı ince çubuklar hâlinde kesin, zeytinyağı, hardal, maydanoz ve tuzla karıştırın.",
+      "Bifteği şeritler hâlinde kesin, salatanın üzerine dizin, doğranmış ceviz ve karabiber serpin."
+    ]
+  },
+  {
+    "id": "rec_6817",
+    "title": "Armut, roka ve fındıklı dana ciğeri",
+    "ingredients": [
+      "Dana ciğeri",
+      "Armut",
+      "Roka",
+      "Fındık",
+      "Zeytinyağı",
+      "Kekik, biberiye",
+      "Tuz, karabiber"
+    ],
+    "instructions": [
+      "Armudu dilimler hâlinde kesin ve zeytinyağının yarısında her yüzü 2 dakika kızartın.",
+      "Dana ciğerini kekik ve biberiyeyle kalan zeytinyağında her yüzü 2 dakika pişirin ve ancak sonra tuzlayın.",
+      "Rokayı tabağa yayın, ciğer ve armudu üzerine koyun, doğranmış fındık ve karabiber serpin."
+    ]
+  },
+  {
+    "id": "rec_6818",
+    "title": "Bezelye, beyaz peynir ve naneli levrek",
+    "ingredients": [
+      "Levrek fileto",
+      "Bezelye (dondurulmuş)",
+      "Kabak",
+      "Beyaz peynir",
+      "Zeytinyağı",
+      "Nane, limon suyu",
+      "Tuz, karabiber"
+    ],
+    "instructions": [
+      "Levrek filetosunu tuzlayın ve zeytinyağında derili tarafı 4 dakika kızartın, çevirip 1 dakika daha pişirin ve alın.",
+      "Kabağı küp doğrayın ve bezelyeyle aynı tavada 3 dakika pişirin.",
+      "Sebzeleri nane ve limon suyuyla tatlandırın, beyaz peyniri üzerine ufalayın ve balığı üzerine koyun."
+    ]
+  },
+  {
+    "id": "rec_6819",
+    "title": "Karides, kırmızı lahana ve kişnişli mısır tortillası",
+    "ingredients": [
+      "Mısır tortillası",
+      "Karides (çiğ, ayıklanmış)",
+      "Kırmızı lahana",
+      "Domates",
+      "Sade yoğurt (%1,5 yağlı)",
+      "Zeytinyağı",
+      "Misket limonu suyu, kişniş",
+      "Tuz, karabiber"
+    ],
+    "instructions": [
+      "Kırmızı lahanayı ince doğrayın, misket limonu suyunun yarısı ve tuzla ovun, domatesi küp doğrayın.",
+      "Karidesleri zeytinyağında 3 dakika pişirin ve tuzlayın.",
+      "Mısır tortillalarını kuru tavada her yüzü 30 saniye ısıtın.",
+      "Tortillaların üzerine kırmızı lahana, domates ve karides koyun, sade yoğurdu ekleyin ve kalan misket limonu suyu ve kişnişle tamamlayın."
+    ]
+  },
+  {
+    "id": "rec_6820",
+    "title": "Pancarlı yoğurt ve tam tahıllı ekmekle matjes ringa filetosu",
+    "ingredients": [
+      "Matjes ringa fileto",
+      "Sade yoğurt (%1,5 yağlı)",
+      "Pancar (önceden pişmiş)",
+      "Salatalık",
+      "Tam buğday ekmeği",
+      "Dereotu, karabiber"
+    ],
+    "instructions": [
+      "Matjes filetolarını lokma büyüklüğünde kesin.",
+      "Pancar ve salatalığı küp doğrayın, sade yoğurt, dereotu ve karabiberle karıştırın.",
+      "Matjesi karıştırın ve tam tahıllı ekmekle servis edin."
+    ]
+  },
+  {
+    "id": "rec_6821",
+    "title": "Domates rezene salatalı ızgara sardalya",
+    "ingredients": [
+      "Sardalya (taze, temizlenmiş)",
+      "Domates",
+      "Rezene",
+      "Zeytinyağı",
+      "Limon suyu, kekik otu",
+      "Tuz, karabiber"
+    ],
+    "instructions": [
+      "Sardalyaları tuzlayın, zeytinyağının yarısıyla fırçalayın ve ızgara tavada her yüzü 3 dakika pişirin.",
+      "Domatesi dilimler hâlinde kesin ve rezeneyi ince dilimleyin.",
+      "Domates ve rezeneyi kalan zeytinyağı, limon suyu, kekik otu ve tuzla karıştırıp sardalyalarla servis edin."
+    ]
+  },
+  {
+    "id": "rec_6822",
+    "title": "Sebze çubukları ve yumurtalı biberli lor sosu",
+    "ingredients": [
+      "Yağsız lor",
+      "Kırmızı biber",
+      "Havuç",
+      "Salatalık",
+      "Yumurta (katı haşlanmış)",
+      "Tatlı toz biber, frenk soğanı",
+      "Tuz, karabiber"
+    ],
+    "instructions": [
+      "Biberin dörtte birini çok ince doğrayın, yağsız lor, toz biber, frenk soğanı, tuz ve karabiberle karıştırın.",
+      "Kalan biber, havuç ve salatalığı çubuklar hâlinde kesin.",
+      "Yumurtayı soyup dörde bölün, sebze çubukları ve sosla servis edin."
+    ]
+  },
+  {
+    "id": "rec_6823",
+    "title": "Yumurta ve susamlı edamame turp kâsesi",
+    "ingredients": [
+      "Edamame (ayıklanmış, dondurulmuş)",
+      "Yumurta (katı haşlanmış)",
+      "Turp",
+      "Salatalık",
+      "Soya sosu",
+      "Susam",
+      "Misket limonu suyu, kişniş"
+    ],
+    "instructions": [
+      "Edamameyi kaynar suda 3 dakika pişirin, süzün ve soğuk suyla durulayın.",
+      "Turpları ve salatalığı dilimleyin, yumurtayı soyup ikiye bölün.",
+      "Edamame, turp ve salatalığı soya sosu, misket limonu suyu ve kişnişle karıştırın, yumurtayı üzerine koyun ve susam serpin."
+    ]
+  },
+  {
+    "id": "rec_6824",
+    "title": "Salatalık şeritleri, dereotu ve limonlu karides",
+    "ingredients": [
+      "Karides (çiğ, ayıklanmış)",
+      "Salatalık",
+      "Havuç",
+      "Zeytinyağı",
+      "Dereotu, limon suyu",
+      "Tuz, karabiber"
+    ],
+    "instructions": [
+      "Karidesleri tuzlayın ve zeytinyağında her yüzü 2 dakika pişirin.",
+      "Salatalık ve havucu soyacakla uzun şeritler hâlinde kesin.",
+      "Sebze şeritlerini limon suyu, dereotu ve karabiberle karıştırın ve karidesleri üzerine dizin."
+    ]
+  },
+  {
+    "id": "rec_6825",
+    "title": "Fıstık soslu tavuk ve havuç çubukları",
+    "ingredients": [
+      "Tavuk göğüs filetosu",
+      "Havuç",
+      "Alabaş",
+      "Fıstık ezmesi",
+      "Su",
+      "Zeytinyağı",
+      "Misket limonu suyu, pul biber",
+      "Tuz, karabiber"
+    ],
+    "instructions": [
+      "Tavuk göğüs filetosunu şeritler hâlinde kesin, tuzlayın ve zeytinyağında 5 dakika pişirin.",
+      "Fıstık ezmesini misket limonu suyu, pul biber, bir tutam tuz ve 15 ml suyla pürüzsüz olana kadar karıştırın.",
+      "Havuç ve alabaşı çubuklar hâlinde kesin, tavuk şeritleri ve fıstık sosuyla servis edin."
+    ]
+  },
+  {
+    "id": "rec_6826",
+    "title": "Cevizli krem peynirli ızgara kabak sarmaları",
+    "ingredients": [
+      "Kabak",
+      "Krem peynir (tam yağlı)",
+      "Ceviz",
+      "Zeytinyağı",
+      "Frenk soğanı, karabiber",
+      "Tuz, karabiber"
+    ],
+    "instructions": [
+      "Kabağı uzunlamasına 6 ince dilime kesin, zeytinyağıyla fırçalayın ve ızgara tavada her yüzü 1 dakika pişirip tuzlayın.",
+      "Cevizleri ince doğrayın, krem peynir, frenk soğanı ve karabiberle karıştırın.",
+      "Kabak dilimlerine kremayı sürün, rulo yapın ve kürdanla sabitleyin."
+    ]
+  },
+  {
+    "id": "rec_6827",
+    "title": "Salatalık, kiraz domates ve pekan cevizli Emmental küpleri",
+    "ingredients": [
+      "Emmental peyniri (vejetaryen, mikrobiyal mayalı)",
+      "Salatalık",
+      "Kiraz domates",
+      "Pekan cevizi",
+      "Frenk soğanı, karabiber"
+    ],
+    "instructions": [
+      "Emmental peyniri ve salatalığı küp doğrayın, kiraz domatesleri ikiye bölün.",
+      "Hepsini pekan cevizleriyle küçük bir kâsede karıştırın.",
+      "Frenk soğanı ve karabiber serpin."
+    ]
+  },
+  {
+    "id": "rec_6828",
+    "title": "Avokado ve susamlı kızarmış somon küpleri",
+    "ingredients": [
+      "Somon filetosu (derisiz)",
+      "Avokado",
+      "Salatalık",
+      "Susam",
+      "Susam yağı",
+      "Misket limonu suyu, pul biber",
+      "Tuz, karabiber"
+    ],
+    "instructions": [
+      "Somon filetosunu küp doğrayın, tuzlayın ve susam yağında 3 dakika her yanını kızartın.",
+      "Avokado ve salatalığı küp doğrayın, misket limonu suyu ve pul biberle karıştırın.",
+      "Somon küplerini üzerine dizin ve susam serpin."
+    ]
+  },
+  {
+    "id": "rec_6829",
+    "title": "Misket limonlu avokado yarımlarında karides",
+    "ingredients": [
+      "Avokado",
+      "Kuzey Denizi karidesi (pişmiş, ayıklanmış)",
+      "Kiraz domates",
+      "Zeytinyağı",
+      "Misket limonu suyu, kişniş",
+      "Tuz, karabiber"
+    ],
+    "instructions": [
+      "Avokadoyu ikiye bölün ve çekirdeğini çıkarın.",
+      "Kiraz domatesleri ince doğrayın, Kuzey Denizi karidesi, zeytinyağı, misket limonu suyu, kişniş, tuz ve karabiberle karıştırın.",
+      "Karides karışımını avokado yarımlarına doldurun."
+    ]
   }
 ]
