@@ -517883,5 +517883,3667 @@
       "soja",
       "sesam"
     ]
+  },
+  {
+    "id": "rec_7430",
+    "title": "Vollkorntoast mit Schwarze-Bohnen-Mus, Hüttenkäse und Tomatensalsa",
+    "calories": 350,
+    "protein": 27,
+    "carbs": 49,
+    "fiber": 14,
+    "fat": 4,
+    "servingSizeGrams": 405,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "breakfast"
+    ],
+    "timeOfDay": [
+      "morning"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7430_d44_vollkorntoast_schwarze_bohnen_mus_huettenkaese_salsa.jpg",
+    "ingredients": [
+      {
+        "name": "Vollkorntoast",
+        "amount": "2 Scheiben"
+      },
+      {
+        "name": "Schwarze Bohnen (abgetropft)",
+        "amount": "120 g"
+      },
+      {
+        "name": "Hüttenkäse",
+        "amount": "100 g"
+      },
+      {
+        "name": "Tomate",
+        "amount": "1 Tomate"
+      },
+      {
+        "name": "Frühlingszwiebel",
+        "amount": "1 kleine"
+      },
+      {
+        "name": "Limettensaft",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Kreuzkümmel",
+        "amount": "1/2 TL"
+      },
+      {
+        "name": "Koriander",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Vollkorntoast im Toaster goldbraun rösten.",
+      "Schwarze Bohnen abspülen und mit der Hälfte des Limettensafts, Kreuzkümmel, Salz und Pfeffer mit einer Gabel grob zerdrücken.",
+      "Tomate und Frühlingszwiebel fein würfeln und mit restlichem Limettensaft und gehacktem Koriander zu einer Salsa mischen.",
+      "Toastscheiben mit Bohnenmus bestreichen, Hüttenkäse daraufgeben und mit der Salsa belegen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "kalorienarm",
+      "ballaststoffreich",
+      "quick-win"
+    ],
+    "allergens": [
+      "gluten",
+      "milch"
+    ]
+  },
+  {
+    "id": "rec_7431",
+    "title": "Chia-Skyr-Schale mit Himbeeren, Kiwi und Kürbiskernen",
+    "calories": 355,
+    "protein": 30,
+    "carbs": 28,
+    "fiber": 15,
+    "fat": 11,
+    "servingSizeGrams": 445,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "breakfast"
+    ],
+    "timeOfDay": [
+      "morning"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7431_d44_chia_skyr_schale_himbeeren_kiwi_kuerbiskerne.jpg",
+    "ingredients": [
+      {
+        "name": "Skyr",
+        "amount": "200 g"
+      },
+      {
+        "name": "Chiasamen",
+        "amount": "1 1/2 EL"
+      },
+      {
+        "name": "Himbeeren",
+        "amount": "70 g"
+      },
+      {
+        "name": "Kiwi",
+        "amount": "2 Kiwis"
+      },
+      {
+        "name": "Kürbiskerne",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Vanille",
+        "amount": "1 Prise"
+      }
+    ],
+    "instructions": [
+      "Skyr mit Chiasamen und Vanille glatt rühren und 5 Minuten quellen lassen.",
+      "Kiwis schälen und in Scheiben schneiden.",
+      "Chia-Skyr in eine Schale füllen, Himbeeren und Kiwischeiben darauf verteilen und mit Kürbiskernen bestreuen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "glutenfrei",
+      "high-protein",
+      "ballaststoffreich",
+      "dash",
+      "low-gi",
+      "volumenreich",
+      "quick-win"
+    ],
+    "allergens": [
+      "milch"
+    ]
+  },
+  {
+    "id": "rec_7432",
+    "title": "Roggen-Knäckebrot mit Edamame-Creme, Radieschen und Kresse",
+    "calories": 325,
+    "protein": 23,
+    "carbs": 36,
+    "fiber": 14,
+    "fat": 9,
+    "servingSizeGrams": 350,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "breakfast"
+    ],
+    "timeOfDay": [
+      "morning"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7432_d44_roggen_knaeckebrot_edamame_creme_radieschen.jpg",
+    "ingredients": [
+      {
+        "name": "Knäckebrot (Roggen)",
+        "amount": "4 Scheiben"
+      },
+      {
+        "name": "Edamame (geschält, TK)",
+        "amount": "120 g"
+      },
+      {
+        "name": "Soja-Skyr (natur)",
+        "amount": "50g"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Radieschen",
+        "amount": "6 Stück"
+      },
+      {
+        "name": "Gurke",
+        "amount": "1/4 Gurke"
+      },
+      {
+        "name": "Kresse",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Edamame in einer Schüssel in der Mikrowelle 2 Minuten erwärmen und kurz abkühlen lassen.",
+      "Edamame mit Soja-Skyr, Zitronensaft, Salz und Pfeffer zu einer groben Creme pürieren.",
+      "Radieschen und Gurke in dünne Scheiben schneiden.",
+      "Knäckebrot mit der Edamame-Creme bestreichen, mit Radieschen und Gurke belegen und mit Kresse bestreuen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "laktosefrei",
+      "kalorienarm",
+      "ballaststoffreich",
+      "quick-win"
+    ],
+    "allergens": [
+      "gluten",
+      "soja"
+    ]
+  },
+  {
+    "id": "rec_7433",
+    "title": "Herzhafter Haferkleie-Brei mit Champignons, Spinat und Feta",
+    "calories": 345,
+    "protein": 18,
+    "carbs": 26,
+    "fiber": 11,
+    "fat": 16,
+    "servingSizeGrams": 415,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "breakfast"
+    ],
+    "timeOfDay": [
+      "morning"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7433_d44_herzhafter_haferkleie_brei_champignons_feta.jpg",
+    "ingredients": [
+      {
+        "name": "Haferkleie",
+        "amount": "5 EL"
+      },
+      {
+        "name": "Gemüsebrühe",
+        "amount": "200 ml"
+      },
+      {
+        "name": "Champignons",
+        "amount": "5 Stück"
+      },
+      {
+        "name": "Babyspinat",
+        "amount": "2 Handvoll"
+      },
+      {
+        "name": "Feta",
+        "amount": "30 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Thymian",
+        "amount": "1/2 TL"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Gemüsebrühe aufkochen, Haferkleie einrühren und bei kleiner Hitze 3 Minuten unter Rühren quellen lassen.",
+      "Champignons in Scheiben schneiden und im Olivenöl mit Thymian 4 Minuten braun braten.",
+      "Babyspinat zu den Pilzen geben, zusammenfallen lassen und mit Salz und Pfeffer würzen.",
+      "Brei in eine Schale füllen, Pilze und Spinat darauf verteilen und mit zerbröseltem Feta bestreuen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "kalorienarm",
+      "ballaststoffreich",
+      "low-gi",
+      "quick-win"
+    ],
+    "allergens": [
+      "gluten",
+      "milch"
+    ]
+  },
+  {
+    "id": "rec_7434",
+    "title": "Sojaskyr-Bowl mit Birne, Haferkleie und Hanfsamen",
+    "calories": 420,
+    "protein": 26,
+    "carbs": 36,
+    "fiber": 14,
+    "fat": 17,
+    "servingSizeGrams": 380,
+    "prepTimeMinutes": 5,
+    "suitableMealTypes": [
+      "breakfast"
+    ],
+    "timeOfDay": [
+      "morning"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7434_d44_sojaskyr_bowl_birne_haferkleie_hanfsamen.jpg",
+    "ingredients": [
+      {
+        "name": "Soja-Skyr (natur)",
+        "amount": "200g"
+      },
+      {
+        "name": "Haferkleie",
+        "amount": "3 EL"
+      },
+      {
+        "name": "Birne",
+        "amount": "1 kleine Birne"
+      },
+      {
+        "name": "Hanfsamen (geschält)",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Leinsamen (geschrotet)",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Zimt",
+        "amount": "1/2 TL"
+      }
+    ],
+    "instructions": [
+      "Soja-Skyr mit Haferkleie, Leinsamen und Zimt verrühren.",
+      "Birne entkernen und in feine Spalten schneiden.",
+      "Skyr in eine Schale füllen, Birnenspalten darauflegen und mit Hanfsamen bestreuen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "laktosefrei",
+      "ballaststoffreich",
+      "dash",
+      "low-gi",
+      "quick-win"
+    ],
+    "allergens": [
+      "gluten",
+      "soja"
+    ]
+  },
+  {
+    "id": "rec_7435",
+    "title": "Pumpernickel-Schnitten mit Rote-Bete-Hüttenkäse und Apfel",
+    "calories": 365,
+    "protein": 26,
+    "carbs": 56,
+    "fiber": 13,
+    "fat": 3,
+    "servingSizeGrams": 395,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "breakfast"
+    ],
+    "timeOfDay": [
+      "morning"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7435_d44_pumpernickel_schnitten_rote_bete_huettenkaese_apfel.jpg",
+    "ingredients": [
+      {
+        "name": "Pumpernickel",
+        "amount": "2 Scheiben"
+      },
+      {
+        "name": "Hüttenkäse",
+        "amount": "150 g"
+      },
+      {
+        "name": "Rote Bete (vorgegart)",
+        "amount": "1 kleine Knolle"
+      },
+      {
+        "name": "Apfel",
+        "amount": "1/2 Apfel"
+      },
+      {
+        "name": "Meerrettich",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Dill",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Rote Bete fein würfeln und mit Hüttenkäse, Meerrettich, Salz und Pfeffer verrühren.",
+      "Apfel entkernen und in dünne Scheiben schneiden.",
+      "Pumpernickel mit dem Rote-Bete-Hüttenkäse bestreichen, mit Apfelscheiben belegen und mit Dill bestreuen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "ballaststoffreich",
+      "quick-win"
+    ],
+    "allergens": [
+      "gluten",
+      "milch",
+      "sulfite"
+    ]
+  },
+  {
+    "id": "rec_7436",
+    "title": "Frühstücks-Burrito mit Tofu-Rührei, Kidneybohnen und Mais",
+    "calories": 440,
+    "protein": 27,
+    "carbs": 50,
+    "fiber": 13,
+    "fat": 13,
+    "servingSizeGrams": 395,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "breakfast"
+    ],
+    "timeOfDay": [
+      "morning"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7436_d44_fruehstuecks_burrito_tofu_ruehrei_kidneybohnen.jpg",
+    "ingredients": [
+      {
+        "name": "Vollkornwrap",
+        "amount": "1 Wrap"
+      },
+      {
+        "name": "Tofu (natur, fest)",
+        "amount": "100g"
+      },
+      {
+        "name": "Kidneybohnen (abgetropft)",
+        "amount": "80 g"
+      },
+      {
+        "name": "Mais (abgetropft)",
+        "amount": "2 EL"
+      },
+      {
+        "name": "Paprika",
+        "amount": "1/2 Schote"
+      },
+      {
+        "name": "Babyspinat",
+        "amount": "1 Handvoll"
+      },
+      {
+        "name": "Rapsöl",
+        "amount": "1/2 TL"
+      },
+      {
+        "name": "Kurkuma, Paprikapulver",
+        "amount": "1/2 TL"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Paprika würfeln und im Rapsöl 2 Minuten anbraten.",
+      "Tofu mit den Fingern dazubröseln, mit Kurkuma, Paprikapulver, Salz und Pfeffer würzen und 3 Minuten braten.",
+      "Kidneybohnen, Mais und Babyspinat untermischen und 1 Minute mitwärmen.",
+      "Vollkornwrap kurz in einer trockenen Pfanne erwärmen, füllen, aufrollen und halbieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "laktosefrei",
+      "ballaststoffreich",
+      "low-gi",
+      "quick-win"
+    ],
+    "allergens": [
+      "gluten",
+      "soja"
+    ]
+  },
+  {
+    "id": "rec_7437",
+    "title": "Kefir-Schale mit Brombeeren, Flohsamen und gerösteten Haselnüssen",
+    "calories": 325,
+    "protein": 23,
+    "carbs": 29,
+    "fiber": 13,
+    "fat": 12,
+    "servingSizeGrams": 445,
+    "prepTimeMinutes": 8,
+    "suitableMealTypes": [
+      "breakfast"
+    ],
+    "timeOfDay": [
+      "morning"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7437_d44_kefir_schale_brombeeren_flohsamen_haselnuesse.jpg",
+    "ingredients": [
+      {
+        "name": "Kefir",
+        "amount": "200 ml"
+      },
+      {
+        "name": "Skyr",
+        "amount": "100 g"
+      },
+      {
+        "name": "Flohsamenschalen",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Haferkleie",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Brombeeren",
+        "amount": "120 g"
+      },
+      {
+        "name": "Haselnüsse",
+        "amount": "1 EL"
+      }
+    ],
+    "instructions": [
+      "Haselnüsse grob hacken und in einer Pfanne ohne Fett 3 Minuten rösten.",
+      "Kefir mit Skyr, Flohsamenschalen und Haferkleie verrühren und 3 Minuten andicken lassen.",
+      "In eine Schale füllen, Brombeeren darauf verteilen und mit den gerösteten Haselnüssen bestreuen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "kalorienarm",
+      "ballaststoffreich",
+      "low-gi",
+      "volumenreich",
+      "quick-win"
+    ],
+    "allergens": [
+      "gluten",
+      "milch",
+      "schalenfruechte"
+    ]
+  },
+  {
+    "id": "rec_7438",
+    "title": "Roggenbrot mit Hummus, Kichererbsen, Gurke, Granatapfel und Feta",
+    "calories": 425,
+    "protein": 17,
+    "carbs": 55,
+    "fiber": 12,
+    "fat": 15,
+    "servingSizeGrams": 315,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "breakfast"
+    ],
+    "timeOfDay": [
+      "morning"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7438_d44_roggenbrot_hummus_kichererbsen_granatapfel_feta.jpg",
+    "ingredients": [
+      {
+        "name": "Roggenbrot",
+        "amount": "2 Scheiben"
+      },
+      {
+        "name": "Hummus",
+        "amount": "2 EL"
+      },
+      {
+        "name": "Kichererbsen (abgetropft)",
+        "amount": "60 g"
+      },
+      {
+        "name": "Gurke",
+        "amount": "1/4 Gurke"
+      },
+      {
+        "name": "Granatapfelkerne",
+        "amount": "2 EL"
+      },
+      {
+        "name": "Feta",
+        "amount": "25 g"
+      },
+      {
+        "name": "Minze",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Kichererbsen abspülen, trocken tupfen und mit Salz und Pfeffer würzen.",
+      "Gurke in kleine Würfel schneiden.",
+      "Roggenbrot mit Hummus bestreichen und mit Kichererbsen und Gurke belegen.",
+      "Mit zerbröseltem Feta, Granatapfelkernen und gehackter Minze bestreuen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "ballaststoffreich",
+      "quick-win"
+    ],
+    "allergens": [
+      "gluten",
+      "milch",
+      "sesam"
+    ]
+  },
+  {
+    "id": "rec_7439",
+    "title": "Grünkohl-Rührei mit weißen Bohnen und Roggenbrot",
+    "calories": 430,
+    "protein": 28,
+    "carbs": 37,
+    "fiber": 12,
+    "fat": 17,
+    "servingSizeGrams": 405,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "breakfast"
+    ],
+    "timeOfDay": [
+      "morning"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7439_d44_gruenkohl_ruehrei_weisse_bohnen_roggenbrot.jpg",
+    "ingredients": [
+      {
+        "name": "Eier",
+        "amount": "2 Stück (Größe M)"
+      },
+      {
+        "name": "Grünkohl (gezupft)",
+        "amount": "2 Handvoll"
+      },
+      {
+        "name": "Weiße Bohnen (abgetropft)",
+        "amount": "100 g"
+      },
+      {
+        "name": "Kirschtomaten",
+        "amount": "5 Stück"
+      },
+      {
+        "name": "Roggenbrot",
+        "amount": "1 Scheibe"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Chiliflocken",
+        "amount": "1 Prise"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Grünkohl fein schneiden und im Olivenöl 3 Minuten dünsten.",
+      "Weiße Bohnen und halbierte Kirschtomaten dazugeben und 1 Minute erwärmen.",
+      "Eier verquirlen, mit Salz und Pfeffer würzen, in die Pfanne gießen und unter Rühren cremig stocken lassen.",
+      "Mit Chiliflocken bestreuen und mit Roggenbrot anrichten."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "laktosefrei",
+      "ballaststoffreich",
+      "mediterran",
+      "quick-win"
+    ],
+    "allergens": [
+      "gluten",
+      "ei"
+    ]
+  },
+  {
+    "id": "rec_7440",
+    "title": "Keto-Mohn-Leinsamen-Pudding mit Brombeeren",
+    "calories": 485,
+    "protein": 12,
+    "carbs": 9,
+    "fiber": 14,
+    "fat": 41,
+    "servingSizeGrams": 200,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "breakfast",
+      "snack"
+    ],
+    "timeOfDay": [
+      "morning",
+      "afternoon"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7440_d44_keto_mohn_leinsamen_pudding_brombeeren.jpg",
+    "ingredients": [
+      {
+        "name": "Kokosmilch (vollfett)",
+        "amount": "120 ml"
+      },
+      {
+        "name": "Leinsamen (geschrotet)",
+        "amount": "2 EL"
+      },
+      {
+        "name": "Mohn (gemahlen)",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Chiasamen",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Brombeeren",
+        "amount": "6 Stück"
+      },
+      {
+        "name": "Mandeln (gehobelt)",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Vanille",
+        "amount": "1 Prise"
+      }
+    ],
+    "instructions": [
+      "Kokosmilch mit Leinsamen, Mohn, Chiasamen und Vanille glatt rühren.",
+      "Pudding abgedeckt mindestens 4 Stunden oder über Nacht im Kühlschrank quellen lassen.",
+      "Mandeln in einer Pfanne ohne Fett 2 Minuten goldbraun rösten.",
+      "Pudding in ein Glas füllen und mit Brombeeren und gerösteten Mandeln belegen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "glutenfrei",
+      "laktosefrei",
+      "ballaststoffreich",
+      "keto",
+      "low-carb",
+      "paleo"
+    ],
+    "allergens": [
+      "schalenfruechte"
+    ]
+  },
+  {
+    "id": "rec_7441",
+    "title": "Keto-Rinderstreifen mit Spitzkohl, Ingwer und Erdnüssen",
+    "calories": 575,
+    "protein": 38,
+    "carbs": 10,
+    "fiber": 6,
+    "fat": 43,
+    "servingSizeGrams": 330,
+    "prepTimeMinutes": 20,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7441_d44_keto_rinderstreifen_spitzkohl_ingwer_erdnuesse.jpg",
+    "ingredients": [
+      {
+        "name": "Rinderhüfte (in Streifen)",
+        "amount": "130 g"
+      },
+      {
+        "name": "Spitzkohl",
+        "amount": "1/4 Kopf"
+      },
+      {
+        "name": "Erdnüsse (geröstet, ungesalzen)",
+        "amount": "2 EL"
+      },
+      {
+        "name": "Rapsöl",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Sesamöl (geröstet)",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Ingwer",
+        "amount": "1 Stück (1 cm)"
+      },
+      {
+        "name": "Knoblauch",
+        "amount": "1 Zehe"
+      },
+      {
+        "name": "Tamari (glutenfrei)",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Frühlingszwiebel",
+        "amount": "1 kleine"
+      },
+      {
+        "name": "Chiliflocken",
+        "amount": "1 Prise"
+      }
+    ],
+    "instructions": [
+      "Rinderhüfte trocken tupfen und im heißen Rapsöl 2 Minuten scharf anbraten, herausnehmen.",
+      "Spitzkohl in feine Streifen schneiden, Ingwer und Knoblauch fein hacken.",
+      "Spitzkohl mit Ingwer und Knoblauch im Sesamöl 4 Minuten unter Rühren braten.",
+      "Fleisch und Tamari dazugeben und 1 Minute schwenken.",
+      "Mit gehackten Erdnüssen, Frühlingszwiebel in Ringen und Chiliflocken bestreuen."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "keto",
+      "low-carb"
+    ],
+    "allergens": [
+      "sesam",
+      "erdnuss",
+      "soja"
+    ]
+  },
+  {
+    "id": "rec_7442",
+    "title": "Keto-Himbeer-Mascarpone-Creme mit gerösteten Pistazien",
+    "calories": 350,
+    "protein": 16,
+    "carbs": 10,
+    "fiber": 4,
+    "fat": 27,
+    "servingSizeGrams": 200,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "snack"
+    ],
+    "timeOfDay": [
+      "afternoon"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7442_d44_keto_himbeer_mascarpone_creme_pistazien.jpg",
+    "ingredients": [
+      {
+        "name": "Mascarpone",
+        "amount": "2 EL"
+      },
+      {
+        "name": "Skyr",
+        "amount": "100 g"
+      },
+      {
+        "name": "Himbeeren",
+        "amount": "40 g"
+      },
+      {
+        "name": "Pistazien",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Vanille",
+        "amount": "1 Prise"
+      }
+    ],
+    "instructions": [
+      "Pistazien grob hacken, in einer Pfanne ohne Fett 2 Minuten rösten und abkühlen lassen.",
+      "Mascarpone mit Skyr und Vanille cremig rühren.",
+      "Die Hälfte der Himbeeren mit einer Gabel zerdrücken und locker unter die Creme ziehen.",
+      "Creme in ein Glas füllen, mit den restlichen Himbeeren und den Pistazien belegen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "glutenfrei",
+      "kalorienarm",
+      "keto",
+      "low-carb"
+    ],
+    "allergens": [
+      "milch",
+      "schalenfruechte"
+    ]
+  },
+  {
+    "id": "rec_7443",
+    "title": "Keto-Pilz-Omelett mit Ziegenkäse und Rucola",
+    "calories": 445,
+    "protein": 32,
+    "carbs": 3,
+    "fiber": 2,
+    "fat": 33,
+    "servingSizeGrams": 315,
+    "prepTimeMinutes": 15,
+    "suitableMealTypes": [
+      "breakfast",
+      "lunch"
+    ],
+    "timeOfDay": [
+      "morning",
+      "noon"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7443_d44_keto_pilz_omelett_ziegenkaese_rucola.jpg",
+    "ingredients": [
+      {
+        "name": "Eier",
+        "amount": "3 Stück (Größe M)"
+      },
+      {
+        "name": "Champignons",
+        "amount": "5 Stück"
+      },
+      {
+        "name": "Ziegenkäse (Rolle)",
+        "amount": "2 Scheiben"
+      },
+      {
+        "name": "Rucola",
+        "amount": "1 Handvoll"
+      },
+      {
+        "name": "Butter",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Thymian",
+        "amount": "1/2 TL"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Champignons in Scheiben schneiden und in der Hälfte der Butter mit Thymian 4 Minuten braten, herausnehmen.",
+      "Eier verquirlen und mit Salz und Pfeffer würzen.",
+      "Restliche Butter in der Pfanne schmelzen, Eier hineingießen und bei mittlerer Hitze 3 Minuten stocken lassen.",
+      "Pilze und zerbröselten Ziegenkäse auf eine Hälfte geben, Omelett zusammenklappen und mit Rucola anrichten."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "glutenfrei",
+      "high-protein",
+      "keto",
+      "low-carb"
+    ],
+    "allergens": [
+      "milch",
+      "ei"
+    ]
+  },
+  {
+    "id": "rec_7444",
+    "title": "Keto-Lachs mit Brokkoli-Mandel-Püree und Kapern",
+    "calories": 650,
+    "protein": 39,
+    "carbs": 9,
+    "fiber": 8,
+    "fat": 50,
+    "servingSizeGrams": 390,
+    "prepTimeMinutes": 25,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7444_d44_keto_lachs_brokkoli_mandel_pueree_kapern.jpg",
+    "ingredients": [
+      {
+        "name": "Lachsfilet (mit Haut)",
+        "amount": "1 Filet"
+      },
+      {
+        "name": "Brokkoli",
+        "amount": "1/2 Kopf"
+      },
+      {
+        "name": "Mandeln (gemahlen)",
+        "amount": "1 1/2 EL"
+      },
+      {
+        "name": "Butter",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Kapern",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Brokkoli in Röschen teilen, in Salzwasser 6 Minuten weich kochen und abgießen.",
+      "Brokkoli mit gemahlenen Mandeln, Butter, Salz und Pfeffer zu einem groben Püree mixen.",
+      "Lachsfilet salzen und pfeffern und in der Hälfte des Olivenöls auf der Hautseite 5 Minuten, dann 2 Minuten auf der anderen Seite braten.",
+      "Kapern im restlichen Olivenöl 1 Minute knusprig braten, mit Zitronensaft ablöschen und über den Lachs auf dem Püree geben."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "high-protein",
+      "keto",
+      "low-carb",
+      "pescetarisch"
+    ],
+    "allergens": [
+      "milch",
+      "fisch",
+      "schalenfruechte",
+      "sulfite"
+    ]
+  },
+  {
+    "id": "rec_7445",
+    "title": "Keto-Hähnchenschenkel mit Ofen-Rosenkohl und Senf-Rahm",
+    "calories": 635,
+    "protein": 35,
+    "carbs": 8,
+    "fiber": 7,
+    "fat": 49,
+    "servingSizeGrams": 370,
+    "prepTimeMinutes": 35,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7445_d44_keto_haehnchenschenkel_ofen_rosenkohl_senf_rahm.jpg",
+    "ingredients": [
+      {
+        "name": "Hähnchenschenkel (mit Haut, ohne Knochen)",
+        "amount": "2 kleine"
+      },
+      {
+        "name": "Rosenkohl",
+        "amount": "150 g"
+      },
+      {
+        "name": "Sahne",
+        "amount": "40 ml"
+      },
+      {
+        "name": "Senf (Dijon)",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Thymian",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Backofen auf 220 °C vorheizen. Rosenkohl halbieren und mit der Hälfte des Olivenöls, Salz und Pfeffer mischen.",
+      "Hähnchenschenkel mit Thymian, Salz und Pfeffer würzen, im restlichen Olivenöl auf der Hautseite 5 Minuten knusprig anbraten.",
+      "Hähnchen und Rosenkohl auf ein Blech legen und 20 Minuten im Ofen garen, bis das Fleisch durchgegart ist.",
+      "Sahne mit Senf in einem kleinen Topf 2 Minuten einköcheln und über das Hähnchen geben."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "high-protein",
+      "keto",
+      "low-carb"
+    ],
+    "allergens": [
+      "milch",
+      "senf",
+      "sulfite"
+    ]
+  },
+  {
+    "id": "rec_7446",
+    "title": "Keto-Frühstücksmuffins aus Ei mit Brokkoli und Cheddar",
+    "calories": 470,
+    "protein": 31,
+    "carbs": 6,
+    "fiber": 3,
+    "fat": 35,
+    "servingSizeGrams": 310,
+    "prepTimeMinutes": 25,
+    "suitableMealTypes": [
+      "breakfast",
+      "snack"
+    ],
+    "timeOfDay": [
+      "morning",
+      "afternoon"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7446_d44_keto_fruehstuecksmuffins_ei_brokkoli_cheddar.jpg",
+    "ingredients": [
+      {
+        "name": "Eier",
+        "amount": "3 Stück (Größe M)"
+      },
+      {
+        "name": "Brokkoli",
+        "amount": "4 kleine Röschen"
+      },
+      {
+        "name": "Cheddar (gerieben)",
+        "amount": "30 g"
+      },
+      {
+        "name": "Sahne",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Frühlingszwiebel",
+        "amount": "1 kleine"
+      },
+      {
+        "name": "Rapsöl",
+        "amount": "1/2 TL"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Backofen auf 180 °C vorheizen und 6 Mulden eines Muffinblechs mit Rapsöl einfetten.",
+      "Brokkoli sehr klein schneiden, Frühlingszwiebel in Ringe schneiden und in die Mulden verteilen.",
+      "Eier mit Sahne, Salz und Pfeffer verquirlen, die Hälfte des Cheddars unterrühren und über das Gemüse gießen.",
+      "Mit restlichem Cheddar bestreuen und 18 Minuten backen, bis die Muffins gestockt und goldbraun sind."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "glutenfrei",
+      "high-protein",
+      "keto",
+      "low-carb"
+    ],
+    "allergens": [
+      "milch",
+      "ei"
+    ]
+  },
+  {
+    "id": "rec_7447",
+    "title": "Keto-Grüne-Shakshuka mit Mangold und Halloumi",
+    "calories": 505,
+    "protein": 30,
+    "carbs": 8,
+    "fiber": 4,
+    "fat": 39,
+    "servingSizeGrams": 430,
+    "prepTimeMinutes": 20,
+    "suitableMealTypes": [
+      "breakfast",
+      "lunch"
+    ],
+    "timeOfDay": [
+      "morning",
+      "noon"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7447_d44_keto_gruene_shakshuka_mangold_halloumi.jpg",
+    "ingredients": [
+      {
+        "name": "Mangold",
+        "amount": "4 Blätter"
+      },
+      {
+        "name": "Babyspinat",
+        "amount": "1 Handvoll"
+      },
+      {
+        "name": "Eier",
+        "amount": "2 Stück (Größe M)"
+      },
+      {
+        "name": "Halloumi",
+        "amount": "2 Scheiben"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Knoblauch",
+        "amount": "1 Zehe"
+      },
+      {
+        "name": "Kreuzkümmel, Chili",
+        "amount": "1/2 TL"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Mangold in Streifen schneiden und mit gehacktem Knoblauch im Olivenöl 4 Minuten dünsten.",
+      "Babyspinat, Kreuzkümmel, Chili, Salz und Pfeffer dazugeben und zusammenfallen lassen.",
+      "Zwei Mulden formen, die Eier hineinschlagen und zugedeckt 5 Minuten stocken lassen.",
+      "Halloumi würfeln, in einer zweiten Pfanne ohne Fett 3 Minuten goldbraun braten und über die Shakshuka streuen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "glutenfrei",
+      "high-protein",
+      "keto",
+      "low-carb"
+    ],
+    "allergens": [
+      "milch",
+      "ei"
+    ]
+  },
+  {
+    "id": "rec_7448",
+    "title": "Keto-Makrele mit Gurken-Dill-Salat und Meerrettich-Frischkäse",
+    "calories": 520,
+    "protein": 32,
+    "carbs": 8,
+    "fiber": 2,
+    "fat": 40,
+    "servingSizeGrams": 420,
+    "prepTimeMinutes": 20,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7448_d44_keto_makrele_gurken_dill_salat_meerrettich.jpg",
+    "ingredients": [
+      {
+        "name": "Makrelenfilets (frisch, mit Haut)",
+        "amount": "2 Filets"
+      },
+      {
+        "name": "Gurke",
+        "amount": "1/2 Gurke"
+      },
+      {
+        "name": "Frischkäse (Doppelrahmstufe)",
+        "amount": "2 EL"
+      },
+      {
+        "name": "Meerrettich (frisch gerieben)",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Dill",
+        "amount": "2 EL"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Gurke in dünne Scheiben hobeln und mit Zitronensaft, der Hälfte des Dills, Salz und Pfeffer mischen.",
+      "Frischkäse mit Meerrettich und restlichem Dill glatt rühren.",
+      "Makrelenfilets salzen und im Olivenöl auf der Hautseite 4 Minuten, dann 1 Minute auf der anderen Seite braten.",
+      "Makrele mit Gurkensalat und einem Klecks Meerrettich-Frischkäse anrichten."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "high-protein",
+      "keto",
+      "low-carb",
+      "pescetarisch"
+    ],
+    "allergens": [
+      "milch",
+      "fisch",
+      "sulfite"
+    ]
+  },
+  {
+    "id": "rec_7449",
+    "title": "Indisches Kala-Chana-Curry mit Spinat und Basmati",
+    "calories": 625,
+    "protein": 24,
+    "carbs": 93,
+    "fiber": 17,
+    "fat": 17,
+    "servingSizeGrams": 695,
+    "prepTimeMinutes": 35,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7449_d44_indisches_kala_chana_curry_spinat_basmati.jpg",
+    "ingredients": [
+      {
+        "name": "Schwarze Kichererbsen (Kala Chana, gegart)",
+        "amount": "180 g"
+      },
+      {
+        "name": "Basmatireis (ungekocht)",
+        "amount": "60 g"
+      },
+      {
+        "name": "Wasser",
+        "amount": "120 ml"
+      },
+      {
+        "name": "Tomaten (passiert)",
+        "amount": "120 g"
+      },
+      {
+        "name": "Zwiebel",
+        "amount": "1 kleine"
+      },
+      {
+        "name": "Knoblauch",
+        "amount": "1 Zehe"
+      },
+      {
+        "name": "Ingwer",
+        "amount": "1 Stück (2 cm)"
+      },
+      {
+        "name": "Babyspinat",
+        "amount": "2 Handvoll"
+      },
+      {
+        "name": "Rapsöl",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Sojajoghurt (natur, ungesüßt)",
+        "amount": "50g"
+      },
+      {
+        "name": "Garam Masala, Kreuzkümmel, Kurkuma, Chili",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Koriandergrün",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Basmatireis mit 120 ml Wasser und einer Prise Salz aufkochen und zugedeckt bei kleiner Hitze 12 Minuten garen.",
+      "Zwiebel, Knoblauch und Ingwer fein hacken und im Rapsöl 4 Minuten goldbraun braten.",
+      "Garam Masala, Kreuzkümmel, Kurkuma und Chili 1 Minute mitrösten, passierte Tomaten und schwarze Kichererbsen dazugeben und 12 Minuten sämig köcheln.",
+      "Babyspinat unterrühren, zusammenfallen lassen und mit Salz abschmecken.",
+      "Curry mit Basmati anrichten, mit Sojajoghurt und Koriandergrün servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "glutenfrei",
+      "laktosefrei",
+      "ballaststoffreich"
+    ],
+    "allergens": [
+      "soja"
+    ]
+  },
+  {
+    "id": "rec_7450",
+    "title": "Thailändisches grünes Curry mit Tempeh, Zuckerschoten und Bambussprossen",
+    "calories": 665,
+    "protein": 33,
+    "carbs": 67,
+    "fiber": 12,
+    "fat": 29,
+    "servingSizeGrams": 715,
+    "prepTimeMinutes": 30,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7450_d44_thai_gruenes_curry_tempeh_zuckerschoten_bambus.jpg",
+    "ingredients": [
+      {
+        "name": "Tempeh",
+        "amount": "120g"
+      },
+      {
+        "name": "Kokosmilch light",
+        "amount": "150 ml"
+      },
+      {
+        "name": "Currypaste (vegan)",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Zuckerschoten",
+        "amount": "100 g"
+      },
+      {
+        "name": "Bambussprossen (abgetropft)",
+        "amount": "80 g"
+      },
+      {
+        "name": "Paprika",
+        "amount": "1/2 Schote"
+      },
+      {
+        "name": "Jasminreis (ungekocht)",
+        "amount": "50 g"
+      },
+      {
+        "name": "Wasser",
+        "amount": "80 ml"
+      },
+      {
+        "name": "Limettensaft",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Rapsöl",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Thai-Basilikum",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Jasminreis mit 80 ml Wasser aufkochen und zugedeckt bei kleiner Hitze 12 Minuten garen.",
+      "Tempeh würfeln und im Rapsöl 5 Minuten rundum goldbraun braten.",
+      "Currypaste kurz mitrösten, mit Kokosmilch ablöschen und aufkochen.",
+      "Paprika in Streifen schneiden und mit Zuckerschoten und Bambussprossen 5 Minuten im Curry köcheln.",
+      "Mit Limettensaft und Salz abschmecken, Thai-Basilikum darüberstreuen und mit dem Reis servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "ballaststoffreich"
+    ],
+    "allergens": [
+      "soja"
+    ]
+  },
+  {
+    "id": "rec_7451",
+    "title": "Mexikanische Blumenkohl-Walnuss-Tacos mit schwarzen Bohnen",
+    "calories": 575,
+    "protein": 19,
+    "carbs": 61,
+    "fiber": 21,
+    "fat": 28,
+    "servingSizeGrams": 465,
+    "prepTimeMinutes": 25,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7451_d44_mexikanische_blumenkohl_walnuss_tacos_schwarze_bohnen.jpg",
+    "ingredients": [
+      {
+        "name": "Maistortillas (klein)",
+        "amount": "3 Stück"
+      },
+      {
+        "name": "Blumenkohl",
+        "amount": "1/4 Kopf"
+      },
+      {
+        "name": "Walnüsse",
+        "amount": "2 EL"
+      },
+      {
+        "name": "Schwarze Bohnen (abgetropft)",
+        "amount": "100 g"
+      },
+      {
+        "name": "Rotkohl",
+        "amount": "1 Handvoll"
+      },
+      {
+        "name": "Avocado",
+        "amount": "1/4 Avocado"
+      },
+      {
+        "name": "Limettensaft",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Kreuzkümmel, Paprikapulver",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Koriandergrün",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Blumenkohl und Walnüsse im Blitzhacker zu einer krümeligen Masse hacken.",
+      "Masse im Olivenöl mit Kreuzkümmel, Paprikapulver, Salz und Pfeffer 8 Minuten knusprig braten, schwarze Bohnen unterheben und erwärmen.",
+      "Rotkohl fein hobeln und mit dem Limettensaft und einer Prise Salz mischen; Avocado in Scheiben schneiden.",
+      "Maistortillas in einer trockenen Pfanne erwärmen, füllen und mit Rotkohl, Avocado und Koriandergrün belegen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "glutenfrei",
+      "laktosefrei",
+      "ballaststoffreich"
+    ],
+    "allergens": [
+      "schalenfruechte"
+    ]
+  },
+  {
+    "id": "rec_7452",
+    "title": "Japanisches Tofu-Donburi mit Shiitake und Frühlingszwiebeln",
+    "calories": 545,
+    "protein": 30,
+    "carbs": 62,
+    "fiber": 7,
+    "fat": 19,
+    "servingSizeGrams": 525,
+    "prepTimeMinutes": 25,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7452_d44_japanisches_tofu_donburi_shiitake.jpg",
+    "ingredients": [
+      {
+        "name": "Tofu (natur, fest)",
+        "amount": "150g"
+      },
+      {
+        "name": "Shiitake (frisch)",
+        "amount": "6 Stück"
+      },
+      {
+        "name": "Babyspinat",
+        "amount": "2 Handvoll"
+      },
+      {
+        "name": "Rundkornreis (ungekocht)",
+        "amount": "60 g"
+      },
+      {
+        "name": "Wasser",
+        "amount": "90 ml"
+      },
+      {
+        "name": "Tamari (glutenfrei)",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Ahornsirup",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Frühlingszwiebeln",
+        "amount": "2 Stück"
+      },
+      {
+        "name": "Ingwer",
+        "amount": "1 Stück (1 cm)"
+      },
+      {
+        "name": "Sesamöl (geröstet)",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Sesam",
+        "amount": "1 TL"
+      }
+    ],
+    "instructions": [
+      "Rundkornreis waschen, mit 90 ml Wasser aufkochen und zugedeckt bei kleiner Hitze 12 Minuten garen.",
+      "Tofu würfeln und im Sesamöl 6 Minuten goldbraun braten.",
+      "Shiitake in Scheiben schneiden, mit fein gehacktem Ingwer 3 Minuten mitbraten, Tamari und Ahornsirup dazugeben und glasieren.",
+      "Babyspinat kurz in der Pfanne zusammenfallen lassen.",
+      "Reis in eine Schale geben, Tofu, Pilze und Spinat darauf anrichten und mit Frühlingszwiebeln in Ringen und Sesam bestreuen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein"
+    ],
+    "allergens": [
+      "soja",
+      "sesam"
+    ]
+  },
+  {
+    "id": "rec_7453",
+    "title": "Dinkelotto mit Rosenkohl, Pilzen und Hartkäse",
+    "calories": 535,
+    "protein": 27,
+    "carbs": 55,
+    "fiber": 14,
+    "fat": 20,
+    "servingSizeGrams": 545,
+    "prepTimeMinutes": 35,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7453_d44_dinkelotto_rosenkohl_pilze_hartkaese.jpg",
+    "ingredients": [
+      {
+        "name": "Dinkel (ungekocht)",
+        "amount": "70 g"
+      },
+      {
+        "name": "Gemüsebrühe",
+        "amount": "300 ml"
+      },
+      {
+        "name": "Rosenkohl",
+        "amount": "120 g"
+      },
+      {
+        "name": "Champignons",
+        "amount": "5 Stück"
+      },
+      {
+        "name": "Zwiebel",
+        "amount": "1/2 kleine"
+      },
+      {
+        "name": "Hartkäse (vegetarisch, gerieben)",
+        "amount": "3 EL"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Thymian",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Zwiebel fein würfeln und in der Hälfte des Olivenöls glasig dünsten, Dinkel kurz mitrösten.",
+      "Gemüsebrühe nach und nach angießen und den Dinkel unter gelegentlichem Rühren 25 Minuten bissfest garen.",
+      "Rosenkohl vierteln, Champignons in Scheiben schneiden und im restlichen Olivenöl mit Thymian 6 Minuten braten.",
+      "Gemüse und die Hälfte des Hartkäses unter den Dinkel rühren, mit Salz und Pfeffer abschmecken und mit restlichem Käse bestreuen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "ballaststoffreich"
+    ],
+    "allergens": [
+      "gluten",
+      "milch"
+    ]
+  },
+  {
+    "id": "rec_7454",
+    "title": "Gefüllte Spitzpaprika mit Halloumi, Bulgur und Minze",
+    "calories": 555,
+    "protein": 26,
+    "carbs": 57,
+    "fiber": 15,
+    "fat": 23,
+    "servingSizeGrams": 540,
+    "prepTimeMinutes": 35,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7454_d44_gefuellte_spitzpaprika_halloumi_bulgur_minze.jpg",
+    "ingredients": [
+      {
+        "name": "Spitzpaprika (gelb und rot)",
+        "amount": "2 Schoten"
+      },
+      {
+        "name": "Bulgur (ungekocht)",
+        "amount": "50 g"
+      },
+      {
+        "name": "Wasser",
+        "amount": "100 ml"
+      },
+      {
+        "name": "Halloumi (mit mikrobiellem Lab)",
+        "amount": "60 g"
+      },
+      {
+        "name": "Kichererbsen (abgetropft)",
+        "amount": "60 g"
+      },
+      {
+        "name": "Kirschtomaten",
+        "amount": "6 Stück"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Minze, Petersilie",
+        "amount": "2 EL"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Backofen auf 200 °C vorheizen. Bulgur mit 100 ml kochendem Wasser übergießen und 10 Minuten quellen lassen.",
+      "Halloumi klein würfeln, Kirschtomaten vierteln und mit Bulgur, Kichererbsen, Zitronensaft, gehackter Minze und Petersilie, Salz und Pfeffer mischen.",
+      "Spitzpaprika längs aufschneiden, entkernen und mit der Masse füllen.",
+      "Mit Olivenöl beträufeln und 20 Minuten backen, bis der Halloumi goldbraun ist."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "ballaststoffreich",
+      "low-gi"
+    ],
+    "allergens": [
+      "gluten",
+      "milch"
+    ]
+  },
+  {
+    "id": "rec_7455",
+    "title": "Chinesische Mapo-Aubergine mit Tofu und Reis",
+    "calories": 570,
+    "protein": 27,
+    "carbs": 63,
+    "fiber": 9,
+    "fat": 22,
+    "servingSizeGrams": 620,
+    "prepTimeMinutes": 30,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7455_d44_chinesische_mapo_aubergine_tofu_reis.jpg",
+    "ingredients": [
+      {
+        "name": "Aubergine",
+        "amount": "1 kleine"
+      },
+      {
+        "name": "Tofu (natur, fest)",
+        "amount": "150g"
+      },
+      {
+        "name": "Doubanjiang (Sojabohnenpaste)",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Knoblauch",
+        "amount": "1 Zehe"
+      },
+      {
+        "name": "Ingwer",
+        "amount": "1 Stück (1 cm)"
+      },
+      {
+        "name": "Frühlingszwiebel",
+        "amount": "1 Stück"
+      },
+      {
+        "name": "Rapsöl",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Speisestärke",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Jasminreis (ungekocht)",
+        "amount": "60 g"
+      },
+      {
+        "name": "Wasser",
+        "amount": "170 ml"
+      },
+      {
+        "name": "Szechuanpfeffer",
+        "amount": "1/2 TL"
+      }
+    ],
+    "instructions": [
+      "Jasminreis mit 90 ml Wasser aufkochen und zugedeckt bei kleiner Hitze 12 Minuten garen.",
+      "Aubergine in Stifte schneiden und im Rapsöl 6 Minuten weich braten.",
+      "Knoblauch und Ingwer fein hacken, mit Doubanjiang und Szechuanpfeffer 1 Minute mitbraten.",
+      "Tofu würfeln, mit 80 ml Wasser dazugeben und 4 Minuten sanft köcheln; Speisestärke mit wenig kaltem Wasser anrühren und die Sauce damit binden.",
+      "Mit Frühlingszwiebel in Ringen bestreuen und mit dem Reis servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "laktosefrei"
+    ],
+    "allergens": [
+      "gluten",
+      "soja"
+    ]
+  },
+  {
+    "id": "rec_7456",
+    "title": "Kürbis-Kichererbsen-Tajine mit Datteln und Couscous",
+    "calories": 660,
+    "protein": 24,
+    "carbs": 92,
+    "fiber": 22,
+    "fat": 21,
+    "servingSizeGrams": 720,
+    "prepTimeMinutes": 35,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7456_d44_kuerbis_kichererbsen_tajine_datteln_couscous.jpg",
+    "ingredients": [
+      {
+        "name": "Kürbis (Hokkaido)",
+        "amount": "200 g"
+      },
+      {
+        "name": "Kichererbsen (abgetropft)",
+        "amount": "150 g"
+      },
+      {
+        "name": "Datteln (entsteint)",
+        "amount": "2 Stück"
+      },
+      {
+        "name": "Tomaten (passiert)",
+        "amount": "100 g"
+      },
+      {
+        "name": "Zwiebel",
+        "amount": "1 kleine"
+      },
+      {
+        "name": "Knoblauch",
+        "amount": "1 Zehe"
+      },
+      {
+        "name": "Gemüsebrühe",
+        "amount": "150 ml"
+      },
+      {
+        "name": "Vollkorncouscous",
+        "amount": "50 g"
+      },
+      {
+        "name": "Wasser",
+        "amount": "75 ml"
+      },
+      {
+        "name": "Mandeln (gehobelt)",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Ras el Hanout, Kreuzkümmel, Zimt",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Koriandergrün",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Zwiebel und Knoblauch fein hacken und im Olivenöl 3 Minuten anschwitzen, Ras el Hanout, Kreuzkümmel und Zimt kurz mitrösten.",
+      "Kürbis in Würfel schneiden, Datteln hacken und mit Kichererbsen, passierten Tomaten und Gemüsebrühe dazugeben.",
+      "Zugedeckt 20 Minuten schmoren, bis der Kürbis weich ist, und mit Salz und Pfeffer abschmecken.",
+      "Vollkorncouscous mit 75 ml kochendem Wasser übergießen, 5 Minuten quellen lassen und auflockern.",
+      "Tajine mit Couscous anrichten und mit gerösteten Mandeln und Koriandergrün bestreuen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "laktosefrei",
+      "ballaststoffreich",
+      "mediterran"
+    ],
+    "allergens": [
+      "gluten",
+      "schalenfruechte"
+    ]
+  },
+  {
+    "id": "rec_7457",
+    "title": "Pilz-Stroganoff mit weißen Bohnen und Buchweizen",
+    "calories": 565,
+    "protein": 28,
+    "carbs": 65,
+    "fiber": 20,
+    "fat": 19,
+    "servingSizeGrams": 675,
+    "prepTimeMinutes": 30,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7457_d44_pilz_stroganoff_weisse_bohnen_buchweizen.jpg",
+    "ingredients": [
+      {
+        "name": "Champignons (groß, braun)",
+        "amount": "200 g"
+      },
+      {
+        "name": "Austernpilze",
+        "amount": "100 g"
+      },
+      {
+        "name": "Weiße Bohnen (abgetropft)",
+        "amount": "120 g"
+      },
+      {
+        "name": "Buchweizen (ganze Körner)",
+        "amount": "60 g"
+      },
+      {
+        "name": "Wasser",
+        "amount": "120 ml"
+      },
+      {
+        "name": "Zwiebel",
+        "amount": "1 kleine"
+      },
+      {
+        "name": "Gewürzgurke",
+        "amount": "1 Stück"
+      },
+      {
+        "name": "Saure Sahne (10 %)",
+        "amount": "2 EL"
+      },
+      {
+        "name": "Senf (mittelscharf)",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Rapsöl",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Paprikapulver",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Dill",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Buchweizen mit 120 ml Wasser und einer Prise Salz aufkochen und zugedeckt bei kleiner Hitze 12 Minuten garen.",
+      "Champignons und Austernpilze in Streifen schneiden, Zwiebel würfeln und alles im Rapsöl 8 Minuten kräftig braten.",
+      "Paprikapulver, Senf und weiße Bohnen dazugeben, Gewürzgurke in Streifen schneiden und unterheben.",
+      "Saure Sahne einrühren, kurz erhitzen, mit Salz und Pfeffer abschmecken und mit Buchweizen und Dill servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "glutenfrei",
+      "ballaststoffreich",
+      "low-gi"
+    ],
+    "allergens": [
+      "milch",
+      "senf",
+      "sulfite"
+    ]
+  },
+  {
+    "id": "rec_7458",
+    "title": "Mexikanische Hähnchensuppe mit schwarzen Bohnen und Limette",
+    "calories": 465,
+    "protein": 41,
+    "carbs": 38,
+    "fiber": 15,
+    "fat": 15,
+    "servingSizeGrams": 910,
+    "prepTimeMinutes": 30,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7458_d44_mexikanische_haehnchensuppe_schwarze_bohnen_limette.jpg",
+    "ingredients": [
+      {
+        "name": "Hähnchenbrustfilet",
+        "amount": "1 kleines Filet"
+      },
+      {
+        "name": "Schwarze Bohnen (abgetropft)",
+        "amount": "100 g"
+      },
+      {
+        "name": "Tomaten (passiert)",
+        "amount": "150 g"
+      },
+      {
+        "name": "Gemüsebrühe",
+        "amount": "350 ml"
+      },
+      {
+        "name": "Paprika",
+        "amount": "1/2 Schote"
+      },
+      {
+        "name": "Zwiebel",
+        "amount": "1 kleine"
+      },
+      {
+        "name": "Knoblauch",
+        "amount": "1 Zehe"
+      },
+      {
+        "name": "Mais (abgetropft)",
+        "amount": "2 EL"
+      },
+      {
+        "name": "Avocado",
+        "amount": "1/4 Avocado"
+      },
+      {
+        "name": "Limettensaft",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Kreuzkümmel, Chili",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Koriandergrün",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Zwiebel, Knoblauch und Paprika würfeln und im Olivenöl 4 Minuten anbraten, Kreuzkümmel und Chili kurz mitrösten.",
+      "Gemüsebrühe und passierte Tomaten angießen, Hähnchenbrustfilet im Ganzen einlegen und 15 Minuten leise köcheln, bis es durchgegart ist.",
+      "Hähnchen herausnehmen, mit zwei Gabeln zerzupfen und mit schwarzen Bohnen und Mais zurück in die Suppe geben.",
+      "Mit Limettensaft, Salz und Pfeffer abschmecken und mit Avocadowürfeln und Koriandergrün servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "ballaststoffreich",
+      "mediterran",
+      "low-gi"
+    ],
+    "allergens": []
+  },
+  {
+    "id": "rec_7459",
+    "title": "Wintersalat mit Belugalinsen, Birne, Feldsalat und Blauschimmelkäse",
+    "calories": 555,
+    "protein": 25,
+    "carbs": 39,
+    "fiber": 11,
+    "fat": 30,
+    "servingSizeGrams": 380,
+    "prepTimeMinutes": 25,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7459_d44_wintersalat_belugalinsen_birne_feldsalat_blauschimmel.jpg",
+    "ingredients": [
+      {
+        "name": "Belugalinsen (ungekocht)",
+        "amount": "60 g"
+      },
+      {
+        "name": "Birne",
+        "amount": "1 kleine"
+      },
+      {
+        "name": "Feldsalat",
+        "amount": "2 Handvoll"
+      },
+      {
+        "name": "Blauschimmelkäse (vegetarisch, mit mikrobiellem Lab)",
+        "amount": "30 g"
+      },
+      {
+        "name": "Walnüsse",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Apfelessig",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Senf (Dijon)",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Belugalinsen in reichlich Wasser 20 Minuten bissfest kochen, abgießen und abkühlen lassen.",
+      "Olivenöl, Apfelessig, Senf, Salz und Pfeffer zu einem Dressing verrühren und die Linsen darin marinieren.",
+      "Birne entkernen und in Spalten schneiden, Walnüsse grob hacken.",
+      "Feldsalat auf einem Teller verteilen, Linsen und Birne darauf geben und mit zerbröseltem Blauschimmelkäse und Walnüssen bestreuen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "glutenfrei",
+      "ballaststoffreich",
+      "low-gi"
+    ],
+    "allergens": [
+      "milch",
+      "schalenfruechte",
+      "senf",
+      "sulfite"
+    ]
+  },
+  {
+    "id": "rec_7460",
+    "title": "Fattoush mit Kichererbsen und Halloumi",
+    "calories": 570,
+    "protein": 27,
+    "carbs": 49,
+    "fiber": 13,
+    "fat": 29,
+    "servingSizeGrams": 585,
+    "prepTimeMinutes": 20,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7460_d44_fattoush_kichererbsen_halloumi.jpg",
+    "ingredients": [
+      {
+        "name": "Eisbergsalat",
+        "amount": "1/4 Kopf"
+      },
+      {
+        "name": "Gurke",
+        "amount": "1/3 Gurke"
+      },
+      {
+        "name": "Tomaten",
+        "amount": "2 kleine"
+      },
+      {
+        "name": "Paprika",
+        "amount": "1/2 Schote"
+      },
+      {
+        "name": "Kichererbsen (abgetropft)",
+        "amount": "100 g"
+      },
+      {
+        "name": "Halloumi (mit mikrobiellem Lab)",
+        "amount": "60 g"
+      },
+      {
+        "name": "Vollkorn-Fladenbrot",
+        "amount": "1/2 Fladen"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Sumach, Minze",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Vollkorn-Fladenbrot in Stücke zupfen und in einer Pfanne ohne Fett 3 Minuten knusprig rösten.",
+      "Halloumi in Scheiben schneiden und in derselben Pfanne 2 Minuten pro Seite goldbraun braten.",
+      "Eisbergsalat, Gurke, Tomaten und Paprika klein schneiden und mit Kichererbsen mischen.",
+      "Olivenöl, Zitronensaft, Sumach, Salz und Pfeffer verrühren, über den Salat geben und mit Brotstücken, Halloumi und Minze anrichten."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "ballaststoffreich",
+      "low-gi"
+    ],
+    "allergens": [
+      "gluten",
+      "milch"
+    ]
+  },
+  {
+    "id": "rec_7461",
+    "title": "Topinambur-Kartoffel-Suppe mit Räucherforelle",
+    "calories": 445,
+    "protein": 27,
+    "carbs": 37,
+    "fiber": 22,
+    "fat": 20,
+    "servingSizeGrams": 720,
+    "prepTimeMinutes": 30,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7461_d44_topinambur_kartoffel_suppe_raeucherforelle.jpg",
+    "ingredients": [
+      {
+        "name": "Topinambur",
+        "amount": "150 g"
+      },
+      {
+        "name": "Kartoffel",
+        "amount": "1 große"
+      },
+      {
+        "name": "Zwiebel",
+        "amount": "1/2 kleine"
+      },
+      {
+        "name": "Gemüsebrühe",
+        "amount": "350 ml"
+      },
+      {
+        "name": "Räucherforellenfilet",
+        "amount": "1 Filet"
+      },
+      {
+        "name": "Sahne",
+        "amount": "2 EL"
+      },
+      {
+        "name": "Rapsöl",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Meerrettich (frisch gerieben)",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Schnittlauch",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Topinambur und Kartoffel schälen und würfeln, Zwiebel hacken.",
+      "Zwiebel im Rapsöl 3 Minuten anschwitzen, Topinambur und Kartoffel dazugeben und mit der Gemüsebrühe 20 Minuten weich köcheln.",
+      "Sahne und Meerrettich dazugeben, fein pürieren und mit Salz und Pfeffer abschmecken.",
+      "Suppe in einen Teller füllen, Räucherforellenfilet in Stücke zupfen und mit Schnittlauch darauf verteilen."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "ballaststoffreich",
+      "pescetarisch"
+    ],
+    "allergens": [
+      "milch",
+      "fisch",
+      "sulfite"
+    ]
+  },
+  {
+    "id": "rec_7462",
+    "title": "Pastinaken-Birnen-Suppe mit weißen Bohnen und Walnüssen",
+    "calories": 530,
+    "protein": 18,
+    "carbs": 65,
+    "fiber": 22,
+    "fat": 22,
+    "servingSizeGrams": 830,
+    "prepTimeMinutes": 30,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7462_d44_pastinaken_birnen_suppe_weisse_bohnen_walnuesse.jpg",
+    "ingredients": [
+      {
+        "name": "Pastinaken",
+        "amount": "2 Stück"
+      },
+      {
+        "name": "Birne",
+        "amount": "1 kleine"
+      },
+      {
+        "name": "Weiße Bohnen (abgetropft)",
+        "amount": "150 g"
+      },
+      {
+        "name": "Zwiebel",
+        "amount": "1/2 kleine"
+      },
+      {
+        "name": "Gemüsebrühe",
+        "amount": "400 ml"
+      },
+      {
+        "name": "Walnüsse",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Rapsöl",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Thymian",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Pastinaken schälen und würfeln, Birne entkernen und würfeln, Zwiebel hacken.",
+      "Zwiebel im Rapsöl 3 Minuten anschwitzen, Pastinaken, Birne und Thymian dazugeben und mit Gemüsebrühe 18 Minuten köcheln.",
+      "Zwei Drittel der weißen Bohnen dazugeben, alles fein pürieren und mit Salz und Pfeffer abschmecken.",
+      "Walnüsse in einer Pfanne ohne Fett rösten und mit den restlichen Bohnen über die Suppe geben."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "glutenfrei",
+      "laktosefrei",
+      "ballaststoffreich"
+    ],
+    "allergens": [
+      "schalenfruechte"
+    ]
+  },
+  {
+    "id": "rec_7463",
+    "title": "Blumenkohl-Curry-Suppe mit Hähnchen und Koriander",
+    "calories": 460,
+    "protein": 43,
+    "carbs": 32,
+    "fiber": 11,
+    "fat": 14,
+    "servingSizeGrams": 810,
+    "prepTimeMinutes": 30,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7463_d44_blumenkohl_curry_suppe_haehnchen_koriander.jpg",
+    "ingredients": [
+      {
+        "name": "Blumenkohl",
+        "amount": "1/3 Kopf"
+      },
+      {
+        "name": "Hähnchenbrustfilet",
+        "amount": "1 kleines Filet"
+      },
+      {
+        "name": "Rote Linsen (ungekocht)",
+        "amount": "2 EL"
+      },
+      {
+        "name": "Kokosmilch light",
+        "amount": "100 ml"
+      },
+      {
+        "name": "Gemüsebrühe",
+        "amount": "300 ml"
+      },
+      {
+        "name": "Zwiebel",
+        "amount": "1/2 kleine"
+      },
+      {
+        "name": "Ingwer",
+        "amount": "1 Stück (2 cm)"
+      },
+      {
+        "name": "Knoblauch",
+        "amount": "1 Zehe"
+      },
+      {
+        "name": "Rapsöl",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Limettensaft",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Currypulver, Kurkuma",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Koriandergrün",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Zwiebel, Knoblauch und Ingwer hacken und im Rapsöl 3 Minuten anschwitzen, Currypulver und Kurkuma kurz mitrösten.",
+      "Blumenkohl in Röschen teilen und mit roten Linsen, Gemüsebrühe und Kokosmilch 15 Minuten weich köcheln, dann fein pürieren.",
+      "Hähnchenbrustfilet in Würfel schneiden, in die Suppe geben und 6 Minuten gar ziehen lassen.",
+      "Mit Limettensaft, Salz und Pfeffer abschmecken und mit Koriandergrün bestreuen."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "ballaststoffreich",
+      "low-gi"
+    ],
+    "allergens": []
+  },
+  {
+    "id": "rec_7464",
+    "title": "Grünkohl-Salat mit Süßkartoffel, Kichererbsen und Tahin",
+    "calories": 650,
+    "protein": 24,
+    "carbs": 73,
+    "fiber": 22,
+    "fat": 30,
+    "servingSizeGrams": 545,
+    "prepTimeMinutes": 30,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7464_d44_gruenkohl_salat_suesskartoffel_kichererbsen_tahin.jpg",
+    "ingredients": [
+      {
+        "name": "Grünkohl (gezupft)",
+        "amount": "3 Handvoll"
+      },
+      {
+        "name": "Süßkartoffel",
+        "amount": "1 kleine"
+      },
+      {
+        "name": "Kichererbsen (abgetropft)",
+        "amount": "120 g"
+      },
+      {
+        "name": "Tahin",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Granatapfelkerne",
+        "amount": "2 EL"
+      },
+      {
+        "name": "Kürbiskerne",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Kreuzkümmel, Paprikapulver",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Wasser",
+        "amount": "20 ml"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Backofen auf 220 °C vorheizen. Süßkartoffel würfeln und mit Kichererbsen, der Hälfte des Olivenöls, Kreuzkümmel, Paprikapulver und Salz auf einem Blech 25 Minuten rösten.",
+      "Grünkohl klein zupfen und mit dem restlichen Olivenöl und einer Prise Salz 1 Minute weich massieren.",
+      "Tahin mit Zitronensaft und 20 ml Wasser glatt rühren und mit Salz und Pfeffer würzen.",
+      "Grünkohl mit Süßkartoffel und Kichererbsen anrichten, mit Tahinsauce beträufeln und mit Granatapfelkernen und Kürbiskernen bestreuen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "glutenfrei",
+      "laktosefrei",
+      "ballaststoffreich",
+      "mediterran"
+    ],
+    "allergens": [
+      "sesam"
+    ]
+  },
+  {
+    "id": "rec_7465",
+    "title": "Kirsch-Pistazien-Skyr-Eis am Stiel",
+    "calories": 285,
+    "protein": 26,
+    "carbs": 28,
+    "fiber": 3,
+    "fat": 7,
+    "servingSizeGrams": 325,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "snack"
+    ],
+    "timeOfDay": [
+      "afternoon"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7465_d44_kirsch_pistazien_skyr_eis_am_stiel.jpg",
+    "ingredients": [
+      {
+        "name": "Skyr",
+        "amount": "200 g"
+      },
+      {
+        "name": "Sauerkirschen (TK, entsteint)",
+        "amount": "100 g"
+      },
+      {
+        "name": "Pistazien",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Ahornsirup",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Vanille",
+        "amount": "1 Prise"
+      }
+    ],
+    "instructions": [
+      "Sauerkirschen 10 Minuten antauen lassen und grob hacken.",
+      "Pistazien fein hacken. Skyr mit Ahornsirup und Vanille glatt rühren, Sauerkirschen und die Hälfte der Pistazien unterheben.",
+      "Masse in 4 Eisförmchen füllen, Stiele hineinstecken und mindestens 5 Stunden gefrieren.",
+      "Förmchen kurz unter warmes Wasser halten, das Eis herauslösen und mit den restlichen Pistazien bestreuen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "glutenfrei",
+      "kalorienarm"
+    ],
+    "allergens": [
+      "milch",
+      "schalenfruechte"
+    ]
+  },
+  {
+    "id": "rec_7466",
+    "title": "Erdnuss-Dattel-Nicecream mit Sojaprotein",
+    "calories": 350,
+    "protein": 24,
+    "carbs": 33,
+    "fiber": 6,
+    "fat": 12,
+    "servingSizeGrams": 205,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "snack"
+    ],
+    "timeOfDay": [
+      "afternoon"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7466_d44_erdnuss_dattel_nicecream_sojaprotein.jpg",
+    "ingredients": [
+      {
+        "name": "Banane (gefroren, in Stücken)",
+        "amount": "1 kleine Banane"
+      },
+      {
+        "name": "Datteln (entsteint)",
+        "amount": "1 Stück"
+      },
+      {
+        "name": "Erdnussmus (ungesüßt)",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Sojaprotein (ungesüßt)",
+        "amount": "20g"
+      },
+      {
+        "name": "Sojadrink (ungesüßt)",
+        "amount": "50 ml"
+      },
+      {
+        "name": "Kakaonibs",
+        "amount": "1 TL"
+      }
+    ],
+    "instructions": [
+      "Dattel fein hacken.",
+      "Gefrorene Banane mit Dattel, Erdnussmus, Sojaprotein und Sojadrink im Mixer zu einem cremigen Eis mixen.",
+      "In eine Schale füllen, mit Kakaonibs bestreuen und sofort servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "glutenfrei",
+      "laktosefrei",
+      "kalorienarm"
+    ],
+    "allergens": [
+      "soja",
+      "erdnuss"
+    ]
+  },
+  {
+    "id": "rec_7467",
+    "title": "Lebkuchen-Protein-Bällchen mit Mandeln und Datteln",
+    "calories": 330,
+    "protein": 20,
+    "carbs": 30,
+    "fiber": 8,
+    "fat": 13,
+    "servingSizeGrams": 85,
+    "prepTimeMinutes": 15,
+    "suitableMealTypes": [
+      "snack"
+    ],
+    "timeOfDay": [
+      "afternoon"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7467_d44_lebkuchen_protein_baellchen_mandeln_datteln.jpg",
+    "ingredients": [
+      {
+        "name": "Datteln (entsteint)",
+        "amount": "3 Stück"
+      },
+      {
+        "name": "Mandeln (gemahlen)",
+        "amount": "2 EL"
+      },
+      {
+        "name": "Haferflocken",
+        "amount": "1 1/2 EL"
+      },
+      {
+        "name": "Sojaprotein (ungesüßt)",
+        "amount": "15g"
+      },
+      {
+        "name": "Kakaopulver (ungesüßt)",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Wasser",
+        "amount": "15 ml"
+      },
+      {
+        "name": "Lebkuchengewürz, Orangenzeste (bio)",
+        "amount": "1 TL"
+      }
+    ],
+    "instructions": [
+      "Datteln fein hacken.",
+      "Datteln mit gemahlenen Mandeln, Haferflocken, Sojaprotein, Kakaopulver, Lebkuchengewürz, Orangenzeste und 15 ml Wasser im Blitzhacker zu einer formbaren Masse verarbeiten.",
+      "Mit angefeuchteten Händen 5 Bällchen formen.",
+      "Bällchen 20 Minuten im Kühlschrank fest werden lassen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "laktosefrei",
+      "kalorienarm"
+    ],
+    "allergens": [
+      "gluten",
+      "schalenfruechte",
+      "soja"
+    ]
+  },
+  {
+    "id": "rec_7468",
+    "title": "Ofenapfel-Crumble mit Vanille-Skyr",
+    "calories": 345,
+    "protein": 18,
+    "carbs": 38,
+    "fiber": 6,
+    "fat": 12,
+    "servingSizeGrams": 310,
+    "prepTimeMinutes": 30,
+    "suitableMealTypes": [
+      "snack"
+    ],
+    "timeOfDay": [
+      "afternoon"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7468_d44_ofenapfel_crumble_vanille_skyr.jpg",
+    "ingredients": [
+      {
+        "name": "Apfel",
+        "amount": "1 Apfel"
+      },
+      {
+        "name": "Haferflocken",
+        "amount": "2 EL"
+      },
+      {
+        "name": "Mandeln (gehackt)",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Rapsöl",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Ahornsirup",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Skyr",
+        "amount": "120 g"
+      },
+      {
+        "name": "Zimt, Vanille",
+        "amount": "1/2 TL"
+      }
+    ],
+    "instructions": [
+      "Backofen auf 200 °C vorheizen. Apfel entkernen, würfeln, mit Zimt mischen und in eine kleine Auflaufform geben.",
+      "Haferflocken, Mandeln, Rapsöl und Ahornsirup zu Streuseln verkneten und über die Äpfel streuen.",
+      "Crumble 20 Minuten backen, bis die Streusel goldbraun sind.",
+      "Skyr mit Vanille verrühren und als Klecks auf den warmen Crumble geben."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "kalorienarm",
+      "dash"
+    ],
+    "allergens": [
+      "gluten",
+      "milch",
+      "schalenfruechte"
+    ]
+  },
+  {
+    "id": "rec_7469",
+    "title": "Himbeer-Quark-Creme mit Mandel-Hafer-Crunch",
+    "calories": 265,
+    "protein": 23,
+    "carbs": 24,
+    "fiber": 10,
+    "fat": 7,
+    "servingSizeGrams": 280,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "snack"
+    ],
+    "timeOfDay": [
+      "afternoon"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7469_d44_himbeer_quark_creme_mandel_hafer_crunch.jpg",
+    "ingredients": [
+      {
+        "name": "Magerquark",
+        "amount": "150 g"
+      },
+      {
+        "name": "Himbeeren (frisch oder TK)",
+        "amount": "100 g"
+      },
+      {
+        "name": "Haferflocken",
+        "amount": "1 1/2 EL"
+      },
+      {
+        "name": "Mandeln (gehobelt)",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Ahornsirup",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Vanille",
+        "amount": "1 Prise"
+      }
+    ],
+    "instructions": [
+      "Haferflocken und Mandeln in einer Pfanne ohne Fett 3 Minuten rösten, mit Ahornsirup beträufeln und abkühlen lassen.",
+      "Die Hälfte der Himbeeren zerdrücken und mit Magerquark und Vanille cremig rühren.",
+      "Creme in ein Glas füllen, restliche Himbeeren daraufgeben und mit dem Crunch bestreuen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "kalorienarm",
+      "ballaststoffreich"
+    ],
+    "allergens": [
+      "gluten",
+      "milch",
+      "schalenfruechte"
+    ]
+  },
+  {
+    "id": "rec_7470",
+    "title": "Grünkohl-Mango-Smoothie mit Sojaprotein und Limette",
+    "calories": 225,
+    "protein": 20,
+    "carbs": 32,
+    "fiber": 6,
+    "fat": 2,
+    "servingSizeGrams": 405,
+    "prepTimeMinutes": 5,
+    "suitableMealTypes": [
+      "snack"
+    ],
+    "timeOfDay": [
+      "afternoon"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7470_d44_gruenkohl_mango_smoothie_sojaprotein_limette.jpg",
+    "ingredients": [
+      {
+        "name": "Grünkohl (gezupft)",
+        "amount": "1 Handvoll"
+      },
+      {
+        "name": "Mango (TK)",
+        "amount": "120 g"
+      },
+      {
+        "name": "Banane",
+        "amount": "1/2 Banane"
+      },
+      {
+        "name": "Sojaprotein (ungesüßt)",
+        "amount": "20g"
+      },
+      {
+        "name": "Limettensaft",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Ingwer",
+        "amount": "1 Scheibe"
+      },
+      {
+        "name": "Wasser",
+        "amount": "150 ml"
+      }
+    ],
+    "instructions": [
+      "Grünkohl von den Stielen zupfen.",
+      "Grünkohl mit Mango, Banane, Sojaprotein, Limettensaft, Ingwer und 150 ml Wasser im Mixer 1 Minute fein pürieren.",
+      "Smoothie in ein großes Glas füllen und sofort servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "glutenfrei",
+      "laktosefrei",
+      "kalorienarm",
+      "dash"
+    ],
+    "allergens": [
+      "soja"
+    ]
+  },
+  {
+    "id": "rec_7471",
+    "title": "Orangen-Mohn-Quarkauflauf",
+    "calories": 340,
+    "protein": 30,
+    "carbs": 28,
+    "fiber": 6,
+    "fat": 10,
+    "servingSizeGrams": 335,
+    "prepTimeMinutes": 35,
+    "suitableMealTypes": [
+      "snack"
+    ],
+    "timeOfDay": [
+      "afternoon"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7471_d44_orangen_mohn_quarkauflauf.jpg",
+    "ingredients": [
+      {
+        "name": "Magerquark",
+        "amount": "150 g"
+      },
+      {
+        "name": "Eier",
+        "amount": "1 Stück (Größe M)"
+      },
+      {
+        "name": "Mohn",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Orange",
+        "amount": "1 kleine"
+      },
+      {
+        "name": "Haferkleie",
+        "amount": "1 1/2 EL"
+      },
+      {
+        "name": "Ahornsirup",
+        "amount": "1 1/2 TL"
+      },
+      {
+        "name": "Vanille",
+        "amount": "1 Prise"
+      }
+    ],
+    "instructions": [
+      "Backofen auf 180 °C vorheizen. Orange schälen, filetieren und den Saft dabei auffangen.",
+      "Magerquark mit Ei, Mohn, Haferkleie, Ahornsirup, Vanille und dem Orangensaft glatt rühren.",
+      "Masse in eine kleine Auflaufform füllen, Orangenfilets darauflegen und 25 Minuten goldgelb backen.",
+      "Kurz abkühlen lassen und lauwarm servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "high-protein",
+      "kalorienarm"
+    ],
+    "allergens": [
+      "gluten",
+      "milch",
+      "ei"
+    ]
+  },
+  {
+    "id": "rec_7472",
+    "title": "Vanille-Hirse-Pudding mit Zwetschgenkompott und Skyr",
+    "calories": 295,
+    "protein": 20,
+    "carbs": 44,
+    "fiber": 3,
+    "fat": 4,
+    "servingSizeGrams": 445,
+    "prepTimeMinutes": 25,
+    "suitableMealTypes": [
+      "snack"
+    ],
+    "timeOfDay": [
+      "afternoon"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7472_d44_vanille_hirse_pudding_zwetschgenkompott_skyr.jpg",
+    "ingredients": [
+      {
+        "name": "Hirse (ungekocht)",
+        "amount": "3 EL"
+      },
+      {
+        "name": "Milch (1,5 % Fett)",
+        "amount": "150 ml"
+      },
+      {
+        "name": "Skyr",
+        "amount": "100 g"
+      },
+      {
+        "name": "Zwetschgen",
+        "amount": "4 Stück"
+      },
+      {
+        "name": "Ahornsirup",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Zimt, Vanille",
+        "amount": "1/2 TL"
+      }
+    ],
+    "instructions": [
+      "Hirse heiß abspülen, mit Milch und Vanille aufkochen und bei kleiner Hitze 15 Minuten unter gelegentlichem Rühren quellen lassen.",
+      "Zwetschgen entsteinen, vierteln und mit Ahornsirup und Zimt 5 Minuten zu einem Kompott einkochen.",
+      "Hirsepudding etwas abkühlen lassen und den Skyr unterrühren.",
+      "Pudding in ein Glas füllen und mit dem Zwetschgenkompott belegen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "glutenfrei",
+      "kalorienarm",
+      "volumenreich"
+    ],
+    "allergens": [
+      "milch"
+    ]
+  },
+  {
+    "id": "rec_7473",
+    "title": "Airfryer-Hähnchen-Souvlaki-Box mit Tzatziki und Couscous-Paprika-Salat",
+    "calories": 505,
+    "protein": 46,
+    "carbs": 46,
+    "fiber": 8,
+    "fat": 14,
+    "servingSizeGrams": 590,
+    "prepTimeMinutes": 30,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7473_d44_airfryer_haehnchen_souvlaki_box_tzatziki_couscous.jpg",
+    "ingredients": [
+      {
+        "name": "Hähnchenbrustfilet",
+        "amount": "1 Filet"
+      },
+      {
+        "name": "Vollkorncouscous",
+        "amount": "50 g"
+      },
+      {
+        "name": "Wasser",
+        "amount": "75 ml"
+      },
+      {
+        "name": "Gurke",
+        "amount": "1/3 Gurke"
+      },
+      {
+        "name": "Paprika",
+        "amount": "1/2 Schote"
+      },
+      {
+        "name": "Zwiebel",
+        "amount": "1/4 rote"
+      },
+      {
+        "name": "Joghurt (1,5 % Fett)",
+        "amount": "80 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Knoblauch",
+        "amount": "1 Zehe"
+      },
+      {
+        "name": "Oregano, Petersilie",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Hähnchenbrustfilet würfeln, mit der Hälfte des Olivenöls, Oregano, Zitronensaft, Salz und Pfeffer marinieren und auf Spieße stecken.",
+      "Spieße im Airfryer bei 200 °C 12 Minuten garen, nach der Hälfte wenden, bis das Fleisch durchgegart ist.",
+      "Vollkorncouscous mit 75 ml kochendem Wasser übergießen, 5 Minuten quellen lassen und mit gewürfelter Paprika, fein gehackter Zwiebel, restlichem Olivenöl und Petersilie mischen.",
+      "Gurke raspeln, ausdrücken und mit Joghurt, gepresstem Knoblauch und Salz zu Tzatziki verrühren.",
+      "Alles in eine Meal-Prep-Box füllen; im Kühlschrank hält sie sich 2 Tage."
+    ],
+    "dietTags": [
+      "high-protein",
+      "mediterran"
+    ],
+    "allergens": [
+      "gluten",
+      "milch"
+    ]
+  },
+  {
+    "id": "rec_7474",
+    "title": "Meal-Prep Hähnchen-Tikka mit Belugalinsen und Gurken-Raita",
+    "calories": 445,
+    "protein": 55,
+    "carbs": 29,
+    "fiber": 8,
+    "fat": 8,
+    "servingSizeGrams": 530,
+    "prepTimeMinutes": 35,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7474_d44_mealprep_haehnchen_tikka_belugalinsen_raita.jpg",
+    "ingredients": [
+      {
+        "name": "Hähnchenbrustfilet",
+        "amount": "1 Filet"
+      },
+      {
+        "name": "Joghurt (1,5 % Fett)",
+        "amount": "100 g"
+      },
+      {
+        "name": "Belugalinsen (ungekocht)",
+        "amount": "50 g"
+      },
+      {
+        "name": "Babyspinat",
+        "amount": "2 Handvoll"
+      },
+      {
+        "name": "Gurke",
+        "amount": "1/3 Gurke"
+      },
+      {
+        "name": "Ingwer",
+        "amount": "1 Stück (1 cm)"
+      },
+      {
+        "name": "Knoblauch",
+        "amount": "1 Zehe"
+      },
+      {
+        "name": "Rapsöl",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Garam Masala, Kurkuma, Chili",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Minze",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Hähnchenbrustfilet würfeln und mit 40 g Joghurt, geriebenem Ingwer, Knoblauch, Garam Masala, Kurkuma, Chili und Salz 10 Minuten marinieren.",
+      "Belugalinsen in reichlich Wasser 20 Minuten bissfest kochen, abgießen und den Babyspinat darunterheben.",
+      "Hähnchen im Rapsöl 8 Minuten rundum braten, bis es durchgegart ist.",
+      "Gurke raspeln und mit 60 g Joghurt, Minze und Salz zur Raita verrühren.",
+      "Linsen, Hähnchen und Raita in eine Box füllen; im Kühlschrank hält sie sich 3 Tage."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "high-protein",
+      "low-gi"
+    ],
+    "allergens": [
+      "milch"
+    ]
+  },
+  {
+    "id": "rec_7475",
+    "title": "Airfryer-Forelle mit Rote Bete und Meerrettich-Quark",
+    "calories": 480,
+    "protein": 43,
+    "carbs": 38,
+    "fiber": 8,
+    "fat": 17,
+    "servingSizeGrams": 530,
+    "prepTimeMinutes": 30,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7475_d44_airfryer_forelle_rote_bete_meerrettich_quark.jpg",
+    "ingredients": [
+      {
+        "name": "Forellenfilet (mit Haut)",
+        "amount": "2 Filets"
+      },
+      {
+        "name": "Rote Bete (vorgegart)",
+        "amount": "2 kleine Knollen"
+      },
+      {
+        "name": "Kartoffel",
+        "amount": "2 kleine"
+      },
+      {
+        "name": "Magerquark",
+        "amount": "3 EL"
+      },
+      {
+        "name": "Meerrettich (frisch gerieben)",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Rapsöl",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Dill",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Kartoffeln in Spalten schneiden, mit der Hälfte des Rapsöls und Salz mischen und im Airfryer bei 200 °C 15 Minuten garen.",
+      "Rote Bete in Spalten schneiden, Forellenfilets mit restlichem Rapsöl bestreichen, salzen und pfeffern.",
+      "Rote Bete und Forelle mit der Hautseite nach unten zu den Kartoffeln geben und weitere 8 Minuten garen.",
+      "Magerquark mit Meerrettich, Dill und Salz verrühren und dazu servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "high-protein",
+      "pescetarisch"
+    ],
+    "allergens": [
+      "milch",
+      "fisch",
+      "sulfite"
+    ]
+  },
+  {
+    "id": "rec_7476",
+    "title": "Meal-Prep Putenbällchen mit Graupensalat und Joghurt-Dill",
+    "calories": 540,
+    "protein": 44,
+    "carbs": 52,
+    "fiber": 8,
+    "fat": 16,
+    "servingSizeGrams": 540,
+    "prepTimeMinutes": 35,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7476_d44_mealprep_putenbaellchen_graupensalat_joghurt_dill.jpg",
+    "ingredients": [
+      {
+        "name": "Putenhack",
+        "amount": "130 g"
+      },
+      {
+        "name": "Haferflocken",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Graupen (ungekocht)",
+        "amount": "50 g"
+      },
+      {
+        "name": "Paprika",
+        "amount": "1/2 Schote"
+      },
+      {
+        "name": "Gurke",
+        "amount": "1/4 Gurke"
+      },
+      {
+        "name": "Joghurt (1,5 % Fett)",
+        "amount": "80 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Dill, Petersilie",
+        "amount": "2 EL"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Graupen in reichlich Wasser 25 Minuten bissfest kochen und abgießen.",
+      "Putenhack mit Haferflocken, gehackter Petersilie, Salz und Pfeffer verkneten und zu 6 Bällchen formen.",
+      "Bällchen in der Hälfte des Olivenöls 10 Minuten rundum braten, bis sie durchgegart sind.",
+      "Paprika und Gurke würfeln und mit Graupen, restlichem Olivenöl, Zitronensaft und Salz mischen; Joghurt mit Dill verrühren.",
+      "Alles in eine Meal-Prep-Box füllen; im Kühlschrank hält sie sich 3 Tage."
+    ],
+    "dietTags": [
+      "high-protein",
+      "mediterran",
+      "low-gi"
+    ],
+    "allergens": [
+      "gluten",
+      "milch"
+    ]
+  },
+  {
+    "id": "rec_7477",
+    "title": "Airfryer-Hähnchen-Shawarma-Box mit Hummus und Rotkohl",
+    "calories": 535,
+    "protein": 37,
+    "carbs": 47,
+    "fiber": 7,
+    "fat": 22,
+    "servingSizeGrams": 455,
+    "prepTimeMinutes": 35,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7477_d44_airfryer_haehnchen_shawarma_box_hummus_rotkohl.jpg",
+    "ingredients": [
+      {
+        "name": "Hähnchenschenkel (ohne Haut und Knochen)",
+        "amount": "140 g"
+      },
+      {
+        "name": "Vollkornreis (ungekocht)",
+        "amount": "50 g"
+      },
+      {
+        "name": "Wasser",
+        "amount": "100 ml"
+      },
+      {
+        "name": "Hummus",
+        "amount": "2 EL"
+      },
+      {
+        "name": "Rotkohl",
+        "amount": "2 Handvoll"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Kreuzkümmel, Paprikapulver, Zimt",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Petersilie",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Vollkornreis mit 100 ml Wasser aufkochen und zugedeckt bei kleiner Hitze 25 Minuten garen.",
+      "Hähnchenschenkel mit Olivenöl, Kreuzkümmel, Paprikapulver, Zimt und Salz mischen und im Airfryer bei 200 °C 14 Minuten garen, bis sie durchgegart sind.",
+      "Rotkohl fein hobeln und mit Zitronensaft, Petersilie und Salz kurz durchkneten.",
+      "Hähnchen in Streifen schneiden und mit Reis, Rotkohl und Hummus in eine Box füllen; im Kühlschrank hält sie sich 3 Tage."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "mediterran"
+    ],
+    "allergens": [
+      "sesam"
+    ]
+  },
+  {
+    "id": "rec_7478",
+    "title": "Meal-Prep Tofu-Gochujang-Box mit Brokkoli und Rundkornreis",
+    "calories": 550,
+    "protein": 30,
+    "carbs": 62,
+    "fiber": 9,
+    "fat": 19,
+    "servingSizeGrams": 555,
+    "prepTimeMinutes": 30,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7478_d44_mealprep_tofu_gochujang_box_brokkoli_rundkornreis.jpg",
+    "ingredients": [
+      {
+        "name": "Tofu (natur, fest)",
+        "amount": "150g"
+      },
+      {
+        "name": "Brokkoli",
+        "amount": "150 g"
+      },
+      {
+        "name": "Karotte",
+        "amount": "1 kleine"
+      },
+      {
+        "name": "Rundkornreis (ungekocht)",
+        "amount": "55 g"
+      },
+      {
+        "name": "Wasser",
+        "amount": "85 ml"
+      },
+      {
+        "name": "Gochujang",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Tamari (glutenfrei)",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Sesamöl (geröstet)",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Sesam",
+        "amount": "1 TL"
+      }
+    ],
+    "instructions": [
+      "Rundkornreis mit 85 ml Wasser aufkochen und zugedeckt bei kleiner Hitze 12 Minuten garen.",
+      "Tofu würfeln und im Sesamöl 6 Minuten goldbraun braten.",
+      "Brokkoli in Röschen teilen, Karotte in Stifte schneiden und beides 4 Minuten mitbraten.",
+      "Gochujang mit Tamari verrühren, unterschwenken und mit Sesam bestreuen.",
+      "Mit dem Reis in eine Box füllen; im Kühlschrank hält sie sich 3 Tage."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "laktosefrei",
+      "high-protein"
+    ],
+    "allergens": [
+      "gluten",
+      "soja",
+      "sesam"
+    ]
+  },
+  {
+    "id": "rec_7479",
+    "title": "Airfryer-Lachsspieße mit Zitronen-Hirse und Erbsen",
+    "calories": 575,
+    "protein": 39,
+    "carbs": 46,
+    "fiber": 9,
+    "fat": 25,
+    "servingSizeGrams": 495,
+    "prepTimeMinutes": 30,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7479_d44_airfryer_lachsspiesse_zitronen_hirse_erbsen.jpg",
+    "ingredients": [
+      {
+        "name": "Lachsfilet (ohne Haut)",
+        "amount": "130 g"
+      },
+      {
+        "name": "Hirse (ungekocht)",
+        "amount": "50 g"
+      },
+      {
+        "name": "Wasser",
+        "amount": "100 ml"
+      },
+      {
+        "name": "Erbsen (TK)",
+        "amount": "100 g"
+      },
+      {
+        "name": "Zucchini",
+        "amount": "1/2 Zucchini"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Dill, Zitronenschale (bio)",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Hirse heiß abspülen, mit 100 ml Wasser aufkochen und zugedeckt bei kleiner Hitze 12 Minuten garen.",
+      "Lachsfilet und Zucchini würfeln, abwechselnd auf Spieße stecken, mit Olivenöl bestreichen, salzen und pfeffern.",
+      "Spieße im Airfryer bei 200 °C 9 Minuten garen, bis der Lachs gar ist.",
+      "Erbsen in den letzten 3 Minuten zur Hirse geben, mit Zitronensaft, Zitronenschale, Dill und Salz abschmecken und mit den Spießen anrichten."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "mediterran",
+      "pescetarisch"
+    ],
+    "allergens": [
+      "fisch"
+    ]
   }
 ]
