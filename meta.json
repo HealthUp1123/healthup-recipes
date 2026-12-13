@@ -2,5 +2,18 @@
   "schemaVersion": 3,
   "recipeCount": 7653,
   "lastRecipeId": "rec_7679",
-  "updated": "2026-12-13"
+  "updated": "2026-12-13",
+  "supportedAppliances": [
+    "stove",
+    "oven",
+    "microwave",
+    "toaster",
+    "blender",
+    "airfryer",
+    "pressure_cooker",
+    "grill",
+    "rice_cooker",
+    "waffle_maker",
+    "deep_fryer"
+  ]
 }
