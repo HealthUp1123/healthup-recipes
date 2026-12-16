@@ -590370,5 +590370,3695 @@
       "sulfite"
     ],
     "appliances": []
+  },
+  {
+    "id": "rec_8080",
+    "title": "Räucherlachs mit Avocado-Fenchel-Salat, Oliven und Macadamia",
+    "calories": 550,
+    "protein": 26,
+    "carbs": 5,
+    "fiber": 9,
+    "fat": 46,
+    "servingSizeGrams": 295,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8080_g09_raeucherlachs_avocado_fenchel_macadamia.jpg",
+    "ingredients": [
+      {
+        "name": "Räucherlachs",
+        "amount": "100 g"
+      },
+      {
+        "name": "Avocado",
+        "amount": "½ Frucht"
+      },
+      {
+        "name": "Fenchel",
+        "amount": "¼ Knolle"
+      },
+      {
+        "name": "Schwarze Oliven",
+        "amount": "20 g"
+      },
+      {
+        "name": "Macadamianüsse",
+        "amount": "15 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Dill",
+        "amount": "einige Zweige"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Fenchel in hauchdünne Scheiben hobeln oder schneiden und mit Zitronensaft, Olivenöl, Salz und Pfeffer vermengen.",
+      "Avocado halbieren, entkernen, schälen und in Spalten schneiden.",
+      "Macadamianüsse grob hacken und die schwarzen Oliven halbieren.",
+      "Räucherlachs mit Fenchelsalat und Avocado anrichten, mit Oliven, Nüssen und Dill bestreuen."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "keto",
+      "low-carb",
+      "pescetarisch"
+    ],
+    "allergens": [
+      "fisch",
+      "schalenfruechte"
+    ],
+    "appliances": []
+  },
+  {
+    "id": "rec_8081",
+    "title": "Thunfisch-Avocado-Salat mit Oliven, Rucola und Mayonnaise-Dressing",
+    "calories": 520,
+    "protein": 28,
+    "carbs": 5,
+    "fiber": 7,
+    "fat": 42,
+    "servingSizeGrams": 325,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8081_g09_thunfisch_avocado_oliven_rucola_mayo.jpg",
+    "ingredients": [
+      {
+        "name": "Thunfisch (im eigenen Saft, abgetropft)",
+        "amount": "100 g"
+      },
+      {
+        "name": "Avocado",
+        "amount": "½ Frucht"
+      },
+      {
+        "name": "Schwarze Oliven",
+        "amount": "30 g"
+      },
+      {
+        "name": "Rucola",
+        "amount": "1 Handvoll"
+      },
+      {
+        "name": "Gurke",
+        "amount": "50 g"
+      },
+      {
+        "name": "Mayonnaise",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Mayonnaise mit Zitronensaft, Olivenöl, Salz und Pfeffer glatt rühren.",
+      "Avocado und Gurke würfeln, die schwarzen Oliven halbieren und den Thunfisch zerpflücken.",
+      "Rucola auf einem Teller verteilen, Thunfisch, Avocado, Gurke und Oliven darauf geben.",
+      "Das Dressing darüber träufeln und sofort servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "keto",
+      "low-carb",
+      "pescetarisch"
+    ],
+    "allergens": [
+      "ei",
+      "fisch"
+    ],
+    "appliances": []
+  },
+  {
+    "id": "rec_8082",
+    "title": "Bresaola-Ziegenfrischkäse-Röllchen mit Walnusskernen und Kirschtomaten",
+    "calories": 500,
+    "protein": 37,
+    "carbs": 4,
+    "fiber": 2,
+    "fat": 38,
+    "servingSizeGrams": 230,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8082_g09_bresaola_ziegenfrischkaese_roellchen_walnuss.jpg",
+    "ingredients": [
+      {
+        "name": "Bresaola (Rind)",
+        "amount": "70 g"
+      },
+      {
+        "name": "Ziegenfrischkäse",
+        "amount": "60 g"
+      },
+      {
+        "name": "Rucola",
+        "amount": "1 Handvoll"
+      },
+      {
+        "name": "Walnüsse",
+        "amount": "20 g"
+      },
+      {
+        "name": "Kirschtomaten",
+        "amount": "4 Stück"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Walnüsse grob hacken und die Hälfte unter den Ziegenfrischkäse rühren, mit Pfeffer würzen.",
+      "Bresaola-Scheiben auslegen, je einen Klecks Käsecreme und einige Rucolablätter darauf geben und aufrollen.",
+      "Kirschtomaten halbieren und mit dem restlichen Rucola auf einem Teller verteilen.",
+      "Röllchen darauf legen, mit Olivenöl beträufeln, salzen und mit den übrigen Walnüssen bestreuen."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "high-protein",
+      "keto",
+      "low-carb"
+    ],
+    "allergens": [
+      "milch",
+      "schalenfruechte"
+    ],
+    "appliances": []
+  },
+  {
+    "id": "rec_8083",
+    "title": "Sardinen auf Romanasalat mit Kapern-Mayonnaise und Gurke",
+    "calories": 340,
+    "protein": 22,
+    "carbs": 4,
+    "fiber": 2,
+    "fat": 26,
+    "servingSizeGrams": 295,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8083_g09_sardinen_romanasalat_kapern_mayonnaise.jpg",
+    "ingredients": [
+      {
+        "name": "Sardinen (in Olivenöl, abgetropft)",
+        "amount": "100 g"
+      },
+      {
+        "name": "Romanasalat",
+        "amount": "½ Kopf"
+      },
+      {
+        "name": "Mayonnaise",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Kapern",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Gurke",
+        "amount": "80 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Kapern fein hacken und mit Mayonnaise, Zitronensaft und Pfeffer verrühren.",
+      "Romanasalat in breite Streifen schneiden, Gurke in dünne Scheiben schneiden und beides mit Olivenöl und Salz mischen.",
+      "Sardinen abtropfen lassen und auf den Salat legen.",
+      "Kapern-Mayonnaise in Klecksen darauf verteilen."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "kalorienarm",
+      "keto",
+      "low-carb",
+      "pescetarisch",
+      "quick-win"
+    ],
+    "allergens": [
+      "ei",
+      "fisch",
+      "sulfite"
+    ],
+    "appliances": []
+  },
+  {
+    "id": "rec_8084",
+    "title": "Räucherforelle mit Meerrettich-Schmand, Feldsalat und Walnüssen",
+    "calories": 420,
+    "protein": 27,
+    "carbs": 5,
+    "fiber": 2,
+    "fat": 33,
+    "servingSizeGrams": 275,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8084_g09_raeucherforelle_meerrettich_schmand_feldsalat.jpg",
+    "ingredients": [
+      {
+        "name": "Räucherforelle",
+        "amount": "100 g"
+      },
+      {
+        "name": "Schmand",
+        "amount": "2 EL"
+      },
+      {
+        "name": "Meerrettich (Glas)",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Feldsalat",
+        "amount": "1 Handvoll"
+      },
+      {
+        "name": "Walnüsse",
+        "amount": "15 g"
+      },
+      {
+        "name": "Gurke",
+        "amount": "60 g"
+      },
+      {
+        "name": "Rapsöl",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Schmand mit Meerrettich, Salz und Pfeffer verrühren.",
+      "Feldsalat verlesen, Gurke in feine Scheiben schneiden und beides mit Rapsöl und etwas Salz mischen.",
+      "Räucherforelle in grobe Stücke zupfen und Walnüsse grob hacken.",
+      "Salat, Forelle und Meerrettich-Schmand anrichten und mit Walnüssen bestreuen."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "keto",
+      "low-carb",
+      "pescetarisch",
+      "quick-win"
+    ],
+    "allergens": [
+      "milch",
+      "fisch",
+      "schalenfruechte",
+      "sulfite"
+    ],
+    "appliances": []
+  },
+  {
+    "id": "rec_8085",
+    "title": "Roastbeef mit Remouladen-Creme, Radieschen und Kopfsalat",
+    "calories": 430,
+    "protein": 27,
+    "carbs": 3,
+    "fiber": 2,
+    "fat": 34,
+    "servingSizeGrams": 315,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8085_g09_roastbeef_remouladen_creme_radieschen.jpg",
+    "ingredients": [
+      {
+        "name": "Roastbeef (Aufschnitt)",
+        "amount": "120 g"
+      },
+      {
+        "name": "Mayonnaise",
+        "amount": "1½ EL"
+      },
+      {
+        "name": "Gewürzgurke",
+        "amount": "1 kleine"
+      },
+      {
+        "name": "Kapern",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Radieschen",
+        "amount": "6 Stück"
+      },
+      {
+        "name": "Kopfsalat",
+        "amount": "einige Blätter"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Schnittlauch",
+        "amount": "1 EL Röllchen"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Gewürzgurke und Kapern sehr fein hacken und mit Mayonnaise und Schnittlauch zu einer Remouladen-Creme verrühren.",
+      "Radieschen in Scheiben schneiden, Kopfsalat in Stücke zupfen und beides mit Olivenöl, Salz und Pfeffer anmachen.",
+      "Roastbeef locker auf den Teller legen und den Salat daneben anrichten.",
+      "Remouladen-Creme in einem Klecks dazu geben."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "keto",
+      "low-carb",
+      "quick-win"
+    ],
+    "allergens": [
+      "ei",
+      "sulfite"
+    ],
+    "appliances": []
+  },
+  {
+    "id": "rec_8086",
+    "title": "Garnelen-Avocado-Salat mit Gurke, Dill-Mayonnaise und Rucola",
+    "calories": 420,
+    "protein": 25,
+    "carbs": 6,
+    "fiber": 8,
+    "fat": 32,
+    "servingSizeGrams": 360,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8086_g09_garnelen_avocado_gurke_dill_mayonnaise.jpg",
+    "ingredients": [
+      {
+        "name": "Garnelen (gegart, verzehrfertig)",
+        "amount": "120 g"
+      },
+      {
+        "name": "Avocado",
+        "amount": "½ große Frucht"
+      },
+      {
+        "name": "Gurke",
+        "amount": "80 g"
+      },
+      {
+        "name": "Mayonnaise",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Dill",
+        "amount": "einige Zweige"
+      },
+      {
+        "name": "Rucola",
+        "amount": "1 Handvoll"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Dill fein hacken und mit Mayonnaise, Zitronensaft, Salz und Pfeffer verrühren.",
+      "Avocado und Gurke würfeln.",
+      "Garnelen abspülen, trocken tupfen und mit Avocado, Gurke und der Dill-Mayonnaise vermengen.",
+      "Den Salat auf Rucola anrichten."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "keto",
+      "low-carb",
+      "pescetarisch",
+      "quick-win"
+    ],
+    "allergens": [
+      "ei",
+      "krebstiere",
+      "sulfite"
+    ],
+    "appliances": []
+  },
+  {
+    "id": "rec_8087",
+    "title": "Räuchermakrele mit Gurken-Dill-Salat, Kürbiskernen und Kopfsalat",
+    "calories": 445,
+    "protein": 26,
+    "carbs": 5,
+    "fiber": 2,
+    "fat": 35,
+    "servingSizeGrams": 300,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8087_g09_raeuchermakrele_gurken_dill_kuerbiskerne.jpg",
+    "ingredients": [
+      {
+        "name": "Räuchermakrele",
+        "amount": "100 g"
+      },
+      {
+        "name": "Gurke",
+        "amount": "120 g"
+      },
+      {
+        "name": "Dill",
+        "amount": "1 EL gehackt"
+      },
+      {
+        "name": "Mayonnaise",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Kürbiskerne",
+        "amount": "15 g"
+      },
+      {
+        "name": "Kopfsalat",
+        "amount": "einige Blätter"
+      },
+      {
+        "name": "Apfelessig",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Gurke in dünne Scheiben schneiden, leicht salzen und Dill fein hacken.",
+      "Mayonnaise mit Apfelessig, Dill und Pfeffer verrühren und unter die Gurke heben.",
+      "Räuchermakrele von Haut und Gräten befreien und in Stücke zupfen.",
+      "Kopfsalat auf dem Teller verteilen, Gurkensalat und Makrele darauf geben und mit Kürbiskernen bestreuen."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "keto",
+      "low-carb",
+      "pescetarisch",
+      "quick-win"
+    ],
+    "allergens": [
+      "ei",
+      "fisch",
+      "sulfite"
+    ],
+    "appliances": []
+  },
+  {
+    "id": "rec_8088",
+    "title": "Keto-Antipasti-Teller mit Mozzarella, Bresaola, Oliven und Rucola",
+    "calories": 465,
+    "protein": 30,
+    "carbs": 5,
+    "fiber": 2,
+    "fat": 37,
+    "servingSizeGrams": 245,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8088_g09_keto_antipasti_mozzarella_bresaola_oliven.jpg",
+    "ingredients": [
+      {
+        "name": "Mozzarella",
+        "amount": "⅔ Kugel"
+      },
+      {
+        "name": "Bresaola (Rind)",
+        "amount": "40 g"
+      },
+      {
+        "name": "Grüne Oliven",
+        "amount": "30 g"
+      },
+      {
+        "name": "Rucola",
+        "amount": "1 Handvoll"
+      },
+      {
+        "name": "Kirschtomaten",
+        "amount": "4 Stück"
+      },
+      {
+        "name": "Pinienkerne",
+        "amount": "10 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Basilikum",
+        "amount": "einige Blätter"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Mozzarella in Scheiben schneiden und Kirschtomaten halbieren.",
+      "Rucola auf einem Teller verteilen, Bresaola locker darauf legen und Mozzarella, Tomaten und grüne Oliven dazu anrichten.",
+      "Mit Olivenöl beträufeln, salzen, pfeffern und mit Pinienkernen und Basilikum bestreuen."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "high-protein",
+      "keto",
+      "low-carb"
+    ],
+    "allergens": [
+      "milch",
+      "schalenfruechte"
+    ],
+    "appliances": []
+  },
+  {
+    "id": "rec_8089",
+    "title": "Thunfisch-Sellerie-Salat mit Walnüssen und Senf-Mayonnaise auf Romanasalat",
+    "calories": 485,
+    "protein": 30,
+    "carbs": 5,
+    "fiber": 4,
+    "fat": 38,
+    "servingSizeGrams": 295,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8089_g09_thunfisch_sellerie_walnuss_senf_mayo.jpg",
+    "ingredients": [
+      {
+        "name": "Thunfisch (im eigenen Saft, abgetropft)",
+        "amount": "100 g"
+      },
+      {
+        "name": "Staudensellerie",
+        "amount": "2 Stangen"
+      },
+      {
+        "name": "Walnüsse",
+        "amount": "20 g"
+      },
+      {
+        "name": "Mayonnaise",
+        "amount": "1½ EL"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Senf (mittelscharf)",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Romanasalat",
+        "amount": "einige Blätter"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Staudensellerie in feine Scheiben schneiden und Walnüsse grob hacken.",
+      "Mayonnaise mit Senf, Olivenöl, Salz und Pfeffer verrühren.",
+      "Thunfisch zerpflücken und mit Sellerie, Walnüssen und der Senf-Mayonnaise mischen.",
+      "Den Salat auf den Blättern vom Romanasalat anrichten."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "keto",
+      "low-carb",
+      "pescetarisch"
+    ],
+    "allergens": [
+      "ei",
+      "fisch",
+      "schalenfruechte",
+      "sellerie",
+      "senf",
+      "sulfite"
+    ],
+    "appliances": []
+  },
+  {
+    "id": "rec_8090",
+    "title": "Griechischer Keto-Teller mit Feta, Oliven, Gurke und Kürbiskernen",
+    "calories": 585,
+    "protein": 22,
+    "carbs": 9,
+    "fiber": 4,
+    "fat": 49,
+    "servingSizeGrams": 365,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8090_g09_griechischer_keto_teller_feta_oliven.jpg",
+    "ingredients": [
+      {
+        "name": "Feta",
+        "amount": "1 Stück (100 g)"
+      },
+      {
+        "name": "Gurke",
+        "amount": "150 g"
+      },
+      {
+        "name": "Paprika (grün)",
+        "amount": "½ kleine Schote"
+      },
+      {
+        "name": "Schwarze Oliven",
+        "amount": "30 g"
+      },
+      {
+        "name": "Kürbiskerne",
+        "amount": "20 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Oregano, Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Gurke in dicke Halbmonde und Paprika in Streifen schneiden.",
+      "Gemüse mit den schwarzen Oliven auf einem Teller verteilen und leicht salzen.",
+      "Feta in grobe Würfel brechen und darauf legen.",
+      "Mit Olivenöl beträufeln, mit Oregano und Pfeffer würzen und mit Kürbiskernen bestreuen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "glutenfrei",
+      "keto",
+      "low-carb"
+    ],
+    "allergens": [
+      "milch"
+    ],
+    "appliances": []
+  },
+  {
+    "id": "rec_8091",
+    "title": "Burrata mit Rucola, Radicchio, Pinienkernen und Hanfsamen",
+    "calories": 585,
+    "protein": 22,
+    "carbs": 7,
+    "fiber": 2,
+    "fat": 53,
+    "servingSizeGrams": 245,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8091_g09_burrata_rucola_radicchio_hanfsamen.jpg",
+    "ingredients": [
+      {
+        "name": "Burrata",
+        "amount": "1 Kugel (125 g)"
+      },
+      {
+        "name": "Rucola",
+        "amount": "1 große Handvoll"
+      },
+      {
+        "name": "Radicchio",
+        "amount": "einige Blätter"
+      },
+      {
+        "name": "Pinienkerne",
+        "amount": "15 g"
+      },
+      {
+        "name": "Hanfsamen (geschält)",
+        "amount": "15 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Radicchio in feine Streifen schneiden und mit Rucola mischen.",
+      "Salat auf einem Teller verteilen und die Burrata in die Mitte setzen.",
+      "Burrata aufreißen, alles mit Olivenöl beträufeln, salzen und pfeffern.",
+      "Mit Pinienkernen und Hanfsamen bestreuen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "glutenfrei",
+      "keto",
+      "low-carb"
+    ],
+    "allergens": [
+      "milch",
+      "schalenfruechte"
+    ],
+    "appliances": []
+  },
+  {
+    "id": "rec_8092",
+    "title": "Ziegenkäse-Spinat-Salat mit Pekannüssen und Avocado",
+    "calories": 555,
+    "protein": 19,
+    "carbs": 3,
+    "fiber": 7,
+    "fat": 50,
+    "servingSizeGrams": 235,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8092_g09_ziegenkaese_spinat_pekannuss_avocado.jpg",
+    "ingredients": [
+      {
+        "name": "Ziegenfrischkäse",
+        "amount": "80 g"
+      },
+      {
+        "name": "Babyspinat",
+        "amount": "2 Handvoll"
+      },
+      {
+        "name": "Pekannüsse",
+        "amount": "20 g"
+      },
+      {
+        "name": "Avocado",
+        "amount": "½ kleine Frucht"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Weißweinessig",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Weißweinessig mit Olivenöl, Salz und Pfeffer verrühren und Babyspinat damit anmachen.",
+      "Avocado in Spalten schneiden und Pekannüsse grob hacken.",
+      "Spinat auf einem Teller verteilen, Avocado darauf legen und Ziegenfrischkäse in Flocken darüber zupfen.",
+      "Mit Pekannüssen bestreuen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "glutenfrei",
+      "keto",
+      "low-carb"
+    ],
+    "allergens": [
+      "milch",
+      "schalenfruechte",
+      "sulfite"
+    ],
+    "appliances": []
+  },
+  {
+    "id": "rec_8093",
+    "title": "Rohe Zucchini-Nudeln mit Mozzarella, Basilikum-Walnuss-Öl und Rucola",
+    "calories": 510,
+    "protein": 23,
+    "carbs": 7,
+    "fiber": 4,
+    "fat": 44,
+    "servingSizeGrams": 360,
+    "prepTimeMinutes": 15,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8093_g09_rohe_zucchini_nudeln_mozzarella_basilikum_walnuss.jpg",
+    "ingredients": [
+      {
+        "name": "Zucchini",
+        "amount": "1 mittelgroße"
+      },
+      {
+        "name": "Mozzarella",
+        "amount": "1 Kugel (100 g)"
+      },
+      {
+        "name": "Walnüsse",
+        "amount": "15 g"
+      },
+      {
+        "name": "Basilikum",
+        "amount": "1 große Handvoll"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Rucola",
+        "amount": "1 kleine Handvoll"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Zucchini mit einem Sparschäler in lange, dünne Bänder schneiden und leicht salzen.",
+      "Basilikum und Walnüsse sehr fein hacken und mit Olivenöl, Salz und Pfeffer verrühren.",
+      "Zucchini-Bänder mit dem Basilikum-Walnuss-Öl und Rucola vermengen.",
+      "Mozzarella in Stücke zupfen und darauf verteilen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "glutenfrei",
+      "keto",
+      "low-carb"
+    ],
+    "allergens": [
+      "milch",
+      "schalenfruechte"
+    ],
+    "appliances": []
+  },
+  {
+    "id": "rec_8094",
+    "title": "Camembert-Teller mit Radieschen, Walnüssen und Kopfsalat",
+    "calories": 440,
+    "protein": 20,
+    "carbs": 4,
+    "fiber": 3,
+    "fat": 38,
+    "servingSizeGrams": 225,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8094_g09_camembert_teller_radieschen_walnuss.jpg",
+    "ingredients": [
+      {
+        "name": "Camembert",
+        "amount": "⅓ Laib"
+      },
+      {
+        "name": "Walnüsse",
+        "amount": "25 g"
+      },
+      {
+        "name": "Kopfsalat",
+        "amount": "einige Blätter"
+      },
+      {
+        "name": "Radieschen",
+        "amount": "6 Stück"
+      },
+      {
+        "name": "Rapsöl",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Weißweinessig",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Radieschen in Viertel schneiden und Kopfsalat in Stücke zupfen.",
+      "Weißweinessig mit Rapsöl, Salz und Pfeffer verrühren und den Salat damit anmachen.",
+      "Camembert in Spalten schneiden und mit dem Salat anrichten.",
+      "Walnüsse grob brechen und darüber streuen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "glutenfrei",
+      "keto",
+      "low-carb",
+      "quick-win"
+    ],
+    "allergens": [
+      "milch",
+      "schalenfruechte",
+      "sulfite"
+    ],
+    "appliances": []
+  },
+  {
+    "id": "rec_8095",
+    "title": "Tofu-Avocado-Schale mit Frühlingszwiebeln, Rucola, Ingwer und Sesam",
+    "calories": 535,
+    "protein": 31,
+    "carbs": 9,
+    "fiber": 10,
+    "fat": 41,
+    "servingSizeGrams": 360,
+    "prepTimeMinutes": 15,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8095_g09_tofu_avocado_schale_ingwer_sesam.jpg",
+    "ingredients": [
+      {
+        "name": "Tofu (natur)",
+        "amount": "200 g"
+      },
+      {
+        "name": "Avocado",
+        "amount": "½ Frucht"
+      },
+      {
+        "name": "Frühlingszwiebeln",
+        "amount": "1 Stange"
+      },
+      {
+        "name": "Rucola",
+        "amount": "1 Handvoll"
+      },
+      {
+        "name": "Ingwer",
+        "amount": "1 kleines Stück"
+      },
+      {
+        "name": "Sesam",
+        "amount": "10 g"
+      },
+      {
+        "name": "Sesamöl",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Sojasauce",
+        "amount": "2 TL"
+      }
+    ],
+    "instructions": [
+      "Ingwer fein reiben und mit Sojasauce und Sesamöl verrühren.",
+      "Tofu trocken tupfen, würfeln und 10 Minuten in der Hälfte der Sauce marinieren.",
+      "Avocado würfeln und Frühlingszwiebeln in feine Ringe schneiden.",
+      "Rucola in eine Schale geben, Tofu und Avocado darauf verteilen, restliche Sauce darüber geben und mit Frühlingszwiebeln und Sesam bestreuen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "laktosefrei",
+      "high-protein",
+      "ballaststoffreich",
+      "keto",
+      "low-carb"
+    ],
+    "allergens": [
+      "gluten",
+      "soja",
+      "sesam"
+    ],
+    "appliances": []
+  },
+  {
+    "id": "rec_8096",
+    "title": "Räuchertofu-Walnuss-Salat mit Feldsalat und Senf-Vinaigrette",
+    "calories": 525,
+    "protein": 31,
+    "carbs": 7,
+    "fiber": 4,
+    "fat": 42,
+    "servingSizeGrams": 305,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8096_g09_raeuchertofu_walnuss_feldsalat_senf.jpg",
+    "ingredients": [
+      {
+        "name": "Räuchertofu",
+        "amount": "150 g"
+      },
+      {
+        "name": "Walnüsse",
+        "amount": "25 g"
+      },
+      {
+        "name": "Feldsalat",
+        "amount": "1 große Handvoll"
+      },
+      {
+        "name": "Gurke",
+        "amount": "60 g"
+      },
+      {
+        "name": "Rapsöl",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Senf (mittelscharf)",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Weißweinessig",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Senf mit Weißweinessig, Rapsöl, Salz und Pfeffer zu einer Vinaigrette verrühren.",
+      "Räuchertofu in feine Streifen und Gurke in Scheiben schneiden.",
+      "Feldsalat verlesen und mit Gurke, Tofu und der Vinaigrette mischen.",
+      "Walnüsse grob hacken und darüber streuen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "keto",
+      "low-carb"
+    ],
+    "allergens": [
+      "schalenfruechte",
+      "soja",
+      "senf",
+      "sulfite"
+    ],
+    "appliances": []
+  },
+  {
+    "id": "rec_8097",
+    "title": "Seidentofu mit Avocado, Rucola, Kürbiskernen und Soja-Öl",
+    "calories": 525,
+    "protein": 22,
+    "carbs": 9,
+    "fiber": 8,
+    "fat": 44,
+    "servingSizeGrams": 410,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8097_g09_seidentofu_avocado_rucola_kuerbiskerne.jpg",
+    "ingredients": [
+      {
+        "name": "Seidentofu",
+        "amount": "250 g"
+      },
+      {
+        "name": "Avocado",
+        "amount": "½ Frucht"
+      },
+      {
+        "name": "Rucola",
+        "amount": "1 Handvoll"
+      },
+      {
+        "name": "Kürbiskerne",
+        "amount": "20 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Sojasauce",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Schnittlauch",
+        "amount": "1 EL Röllchen"
+      }
+    ],
+    "instructions": [
+      "Seidentofu vorsichtig aus der Packung lösen, abtropfen lassen und als Block in einen tiefen Teller setzen.",
+      "Olivenöl mit Sojasauce verrühren.",
+      "Avocado in Würfel schneiden und mit Rucola neben dem Tofu anrichten.",
+      "Soja-Öl über den Tofu träufeln und alles mit Kürbiskernen und Schnittlauch bestreuen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "laktosefrei",
+      "keto",
+      "low-carb"
+    ],
+    "allergens": [
+      "gluten",
+      "soja"
+    ],
+    "appliances": []
+  },
+  {
+    "id": "rec_8098",
+    "title": "Hanf-Avocado-Bowl mit Spinat, Gurke, Kürbiskernen und Zitronen-Öl",
+    "calories": 510,
+    "protein": 19,
+    "carbs": 8,
+    "fiber": 9,
+    "fat": 45,
+    "servingSizeGrams": 260,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8098_g09_hanf_avocado_bowl_spinat_kuerbiskerne.jpg",
+    "ingredients": [
+      {
+        "name": "Hanfsamen (geschält)",
+        "amount": "30 g"
+      },
+      {
+        "name": "Avocado",
+        "amount": "½ kleine Frucht"
+      },
+      {
+        "name": "Babyspinat",
+        "amount": "2 Handvoll"
+      },
+      {
+        "name": "Gurke",
+        "amount": "60 g"
+      },
+      {
+        "name": "Kürbiskerne",
+        "amount": "20 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Zitronensaft mit Olivenöl, Salz und Pfeffer verrühren.",
+      "Babyspinat in eine Schale geben, Gurke und Avocado würfeln und darauf verteilen.",
+      "Mit Zitronen-Öl beträufeln.",
+      "Hanfsamen und Kürbiskerne darüber streuen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "glutenfrei",
+      "laktosefrei",
+      "keto",
+      "low-carb",
+      "paleo"
+    ],
+    "allergens": [],
+    "appliances": []
+  },
+  {
+    "id": "rec_8099",
+    "title": "Tofu-Romanasalat mit Gurke und scharfem Erdnuss-Dressing",
+    "calories": 585,
+    "protein": 34,
+    "carbs": 10,
+    "fiber": 6,
+    "fat": 45,
+    "servingSizeGrams": 400,
+    "prepTimeMinutes": 15,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8099_g09_tofu_romanasalat_gurke_erdnuss_dressing.jpg",
+    "ingredients": [
+      {
+        "name": "Tofu (natur)",
+        "amount": "180 g"
+      },
+      {
+        "name": "Romanasalat",
+        "amount": "½ kleiner Kopf"
+      },
+      {
+        "name": "Gurke",
+        "amount": "80 g"
+      },
+      {
+        "name": "Erdnussbutter (ohne Zucker)",
+        "amount": "2 EL"
+      },
+      {
+        "name": "Sesamöl",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Sojasauce",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Limettensaft",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Chiliflocken",
+        "amount": "1 Prise"
+      },
+      {
+        "name": "Wasser",
+        "amount": "15 ml"
+      }
+    ],
+    "instructions": [
+      "Erdnussbutter mit Sesamöl, Sojasauce, Limettensaft, Chiliflocken und etwas kaltem Wasser glatt rühren.",
+      "Tofu trocken tupfen und in Würfel schneiden.",
+      "Romanasalat in Streifen schneiden und Gurke in Stifte schneiden.",
+      "Salat, Gurke und Tofu anrichten und das Erdnuss-Dressing darüber geben."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "laktosefrei",
+      "high-protein",
+      "keto",
+      "low-carb"
+    ],
+    "allergens": [
+      "gluten",
+      "soja",
+      "sesam",
+      "erdnuss"
+    ],
+    "appliances": []
+  },
+  {
+    "id": "rec_8100",
+    "title": "Roher Brokkoli-Salat mit Tofu, Mandeln und Senf-Öl",
+    "calories": 530,
+    "protein": 32,
+    "carbs": 8,
+    "fiber": 8,
+    "fat": 41,
+    "servingSizeGrams": 330,
+    "prepTimeMinutes": 15,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8100_g09_roher_brokkoli_salat_tofu_mandeln.jpg",
+    "ingredients": [
+      {
+        "name": "Tofu (natur)",
+        "amount": "180 g"
+      },
+      {
+        "name": "Brokkoli",
+        "amount": "100 g"
+      },
+      {
+        "name": "Mandeln",
+        "amount": "25 g"
+      },
+      {
+        "name": "Rapsöl",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Senf (mittelscharf)",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Apfelessig",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Brokkoli in sehr kleine Röschen schneiden, den Strunk schälen und fein würfeln.",
+      "Senf mit Apfelessig, Rapsöl, Salz und Pfeffer verrühren und den Brokkoli damit 10 Minuten marinieren.",
+      "Tofu trocken tupfen und in Würfel schneiden, Mandeln grob hacken.",
+      "Tofu unter den Brokkoli heben und mit Mandeln bestreuen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "keto",
+      "low-carb"
+    ],
+    "allergens": [
+      "schalenfruechte",
+      "soja",
+      "senf",
+      "sulfite"
+    ],
+    "appliances": []
+  },
+  {
+    "id": "rec_8101",
+    "title": "Zucchini-Nudeln mit Avocado-Walnuss-Creme und Hanfsamen",
+    "calories": 485,
+    "protein": 15,
+    "carbs": 10,
+    "fiber": 10,
+    "fat": 43,
+    "servingSizeGrams": 345,
+    "prepTimeMinutes": 15,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8101_g09_zucchini_nudeln_avocado_walnuss_creme.jpg",
+    "ingredients": [
+      {
+        "name": "Zucchini",
+        "amount": "1 mittelgroße"
+      },
+      {
+        "name": "Avocado",
+        "amount": "½ Frucht"
+      },
+      {
+        "name": "Walnüsse",
+        "amount": "20 g"
+      },
+      {
+        "name": "Hanfsamen (geschält)",
+        "amount": "25 g"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Basilikum",
+        "amount": "einige Blätter"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Zucchini mit einem Sparschäler in lange, dünne Bänder schneiden.",
+      "Avocado mit einer Gabel fein zerdrücken, Walnüsse sehr fein hacken und beides mit Zitronensaft, Olivenöl, Salz und Pfeffer zu einer Creme verrühren.",
+      "Zucchini-Bänder mit der Creme vermengen.",
+      "Mit Hanfsamen und Basilikum bestreuen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "glutenfrei",
+      "laktosefrei",
+      "ballaststoffreich",
+      "keto",
+      "low-carb",
+      "mediterran",
+      "paleo"
+    ],
+    "allergens": [
+      "schalenfruechte"
+    ],
+    "appliances": []
+  },
+  {
+    "id": "rec_8102",
+    "title": "Hähnchen-Caesar-Art mit Sardellen-Mayonnaise, Romanasalat und Parmesan",
+    "calories": 465,
+    "protein": 34,
+    "carbs": 4,
+    "fiber": 2,
+    "fat": 35,
+    "servingSizeGrams": 285,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8102_g09_haehnchen_caesar_art_sardellen_mayonnaise.jpg",
+    "ingredients": [
+      {
+        "name": "Hähnchenbrustaufschnitt",
+        "amount": "120 g"
+      },
+      {
+        "name": "Romanasalat",
+        "amount": "1 kleiner Kopf"
+      },
+      {
+        "name": "Mayonnaise",
+        "amount": "1½ EL"
+      },
+      {
+        "name": "Sardellenfilets (abgetropft)",
+        "amount": "2 Filets"
+      },
+      {
+        "name": "Parmesan",
+        "amount": "15 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Sardellenfilets sehr fein hacken und mit Mayonnaise, Olivenöl, Zitronensaft und Pfeffer verrühren.",
+      "Romanasalat in breite Streifen schneiden und mit dem Dressing vermengen.",
+      "Hähnchenbrustaufschnitt in Streifen schneiden und auf den Salat legen.",
+      "Parmesan darüber hobeln und leicht salzen."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "high-protein",
+      "keto",
+      "low-carb"
+    ],
+    "allergens": [
+      "milch",
+      "ei",
+      "fisch"
+    ],
+    "appliances": []
+  },
+  {
+    "id": "rec_8103",
+    "title": "Putenbrust-Röllchen mit Frischkäse, Spinat und Walnüssen",
+    "calories": 390,
+    "protein": 26,
+    "carbs": 5,
+    "fiber": 2,
+    "fat": 30,
+    "servingSizeGrams": 205,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8103_g09_putenbrust_roellchen_frischkaese_spinat.jpg",
+    "ingredients": [
+      {
+        "name": "Putenbrust-Aufschnitt",
+        "amount": "100 g"
+      },
+      {
+        "name": "Frischkäse (Doppelrahmstufe)",
+        "amount": "2 EL"
+      },
+      {
+        "name": "Babyspinat",
+        "amount": "1 Handvoll"
+      },
+      {
+        "name": "Walnüsse",
+        "amount": "20 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Walnüsse fein hacken und die Hälfte mit dem Frischkäse und Pfeffer verrühren.",
+      "Putenbrust-Aufschnitt auslegen, mit Frischkäse bestreichen und mit einigen Blättern Babyspinat belegen.",
+      "Die Scheiben fest aufrollen und halbieren.",
+      "Röllchen auf dem übrigen Spinat anrichten, mit Olivenöl beträufeln, salzen und mit den restlichen Walnüssen bestreuen."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "keto",
+      "low-carb"
+    ],
+    "allergens": [
+      "milch",
+      "schalenfruechte"
+    ],
+    "appliances": []
+  },
+  {
+    "id": "rec_8104",
+    "title": "Krabben mit Gurken-Radieschen-Salat und Dill-Mayonnaise",
+    "calories": 350,
+    "protein": 24,
+    "carbs": 5,
+    "fiber": 2,
+    "fat": 26,
+    "servingSizeGrams": 345,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8104_g09_krabben_gurken_radieschen_dill_mayonnaise.jpg",
+    "ingredients": [
+      {
+        "name": "Nordseekrabben",
+        "amount": "120 g"
+      },
+      {
+        "name": "Gurke",
+        "amount": "100 g"
+      },
+      {
+        "name": "Radieschen",
+        "amount": "5 Stück"
+      },
+      {
+        "name": "Mayonnaise",
+        "amount": "1½ EL"
+      },
+      {
+        "name": "Dill",
+        "amount": "1 EL gehackt"
+      },
+      {
+        "name": "Kopfsalat",
+        "amount": "einige Blätter"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Dill fein hacken und mit Mayonnaise, Salz und Pfeffer verrühren.",
+      "Gurke und Radieschen in dünne Scheiben schneiden und mit Olivenöl und etwas Salz mischen.",
+      "Nordseekrabben unter die Dill-Mayonnaise heben.",
+      "Kopfsalat auf dem Teller verteilen, Gurken-Radieschen-Salat und Krabben darauf anrichten."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "kalorienarm",
+      "keto",
+      "low-carb",
+      "pescetarisch",
+      "quick-win"
+    ],
+    "allergens": [
+      "ei",
+      "krebstiere",
+      "sulfite"
+    ],
+    "appliances": []
+  },
+  {
+    "id": "rec_8105",
+    "title": "Thunfisch mit rohem Zucchini-Salat, Schnittlauch-Joghurt und glutenfreiem Brot",
+    "calories": 340,
+    "protein": 31,
+    "carbs": 28,
+    "fiber": 5,
+    "fat": 10,
+    "servingSizeGrams": 405,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8105_g09_thunfisch_roher_zucchini_salat_schnittlauch_joghurt.jpg",
+    "ingredients": [
+      {
+        "name": "Thunfisch (im eigenen Saft, abgetropft)",
+        "amount": "100 g"
+      },
+      {
+        "name": "Zucchini",
+        "amount": "½ große"
+      },
+      {
+        "name": "Kirschtomaten",
+        "amount": "5 Stück"
+      },
+      {
+        "name": "Laktosefreier Joghurt",
+        "amount": "3 EL"
+      },
+      {
+        "name": "Schnittlauch",
+        "amount": "1 EL Röllchen"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Glutenfreies Brot",
+        "amount": "1 Scheibe"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Zucchini grob raspeln, Kirschtomaten vierteln und beides mit Zitronensaft, Olivenöl, Salz und Pfeffer mischen.",
+      "Laktosefreien Joghurt mit Schnittlauch und einer Prise Salz verrühren.",
+      "Thunfisch zerpflücken und auf dem Zucchini-Salat anrichten.",
+      "Mit dem Schnittlauch-Joghurt und dem glutenfreien Brot servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "high-protein",
+      "kalorienarm",
+      "mediterran",
+      "pescetarisch",
+      "low-fodmap",
+      "quick-win"
+    ],
+    "allergens": [
+      "milch",
+      "fisch"
+    ],
+    "appliances": []
+  },
+  {
+    "id": "rec_8106",
+    "title": "Räucherlachs auf glutenfreiem Brot mit Gurke, Rucola und Dill-Quark",
+    "calories": 375,
+    "protein": 29,
+    "carbs": 35,
+    "fiber": 5,
+    "fat": 13,
+    "servingSizeGrams": 325,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8106_g09_raeucherlachs_glutenfreies_brot_dill_quark.jpg",
+    "ingredients": [
+      {
+        "name": "Räucherlachs",
+        "amount": "80 g"
+      },
+      {
+        "name": "Glutenfreies Brot",
+        "amount": "2 Scheiben"
+      },
+      {
+        "name": "Laktosefreier Quark",
+        "amount": "3 EL"
+      },
+      {
+        "name": "Gurke",
+        "amount": "80 g"
+      },
+      {
+        "name": "Rucola",
+        "amount": "1 Handvoll"
+      },
+      {
+        "name": "Dill",
+        "amount": "einige Zweige"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Dill fein hacken und mit dem laktosefreien Quark, Salz und Pfeffer verrühren.",
+      "Glutenfreies Brot mit dem Dill-Quark bestreichen.",
+      "Gurke in dünne Scheiben schneiden und mit Rucola auf das Brot legen.",
+      "Räucherlachs darauf drapieren und mit Pfeffer würzen."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "pescetarisch",
+      "low-fodmap",
+      "quick-win"
+    ],
+    "allergens": [
+      "milch",
+      "fisch"
+    ],
+    "appliances": []
+  },
+  {
+    "id": "rec_8107",
+    "title": "Sardinen-Tomaten-Salat mit Oliven, Rucola und Knoblauchöl auf glutenfreiem Brot",
+    "calories": 410,
+    "protein": 22,
+    "carbs": 27,
+    "fiber": 6,
+    "fat": 23,
+    "servingSizeGrams": 330,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8107_g09_sardinen_tomaten_oliven_knoblauchoel.jpg",
+    "ingredients": [
+      {
+        "name": "Sardinen (in Olivenöl, abgetropft)",
+        "amount": "90 g"
+      },
+      {
+        "name": "Tomate",
+        "amount": "1 große"
+      },
+      {
+        "name": "Schwarze Oliven",
+        "amount": "30 g"
+      },
+      {
+        "name": "Rucola",
+        "amount": "1 Handvoll"
+      },
+      {
+        "name": "Knoblauchöl",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Glutenfreies Brot",
+        "amount": "1 Scheibe"
+      },
+      {
+        "name": "Basilikum",
+        "amount": "einige Blätter"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Tomate in Spalten schneiden und die schwarzen Oliven halbieren.",
+      "Tomate, Oliven und Rucola mit der Hälfte vom Knoblauchöl, Salz und Pfeffer mischen.",
+      "Sardinen abtropfen lassen, in grobe Stücke teilen und auf den Salat legen.",
+      "Glutenfreies Brot mit dem restlichen Knoblauchöl beträufeln und mit Basilikum zum Salat servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "pescetarisch",
+      "low-fodmap",
+      "quick-win"
+    ],
+    "allergens": [
+      "fisch"
+    ],
+    "appliances": []
+  },
+  {
+    "id": "rec_8108",
+    "title": "Garnelen-Cocktail mit laktosefreiem Joghurt, Eisberg und Reiswaffeln",
+    "calories": 345,
+    "protein": 28,
+    "carbs": 29,
+    "fiber": 3,
+    "fat": 13,
+    "servingSizeGrams": 375,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8108_g09_garnelen_cocktail_laktosefrei_eisberg.jpg",
+    "ingredients": [
+      {
+        "name": "Garnelen (gegart, verzehrfertig)",
+        "amount": "120 g"
+      },
+      {
+        "name": "Eisbergsalat",
+        "amount": "¼ Kopf"
+      },
+      {
+        "name": "Laktosefreier Joghurt",
+        "amount": "3 EL"
+      },
+      {
+        "name": "Tomatenmark",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Gurke",
+        "amount": "60 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Reiswaffeln",
+        "amount": "3 Stück"
+      },
+      {
+        "name": "Dill",
+        "amount": "einige Zweige"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Laktosefreien Joghurt mit Tomatenmark, Olivenöl, Zitronensaft, Salz und Pfeffer zu einer rosa Sauce verrühren.",
+      "Eisbergsalat in feine Streifen schneiden und Gurke würfeln.",
+      "Garnelen abspülen, trocken tupfen und mit der Sauce mischen.",
+      "Salat und Gurke auf den Teller geben, Garnelen darauf anrichten, mit Dill bestreuen und mit den Reiswaffeln servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "kalorienarm",
+      "mediterran",
+      "pescetarisch",
+      "low-fodmap",
+      "quick-win"
+    ],
+    "allergens": [
+      "milch",
+      "krebstiere",
+      "sulfite"
+    ],
+    "appliances": []
+  },
+  {
+    "id": "rec_8109",
+    "title": "Krabben-Tacos mit Maistortillas, Kirschtomaten, Salat und Limette",
+    "calories": 385,
+    "protein": 26,
+    "carbs": 33,
+    "fiber": 7,
+    "fat": 17,
+    "servingSizeGrams": 365,
+    "prepTimeMinutes": 15,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8109_g09_krabben_tacos_maistortillas_limette.jpg",
+    "ingredients": [
+      {
+        "name": "Nordseekrabben",
+        "amount": "100 g"
+      },
+      {
+        "name": "Maistortillas",
+        "amount": "2 kleine"
+      },
+      {
+        "name": "Kirschtomaten",
+        "amount": "6 Stück"
+      },
+      {
+        "name": "Kopfsalat",
+        "amount": "einige Blätter"
+      },
+      {
+        "name": "Avocado",
+        "amount": "2 Spalten"
+      },
+      {
+        "name": "Laktosefreier Joghurt",
+        "amount": "2 EL"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Limettensaft",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Koriander",
+        "amount": "einige Stängel"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Kirschtomaten würfeln und mit Olivenöl, der Hälfte vom Limettensaft, Salz und gehacktem Koriander mischen.",
+      "Laktosefreien Joghurt mit dem restlichen Limettensaft und Pfeffer verrühren.",
+      "Kopfsalat in Streifen schneiden und Avocado in dünne Scheiben schneiden.",
+      "Maistortillas mit Salat, Nordseekrabben, Avocado und Tomatensalsa belegen und mit der Joghurtsauce beträufeln."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "mediterran",
+      "pescetarisch",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "milch",
+      "krebstiere",
+      "sulfite"
+    ],
+    "appliances": []
+  },
+  {
+    "id": "rec_8110",
+    "title": "Roastbeef mit Karotten-Gurken-Salat, Schnittlauch-Joghurt und glutenfreiem Brot",
+    "calories": 370,
+    "protein": 27,
+    "carbs": 33,
+    "fiber": 7,
+    "fat": 14,
+    "servingSizeGrams": 400,
+    "prepTimeMinutes": 15,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8110_g09_roastbeef_karotten_gurken_schnittlauch_joghurt.jpg",
+    "ingredients": [
+      {
+        "name": "Roastbeef (Aufschnitt)",
+        "amount": "100 g"
+      },
+      {
+        "name": "Karotte",
+        "amount": "1 große"
+      },
+      {
+        "name": "Gurke",
+        "amount": "80 g"
+      },
+      {
+        "name": "Laktosefreier Joghurt",
+        "amount": "3 EL"
+      },
+      {
+        "name": "Schnittlauch",
+        "amount": "1 EL Röllchen"
+      },
+      {
+        "name": "Glutenfreies Brot",
+        "amount": "1 Scheibe"
+      },
+      {
+        "name": "Rapsöl",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Karotte grob raspeln, Gurke in feine Stifte schneiden und beides mit Rapsöl, Salz und Pfeffer mischen.",
+      "Laktosefreien Joghurt mit Schnittlauch und einer Prise Salz verrühren.",
+      "Roastbeef locker neben dem Salat anrichten.",
+      "Mit dem Schnittlauch-Joghurt und dem glutenfreien Brot servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "milch"
+    ],
+    "appliances": []
+  },
+  {
+    "id": "rec_8111",
+    "title": "Räucherforelle mit Orangen-Fenchel-Salat, Feldsalat und Reiswaffeln",
+    "calories": 355,
+    "protein": 26,
+    "carbs": 28,
+    "fiber": 5,
+    "fat": 15,
+    "servingSizeGrams": 335,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8111_g09_raeucherforelle_orangen_fenchel_feldsalat.jpg",
+    "ingredients": [
+      {
+        "name": "Räucherforelle",
+        "amount": "100 g"
+      },
+      {
+        "name": "Orange",
+        "amount": "1 Stück"
+      },
+      {
+        "name": "Fenchel",
+        "amount": "1 kleines Stück"
+      },
+      {
+        "name": "Feldsalat",
+        "amount": "1 Handvoll"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Reiswaffeln",
+        "amount": "2 Stück"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Orange schälen, dabei die weiße Haut entfernen, und in Scheiben schneiden.",
+      "Fenchel hauchdünn schneiden und mit Orange, Feldsalat, Olivenöl, Salz und Pfeffer mischen.",
+      "Räucherforelle in grobe Stücke zupfen und auf dem Salat anrichten.",
+      "Mit den Reiswaffeln servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "mediterran",
+      "pescetarisch",
+      "low-fodmap",
+      "quick-win"
+    ],
+    "allergens": [
+      "fisch"
+    ],
+    "appliances": []
+  },
+  {
+    "id": "rec_8112",
+    "title": "Räucherlachs mit Kiwi-Gurken-Salat, Limette und Reiswaffeln",
+    "calories": 370,
+    "protein": 24,
+    "carbs": 33,
+    "fiber": 5,
+    "fat": 15,
+    "servingSizeGrams": 335,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8112_g09_raeucherlachs_kiwi_gurken_limette.jpg",
+    "ingredients": [
+      {
+        "name": "Räucherlachs",
+        "amount": "90 g"
+      },
+      {
+        "name": "Kiwi",
+        "amount": "1 große"
+      },
+      {
+        "name": "Gurke",
+        "amount": "100 g"
+      },
+      {
+        "name": "Limettensaft",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Koriander",
+        "amount": "einige Stängel"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Reiswaffeln",
+        "amount": "3 Stück"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Kiwi schälen und würfeln, Gurke ebenfalls würfeln.",
+      "Koriander hacken und mit Limettensaft, Olivenöl, Salz und Pfeffer unter Kiwi und Gurke mischen.",
+      "Räucherlachs locker auf den Teller legen und den Salat daneben anrichten.",
+      "Mit den Reiswaffeln servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "mediterran",
+      "pescetarisch",
+      "low-fodmap",
+      "quick-win"
+    ],
+    "allergens": [
+      "fisch"
+    ],
+    "appliances": []
+  },
+  {
+    "id": "rec_8113",
+    "title": "Räucherlachs-Spinat-Salat mit Orange, Walnüssen und Schnittlauch",
+    "calories": 500,
+    "protein": 27,
+    "carbs": 27,
+    "fiber": 5,
+    "fat": 31,
+    "servingSizeGrams": 305,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8113_g09_raeucherlachs_spinat_orange_walnuss.jpg",
+    "ingredients": [
+      {
+        "name": "Räucherlachs",
+        "amount": "90 g"
+      },
+      {
+        "name": "Babyspinat",
+        "amount": "2 Handvoll"
+      },
+      {
+        "name": "Orange",
+        "amount": "1 kleine"
+      },
+      {
+        "name": "Walnüsse",
+        "amount": "20 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Weißweinessig",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Schnittlauch",
+        "amount": "1 EL Röllchen"
+      },
+      {
+        "name": "Reiswaffeln",
+        "amount": "2 Stück"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Orange schälen, die weiße Haut entfernen und in Stücke schneiden.",
+      "Weißweinessig mit Olivenöl, Salz und Pfeffer verrühren und Babyspinat damit anmachen.",
+      "Spinat mit Orange und Räucherlachs anrichten.",
+      "Walnüsse grob hacken, mit Schnittlauch darüber streuen und mit den Reiswaffeln servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "mediterran",
+      "pescetarisch",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "fisch",
+      "schalenfruechte",
+      "sulfite"
+    ],
+    "appliances": []
+  },
+  {
+    "id": "rec_8114",
+    "title": "Ananas-Garnelen-Bowl mit gelber Paprika, Reiswaffeln und Chili",
+    "calories": 370,
+    "protein": 26,
+    "carbs": 41,
+    "fiber": 5,
+    "fat": 10,
+    "servingSizeGrams": 410,
+    "prepTimeMinutes": 15,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8114_g09_ananas_garnelen_bowl_gelbe_paprika.jpg",
+    "ingredients": [
+      {
+        "name": "Garnelen (gegart, verzehrfertig)",
+        "amount": "120 g"
+      },
+      {
+        "name": "Ananas",
+        "amount": "2 Scheiben"
+      },
+      {
+        "name": "Paprika (gelb)",
+        "amount": "½ Schote"
+      },
+      {
+        "name": "Kopfsalat",
+        "amount": "einige Blätter"
+      },
+      {
+        "name": "Limettensaft",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Koriander",
+        "amount": "einige Stängel"
+      },
+      {
+        "name": "Rapsöl",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Reiswaffeln",
+        "amount": "3 Stück"
+      },
+      {
+        "name": "Chiliflocken, Salz",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Ananas und Paprika in kleine Würfel schneiden.",
+      "Limettensaft mit Rapsöl, Chiliflocken und Salz verrühren.",
+      "Garnelen abspülen, trocken tupfen und mit Ananas, Paprika und dem Dressing mischen.",
+      "Kopfsalat in eine Schale geben, Garnelenmischung darauf verteilen, mit Koriander bestreuen und mit den Reiswaffeln servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "pescetarisch",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "krebstiere",
+      "sulfite"
+    ],
+    "appliances": []
+  },
+  {
+    "id": "rec_8115",
+    "title": "Roastbeef-Feldsalat mit Radieschen, Kürbiskernen und Senf-Vinaigrette",
+    "calories": 430,
+    "protein": 30,
+    "carbs": 20,
+    "fiber": 6,
+    "fat": 25,
+    "servingSizeGrams": 300,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8115_g09_roastbeef_feldsalat_radieschen_kuerbiskerne.jpg",
+    "ingredients": [
+      {
+        "name": "Roastbeef (Aufschnitt)",
+        "amount": "100 g"
+      },
+      {
+        "name": "Feldsalat",
+        "amount": "1 große Handvoll"
+      },
+      {
+        "name": "Radieschen",
+        "amount": "6 Stück"
+      },
+      {
+        "name": "Kürbiskerne",
+        "amount": "20 g"
+      },
+      {
+        "name": "Senf (mittelscharf)",
+        "amount": "1½ TL"
+      },
+      {
+        "name": "Rapsöl",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Weißweinessig",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Glutenfreies Brot",
+        "amount": "1 Scheibe"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Senf mit Weißweinessig, Rapsöl, Salz und Pfeffer verrühren.",
+      "Feldsalat verlesen und Radieschen in Scheiben schneiden.",
+      "Roastbeef in Streifen schneiden und mit Feldsalat, Radieschen und der Vinaigrette mischen.",
+      "Mit Kürbiskernen bestreuen und mit dem glutenfreien Brot servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "low-carb",
+      "low-fodmap",
+      "quick-win"
+    ],
+    "allergens": [
+      "senf",
+      "sulfite"
+    ],
+    "appliances": []
+  },
+  {
+    "id": "rec_8116",
+    "title": "Tonno-Tomaten-Salat mit Kapern, Basilikum und glutenfreiem Brot",
+    "calories": 330,
+    "protein": 29,
+    "carbs": 27,
+    "fiber": 5,
+    "fat": 12,
+    "servingSizeGrams": 335,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8116_g09_tonno_tomaten_kapern_basilikum.jpg",
+    "ingredients": [
+      {
+        "name": "Thunfisch (im eigenen Saft, abgetropft)",
+        "amount": "100 g"
+      },
+      {
+        "name": "Tomate",
+        "amount": "1 große"
+      },
+      {
+        "name": "Kapern",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Basilikum",
+        "amount": "1 Handvoll Blätter"
+      },
+      {
+        "name": "Kopfsalat",
+        "amount": "einige Blätter"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Glutenfreies Brot",
+        "amount": "1 Scheibe"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Tomate in Scheiben schneiden und auf dem Kopfsalat auslegen.",
+      "Thunfisch zerpflücken und mit den Kapern darauf verteilen.",
+      "Mit Olivenöl beträufeln, salzen, pfeffern und mit Basilikum belegen.",
+      "Mit dem glutenfreien Brot servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "kalorienarm",
+      "mediterran",
+      "pescetarisch",
+      "low-fodmap",
+      "quick-win"
+    ],
+    "allergens": [
+      "fisch",
+      "sulfite"
+    ],
+    "appliances": []
+  },
+  {
+    "id": "rec_8117",
+    "title": "Thunfisch-Karotten-Salat mit Ingwer, Reisessig und Frühlingszwiebelgrün",
+    "calories": 395,
+    "protein": 33,
+    "carbs": 32,
+    "fiber": 7,
+    "fat": 14,
+    "servingSizeGrams": 385,
+    "prepTimeMinutes": 15,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8117_g09_thunfisch_karotten_ingwer_reisessig.jpg",
+    "ingredients": [
+      {
+        "name": "Thunfisch (im eigenen Saft, abgetropft)",
+        "amount": "100 g"
+      },
+      {
+        "name": "Karotte",
+        "amount": "2 mittelgroße"
+      },
+      {
+        "name": "Gurke",
+        "amount": "60 g"
+      },
+      {
+        "name": "Erdnüsse (ungesalzen)",
+        "amount": "15 g"
+      },
+      {
+        "name": "Ingwer",
+        "amount": "1 kleines Stück"
+      },
+      {
+        "name": "Reisessig",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Sojasauce",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Sesamöl",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Frühlingszwiebel (nur das Grün)",
+        "amount": "1 EL Ringe"
+      },
+      {
+        "name": "Reiswaffeln",
+        "amount": "2 Stück"
+      }
+    ],
+    "instructions": [
+      "Ingwer fein reiben und mit Reisessig, Sojasauce und Sesamöl verrühren.",
+      "Karotte in feine Streifen raspeln und Gurke in Stifte schneiden.",
+      "Thunfisch zerpflücken und mit Karotte, Gurke und dem Dressing mischen.",
+      "Erdnüsse grob hacken und mit dem Frühlingszwiebelgrün darüber streuen, mit den Reiswaffeln servieren."
+    ],
+    "dietTags": [
+      "laktosefrei",
+      "high-protein",
+      "pescetarisch",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "gluten",
+      "fisch",
+      "soja",
+      "sesam",
+      "erdnuss",
+      "sulfite"
+    ],
+    "appliances": []
+  },
+  {
+    "id": "rec_8118",
+    "title": "Laktosefreier Schnittlauchquark mit Rohkost und glutenfreiem Brot",
+    "calories": 370,
+    "protein": 28,
+    "carbs": 41,
+    "fiber": 8,
+    "fat": 9,
+    "servingSizeGrams": 505,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8118_g09_laktosefreier_schnittlauchquark_rohkost.jpg",
+    "ingredients": [
+      {
+        "name": "Laktosefreier Quark",
+        "amount": "200 g"
+      },
+      {
+        "name": "Schnittlauch",
+        "amount": "2 EL Röllchen"
+      },
+      {
+        "name": "Knoblauchöl",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Gurke",
+        "amount": "80 g"
+      },
+      {
+        "name": "Karotte",
+        "amount": "1 mittelgroße"
+      },
+      {
+        "name": "Paprika (rot)",
+        "amount": "½ Schote"
+      },
+      {
+        "name": "Glutenfreies Brot",
+        "amount": "1 Scheibe"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Laktosefreien Quark mit Schnittlauch, Knoblauchöl, Salz und Pfeffer cremig rühren.",
+      "Gurke, Karotte und Paprika in Sticks schneiden.",
+      "Quark in eine kleine Schale füllen und mit Rohkost und glutenfreiem Brot auf einem Teller anrichten."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "glutenfrei",
+      "low-fodmap",
+      "volumenreich",
+      "quick-win"
+    ],
+    "allergens": [
+      "milch"
+    ],
+    "appliances": []
+  },
+  {
+    "id": "rec_8119",
+    "title": "Herzhafte Joghurt-Bowl laktosefrei mit Gurke, Tomate, Kürbiskernen und Dill",
+    "calories": 450,
+    "protein": 25,
+    "carbs": 22,
+    "fiber": 4,
+    "fat": 29,
+    "servingSizeGrams": 505,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8119_g09_herzhafte_joghurt_bowl_laktosefrei_dill.jpg",
+    "ingredients": [
+      {
+        "name": "Laktosefreier Joghurt",
+        "amount": "250 g"
+      },
+      {
+        "name": "Gurke",
+        "amount": "100 g"
+      },
+      {
+        "name": "Tomate",
+        "amount": "1 mittelgroße"
+      },
+      {
+        "name": "Kürbiskerne",
+        "amount": "23 g"
+      },
+      {
+        "name": "Hanfsamen (geschält)",
+        "amount": "20 g"
+      },
+      {
+        "name": "Dill",
+        "amount": "1 EL gehackt"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Laktosefreien Joghurt mit Salz und Pfeffer verrühren und in eine Schale geben.",
+      "Gurke und Tomate klein würfeln und Dill fein hacken.",
+      "Gemüse auf dem Joghurt verteilen, mit Olivenöl beträufeln.",
+      "Mit Kürbiskernen, Hanfsamen und Dill bestreuen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "glutenfrei",
+      "mediterran",
+      "low-fodmap",
+      "quick-win"
+    ],
+    "allergens": [
+      "milch"
+    ],
+    "appliances": []
+  },
+  {
+    "id": "rec_8120",
+    "title": "Emmentaler-Salat mit Gurke, Paprika, Walnüssen und Schnittlauch",
+    "calories": 530,
+    "protein": 26,
+    "carbs": 29,
+    "fiber": 7,
+    "fat": 34,
+    "servingSizeGrams": 370,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8120_g09_emmentaler_salat_gurke_paprika_walnuss.jpg",
+    "ingredients": [
+      {
+        "name": "Emmentaler",
+        "amount": "1 dicke Scheibe"
+      },
+      {
+        "name": "Gurke",
+        "amount": "100 g"
+      },
+      {
+        "name": "Paprika (gelb)",
+        "amount": "½ Schote"
+      },
+      {
+        "name": "Walnüsse",
+        "amount": "30 g"
+      },
+      {
+        "name": "Laktosefreier Quark",
+        "amount": "3 EL"
+      },
+      {
+        "name": "Schnittlauch",
+        "amount": "1 EL Röllchen"
+      },
+      {
+        "name": "Weißweinessig",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Glutenfreies Brot",
+        "amount": "1 Scheibe"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Emmentaler in feine Streifen schneiden, Gurke und Paprika würfeln.",
+      "Laktosefreien Quark mit Weißweinessig, Schnittlauch, Salz und Pfeffer verrühren.",
+      "Käse, Gemüse und das Dressing vermengen.",
+      "Walnüsse grob hacken, darüber streuen und mit dem glutenfreien Brot servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "glutenfrei",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "milch",
+      "schalenfruechte",
+      "sulfite"
+    ],
+    "appliances": []
+  },
+  {
+    "id": "rec_8121",
+    "title": "Cheddar-Karotten-Salat mit Kürbiskernen, Joghurt-Dressing und Reiswaffeln",
+    "calories": 465,
+    "protein": 23,
+    "carbs": 36,
+    "fiber": 7,
+    "fat": 25,
+    "servingSizeGrams": 325,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8121_g09_cheddar_karotten_kuerbiskerne_joghurt.jpg",
+    "ingredients": [
+      {
+        "name": "Cheddar",
+        "amount": "40 g"
+      },
+      {
+        "name": "Karotte",
+        "amount": "2 mittelgroße"
+      },
+      {
+        "name": "Kürbiskerne",
+        "amount": "20 g"
+      },
+      {
+        "name": "Laktosefreier Joghurt",
+        "amount": "4 EL"
+      },
+      {
+        "name": "Schnittlauch",
+        "amount": "1 EL Röllchen"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Reiswaffeln",
+        "amount": "3 Stück"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Karotte grob raspeln und Cheddar in kleine Würfel schneiden.",
+      "Laktosefreien Joghurt mit Zitronensaft, Schnittlauch, Salz und Pfeffer verrühren.",
+      "Karotte und Käse mit dem Dressing mischen.",
+      "Mit Kürbiskernen bestreuen und mit den Reiswaffeln servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "glutenfrei",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "milch"
+    ],
+    "appliances": []
+  },
+  {
+    "id": "rec_8122",
+    "title": "Spinatsalat mit Feta, Kirschtomaten, Walnüssen und Kürbiskernen",
+    "calories": 635,
+    "protein": 23,
+    "carbs": 24,
+    "fiber": 8,
+    "fat": 50,
+    "servingSizeGrams": 290,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8122_g09_spinatsalat_feta_kirschtomaten_walnuss_kerne.jpg",
+    "ingredients": [
+      {
+        "name": "Feta",
+        "amount": "40 g"
+      },
+      {
+        "name": "Babyspinat",
+        "amount": "2 Handvoll"
+      },
+      {
+        "name": "Kirschtomaten",
+        "amount": "6 Stück"
+      },
+      {
+        "name": "Walnüsse",
+        "amount": "25 g"
+      },
+      {
+        "name": "Kürbiskerne",
+        "amount": "15 g"
+      },
+      {
+        "name": "Hanfsamen (geschält)",
+        "amount": "15 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Glutenfreies Brot",
+        "amount": "1 Scheibe"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Zitronensaft mit Olivenöl, Salz und Pfeffer verrühren und Babyspinat damit anmachen.",
+      "Kirschtomaten halbieren und Walnüsse grob hacken.",
+      "Spinat mit Tomaten anrichten und Feta darüber bröseln.",
+      "Walnüsse, Kürbiskerne und Hanfsamen darüber streuen und mit dem glutenfreien Brot servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "glutenfrei",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "milch",
+      "schalenfruechte"
+    ],
+    "appliances": []
+  },
+  {
+    "id": "rec_8123",
+    "title": "Mozzarella-Erdbeer-Salat mit Rucola, Kürbiskernen und Hanfsamen",
+    "calories": 510,
+    "protein": 23,
+    "carbs": 28,
+    "fiber": 7,
+    "fat": 34,
+    "servingSizeGrams": 295,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8123_g09_mozzarella_erdbeer_rucola_hanfsamen.jpg",
+    "ingredients": [
+      {
+        "name": "Mozzarella (light)",
+        "amount": "40 g"
+      },
+      {
+        "name": "Erdbeeren",
+        "amount": "8 Stück"
+      },
+      {
+        "name": "Rucola",
+        "amount": "1 große Handvoll"
+      },
+      {
+        "name": "Kürbiskerne",
+        "amount": "20 g"
+      },
+      {
+        "name": "Hanfsamen (geschält)",
+        "amount": "20 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Weißweinessig",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Glutenfreies Brot",
+        "amount": "1 Scheibe"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Erdbeeren putzen und vierteln, Mozzarella in Stücke zupfen.",
+      "Weißweinessig mit Olivenöl, Salz und Pfeffer verrühren und Rucola damit anmachen.",
+      "Rucola mit Erdbeeren und Mozzarella anrichten.",
+      "Mit Kürbiskernen und Hanfsamen bestreuen und mit dem glutenfreien Brot servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "glutenfrei",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "milch",
+      "sulfite"
+    ],
+    "appliances": []
+  },
+  {
+    "id": "rec_8124",
+    "title": "Tofu-Reispapierrollen mit Karotte, Paprika, Minze und Sesam-Soja-Dip",
+    "calories": 430,
+    "protein": 24,
+    "carbs": 38,
+    "fiber": 7,
+    "fat": 20,
+    "servingSizeGrams": 400,
+    "prepTimeMinutes": 25,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8124_g09_tofu_reispapierrollen_karotte_paprika_minze.jpg",
+    "ingredients": [
+      {
+        "name": "Reispapier",
+        "amount": "3 Blätter"
+      },
+      {
+        "name": "Tofu (natur)",
+        "amount": "150 g"
+      },
+      {
+        "name": "Karotte",
+        "amount": "1 mittelgroße"
+      },
+      {
+        "name": "Paprika (rot)",
+        "amount": "½ kleine Schote"
+      },
+      {
+        "name": "Kopfsalat",
+        "amount": "3 Blätter"
+      },
+      {
+        "name": "Minze",
+        "amount": "einige Blätter"
+      },
+      {
+        "name": "Sojasauce",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Reisessig",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Sesam",
+        "amount": "8 g"
+      },
+      {
+        "name": "Sesamöl",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Wasser",
+        "amount": "30 ml"
+      }
+    ],
+    "instructions": [
+      "Tofu trocken tupfen und in Stifte schneiden, Karotte und Paprika in feine Streifen schneiden.",
+      "Reispapier einzeln kurz in kaltes Wasser tauchen, bis es weich ist, und auf ein feuchtes Brett legen.",
+      "Mit Kopfsalat, Tofu, Gemüse und Minze belegen, die Seiten einschlagen und fest aufrollen.",
+      "Sojasauce mit Reisessig, Sesamöl und Sesam verrühren und als Dip zu den Rollen servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "laktosefrei",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "gluten",
+      "soja",
+      "sesam",
+      "sulfite"
+    ],
+    "appliances": []
+  },
+  {
+    "id": "rec_8125",
+    "title": "Tofu-Spinat-Salat mit Orange, Kürbiskernen und Ingwer-Dressing",
+    "calories": 500,
+    "protein": 33,
+    "carbs": 33,
+    "fiber": 7,
+    "fat": 26,
+    "servingSizeGrams": 425,
+    "prepTimeMinutes": 15,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8125_g09_tofu_spinat_orange_ingwer_dressing.jpg",
+    "ingredients": [
+      {
+        "name": "Tofu (natur)",
+        "amount": "180 g"
+      },
+      {
+        "name": "Babyspinat",
+        "amount": "2 Handvoll"
+      },
+      {
+        "name": "Orange",
+        "amount": "1 Stück"
+      },
+      {
+        "name": "Kürbiskerne",
+        "amount": "15 g"
+      },
+      {
+        "name": "Ingwer",
+        "amount": "1 kleines Stück"
+      },
+      {
+        "name": "Reisessig",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Sojasauce",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Sesamöl",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Reiswaffeln",
+        "amount": "2 Stück"
+      }
+    ],
+    "instructions": [
+      "Ingwer fein reiben und mit Reisessig, Sojasauce und Sesamöl verrühren.",
+      "Tofu trocken tupfen, würfeln und 10 Minuten in der Hälfte vom Dressing marinieren.",
+      "Orange schälen, die weiße Haut entfernen und in Stücke schneiden.",
+      "Babyspinat mit Orange, Tofu und restlichem Dressing mischen, mit Kürbiskernen bestreuen und mit den Reiswaffeln servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "laktosefrei",
+      "high-protein",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "gluten",
+      "soja",
+      "sesam",
+      "sulfite"
+    ],
+    "appliances": []
+  },
+  {
+    "id": "rec_8126",
+    "title": "Saaten-Salat mit Kichererbsen aus der Dose, Paprika, Tomate und Hanf",
+    "calories": 580,
+    "protein": 23,
+    "carbs": 38,
+    "fiber": 11,
+    "fat": 37,
+    "servingSizeGrams": 410,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8126_g09_saaten_salat_kichererbsen_dose_hanf.jpg",
+    "ingredients": [
+      {
+        "name": "Kichererbsen (Dose, abgetropft)",
+        "amount": "3 EL"
+      },
+      {
+        "name": "Hanfsamen (geschält)",
+        "amount": "30 g"
+      },
+      {
+        "name": "Kürbiskerne",
+        "amount": "23 g"
+      },
+      {
+        "name": "Paprika (rot)",
+        "amount": "½ Schote"
+      },
+      {
+        "name": "Tomate",
+        "amount": "1 kleine"
+      },
+      {
+        "name": "Gurke",
+        "amount": "80 g"
+      },
+      {
+        "name": "Petersilie",
+        "amount": "2 EL gehackt"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Glutenfreies Brot",
+        "amount": "1 Scheibe"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Kichererbsen in einem Sieb gründlich abspülen und abtropfen lassen.",
+      "Paprika, Tomate und Gurke würfeln und Petersilie fein hacken.",
+      "Gemüse, Kichererbsen, Hanfsamen und Kürbiskerne mit Zitronensaft, Olivenöl, Salz und Pfeffer vermengen.",
+      "Mit dem glutenfreien Brot servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "glutenfrei",
+      "laktosefrei",
+      "ballaststoffreich",
+      "mediterran",
+      "low-fodmap"
+    ],
+    "allergens": [],
+    "appliances": []
+  },
+  {
+    "id": "rec_8127",
+    "title": "Hanf-Karotten-Salat mit Erdnüssen, Ingwer, Koriander und Reiswaffeln",
+    "calories": 565,
+    "protein": 23,
+    "carbs": 40,
+    "fiber": 11,
+    "fat": 35,
+    "servingSizeGrams": 275,
+    "prepTimeMinutes": 15,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8127_g09_hanf_karotten_erdnuss_ingwer_koriander.jpg",
+    "ingredients": [
+      {
+        "name": "Hanfsamen (geschält)",
+        "amount": "30 g"
+      },
+      {
+        "name": "Erdnüsse (ungesalzen)",
+        "amount": "30 g"
+      },
+      {
+        "name": "Karotte",
+        "amount": "2 mittelgroße"
+      },
+      {
+        "name": "Ingwer",
+        "amount": "1 kleines Stück"
+      },
+      {
+        "name": "Koriander",
+        "amount": "einige Stängel"
+      },
+      {
+        "name": "Limettensaft",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Sojasauce",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Sesam",
+        "amount": "10 g"
+      },
+      {
+        "name": "Reiswaffeln",
+        "amount": "3 Stück"
+      }
+    ],
+    "instructions": [
+      "Karotte in feine Streifen raspeln.",
+      "Ingwer fein reiben und mit Limettensaft und Sojasauce verrühren.",
+      "Karotte mit dem Dressing, Hanfsamen und Sesam mischen.",
+      "Erdnüsse grob hacken, mit Koriander darüber streuen und mit den Reiswaffeln servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "laktosefrei",
+      "ballaststoffreich",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "gluten",
+      "soja",
+      "sesam",
+      "erdnuss"
+    ],
+    "appliances": []
+  },
+  {
+    "id": "rec_8128",
+    "title": "Asiatischer Paprika-Tofu-Teller mit Erdnüssen und Koriander",
+    "calories": 495,
+    "protein": 33,
+    "carbs": 27,
+    "fiber": 7,
+    "fat": 28,
+    "servingSizeGrams": 380,
+    "prepTimeMinutes": 15,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8128_g09_asiatischer_paprika_tofu_teller_erdnuss.jpg",
+    "ingredients": [
+      {
+        "name": "Tofu (natur)",
+        "amount": "180 g"
+      },
+      {
+        "name": "Paprika (rot)",
+        "amount": "½ Schote"
+      },
+      {
+        "name": "Kopfsalat",
+        "amount": "einige Blätter"
+      },
+      {
+        "name": "Erdnüsse (ungesalzen)",
+        "amount": "20 g"
+      },
+      {
+        "name": "Koriander",
+        "amount": "einige Stängel"
+      },
+      {
+        "name": "Limettensaft",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Sojasauce",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Sesamöl",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Reiswaffeln",
+        "amount": "2 Stück"
+      }
+    ],
+    "instructions": [
+      "Sojasauce mit Limettensaft und Sesamöl verrühren.",
+      "Tofu trocken tupfen, in dünne Scheiben schneiden und 10 Minuten in der Hälfte der Sauce ziehen lassen.",
+      "Paprika in feine Streifen schneiden und mit Kopfsalat auf dem Teller verteilen.",
+      "Tofu darauf legen, restliche Sauce darüber geben, Erdnüsse grob hacken und mit Koriander darüber streuen, mit den Reiswaffeln servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "laktosefrei",
+      "high-protein",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "gluten",
+      "soja",
+      "sesam",
+      "erdnuss"
+    ],
+    "appliances": []
+  },
+  {
+    "id": "rec_8129",
+    "title": "Garnelen-Erdbeer-Spinat-Salat mit Walnüssen und Weißweinessig",
+    "calories": 425,
+    "protein": 29,
+    "carbs": 25,
+    "fiber": 5,
+    "fat": 23,
+    "servingSizeGrams": 335,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8129_g09_garnelen_erdbeer_spinat_walnuss.jpg",
+    "ingredients": [
+      {
+        "name": "Garnelen (gegart, verzehrfertig)",
+        "amount": "120 g"
+      },
+      {
+        "name": "Erdbeeren",
+        "amount": "7 Stück"
+      },
+      {
+        "name": "Babyspinat",
+        "amount": "2 Handvoll"
+      },
+      {
+        "name": "Walnüsse",
+        "amount": "20 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Weißweinessig",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Reiswaffeln",
+        "amount": "2 Stück"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Erdbeeren putzen und in Scheiben schneiden.",
+      "Weißweinessig mit Olivenöl, Salz und Pfeffer verrühren.",
+      "Garnelen abspülen, trocken tupfen und mit Babyspinat, Erdbeeren und dem Dressing mischen.",
+      "Walnüsse grob hacken, darüber streuen und mit den Reiswaffeln servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "mediterran",
+      "pescetarisch",
+      "low-fodmap",
+      "quick-win"
+    ],
+    "allergens": [
+      "krebstiere",
+      "schalenfruechte",
+      "sulfite"
+    ],
+    "appliances": []
   }
 ]
