@@ -582729,5 +582729,3783 @@
     "appliances": [
       "pressure_cooker"
     ]
+  },
+  {
+    "id": "rec_7980",
+    "title": "Hähnchen-Wrap mit Hummus, Gurke und Rotkohl",
+    "calories": 380,
+    "protein": 31,
+    "carbs": 38,
+    "fiber": 8,
+    "fat": 11,
+    "servingSizeGrams": 340,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7980_g07_haehnchen_wrap_hummus_gurke_rotkohl.jpg",
+    "ingredients": [
+      {
+        "name": "Vollkornwrap",
+        "amount": "1 Stück (ca. 65 g)"
+      },
+      {
+        "name": "Hähnchenbrustaufschnitt",
+        "amount": "100 g"
+      },
+      {
+        "name": "Hummus",
+        "amount": "2 EL"
+      },
+      {
+        "name": "Gurke",
+        "amount": "1 Stück (ca. 6 cm)"
+      },
+      {
+        "name": "Rotkohl",
+        "amount": "50 g"
+      },
+      {
+        "name": "Babyspinat",
+        "amount": "1 kleine Handvoll"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Gurke in dünne Stifte schneiden, Rotkohl sehr fein hobeln und mit Zitronensaft, Salz und Pfeffer vermengen.",
+      "Den Vollkornwrap mit Hummus bestreichen und Babyspinat, Hähnchenbrustaufschnitt, Gurke und Rotkohl in der Mitte verteilen.",
+      "Die Seiten einschlagen, den Wrap fest aufrollen und schräg halbieren."
+    ],
+    "dietTags": [
+      "laktosefrei",
+      "high-protein",
+      "low-gi",
+      "quick-win"
+    ],
+    "allergens": [
+      "gluten",
+      "sesam"
+    ],
+    "appliances": []
+  },
+  {
+    "id": "rec_7981",
+    "title": "Puten-Wrap mit Avocado, Tomate und Senf-Skyr",
+    "calories": 395,
+    "protein": 33,
+    "carbs": 36,
+    "fiber": 9,
+    "fat": 12,
+    "servingSizeGrams": 375,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7981_g07_puten_wrap_avocado_tomate_senf_skyr.jpg",
+    "ingredients": [
+      {
+        "name": "Vollkornwrap",
+        "amount": "1 Stück (ca. 65 g)"
+      },
+      {
+        "name": "Putenbrust-Aufschnitt",
+        "amount": "100 g"
+      },
+      {
+        "name": "Avocado",
+        "amount": "1/3 Stück"
+      },
+      {
+        "name": "Tomate",
+        "amount": "1 kleine"
+      },
+      {
+        "name": "Rucola",
+        "amount": "1 Handvoll"
+      },
+      {
+        "name": "Skyr",
+        "amount": "2 EL"
+      },
+      {
+        "name": "Senf (mittelscharf)",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Skyr mit Senf, Salz und Pfeffer glatt rühren, Tomate in Scheiben und Avocado in Streifen schneiden.",
+      "Den Vollkornwrap mit dem Senf-Skyr bestreichen und Rucola, Putenbrust-Aufschnitt, Tomate und Avocado darauf verteilen.",
+      "Die Seiten einschlagen, den Wrap fest aufrollen und schräg halbieren."
+    ],
+    "dietTags": [
+      "high-protein",
+      "low-gi",
+      "quick-win"
+    ],
+    "allergens": [
+      "gluten",
+      "milch",
+      "senf",
+      "sulfite"
+    ],
+    "appliances": []
+  },
+  {
+    "id": "rec_7982",
+    "title": "Roastbeef-Wrap mit Rucola, Gewürzgurke und Joghurt-Senf-Creme",
+    "calories": 340,
+    "protein": 32,
+    "carbs": 35,
+    "fiber": 7,
+    "fat": 7,
+    "servingSizeGrams": 340,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7982_g07_roastbeef_wrap_rucola_gewuerzgurke_senfcreme.jpg",
+    "ingredients": [
+      {
+        "name": "Vollkornwrap",
+        "amount": "1 Stück (ca. 65 g)"
+      },
+      {
+        "name": "Roastbeef (Aufschnitt)",
+        "amount": "90 g"
+      },
+      {
+        "name": "Rucola",
+        "amount": "1 Handvoll"
+      },
+      {
+        "name": "Gewürzgurke",
+        "amount": "1 mittelgroße"
+      },
+      {
+        "name": "Paprika (rot)",
+        "amount": "1/2 kleine"
+      },
+      {
+        "name": "Griechischer Joghurt (0,2 % Fett)",
+        "amount": "2 EL"
+      },
+      {
+        "name": "Senf (mittelscharf)",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Joghurt mit Senf, Salz und Pfeffer verrühren, Gewürzgurke längs in dünne Scheiben und Paprika in feine Streifen schneiden.",
+      "Den Vollkornwrap mit der Joghurt-Senf-Creme bestreichen und Rucola, Roastbeef, Gewürzgurke und Paprika darauf verteilen.",
+      "Die Seiten einschlagen, den Wrap fest aufrollen und schräg halbieren."
+    ],
+    "dietTags": [
+      "high-protein",
+      "kalorienarm",
+      "low-gi"
+    ],
+    "allergens": [
+      "gluten",
+      "milch",
+      "senf",
+      "sulfite"
+    ],
+    "appliances": []
+  },
+  {
+    "id": "rec_7983",
+    "title": "Räucherlachs-Wrap mit Rote Bete, Feldsalat und Senf-Skyr",
+    "calories": 380,
+    "protein": 31,
+    "carbs": 37,
+    "fiber": 7,
+    "fat": 11,
+    "servingSizeGrams": 305,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7983_g07_raeucherlachs_wrap_rote_bete_feldsalat_senf_skyr.jpg",
+    "ingredients": [
+      {
+        "name": "Vollkornwrap",
+        "amount": "1 Stück (ca. 65 g)"
+      },
+      {
+        "name": "Räucherlachs",
+        "amount": "80 g"
+      },
+      {
+        "name": "Rote Bete (gekocht, vakuumverpackt)",
+        "amount": "1 kleine Knolle"
+      },
+      {
+        "name": "Feldsalat",
+        "amount": "1 Handvoll"
+      },
+      {
+        "name": "Skyr",
+        "amount": "2 EL"
+      },
+      {
+        "name": "Senf (mittelscharf)",
+        "amount": "1 1/2 TL"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Skyr mit Senf, Salz und Pfeffer glatt rühren und die Rote Bete in dünne Scheiben schneiden.",
+      "Den Vollkornwrap mit dem Senf-Skyr bestreichen und Feldsalat, Räucherlachs und Rote Bete darauf verteilen.",
+      "Die Seiten einschlagen, den Wrap fest aufrollen und schräg halbieren."
+    ],
+    "dietTags": [
+      "high-protein",
+      "pescetarisch",
+      "quick-win"
+    ],
+    "allergens": [
+      "gluten",
+      "milch",
+      "fisch",
+      "senf",
+      "sulfite"
+    ],
+    "appliances": []
+  },
+  {
+    "id": "rec_7984",
+    "title": "Thunfisch-Wrap mit weißen Bohnen, Paprika und Joghurt",
+    "calories": 350,
+    "protein": 35,
+    "carbs": 42,
+    "fiber": 9,
+    "fat": 4,
+    "servingSizeGrams": 340,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7984_g07_thunfisch_wrap_weisse_bohnen_paprika_joghurt.jpg",
+    "ingredients": [
+      {
+        "name": "Vollkornwrap",
+        "amount": "1 Stück (ca. 65 g)"
+      },
+      {
+        "name": "Thunfisch (im eigenen Saft, abgetropft)",
+        "amount": "1/2 Dose (abgetropft)"
+      },
+      {
+        "name": "Weiße Bohnen (abgetropft)",
+        "amount": "60 g"
+      },
+      {
+        "name": "Paprika (gelb)",
+        "amount": "1/2 kleine"
+      },
+      {
+        "name": "Griechischer Joghurt (0,2 % Fett)",
+        "amount": "2 EL"
+      },
+      {
+        "name": "Romanasalat",
+        "amount": "2 Blätter"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Weiße Bohnen mit einer Gabel grob zerdrücken und mit Thunfisch, Joghurt, Zitronensaft, Salz und Pfeffer vermengen.",
+      "Paprika in feine Streifen schneiden, den Vollkornwrap mit Romanasalat belegen und die Thunfisch-Bohnen-Creme und die Paprika darauf verteilen.",
+      "Die Seiten einschlagen, den Wrap fest aufrollen und schräg halbieren."
+    ],
+    "dietTags": [
+      "high-protein",
+      "kalorienarm",
+      "pescetarisch",
+      "low-gi"
+    ],
+    "allergens": [
+      "gluten",
+      "milch",
+      "fisch"
+    ],
+    "appliances": []
+  },
+  {
+    "id": "rec_7985",
+    "title": "Garnelen-Wrap mit Mango, Avocado und Limette",
+    "calories": 355,
+    "protein": 26,
+    "carbs": 40,
+    "fiber": 9,
+    "fat": 10,
+    "servingSizeGrams": 320,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7985_g07_garnelen_wrap_mango_avocado_limette.jpg",
+    "ingredients": [
+      {
+        "name": "Vollkornwrap",
+        "amount": "1 Stück (ca. 65 g)"
+      },
+      {
+        "name": "Garnelen (gegart, geschält)",
+        "amount": "100 g"
+      },
+      {
+        "name": "Mango",
+        "amount": "1/4 Stück"
+      },
+      {
+        "name": "Avocado",
+        "amount": "1/4 Stück"
+      },
+      {
+        "name": "Eisbergsalat",
+        "amount": "2 Blätter"
+      },
+      {
+        "name": "Limettensaft",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Koriander (frisch)",
+        "amount": "1 EL, gehackt"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Mango und Avocado in Streifen schneiden, Eisbergsalat in feine Streifen schneiden und Koriander hacken.",
+      "Garnelen mit Limettensaft, Koriander, Salz und Pfeffer vermengen und mit Eisbergsalat, Mango und Avocado auf dem Vollkornwrap verteilen.",
+      "Die Seiten einschlagen, den Wrap fest aufrollen und schräg halbieren."
+    ],
+    "dietTags": [
+      "laktosefrei",
+      "pescetarisch",
+      "quick-win"
+    ],
+    "allergens": [
+      "gluten",
+      "krebstiere",
+      "sulfite"
+    ],
+    "appliances": []
+  },
+  {
+    "id": "rec_7986",
+    "title": "Kichererbsen-Tahini-Wrap mit Karotte und Rotkohl",
+    "calories": 435,
+    "protein": 18,
+    "carbs": 59,
+    "fiber": 16,
+    "fat": 14,
+    "servingSizeGrams": 340,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7986_g07_kichererbsen_tahini_wrap_karotte_rotkohl.jpg",
+    "ingredients": [
+      {
+        "name": "Vollkornwrap",
+        "amount": "1 Stück (ca. 65 g)"
+      },
+      {
+        "name": "Kichererbsen (abgetropft)",
+        "amount": "120 g"
+      },
+      {
+        "name": "Tahini",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Wasser",
+        "amount": "15 ml"
+      },
+      {
+        "name": "Kreuzkümmel",
+        "amount": "1 Prise"
+      },
+      {
+        "name": "Karotte",
+        "amount": "1 kleine"
+      },
+      {
+        "name": "Rotkohl",
+        "amount": "50 g"
+      },
+      {
+        "name": "Petersilie (frisch)",
+        "amount": "1 EL, gehackt"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Tahini mit Zitronensaft, Wasser, Kreuzkümmel, Salz und Pfeffer zu einer glatten Soße verrühren.",
+      "Kichererbsen mit einer Gabel grob zerdrücken, Karotte grob raspeln, Rotkohl fein hobeln und alles mit Petersilie und der Hälfte der Soße vermengen.",
+      "Die Füllung auf dem Vollkornwrap verteilen, mit der restlichen Soße beträufeln, die Seiten einschlagen, fest aufrollen und schräg halbieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "laktosefrei",
+      "ballaststoffreich",
+      "low-gi",
+      "quick-win"
+    ],
+    "allergens": [
+      "gluten",
+      "sesam"
+    ],
+    "appliances": []
+  },
+  {
+    "id": "rec_7987",
+    "title": "Räuchertofu-Wrap mit Hummus, Paprika und Spinat",
+    "calories": 435,
+    "protein": 27,
+    "carbs": 39,
+    "fiber": 9,
+    "fat": 18,
+    "servingSizeGrams": 330,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7987_g07_raeuchertofu_wrap_hummus_paprika_spinat.jpg",
+    "ingredients": [
+      {
+        "name": "Vollkornwrap",
+        "amount": "1 Stück (ca. 65 g)"
+      },
+      {
+        "name": "Räuchertofu",
+        "amount": "100 g"
+      },
+      {
+        "name": "Hummus",
+        "amount": "1 1/2 EL"
+      },
+      {
+        "name": "Paprika (rot)",
+        "amount": "1/2 Stück"
+      },
+      {
+        "name": "Gurke",
+        "amount": "1 Stück (ca. 4 cm)"
+      },
+      {
+        "name": "Babyspinat",
+        "amount": "1 Handvoll"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Räuchertofu in dünne Streifen schneiden und mit Salz und Pfeffer würzen, Paprika und Gurke in feine Stifte schneiden.",
+      "Den Vollkornwrap mit Hummus bestreichen und Babyspinat, Räuchertofu, Paprika und Gurke darauf verteilen.",
+      "Die Seiten einschlagen, den Wrap fest aufrollen und schräg halbieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "laktosefrei",
+      "low-gi",
+      "quick-win"
+    ],
+    "allergens": [
+      "gluten",
+      "soja",
+      "sesam"
+    ],
+    "appliances": []
+  },
+  {
+    "id": "rec_7988",
+    "title": "Hüttenkäse-Wrap mit Tomate, gelber Paprika, Spinat und Basilikum",
+    "calories": 370,
+    "protein": 29,
+    "carbs": 40,
+    "fiber": 8,
+    "fat": 10,
+    "servingSizeGrams": 395,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7988_g07_huettenkaese_wrap_tomate_gelbe_paprika_basilikum.jpg",
+    "ingredients": [
+      {
+        "name": "Vollkornwrap",
+        "amount": "1 Stück (ca. 65 g)"
+      },
+      {
+        "name": "Hüttenkäse",
+        "amount": "150 g"
+      },
+      {
+        "name": "Tomate",
+        "amount": "1 kleine"
+      },
+      {
+        "name": "Paprika (gelb)",
+        "amount": "1/2 kleine"
+      },
+      {
+        "name": "Babyspinat",
+        "amount": "1 Handvoll"
+      },
+      {
+        "name": "Sonnenblumenkerne",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Basilikum (frisch)",
+        "amount": "einige Blätter"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Hüttenkäse abtropfen lassen und mit gehacktem Basilikum, Salz und Pfeffer verrühren, Tomate und Paprika fein würfeln.",
+      "Den Vollkornwrap mit Babyspinat belegen, den Hüttenkäse darauf streichen und Tomate, Paprika und Sonnenblumenkerne darüberstreuen.",
+      "Die Seiten einschlagen, den Wrap fest aufrollen und schräg halbieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "low-gi",
+      "quick-win"
+    ],
+    "allergens": [
+      "gluten",
+      "milch"
+    ],
+    "appliances": []
+  },
+  {
+    "id": "rec_7989",
+    "title": "Schwarze-Bohnen-Wrap mit Mais, Avocado und Limetten-Sojaskyr",
+    "calories": 400,
+    "protein": 19,
+    "carbs": 52,
+    "fiber": 16,
+    "fat": 11,
+    "servingSizeGrams": 375,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7989_g07_schwarze_bohnen_wrap_mais_avocado_limette.jpg",
+    "ingredients": [
+      {
+        "name": "Vollkornwrap",
+        "amount": "1 Stück (ca. 65 g)"
+      },
+      {
+        "name": "Schwarze Bohnen (abgetropft)",
+        "amount": "100 g"
+      },
+      {
+        "name": "Mais (abgetropft)",
+        "amount": "2 EL"
+      },
+      {
+        "name": "Avocado",
+        "amount": "1/4 Stück"
+      },
+      {
+        "name": "Tomate",
+        "amount": "1 kleine"
+      },
+      {
+        "name": "Sojaskyr (natur)",
+        "amount": "3 EL"
+      },
+      {
+        "name": "Limettensaft",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Kreuzkümmel",
+        "amount": "1 Prise"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Sojaskyr mit der Hälfte des Limettensafts, Salz und Pfeffer verrühren.",
+      "Schwarze Bohnen mit einer Gabel grob zerdrücken und mit Mais, gewürfelter Tomate, Kreuzkümmel und dem restlichen Limettensaft vermengen, Avocado in Streifen schneiden.",
+      "Den Vollkornwrap mit dem Limetten-Sojaskyr bestreichen, Bohnenmischung und Avocado darauf verteilen, die Seiten einschlagen, fest aufrollen und schräg halbieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "laktosefrei",
+      "ballaststoffreich",
+      "low-gi"
+    ],
+    "allergens": [
+      "gluten",
+      "soja"
+    ],
+    "appliances": []
+  },
+  {
+    "id": "rec_7990",
+    "title": "Thunfisch-Kichererbsen-Bowl mit Paprika, Spinat und Kreuzkümmel",
+    "calories": 380,
+    "protein": 36,
+    "carbs": 30,
+    "fiber": 11,
+    "fat": 13,
+    "servingSizeGrams": 450,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7990_g07_thunfisch_kichererbsen_bowl_paprika_spinat_kreuzkuemmel.jpg",
+    "ingredients": [
+      {
+        "name": "Thunfisch (im eigenen Saft, abgetropft)",
+        "amount": "1 kleine Dose (abgetropft)"
+      },
+      {
+        "name": "Kichererbsen (abgetropft)",
+        "amount": "120 g"
+      },
+      {
+        "name": "Paprika (rot)",
+        "amount": "1/2 Stück"
+      },
+      {
+        "name": "Babyspinat",
+        "amount": "1 große Handvoll"
+      },
+      {
+        "name": "Kirschtomaten",
+        "amount": "6 Stück"
+      },
+      {
+        "name": "Rote Zwiebel",
+        "amount": "1/4 Stück"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Kreuzkümmel, Paprikapulver",
+        "amount": "je 1 Prise"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Paprika würfeln, Kirschtomaten halbieren und rote Zwiebel in feine Ringe schneiden.",
+      "Olivenöl mit Zitronensaft, Kreuzkümmel, Paprikapulver, Salz und Pfeffer verrühren und die Kichererbsen darin wenden.",
+      "Babyspinat in eine Schale geben, Kichererbsen, Paprika, Kirschtomaten und Zwiebel daneben anrichten und den Thunfisch in groben Stücken darauflegen."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "ballaststoffreich",
+      "mediterran",
+      "pescetarisch",
+      "low-gi",
+      "quick-win"
+    ],
+    "allergens": [
+      "fisch"
+    ],
+    "appliances": []
+  },
+  {
+    "id": "rec_7991",
+    "title": "Thunfisch-Bowl mit weißen Bohnen, Radicchio, Sellerie und Kapern",
+    "calories": 360,
+    "protein": 37,
+    "carbs": 23,
+    "fiber": 10,
+    "fat": 12,
+    "servingSizeGrams": 380,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7991_g07_thunfisch_bowl_weisse_bohnen_radicchio_sellerie_kapern.jpg",
+    "ingredients": [
+      {
+        "name": "Thunfisch (im eigenen Saft, abgetropft)",
+        "amount": "1 kleine Dose (abgetropft)"
+      },
+      {
+        "name": "Weiße Bohnen (abgetropft)",
+        "amount": "150 g"
+      },
+      {
+        "name": "Radicchio",
+        "amount": "4 Blätter"
+      },
+      {
+        "name": "Staudensellerie",
+        "amount": "1 Stange"
+      },
+      {
+        "name": "Kapern",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Staudensellerie in feine Scheiben schneiden und Radicchio in mundgerechte Stücke zupfen.",
+      "Olivenöl mit Zitronensaft, Salz und Pfeffer verrühren und weiße Bohnen, Sellerie und Kapern damit vermengen.",
+      "Radicchio in eine Schale geben, den Bohnensalat darauf verteilen und den Thunfisch in groben Stücken darauflegen."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "ballaststoffreich",
+      "mediterran",
+      "pescetarisch",
+      "low-gi",
+      "quick-win"
+    ],
+    "allergens": [
+      "fisch",
+      "sellerie",
+      "sulfite"
+    ],
+    "appliances": []
+  },
+  {
+    "id": "rec_7992",
+    "title": "Thunfisch-Mais-Bowl mit Kidneybohnen, Paprika und Avocado",
+    "calories": 355,
+    "protein": 33,
+    "carbs": 30,
+    "fiber": 13,
+    "fat": 10,
+    "servingSizeGrams": 395,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7992_g07_thunfisch_mais_bowl_kidneybohnen_paprika_avocado.jpg",
+    "ingredients": [
+      {
+        "name": "Thunfisch (im eigenen Saft, abgetropft)",
+        "amount": "1 kleine Dose (abgetropft)"
+      },
+      {
+        "name": "Kidneybohnen (abgetropft)",
+        "amount": "100 g"
+      },
+      {
+        "name": "Mais (abgetropft)",
+        "amount": "3 EL"
+      },
+      {
+        "name": "Paprika (rot)",
+        "amount": "1/2 Stück"
+      },
+      {
+        "name": "Avocado",
+        "amount": "1/3 Stück"
+      },
+      {
+        "name": "Limettensaft",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Koriander (frisch)",
+        "amount": "1 EL, gehackt"
+      },
+      {
+        "name": "Chiliflocken",
+        "amount": "1 Prise"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Paprika und Avocado würfeln und Koriander hacken.",
+      "Kidneybohnen, Mais und Paprika mit Limettensaft, Chiliflocken, Salz und Pfeffer vermengen.",
+      "Die Bohnenmischung in eine Schale geben, Thunfisch und Avocado darauf anrichten und mit Koriander bestreuen."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "ballaststoffreich",
+      "pescetarisch",
+      "low-gi"
+    ],
+    "allergens": [
+      "fisch"
+    ],
+    "appliances": []
+  },
+  {
+    "id": "rec_7993",
+    "title": "Asia-Thunfisch-Bowl mit Mango, Rotkohl, Erdnüssen und Sesam",
+    "calories": 370,
+    "protein": 33,
+    "carbs": 22,
+    "fiber": 8,
+    "fat": 16,
+    "servingSizeGrams": 410,
+    "prepTimeMinutes": 15,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7993_g07_asia_thunfisch_bowl_mango_rotkohl_erdnuesse.jpg",
+    "ingredients": [
+      {
+        "name": "Thunfisch (im eigenen Saft, abgetropft)",
+        "amount": "1 kleine Dose (abgetropft)"
+      },
+      {
+        "name": "Rotkohl",
+        "amount": "60 g"
+      },
+      {
+        "name": "Karotte",
+        "amount": "1 kleine"
+      },
+      {
+        "name": "Mango",
+        "amount": "1/4 Stück"
+      },
+      {
+        "name": "Gurke",
+        "amount": "1 Stück (ca. 6 cm)"
+      },
+      {
+        "name": "Erdnüsse (ungesalzen)",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Sesam",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Sojasauce",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Limettensaft",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Sesamöl",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Frühlingszwiebel",
+        "amount": "1 Stück"
+      }
+    ],
+    "instructions": [
+      "Rotkohl fein hobeln, Karotte in feine Streifen schneiden, Mango und Gurke würfeln und Frühlingszwiebel in Ringe schneiden.",
+      "Sojasauce mit Limettensaft und Sesamöl verrühren und Erdnüsse grob hacken.",
+      "Rotkohl, Karotte, Mango und Gurke in einer Schale anrichten, den Thunfisch daraufgeben, mit dem Dressing beträufeln und mit Erdnüssen, Sesam und Frühlingszwiebel bestreuen."
+    ],
+    "dietTags": [
+      "laktosefrei",
+      "high-protein",
+      "pescetarisch"
+    ],
+    "allergens": [
+      "gluten",
+      "fisch",
+      "soja",
+      "sesam",
+      "erdnuss"
+    ],
+    "appliances": []
+  },
+  {
+    "id": "rec_7994",
+    "title": "Räucherlachs-Bowl mit Rotkohl, Apfel, Avocado und Pumpernickel",
+    "calories": 415,
+    "protein": 29,
+    "carbs": 34,
+    "fiber": 11,
+    "fat": 16,
+    "servingSizeGrams": 395,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7994_g07_raeucherlachs_bowl_rotkohl_apfel_avocado_pumpernickel.jpg",
+    "ingredients": [
+      {
+        "name": "Räucherlachs",
+        "amount": "80 g"
+      },
+      {
+        "name": "Pumpernickel",
+        "amount": "1 Scheibe"
+      },
+      {
+        "name": "Rotkohl",
+        "amount": "70 g"
+      },
+      {
+        "name": "Apfel",
+        "amount": "1/2 kleiner"
+      },
+      {
+        "name": "Avocado",
+        "amount": "1/3 Stück"
+      },
+      {
+        "name": "Kapern",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Skyr",
+        "amount": "3 EL"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Rotkohl fein hobeln, Apfel in feine Stifte schneiden und beides mit Zitronensaft, Salz und Pfeffer vermengen.",
+      "Avocado in Spalten und Pumpernickel in kleine Würfel schneiden.",
+      "Rotkohl-Apfel-Salat, Avocado und Pumpernickel in einer Schale anrichten, den Räucherlachs locker darauflegen und mit Skyr und Kapern servieren."
+    ],
+    "dietTags": [
+      "ballaststoffreich",
+      "pescetarisch",
+      "low-gi",
+      "quick-win"
+    ],
+    "allergens": [
+      "gluten",
+      "milch",
+      "fisch",
+      "sulfite"
+    ],
+    "appliances": []
+  },
+  {
+    "id": "rec_7995",
+    "title": "Räucherlachs-Linsen-Bowl mit Apfel, Rucola und Senf-Dressing",
+    "calories": 410,
+    "protein": 28,
+    "carbs": 32,
+    "fiber": 10,
+    "fat": 17,
+    "servingSizeGrams": 375,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7995_g07_raeucherlachs_linsen_bowl_apfel_rucola_senf.jpg",
+    "ingredients": [
+      {
+        "name": "Räucherlachs",
+        "amount": "70 g"
+      },
+      {
+        "name": "Linsen (gegart, abgetropft)",
+        "amount": "150 g"
+      },
+      {
+        "name": "Apfel",
+        "amount": "1/2 Stück"
+      },
+      {
+        "name": "Rucola",
+        "amount": "1 große Handvoll"
+      },
+      {
+        "name": "Rote Zwiebel",
+        "amount": "1/4 Stück"
+      },
+      {
+        "name": "Senf (mittelscharf)",
+        "amount": "1 1/2 TL"
+      },
+      {
+        "name": "Apfelessig",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Rapsöl",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Senf mit Apfelessig, Rapsöl, Salz und Pfeffer zu einem Dressing verrühren.",
+      "Linsen abspülen und abtropfen lassen, Apfel würfeln, rote Zwiebel fein würfeln und alles mit dem Dressing vermengen.",
+      "Rucola in eine Schale geben, den Linsensalat darauf verteilen und den Räucherlachs locker darauflegen."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "ballaststoffreich",
+      "pescetarisch",
+      "low-gi",
+      "quick-win"
+    ],
+    "allergens": [
+      "fisch",
+      "senf",
+      "sulfite"
+    ],
+    "appliances": []
+  },
+  {
+    "id": "rec_7996",
+    "title": "Räucherlachs-Bowl mit Riesenbohnen, Fenchel und Orange",
+    "calories": 410,
+    "protein": 28,
+    "carbs": 33,
+    "fiber": 14,
+    "fat": 16,
+    "servingSizeGrams": 440,
+    "prepTimeMinutes": 15,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7996_g07_raeucherlachs_bowl_riesenbohnen_fenchel_orange.jpg",
+    "ingredients": [
+      {
+        "name": "Räucherlachs",
+        "amount": "70 g"
+      },
+      {
+        "name": "Riesenbohnen (abgetropft)",
+        "amount": "150 g"
+      },
+      {
+        "name": "Fenchel",
+        "amount": "1/3 Knolle"
+      },
+      {
+        "name": "Orange",
+        "amount": "1 kleine"
+      },
+      {
+        "name": "Feldsalat",
+        "amount": "1 Handvoll"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Fenchel sehr fein hobeln, die Orange schälen und in Scheiben schneiden.",
+      "Olivenöl mit Zitronensaft, Salz und Pfeffer verrühren und Riesenbohnen und Fenchel damit vermengen.",
+      "Feldsalat in eine Schale geben, Bohnen-Fenchel-Salat und Orangenscheiben darauf anrichten und den Räucherlachs locker darauflegen."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "ballaststoffreich",
+      "mediterran",
+      "pescetarisch",
+      "low-gi"
+    ],
+    "allergens": [
+      "fisch"
+    ],
+    "appliances": []
+  },
+  {
+    "id": "rec_7997",
+    "title": "Thunfisch-Linsen-Bowl mit Tomate, Rucola und Petersilie",
+    "calories": 360,
+    "protein": 36,
+    "carbs": 26,
+    "fiber": 10,
+    "fat": 10,
+    "servingSizeGrams": 430,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7997_g07_thunfisch_linsen_bowl_tomate_rucola_petersilie.jpg",
+    "ingredients": [
+      {
+        "name": "Thunfisch (im eigenen Saft, abgetropft)",
+        "amount": "1 kleine Dose (abgetropft)"
+      },
+      {
+        "name": "Linsen (gegart, abgetropft)",
+        "amount": "150 g"
+      },
+      {
+        "name": "Tomate",
+        "amount": "1 große"
+      },
+      {
+        "name": "Rucola",
+        "amount": "1 Handvoll"
+      },
+      {
+        "name": "Rote Zwiebel",
+        "amount": "1/4 Stück"
+      },
+      {
+        "name": "Petersilie (frisch)",
+        "amount": "2 EL, gehackt"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Rotweinessig",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Linsen abspülen und abtropfen lassen, Tomate würfeln, rote Zwiebel fein würfeln und Petersilie hacken.",
+      "Olivenöl mit Rotweinessig, Salz und Pfeffer verrühren und mit Linsen, Tomate, Zwiebel und Petersilie vermengen.",
+      "Rucola in eine Schale geben, den Linsensalat darauf verteilen und den Thunfisch in groben Stücken darauflegen."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "ballaststoffreich",
+      "mediterran",
+      "pescetarisch",
+      "low-gi",
+      "quick-win"
+    ],
+    "allergens": [
+      "fisch",
+      "sulfite"
+    ],
+    "appliances": []
+  },
+  {
+    "id": "rec_7998",
+    "title": "Räucherlachs-Bowl mit Nori, Gurke, Avocado und Sesam",
+    "calories": 415,
+    "protein": 30,
+    "carbs": 21,
+    "fiber": 12,
+    "fat": 23,
+    "servingSizeGrams": 375,
+    "prepTimeMinutes": 15,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7998_g07_raeucherlachs_bowl_nori_gurke_avocado_sesam.jpg",
+    "ingredients": [
+      {
+        "name": "Räucherlachs",
+        "amount": "90 g"
+      },
+      {
+        "name": "Kichererbsen (abgetropft)",
+        "amount": "80 g"
+      },
+      {
+        "name": "Gurke",
+        "amount": "1/4 Gurke"
+      },
+      {
+        "name": "Avocado",
+        "amount": "1/3 Stück"
+      },
+      {
+        "name": "Radieschen",
+        "amount": "4 Stück"
+      },
+      {
+        "name": "Nori-Blatt",
+        "amount": "1/2 Blatt"
+      },
+      {
+        "name": "Sesam",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Sojasauce",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Reisessig",
+        "amount": "2 TL"
+      }
+    ],
+    "instructions": [
+      "Gurke würfeln, Radieschen in dünne Scheiben schneiden, Avocado in Spalten schneiden und das Nori-Blatt in feine Streifen schneiden.",
+      "Sojasauce mit Reisessig verrühren und Kichererbsen und Gurke damit vermengen.",
+      "Kichererbsen, Gurke, Radieschen und Avocado in einer Schale anrichten, den Räucherlachs darauflegen und mit Nori und Sesam bestreuen."
+    ],
+    "dietTags": [
+      "laktosefrei",
+      "high-protein",
+      "ballaststoffreich",
+      "pescetarisch",
+      "low-gi"
+    ],
+    "allergens": [
+      "gluten",
+      "fisch",
+      "soja",
+      "sesam",
+      "sulfite"
+    ],
+    "appliances": []
+  },
+  {
+    "id": "rec_7999",
+    "title": "Thunfisch-Bowl mit Borlottibohnen, Rote Bete, Feldsalat und Walnüssen",
+    "calories": 390,
+    "protein": 35,
+    "carbs": 27,
+    "fiber": 11,
+    "fat": 14,
+    "servingSizeGrams": 360,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7999_g07_thunfisch_bowl_borlotti_rote_bete_feldsalat_walnuss.jpg",
+    "ingredients": [
+      {
+        "name": "Thunfisch (im eigenen Saft, abgetropft)",
+        "amount": "1 kleine Dose (abgetropft)"
+      },
+      {
+        "name": "Borlottibohnen (abgetropft)",
+        "amount": "120 g"
+      },
+      {
+        "name": "Rote Bete (gekocht, vakuumverpackt)",
+        "amount": "1 Knolle"
+      },
+      {
+        "name": "Feldsalat",
+        "amount": "1 Handvoll"
+      },
+      {
+        "name": "Walnüsse",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Apfelessig",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Rapsöl",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Rote Bete würfeln und Walnüsse grob hacken.",
+      "Apfelessig mit Rapsöl, Salz und Pfeffer verrühren und Borlottibohnen und Rote Bete damit vermengen.",
+      "Feldsalat in eine Schale geben, den Bohnen-Rote-Bete-Salat darauf verteilen, den Thunfisch daraufsetzen und mit Walnüssen bestreuen."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "ballaststoffreich",
+      "pescetarisch",
+      "quick-win"
+    ],
+    "allergens": [
+      "fisch",
+      "schalenfruechte",
+      "sulfite"
+    ],
+    "appliances": []
+  },
+  {
+    "id": "rec_8000",
+    "title": "Roastbeef-Salat mit Birne, Rucola, Radicchio und Walnüssen",
+    "calories": 420,
+    "protein": 28,
+    "carbs": 35,
+    "fiber": 8,
+    "fat": 19,
+    "servingSizeGrams": 345,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8000_g07_roastbeef_salat_birne_rucola_radicchio_walnuss.jpg",
+    "ingredients": [
+      {
+        "name": "Roastbeef (Aufschnitt)",
+        "amount": "100 g"
+      },
+      {
+        "name": "Birne",
+        "amount": "1 kleine"
+      },
+      {
+        "name": "Rucola",
+        "amount": "1 große Handvoll"
+      },
+      {
+        "name": "Radicchio",
+        "amount": "4 Blätter"
+      },
+      {
+        "name": "Walnüsse",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Vollkornbrot",
+        "amount": "1 Scheibe"
+      },
+      {
+        "name": "Balsamico",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Birne vierteln, entkernen und in dünne Spalten schneiden, Radicchio zupfen und Walnüsse grob hacken.",
+      "Balsamico mit Olivenöl, Salz und Pfeffer verrühren und Rucola, Radicchio und Birne damit vermengen.",
+      "Den Salat auf einem Teller anrichten, das Roastbeef locker darauflegen, mit Walnüssen bestreuen und mit dem Vollkornbrot servieren."
+    ],
+    "dietTags": [
+      "laktosefrei",
+      "quick-win"
+    ],
+    "allergens": [
+      "gluten",
+      "schalenfruechte",
+      "sulfite"
+    ],
+    "appliances": []
+  },
+  {
+    "id": "rec_8001",
+    "title": "Bresaola-Salat mit Artischocken, Kichererbsen und Zitrone",
+    "calories": 370,
+    "protein": 32,
+    "carbs": 30,
+    "fiber": 14,
+    "fat": 13,
+    "servingSizeGrams": 410,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8001_g07_bresaola_salat_artischocken_kichererbsen_zitrone.jpg",
+    "ingredients": [
+      {
+        "name": "Bresaola (Rind)",
+        "amount": "60 g"
+      },
+      {
+        "name": "Artischockenherzen (Glas, abgetropft)",
+        "amount": "100 g"
+      },
+      {
+        "name": "Kichererbsen (abgetropft)",
+        "amount": "120 g"
+      },
+      {
+        "name": "Rucola",
+        "amount": "1 große Handvoll"
+      },
+      {
+        "name": "Kirschtomaten",
+        "amount": "6 Stück"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Artischockenherzen vierteln und Kirschtomaten halbieren.",
+      "Olivenöl mit Zitronensaft, Salz und Pfeffer verrühren und Kichererbsen, Artischocken und Kirschtomaten damit vermengen.",
+      "Rucola auf einem Teller verteilen, den Kichererbsensalat darauf anrichten und die Bresaola-Scheiben locker darüberlegen."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "ballaststoffreich",
+      "low-gi",
+      "quick-win"
+    ],
+    "allergens": [
+      "sulfite"
+    ],
+    "appliances": []
+  },
+  {
+    "id": "rec_8002",
+    "title": "Hähnchen-Salat mit Rotkohl, Orange, Kürbiskernen und Senf-Joghurt",
+    "calories": 375,
+    "protein": 36,
+    "carbs": 36,
+    "fiber": 9,
+    "fat": 9,
+    "servingSizeGrams": 440,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8002_g07_haehnchen_salat_rotkohl_orange_kuerbiskerne_senf.jpg",
+    "ingredients": [
+      {
+        "name": "Hähnchenbrustaufschnitt",
+        "amount": "100 g"
+      },
+      {
+        "name": "Rotkohl",
+        "amount": "80 g"
+      },
+      {
+        "name": "Orange",
+        "amount": "1 kleine"
+      },
+      {
+        "name": "Romanasalat",
+        "amount": "3 Blätter"
+      },
+      {
+        "name": "Kürbiskerne",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Griechischer Joghurt (0,2 % Fett)",
+        "amount": "2 EL"
+      },
+      {
+        "name": "Senf (mittelscharf)",
+        "amount": "1 1/2 TL"
+      },
+      {
+        "name": "Vollkornbrot",
+        "amount": "1 Scheibe"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Rotkohl fein hobeln, Orange schälen und würfeln und Romanasalat in Streifen schneiden.",
+      "Joghurt mit Senf, Salz und Pfeffer verrühren und Rotkohl, Orange und Romanasalat damit vermengen.",
+      "Den Salat auf einem Teller anrichten, den Hähnchenbrustaufschnitt in Streifen daraufgeben, mit Kürbiskernen bestreuen und mit dem Vollkornbrot servieren."
+    ],
+    "dietTags": [
+      "high-protein",
+      "quick-win"
+    ],
+    "allergens": [
+      "gluten",
+      "milch",
+      "senf",
+      "sulfite"
+    ],
+    "appliances": []
+  },
+  {
+    "id": "rec_8003",
+    "title": "Puten-Curry-Salat mit Mango, Kichererbsen und Eisberg",
+    "calories": 370,
+    "protein": 36,
+    "carbs": 35,
+    "fiber": 10,
+    "fat": 10,
+    "servingSizeGrams": 425,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8003_g07_puten_curry_salat_mango_kichererbsen_eisberg.jpg",
+    "ingredients": [
+      {
+        "name": "Putenbrust-Aufschnitt",
+        "amount": "100 g"
+      },
+      {
+        "name": "Kichererbsen (abgetropft)",
+        "amount": "100 g"
+      },
+      {
+        "name": "Mango",
+        "amount": "1/3 Stück"
+      },
+      {
+        "name": "Eisbergsalat",
+        "amount": "1/6 Kopf"
+      },
+      {
+        "name": "Griechischer Joghurt (0,2 % Fett)",
+        "amount": "3 EL"
+      },
+      {
+        "name": "Currypulver",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Frühlingszwiebel",
+        "amount": "1 Stück"
+      },
+      {
+        "name": "Mandelblättchen",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Joghurt mit Currypulver, Salz und Pfeffer zu einem Dressing verrühren.",
+      "Putenbrust-Aufschnitt in Streifen schneiden, Mango würfeln, Frühlingszwiebel in Ringe schneiden und alles mit den Kichererbsen und dem Dressing vermengen.",
+      "Eisbergsalat in Streifen schneiden, auf einem Teller verteilen, den Curry-Salat darauf anrichten und mit Mandelblättchen bestreuen."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "high-protein",
+      "ballaststoffreich",
+      "quick-win"
+    ],
+    "allergens": [
+      "milch",
+      "schalenfruechte"
+    ],
+    "appliances": []
+  },
+  {
+    "id": "rec_8004",
+    "title": "Garnelen-Salat mit Limabohnen, Zuckerschoten, Radieschen und Limette",
+    "calories": 320,
+    "protein": 34,
+    "carbs": 24,
+    "fiber": 12,
+    "fat": 10,
+    "servingSizeGrams": 410,
+    "prepTimeMinutes": 15,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8004_g07_garnelen_salat_limabohnen_zuckerschoten_radieschen.jpg",
+    "ingredients": [
+      {
+        "name": "Garnelen (gegart, geschält)",
+        "amount": "120 g"
+      },
+      {
+        "name": "Limabohnen (abgetropft)",
+        "amount": "120 g"
+      },
+      {
+        "name": "Zuckerschoten",
+        "amount": "1 Handvoll"
+      },
+      {
+        "name": "Radieschen",
+        "amount": "5 Stück"
+      },
+      {
+        "name": "Romanasalat",
+        "amount": "3 Blätter"
+      },
+      {
+        "name": "Limettensaft",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Dill (frisch)",
+        "amount": "1 EL, gehackt"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Zuckerschoten schräg in feine Streifen schneiden, Radieschen in dünne Scheiben schneiden und Romanasalat zupfen.",
+      "Olivenöl mit Limettensaft, Dill, Salz und Pfeffer verrühren und Garnelen, Limabohnen, Zuckerschoten und Radieschen damit vermengen.",
+      "Romanasalat auf einem Teller verteilen und den Garnelensalat darauf anrichten."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "kalorienarm",
+      "ballaststoffreich",
+      "mediterran",
+      "pescetarisch",
+      "low-gi",
+      "volumenreich"
+    ],
+    "allergens": [
+      "krebstiere",
+      "sulfite"
+    ],
+    "appliances": []
+  },
+  {
+    "id": "rec_8005",
+    "title": "Krabben-Cocktail-Salat mit Avocado, Eisberg und Vollkornbrot",
+    "calories": 370,
+    "protein": 31,
+    "carbs": 32,
+    "fiber": 11,
+    "fat": 12,
+    "servingSizeGrams": 425,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8005_g07_krabben_cocktail_salat_avocado_eisberg.jpg",
+    "ingredients": [
+      {
+        "name": "Nordseekrabben (gegart, geschält)",
+        "amount": "100 g"
+      },
+      {
+        "name": "Avocado",
+        "amount": "1/3 Stück"
+      },
+      {
+        "name": "Eisbergsalat",
+        "amount": "1/6 Kopf"
+      },
+      {
+        "name": "Tomate",
+        "amount": "1 kleine"
+      },
+      {
+        "name": "Skyr",
+        "amount": "2 EL"
+      },
+      {
+        "name": "Tomatenmark",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Vollkornbrot",
+        "amount": "1 große Scheibe"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Skyr mit Tomatenmark, Zitronensaft, Salz und Pfeffer zu einer Cocktailsoße verrühren und die Nordseekrabben untermischen.",
+      "Eisbergsalat in feine Streifen schneiden, Avocado und Tomate würfeln.",
+      "Eisbergsalat, Avocado und Tomate auf einem Teller anrichten, den Krabbencocktail daraufgeben und mit dem Vollkornbrot servieren."
+    ],
+    "dietTags": [
+      "high-protein",
+      "ballaststoffreich",
+      "pescetarisch",
+      "quick-win"
+    ],
+    "allergens": [
+      "gluten",
+      "milch",
+      "krebstiere",
+      "sulfite"
+    ],
+    "appliances": []
+  },
+  {
+    "id": "rec_8006",
+    "title": "Räuchermakrelen-Krautsalat mit Spitzkohl, Karotte, Apfel und Roggenbrot",
+    "calories": 395,
+    "protein": 24,
+    "carbs": 38,
+    "fiber": 9,
+    "fat": 15,
+    "servingSizeGrams": 435,
+    "prepTimeMinutes": 15,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8006_g07_raeuchermakrele_krautsalat_spitzkohl_karotte_apfel.jpg",
+    "ingredients": [
+      {
+        "name": "Makrele (geräuchert, ohne Haut)",
+        "amount": "80 g"
+      },
+      {
+        "name": "Spitzkohl",
+        "amount": "120 g"
+      },
+      {
+        "name": "Karotte",
+        "amount": "1 kleine"
+      },
+      {
+        "name": "Apfel",
+        "amount": "1/2 kleiner"
+      },
+      {
+        "name": "Joghurt (1,5 % Fett)",
+        "amount": "2 EL"
+      },
+      {
+        "name": "Senf (mittelscharf)",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Apfelessig",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Roggenvollkornbrot",
+        "amount": "1 Scheibe"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Spitzkohl in sehr feine Streifen schneiden, Karotte und Apfel grob raspeln.",
+      "Joghurt mit Senf, Apfelessig, Salz und Pfeffer verrühren, mit Spitzkohl, Karotte und Apfel vermengen und kurz durchziehen lassen.",
+      "Die Makrele in grobe Stücke zupfen, auf dem Krautsalat anrichten und mit dem Roggenvollkornbrot servieren."
+    ],
+    "dietTags": [
+      "pescetarisch"
+    ],
+    "allergens": [
+      "gluten",
+      "milch",
+      "fisch",
+      "senf",
+      "sulfite"
+    ],
+    "appliances": []
+  },
+  {
+    "id": "rec_8007",
+    "title": "Räucherforellen-Salat mit Gurke, Fenchel, Bohnen und Knäckebrot",
+    "calories": 365,
+    "protein": 36,
+    "carbs": 37,
+    "fiber": 12,
+    "fat": 7,
+    "servingSizeGrams": 415,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8007_g07_raeucherforelle_salat_gurke_fenchel_bohnen_knaecke.jpg",
+    "ingredients": [
+      {
+        "name": "Räucherforellenfilet",
+        "amount": "1 Filet (ca. 90 g)"
+      },
+      {
+        "name": "Weiße Bohnen (abgetropft)",
+        "amount": "100 g"
+      },
+      {
+        "name": "Gurke",
+        "amount": "1/4 Gurke"
+      },
+      {
+        "name": "Fenchel",
+        "amount": "1/4 Knolle"
+      },
+      {
+        "name": "Skyr",
+        "amount": "2 EL"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Dill (frisch)",
+        "amount": "1 EL, gehackt"
+      },
+      {
+        "name": "Knäckebrot",
+        "amount": "3 Scheiben"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Gurke halbieren und in Scheiben schneiden und Fenchel sehr fein hobeln.",
+      "Skyr mit Zitronensaft, Dill, Salz und Pfeffer verrühren und mit weißen Bohnen, Gurke und Fenchel vermengen.",
+      "Den Salat auf einem Teller anrichten, die Räucherforelle in Stücken daraufgeben und mit dem Knäckebrot servieren."
+    ],
+    "dietTags": [
+      "high-protein",
+      "ballaststoffreich",
+      "pescetarisch",
+      "quick-win"
+    ],
+    "allergens": [
+      "gluten",
+      "milch",
+      "fisch"
+    ],
+    "appliances": []
+  },
+  {
+    "id": "rec_8008",
+    "title": "Sardinen-Brotsalat mit Tomate, Gurke und Kapern",
+    "calories": 385,
+    "protein": 25,
+    "carbs": 36,
+    "fiber": 8,
+    "fat": 15,
+    "servingSizeGrams": 440,
+    "prepTimeMinutes": 15,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8008_g07_sardinen_brotsalat_tomate_gurke_kapern.jpg",
+    "ingredients": [
+      {
+        "name": "Sardinen (in Olivenöl, abgetropft)",
+        "amount": "1 Dose (abgetropft)"
+      },
+      {
+        "name": "Vollkornbrot",
+        "amount": "1 große Scheibe"
+      },
+      {
+        "name": "Tomate",
+        "amount": "2 kleine"
+      },
+      {
+        "name": "Gurke",
+        "amount": "1/4 Gurke"
+      },
+      {
+        "name": "Rote Zwiebel",
+        "amount": "1/4 Stück"
+      },
+      {
+        "name": "Kapern",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Basilikum (frisch)",
+        "amount": "einige Blätter"
+      },
+      {
+        "name": "Rotweinessig",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Tomate und Gurke grob würfeln, rote Zwiebel in feine Ringe schneiden und Vollkornbrot in mundgerechte Würfel schneiden.",
+      "Rotweinessig mit Olivenöl, Salz und Pfeffer verrühren, mit Tomate, Gurke, Zwiebel, Kapern und Brotwürfeln vermengen und kurz durchziehen lassen.",
+      "Den Brotsalat auf einem Teller anrichten, die Sardinen darauflegen und mit Basilikum bestreuen."
+    ],
+    "dietTags": [
+      "laktosefrei",
+      "mediterran",
+      "pescetarisch"
+    ],
+    "allergens": [
+      "gluten",
+      "fisch",
+      "sulfite"
+    ],
+    "appliances": []
+  },
+  {
+    "id": "rec_8009",
+    "title": "Matjes-Salat mit Apfel, Gewürzgurke, Joghurt und Roggenbrot",
+    "calories": 360,
+    "protein": 20,
+    "carbs": 37,
+    "fiber": 6,
+    "fat": 14,
+    "servingSizeGrams": 385,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8009_g07_matjes_salat_apfel_gewuerzgurke_joghurt_roggenbrot.jpg",
+    "ingredients": [
+      {
+        "name": "Matjesfilet",
+        "amount": "2 kleine Filets"
+      },
+      {
+        "name": "Apfel",
+        "amount": "1/2 Stück"
+      },
+      {
+        "name": "Gewürzgurke",
+        "amount": "1 große"
+      },
+      {
+        "name": "Rote Zwiebel",
+        "amount": "1/4 Stück"
+      },
+      {
+        "name": "Joghurt (1,5 % Fett)",
+        "amount": "4 EL"
+      },
+      {
+        "name": "Feldsalat",
+        "amount": "1 kleine Handvoll"
+      },
+      {
+        "name": "Dill (frisch)",
+        "amount": "1 EL, gehackt"
+      },
+      {
+        "name": "Roggenvollkornbrot",
+        "amount": "1 Scheibe"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Matjesfilet in mundgerechte Stücke schneiden, Apfel und Gewürzgurke würfeln und rote Zwiebel in feine Ringe schneiden.",
+      "Joghurt mit Dill, Salz und Pfeffer verrühren und Matjes, Apfel, Gewürzgurke und Zwiebel vorsichtig untermischen.",
+      "Feldsalat auf einem Teller verteilen, den Matjes-Salat darauf anrichten und mit dem Roggenvollkornbrot servieren."
+    ],
+    "dietTags": [
+      "pescetarisch",
+      "quick-win"
+    ],
+    "allergens": [
+      "gluten",
+      "milch",
+      "fisch",
+      "sulfite"
+    ],
+    "appliances": []
+  },
+  {
+    "id": "rec_8010",
+    "title": "Mezze-Teller mit Hummus, Labneh, Gurke, Oliven und Pita",
+    "calories": 545,
+    "protein": 20,
+    "carbs": 53,
+    "fiber": 13,
+    "fat": 28,
+    "servingSizeGrams": 425,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8010_g07_mezze_teller_hummus_labneh_gurke_oliven_pita.jpg",
+    "ingredients": [
+      {
+        "name": "Hummus",
+        "amount": "3 EL"
+      },
+      {
+        "name": "Labneh",
+        "amount": "3 EL"
+      },
+      {
+        "name": "Kichererbsen (abgetropft)",
+        "amount": "60 g"
+      },
+      {
+        "name": "Gurke",
+        "amount": "1/4 Gurke"
+      },
+      {
+        "name": "Kirschtomaten",
+        "amount": "6 Stück"
+      },
+      {
+        "name": "Schwarze Oliven",
+        "amount": "5 Stück"
+      },
+      {
+        "name": "Vollkornpita",
+        "amount": "1 Stück"
+      },
+      {
+        "name": "Minze (frisch)",
+        "amount": "einige Blätter"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1 TL"
+      }
+    ],
+    "instructions": [
+      "Gurke in Stifte schneiden, Kirschtomaten halbieren und Vollkornpita in Dreiecke schneiden.",
+      "Hummus und Labneh nebeneinander auf einen Teller streichen, die Kichererbsen auf den Hummus geben und alles mit Olivenöl beträufeln.",
+      "Gurke, Kirschtomaten, Oliven und Pita dazulegen und mit Minze bestreuen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "ballaststoffreich"
+    ],
+    "allergens": [
+      "gluten",
+      "milch",
+      "sesam"
+    ],
+    "appliances": []
+  },
+  {
+    "id": "rec_8011",
+    "title": "Veganer Mezze-Teller mit Ezme, Hummus, Kichererbsen und Fladenbrot",
+    "calories": 500,
+    "protein": 18,
+    "carbs": 63,
+    "fiber": 13,
+    "fat": 19,
+    "servingSizeGrams": 410,
+    "prepTimeMinutes": 15,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8011_g07_veganer_mezze_teller_ezme_hummus_kichererbsen.jpg",
+    "ingredients": [
+      {
+        "name": "Hummus",
+        "amount": "3 EL"
+      },
+      {
+        "name": "Kichererbsen (abgetropft)",
+        "amount": "100 g"
+      },
+      {
+        "name": "Tomate",
+        "amount": "1 mittelgroße"
+      },
+      {
+        "name": "Paprika (grün)",
+        "amount": "1/2 kleine"
+      },
+      {
+        "name": "Rote Zwiebel",
+        "amount": "1/4 Stück"
+      },
+      {
+        "name": "Paprikamark (Biber Salçası)",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Granatapfelsirup",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Petersilie (frisch)",
+        "amount": "2 EL, gehackt"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Fladenbrot",
+        "amount": "1 Stück (ca. 50 g)"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Tomate, Paprika und rote Zwiebel sehr fein hacken und Petersilie fein schneiden.",
+      "Für die Ezme das Gemüse mit Paprikamark, Granatapfelsirup, Olivenöl, Petersilie, Salz und Pfeffer verrühren.",
+      "Ezme, Hummus und Kichererbsen nebeneinander auf einem Teller anrichten und mit dem Fladenbrot servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "laktosefrei",
+      "ballaststoffreich",
+      "mediterran"
+    ],
+    "allergens": [
+      "gluten",
+      "sesam"
+    ],
+    "appliances": []
+  },
+  {
+    "id": "rec_8012",
+    "title": "Feta-Mezze-Teller mit Riesenbohnen, Peperoni und Pita",
+    "calories": 465,
+    "protein": 27,
+    "carbs": 47,
+    "fiber": 13,
+    "fat": 18,
+    "servingSizeGrams": 450,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8012_g07_feta_mezze_teller_riesenbohnen_peperoni_pita.jpg",
+    "ingredients": [
+      {
+        "name": "Feta light",
+        "amount": "70 g"
+      },
+      {
+        "name": "Riesenbohnen (abgetropft)",
+        "amount": "120 g"
+      },
+      {
+        "name": "Gurke",
+        "amount": "1/4 Gurke"
+      },
+      {
+        "name": "Tomate",
+        "amount": "1 kleine"
+      },
+      {
+        "name": "Peperoni (mild, eingelegt)",
+        "amount": "3 Stück"
+      },
+      {
+        "name": "Schwarze Oliven",
+        "amount": "5 Stück"
+      },
+      {
+        "name": "Vollkornpita",
+        "amount": "1 kleine"
+      },
+      {
+        "name": "Dill (frisch)",
+        "amount": "1 EL, gehackt"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "1 TL"
+      }
+    ],
+    "instructions": [
+      "Riesenbohnen mit Olivenöl, Zitronensaft und Dill vermengen.",
+      "Feta in Würfel, Gurke in Scheiben und Tomate in Spalten schneiden und Vollkornpita in Dreiecke schneiden.",
+      "Bohnen, Feta, Gurke, Tomate, Peperoni, Oliven und Pita nebeneinander auf einem Teller anrichten."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "ballaststoffreich",
+      "low-gi"
+    ],
+    "allergens": [
+      "gluten",
+      "milch",
+      "sulfite"
+    ],
+    "appliances": []
+  },
+  {
+    "id": "rec_8013",
+    "title": "Labneh-Mezze mit Granatapfel, Walnüssen, Radieschen und Fladenbrot",
+    "calories": 485,
+    "protein": 20,
+    "carbs": 56,
+    "fiber": 11,
+    "fat": 20,
+    "servingSizeGrams": 405,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8013_g07_labneh_mezze_granatapfel_walnuss_radieschen.jpg",
+    "ingredients": [
+      {
+        "name": "Labneh",
+        "amount": "4 EL"
+      },
+      {
+        "name": "Kichererbsen (abgetropft)",
+        "amount": "100 g"
+      },
+      {
+        "name": "Radieschen",
+        "amount": "6 Stück"
+      },
+      {
+        "name": "Gurke",
+        "amount": "1 Stück (ca. 6 cm)"
+      },
+      {
+        "name": "Granatapfelkerne",
+        "amount": "2 EL"
+      },
+      {
+        "name": "Walnüsse",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Minze (frisch)",
+        "amount": "einige Blätter"
+      },
+      {
+        "name": "Fladenbrot",
+        "amount": "1 Stück (ca. 50 g)"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Radieschen vierteln, Gurke würfeln und Walnüsse grob hacken.",
+      "Kichererbsen mit Radieschen, Gurke, Minze, Salz und Pfeffer vermengen.",
+      "Labneh auf einen Teller streichen, mit Granatapfelkernen und Walnüssen bestreuen, den Kichererbsensalat dazugeben und mit dem Fladenbrot servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "ballaststoffreich"
+    ],
+    "allergens": [
+      "gluten",
+      "milch",
+      "schalenfruechte"
+    ],
+    "appliances": []
+  },
+  {
+    "id": "rec_8014",
+    "title": "Veganer Mezze-Teller mit Augenbohnen-Piyaz, Ajvar und Pita",
+    "calories": 545,
+    "protein": 21,
+    "carbs": 68,
+    "fiber": 16,
+    "fat": 20,
+    "servingSizeGrams": 425,
+    "prepTimeMinutes": 15,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8014_g07_veganer_mezze_teller_augenbohnen_piyaz_ajvar.jpg",
+    "ingredients": [
+      {
+        "name": "Augenbohnen (gegart, abgetropft)",
+        "amount": "150 g"
+      },
+      {
+        "name": "Rote Zwiebel",
+        "amount": "1/2 kleine"
+      },
+      {
+        "name": "Petersilie (frisch)",
+        "amount": "2 EL, gehackt"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Tomate",
+        "amount": "1 kleine"
+      },
+      {
+        "name": "Ajvar",
+        "amount": "2 EL"
+      },
+      {
+        "name": "Hummus",
+        "amount": "2 EL"
+      },
+      {
+        "name": "Vollkornpita",
+        "amount": "1 Stück"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Rote Zwiebel in feine Halbringe schneiden, Tomate würfeln und Petersilie hacken.",
+      "Für den Piyaz die Augenbohnen mit Zwiebel, Tomate, Petersilie, Zitronensaft, Olivenöl, Salz und Pfeffer vermengen.",
+      "Piyaz, Ajvar und Hummus nebeneinander auf einem Teller anrichten und die Vollkornpita in Dreiecken dazulegen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "laktosefrei",
+      "ballaststoffreich",
+      "mediterran",
+      "low-gi"
+    ],
+    "allergens": [
+      "gluten",
+      "sesam",
+      "sulfite"
+    ],
+    "appliances": []
+  },
+  {
+    "id": "rec_8015",
+    "title": "Levante-Teller mit Lupinen, Hummus, Oliven und Pita",
+    "calories": 460,
+    "protein": 30,
+    "carbs": 48,
+    "fiber": 15,
+    "fat": 15,
+    "servingSizeGrams": 415,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8015_g07_levante_teller_lupinen_hummus_oliven_pita.jpg",
+    "ingredients": [
+      {
+        "name": "Lupinenkerne (Glas, abgetropft)",
+        "amount": "120 g"
+      },
+      {
+        "name": "Hummus",
+        "amount": "2 1/2 EL"
+      },
+      {
+        "name": "Schwarze Oliven",
+        "amount": "5 Stück"
+      },
+      {
+        "name": "Tomate",
+        "amount": "1 kleine"
+      },
+      {
+        "name": "Gurke",
+        "amount": "1/4 Gurke"
+      },
+      {
+        "name": "Vollkornpita",
+        "amount": "1 Stück"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Kreuzkümmel",
+        "amount": "1 Prise"
+      },
+      {
+        "name": "Petersilie (frisch)",
+        "amount": "1 EL, gehackt"
+      }
+    ],
+    "instructions": [
+      "Lupinenkerne abspülen, abtropfen lassen und mit Zitronensaft, Kreuzkümmel und Petersilie vermengen.",
+      "Tomate und Gurke in Spalten schneiden und Vollkornpita in Dreiecke schneiden.",
+      "Lupinen, Hummus, Oliven, Tomate, Gurke und Pita nebeneinander auf einem Teller anrichten."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "laktosefrei",
+      "high-protein",
+      "ballaststoffreich"
+    ],
+    "allergens": [
+      "gluten",
+      "sesam",
+      "lupinen"
+    ],
+    "appliances": []
+  },
+  {
+    "id": "rec_8016",
+    "title": "Mezze mit Linsen-Salat, Cacık und Pita",
+    "calories": 440,
+    "protein": 27,
+    "carbs": 53,
+    "fiber": 12,
+    "fat": 11,
+    "servingSizeGrams": 440,
+    "prepTimeMinutes": 15,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8016_g07_mezze_linsen_salat_cacik_pita.jpg",
+    "ingredients": [
+      {
+        "name": "Linsen (gegart, abgetropft)",
+        "amount": "150 g"
+      },
+      {
+        "name": "Paprikamark (Biber Salçası)",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Frühlingszwiebel",
+        "amount": "1 Stück"
+      },
+      {
+        "name": "Petersilie (frisch)",
+        "amount": "2 EL, gehackt"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Griechischer Joghurt (0,2 % Fett)",
+        "amount": "5 EL"
+      },
+      {
+        "name": "Gurke",
+        "amount": "1/4 Gurke"
+      },
+      {
+        "name": "Knoblauch",
+        "amount": "1 kleine Zehe"
+      },
+      {
+        "name": "Vollkornpita",
+        "amount": "1 kleine"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Linsen abspülen und abtropfen lassen und mit Paprikamark, Frühlingszwiebel in Ringen, Petersilie, Zitronensaft, Olivenöl, Salz und Pfeffer vermengen.",
+      "Für den Cacık die Gurke fein raspeln, leicht ausdrücken und mit Joghurt, gepresstem Knoblauch und Salz verrühren.",
+      "Linsensalat und Cacık nebeneinander auf einem Teller anrichten und die Vollkornpita in Dreiecken dazulegen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "ballaststoffreich",
+      "mediterran",
+      "low-gi"
+    ],
+    "allergens": [
+      "gluten",
+      "milch"
+    ],
+    "appliances": []
+  },
+  {
+    "id": "rec_8017",
+    "title": "Hüttenkäse-Mezze mit Paprika, Kichererbsen, Dill und Fladenbrot",
+    "calories": 410,
+    "protein": 30,
+    "carbs": 50,
+    "fiber": 8,
+    "fat": 11,
+    "servingSizeGrams": 430,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8017_g07_huettenkaese_mezze_paprika_kichererbsen_dill.jpg",
+    "ingredients": [
+      {
+        "name": "Hüttenkäse",
+        "amount": "150 g"
+      },
+      {
+        "name": "Kichererbsen (abgetropft)",
+        "amount": "80 g"
+      },
+      {
+        "name": "Paprika (rot)",
+        "amount": "1/2 Stück"
+      },
+      {
+        "name": "Gurke",
+        "amount": "1 Stück (ca. 6 cm)"
+      },
+      {
+        "name": "Dill (frisch)",
+        "amount": "1 EL, gehackt"
+      },
+      {
+        "name": "Paprikapulver (edelsüß)",
+        "amount": "1 Prise"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Fladenbrot",
+        "amount": "1 Stück (ca. 50 g)"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Hüttenkäse mit Dill, Salz und Pfeffer verrühren, auf einen Teller streichen, mit Paprikapulver bestäuben und mit Olivenöl beträufeln.",
+      "Paprika und Gurke in Stifte schneiden.",
+      "Kichererbsen, Paprika, Gurke und Fladenbrot neben dem Hüttenkäse anrichten."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "high-protein",
+      "mediterran",
+      "quick-win"
+    ],
+    "allergens": [
+      "gluten",
+      "milch"
+    ],
+    "appliances": []
+  },
+  {
+    "id": "rec_8018",
+    "title": "Veganer Mezze-Teller mit Muhammara-Art, Kichererbsen und Pita",
+    "calories": 465,
+    "protein": 18,
+    "carbs": 57,
+    "fiber": 15,
+    "fat": 18,
+    "servingSizeGrams": 375,
+    "prepTimeMinutes": 15,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8018_g07_veganer_mezze_teller_muhammara_kichererbsen.jpg",
+    "ingredients": [
+      {
+        "name": "Walnüsse",
+        "amount": "2 EL"
+      },
+      {
+        "name": "Paprika (rot)",
+        "amount": "1 kleine"
+      },
+      {
+        "name": "Paprikamark (Biber Salçası)",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Granatapfelsirup",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Kreuzkümmel",
+        "amount": "1 Prise"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Kichererbsen (abgetropft)",
+        "amount": "120 g"
+      },
+      {
+        "name": "Radieschen",
+        "amount": "6 Stück"
+      },
+      {
+        "name": "Petersilie (frisch)",
+        "amount": "1 EL, gehackt"
+      },
+      {
+        "name": "Vollkornpita",
+        "amount": "1 kleine"
+      }
+    ],
+    "instructions": [
+      "Walnüsse und Paprika sehr fein hacken und mit Paprikamark, Granatapfelsirup, Kreuzkümmel und Zitronensaft zu einer groben Paste verrühren.",
+      "Kichererbsen mit geviertelten Radieschen und Petersilie vermengen.",
+      "Muhammara und Kichererbsensalat nebeneinander auf einem Teller anrichten und die Vollkornpita in Dreiecken dazulegen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "laktosefrei",
+      "ballaststoffreich"
+    ],
+    "allergens": [
+      "gluten",
+      "schalenfruechte"
+    ],
+    "appliances": []
+  },
+  {
+    "id": "rec_8019",
+    "title": "Antipasti-Teller mit Mozzarella, Artischocken, weißen Bohnen und Vollkornbrot",
+    "calories": 410,
+    "protein": 27,
+    "carbs": 37,
+    "fiber": 14,
+    "fat": 15,
+    "servingSizeGrams": 425,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8019_g07_antipasti_teller_mozzarella_artischocken_weisse_bohnen.jpg",
+    "ingredients": [
+      {
+        "name": "Mozzarella light",
+        "amount": "80 g"
+      },
+      {
+        "name": "Artischockenherzen (Glas, abgetropft)",
+        "amount": "80 g"
+      },
+      {
+        "name": "Weiße Bohnen (abgetropft)",
+        "amount": "80 g"
+      },
+      {
+        "name": "Kirschtomaten",
+        "amount": "8 Stück"
+      },
+      {
+        "name": "Rucola",
+        "amount": "1 Handvoll"
+      },
+      {
+        "name": "Vollkornbrot",
+        "amount": "1 Scheibe"
+      },
+      {
+        "name": "Basilikum (frisch)",
+        "amount": "einige Blätter"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Balsamico",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Mozzarella in Scheiben schneiden, Artischockenherzen halbieren und Kirschtomaten halbieren.",
+      "Weiße Bohnen mit Olivenöl, Balsamico, Salz und Pfeffer vermengen.",
+      "Rucola, Mozzarella, Artischocken, Kirschtomaten und Bohnen nebeneinander auf einem Teller anrichten, mit Basilikum belegen und mit dem Vollkornbrot servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "ballaststoffreich",
+      "quick-win"
+    ],
+    "allergens": [
+      "gluten",
+      "milch",
+      "sulfite"
+    ],
+    "appliances": []
+  },
+  {
+    "id": "rec_8020",
+    "title": "Linsensalat griechische Art mit Feta, Paprika und Oliven",
+    "calories": 400,
+    "protein": 24,
+    "carbs": 30,
+    "fiber": 12,
+    "fat": 17,
+    "servingSizeGrams": 385,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8020_g07_linsensalat_griechisch_feta_paprika_oliven.jpg",
+    "ingredients": [
+      {
+        "name": "Linsen (gegart, abgetropft)",
+        "amount": "180 g"
+      },
+      {
+        "name": "Feta light",
+        "amount": "50 g"
+      },
+      {
+        "name": "Paprika (gelb)",
+        "amount": "1/2 Stück"
+      },
+      {
+        "name": "Schwarze Oliven",
+        "amount": "5 Stück"
+      },
+      {
+        "name": "Rote Zwiebel",
+        "amount": "1/4 Stück"
+      },
+      {
+        "name": "Rucola",
+        "amount": "1 Handvoll"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Rotweinessig",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Oregano (getrocknet)",
+        "amount": "1 Prise"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Linsen abspülen und abtropfen lassen, Paprika würfeln, rote Zwiebel fein würfeln und Oliven halbieren.",
+      "Olivenöl mit Rotweinessig, Oregano, Salz und Pfeffer verrühren und mit Linsen, Paprika, Zwiebel und Oliven vermengen.",
+      "Den Linsensalat auf Rucola in einer Schale anrichten und den Feta darüberbröseln."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "glutenfrei",
+      "ballaststoffreich",
+      "low-gi",
+      "quick-win"
+    ],
+    "allergens": [
+      "milch",
+      "sulfite"
+    ],
+    "appliances": []
+  },
+  {
+    "id": "rec_8021",
+    "title": "Linsensalat mit Räuchertofu, Apfel und Senf auf Feldsalat",
+    "calories": 410,
+    "protein": 26,
+    "carbs": 32,
+    "fiber": 11,
+    "fat": 18,
+    "servingSizeGrams": 365,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8021_g07_linsensalat_raeuchertofu_apfel_senf_feldsalat.jpg",
+    "ingredients": [
+      {
+        "name": "Linsen (gegart, abgetropft)",
+        "amount": "150 g"
+      },
+      {
+        "name": "Räuchertofu",
+        "amount": "80 g"
+      },
+      {
+        "name": "Apfel",
+        "amount": "1/2 Stück"
+      },
+      {
+        "name": "Feldsalat",
+        "amount": "1 Handvoll"
+      },
+      {
+        "name": "Senf (mittelscharf)",
+        "amount": "1 1/2 TL"
+      },
+      {
+        "name": "Apfelessig",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Rapsöl",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Schnittlauch (frisch)",
+        "amount": "1 EL, in Röllchen"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Linsen abspülen und abtropfen lassen, Räuchertofu und Apfel in kleine Würfel schneiden.",
+      "Senf mit Apfelessig, Rapsöl, Salz und Pfeffer verrühren und mit Linsen, Räuchertofu, Apfel und Schnittlauch vermengen.",
+      "Feldsalat in eine Schale geben und den Linsensalat darauf anrichten."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "glutenfrei",
+      "laktosefrei",
+      "ballaststoffreich",
+      "low-gi",
+      "quick-win"
+    ],
+    "allergens": [
+      "soja",
+      "senf",
+      "sulfite"
+    ],
+    "appliances": []
+  },
+  {
+    "id": "rec_8022",
+    "title": "Linsensalat mit Rote Bete, Orange, Spinat und Kürbiskernen",
+    "calories": 410,
+    "protein": 22,
+    "carbs": 42,
+    "fiber": 16,
+    "fat": 13,
+    "servingSizeGrams": 455,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8022_g07_linsensalat_rote_bete_orange_spinat_kuerbiskerne.jpg",
+    "ingredients": [
+      {
+        "name": "Linsen (gegart, abgetropft)",
+        "amount": "180 g"
+      },
+      {
+        "name": "Rote Bete (gekocht, vakuumverpackt)",
+        "amount": "1 Knolle"
+      },
+      {
+        "name": "Orange",
+        "amount": "1 kleine"
+      },
+      {
+        "name": "Babyspinat",
+        "amount": "1 große Handvoll"
+      },
+      {
+        "name": "Kürbiskerne",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Frühlingszwiebel",
+        "amount": "1 Stück"
+      },
+      {
+        "name": "Balsamico",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Linsen abspülen und abtropfen lassen, Rote Bete würfeln, Orange schälen und würfeln und Frühlingszwiebel in Ringe schneiden.",
+      "Balsamico mit Olivenöl, Salz und Pfeffer verrühren und mit Linsen, Rote Bete, Orange und Frühlingszwiebel vermengen.",
+      "Babyspinat in eine Schale geben, den Linsensalat darauf anrichten und mit Kürbiskernen bestreuen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "glutenfrei",
+      "laktosefrei",
+      "ballaststoffreich",
+      "mediterran",
+      "quick-win"
+    ],
+    "allergens": [
+      "sulfite"
+    ],
+    "appliances": []
+  },
+  {
+    "id": "rec_8023",
+    "title": "Linsen-Avocado-Salat mit Kirschtomaten, Chili und Limette",
+    "calories": 395,
+    "protein": 19,
+    "carbs": 32,
+    "fiber": 17,
+    "fat": 18,
+    "servingSizeGrams": 395,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8023_g07_linsen_avocado_salat_kirschtomaten_chili_limette.jpg",
+    "ingredients": [
+      {
+        "name": "Linsen (gegart, abgetropft)",
+        "amount": "180 g"
+      },
+      {
+        "name": "Avocado",
+        "amount": "1/3 Stück"
+      },
+      {
+        "name": "Kirschtomaten",
+        "amount": "8 Stück"
+      },
+      {
+        "name": "Chili (rot)",
+        "amount": "1/2 Schote"
+      },
+      {
+        "name": "Rote Zwiebel",
+        "amount": "1/4 Stück"
+      },
+      {
+        "name": "Limettensaft",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Sonnenblumenkerne",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Koriander (frisch)",
+        "amount": "1 EL, gehackt"
+      },
+      {
+        "name": "Kreuzkümmel",
+        "amount": "1 Prise"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Linsen abspülen und abtropfen lassen, Kirschtomaten vierteln, Avocado würfeln, rote Zwiebel und Chili fein hacken.",
+      "Limettensaft mit Kreuzkümmel, Salz und Pfeffer verrühren und mit Linsen, Kirschtomaten, Zwiebel und Chili vermengen.",
+      "Avocado vorsichtig unterheben, den Salat in eine Schale geben und mit Koriander und Sonnenblumenkernen bestreuen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "glutenfrei",
+      "laktosefrei",
+      "ballaststoffreich",
+      "low-gi",
+      "quick-win"
+    ],
+    "allergens": [],
+    "appliances": []
+  },
+  {
+    "id": "rec_8024",
+    "title": "Drei-Bohnen-Salat mit Paprika, roter Zwiebel und Kräuter-Vinaigrette",
+    "calories": 425,
+    "protein": 23,
+    "carbs": 50,
+    "fiber": 20,
+    "fat": 12,
+    "servingSizeGrams": 450,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8024_g07_drei_bohnen_salat_paprika_rote_zwiebel_vinaigrette.jpg",
+    "ingredients": [
+      {
+        "name": "Kidneybohnen (abgetropft)",
+        "amount": "100 g"
+      },
+      {
+        "name": "Weiße Bohnen (abgetropft)",
+        "amount": "100 g"
+      },
+      {
+        "name": "Borlottibohnen (abgetropft)",
+        "amount": "100 g"
+      },
+      {
+        "name": "Paprika (gelb)",
+        "amount": "1/2 Stück"
+      },
+      {
+        "name": "Rote Zwiebel",
+        "amount": "1/2 kleine"
+      },
+      {
+        "name": "Petersilie (frisch)",
+        "amount": "2 EL, gehackt"
+      },
+      {
+        "name": "Rotweinessig",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Senf (mittelscharf)",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Alle Bohnen abspülen und abtropfen lassen, Paprika würfeln und rote Zwiebel in feine Ringe schneiden.",
+      "Rotweinessig mit Senf, Olivenöl, Petersilie, Salz und Pfeffer zu einer Vinaigrette verrühren.",
+      "Bohnen, Paprika und Zwiebel mit der Vinaigrette vermengen, kurz durchziehen lassen und in einer Schale anrichten."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "glutenfrei",
+      "laktosefrei",
+      "ballaststoffreich",
+      "mediterran",
+      "low-gi",
+      "quick-win"
+    ],
+    "allergens": [
+      "senf",
+      "sulfite"
+    ],
+    "appliances": []
+  },
+  {
+    "id": "rec_8025",
+    "title": "Schwarze-Bohnen-Salat mit Mango, Paprika und Kürbiskernen",
+    "calories": 410,
+    "protein": 20,
+    "carbs": 44,
+    "fiber": 19,
+    "fat": 16,
+    "servingSizeGrams": 420,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8025_g07_schwarze_bohnen_salat_mango_paprika_kuerbiskerne.jpg",
+    "ingredients": [
+      {
+        "name": "Schwarze Bohnen (abgetropft)",
+        "amount": "200 g"
+      },
+      {
+        "name": "Mango",
+        "amount": "1/3 Stück"
+      },
+      {
+        "name": "Paprika (rot)",
+        "amount": "1/2 Stück"
+      },
+      {
+        "name": "Frühlingszwiebel",
+        "amount": "1 Stück"
+      },
+      {
+        "name": "Kürbiskerne",
+        "amount": "1 1/2 EL"
+      },
+      {
+        "name": "Limettensaft",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Koriander (frisch)",
+        "amount": "1 EL, gehackt"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Chiliflocken",
+        "amount": "1 Prise"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Schwarze Bohnen abspülen und abtropfen lassen, Mango und Paprika würfeln und Frühlingszwiebel in Ringe schneiden.",
+      "Limettensaft mit Olivenöl, Chiliflocken, Salz und Pfeffer verrühren und mit Bohnen, Mango, Paprika, Frühlingszwiebel und Koriander vermengen.",
+      "Den Salat in einer Schale anrichten und mit Kürbiskernen bestreuen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "glutenfrei",
+      "laktosefrei",
+      "ballaststoffreich",
+      "mediterran",
+      "quick-win"
+    ],
+    "allergens": [],
+    "appliances": []
+  },
+  {
+    "id": "rec_8026",
+    "title": "Weiße-Bohnen-Salat mit Ziegenkäse, Birne und Rucola",
+    "calories": 450,
+    "protein": 22,
+    "carbs": 42,
+    "fiber": 14,
+    "fat": 20,
+    "servingSizeGrams": 380,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8026_g07_weisse_bohnen_salat_ziegenkaese_birne_rucola.jpg",
+    "ingredients": [
+      {
+        "name": "Weiße Bohnen (abgetropft)",
+        "amount": "180 g"
+      },
+      {
+        "name": "Ziegenkäse (Rolle)",
+        "amount": "40 g"
+      },
+      {
+        "name": "Birne",
+        "amount": "1 kleine"
+      },
+      {
+        "name": "Rucola",
+        "amount": "1 große Handvoll"
+      },
+      {
+        "name": "Pinienkerne",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Apfelessig",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Honig",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Weiße Bohnen abspülen und abtropfen lassen und Birne in dünne Spalten schneiden.",
+      "Apfelessig mit Honig, Olivenöl, Salz und Pfeffer verrühren und mit Bohnen, Birne und Rucola vermengen.",
+      "Den Salat in einer Schale anrichten, den Ziegenkäse darüberbröseln und mit Pinienkernen bestreuen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "glutenfrei",
+      "ballaststoffreich",
+      "quick-win"
+    ],
+    "allergens": [
+      "milch",
+      "schalenfruechte",
+      "sulfite"
+    ],
+    "appliances": []
+  },
+  {
+    "id": "rec_8027",
+    "title": "Kichererbsen-Spinat-Salat mit Karotte, Rosinen und Tahini",
+    "calories": 420,
+    "protein": 19,
+    "carbs": 55,
+    "fiber": 17,
+    "fat": 14,
+    "servingSizeGrams": 385,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8027_g07_kichererbsen_spinat_salat_karotte_rosinen_tahini.jpg",
+    "ingredients": [
+      {
+        "name": "Kichererbsen (abgetropft)",
+        "amount": "200 g"
+      },
+      {
+        "name": "Babyspinat",
+        "amount": "2 Handvoll"
+      },
+      {
+        "name": "Karotte",
+        "amount": "1 mittelgroße"
+      },
+      {
+        "name": "Rosinen",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Tahini",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Wasser",
+        "amount": "15 ml"
+      },
+      {
+        "name": "Kreuzkümmel",
+        "amount": "1 Prise"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Tahini mit Zitronensaft, Wasser, Kreuzkümmel, Salz und Pfeffer zu einem glatten Dressing verrühren.",
+      "Kichererbsen abspülen und abtropfen lassen und Karotte grob raspeln.",
+      "Babyspinat, Kichererbsen, Karotte und Rosinen in einer Schale vermengen und mit dem Tahini-Dressing beträufeln."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "glutenfrei",
+      "laktosefrei",
+      "ballaststoffreich",
+      "quick-win"
+    ],
+    "allergens": [
+      "sesam",
+      "sulfite"
+    ],
+    "appliances": []
+  },
+  {
+    "id": "rec_8028",
+    "title": "Lupinen-Kidneybohnen-Salat mit Tomate, grüner Paprika und Sumach",
+    "calories": 370,
+    "protein": 28,
+    "carbs": 33,
+    "fiber": 15,
+    "fat": 12,
+    "servingSizeGrams": 445,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8028_g07_lupinen_kidneybohnen_salat_tomate_gruene_paprika_sumach.jpg",
+    "ingredients": [
+      {
+        "name": "Lupinenkerne (Glas, abgetropft)",
+        "amount": "120 g"
+      },
+      {
+        "name": "Kidneybohnen (abgetropft)",
+        "amount": "100 g"
+      },
+      {
+        "name": "Tomate",
+        "amount": "1 mittelgroße"
+      },
+      {
+        "name": "Paprika (grün)",
+        "amount": "1 kleine"
+      },
+      {
+        "name": "Rote Zwiebel",
+        "amount": "1/4 Stück"
+      },
+      {
+        "name": "Petersilie (frisch)",
+        "amount": "2 EL, gehackt"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Sumach",
+        "amount": "1 Prise"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Lupinenkerne und Kidneybohnen abspülen und abtropfen lassen, Tomate und Paprika würfeln und rote Zwiebel fein würfeln.",
+      "Zitronensaft mit Olivenöl, Sumach, Salz und Pfeffer verrühren und mit Lupinen, Bohnen, Tomate, Paprika, Zwiebel und Petersilie vermengen.",
+      "Den Salat in einer Schale anrichten und mit etwas Sumach bestreuen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "glutenfrei",
+      "laktosefrei",
+      "ballaststoffreich",
+      "mediterran",
+      "low-gi",
+      "quick-win"
+    ],
+    "allergens": [
+      "lupinen"
+    ],
+    "appliances": []
+  },
+  {
+    "id": "rec_8029",
+    "title": "Kidneybohnen-Salat mit Feta, Dill, Tomate und Frühlingszwiebel",
+    "calories": 385,
+    "protein": 24,
+    "carbs": 33,
+    "fiber": 13,
+    "fat": 16,
+    "servingSizeGrams": 385,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8029_g07_kidneybohnen_salat_feta_dill_tomate_fruehlingszwiebel.jpg",
+    "ingredients": [
+      {
+        "name": "Kidneybohnen (abgetropft)",
+        "amount": "180 g"
+      },
+      {
+        "name": "Feta light",
+        "amount": "60 g"
+      },
+      {
+        "name": "Tomate",
+        "amount": "1 mittelgroße"
+      },
+      {
+        "name": "Frühlingszwiebel",
+        "amount": "1 Stück"
+      },
+      {
+        "name": "Dill (frisch)",
+        "amount": "2 EL, gehackt"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Kidneybohnen abspülen und abtropfen lassen, Tomate würfeln und Frühlingszwiebel in Ringe schneiden.",
+      "Zitronensaft mit Olivenöl, Dill, Salz und Pfeffer verrühren und mit Bohnen, Tomate und Frühlingszwiebel vermengen.",
+      "Den Salat in einer Schale anrichten und den Feta in Würfeln daraufgeben."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "glutenfrei",
+      "ballaststoffreich",
+      "low-gi",
+      "quick-win"
+    ],
+    "allergens": [
+      "milch"
+    ],
+    "appliances": []
   }
 ]
