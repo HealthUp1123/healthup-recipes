@@ -601817,5 +601817,4115 @@
     "appliances": [
       "stove"
     ]
+  },
+  {
+    "id": "rec_8230",
+    "title": "Okra-Kokos-Curry mit Tofu, Curryblättern und Senfsaat",
+    "calories": 555,
+    "protein": 23,
+    "carbs": 10,
+    "fiber": 5,
+    "fat": 47,
+    "servingSizeGrams": 370,
+    "prepTimeMinutes": 30,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8230_g12_okra_kokos_curry_tofu_curryblaetter_senfsaat.jpg",
+    "ingredients": [
+      {
+        "name": "Tofu (natur)",
+        "amount": "150 g"
+      },
+      {
+        "name": "Okra",
+        "amount": "80 g"
+      },
+      {
+        "name": "Kokosmilch",
+        "amount": "120 ml"
+      },
+      {
+        "name": "Kokosöl",
+        "amount": "1½ EL"
+      },
+      {
+        "name": "Ingwer",
+        "amount": "1 Stück (2 cm)"
+      },
+      {
+        "name": "Curryblätter",
+        "amount": "8 Blätter"
+      },
+      {
+        "name": "Senfsaat, Kreuzkümmel, Kurkuma, Salz",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Tofu trocken tupfen, würfeln und in der Hälfte des Kokosöls in einer Pfanne rundum goldbraun braten, dann herausnehmen.",
+      "Restliches Kokosöl erhitzen, Senfsaat, Kreuzkümmel und Curryblätter darin anrösten, bis die Saat springt, dann geriebenen Ingwer und Kurkuma kurz mitrösten.",
+      "Okra in Stücke schneiden, 3 Minuten mitbraten, Kokosmilch angießen und 8 Minuten sanft köcheln lassen.",
+      "Tofu zurück in die Sauce geben, 2 Minuten erwärmen und mit Salz abschmecken."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "glutenfrei",
+      "laktosefrei",
+      "keto",
+      "low-carb"
+    ],
+    "allergens": [
+      "soja",
+      "senf"
+    ],
+    "appliances": [
+      "stove"
+    ]
+  },
+  {
+    "id": "rec_8231",
+    "title": "Kohlrabi-Nudeln mit Kürbiskern-Basilikum-Pesto und gebratenem Tofu",
+    "calories": 610,
+    "protein": 31,
+    "carbs": 10,
+    "fiber": 8,
+    "fat": 50,
+    "servingSizeGrams": 360,
+    "prepTimeMinutes": 25,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8231_g12_kohlrabi_nudeln_kuerbiskern_basilikum_pesto_tofu.jpg",
+    "ingredients": [
+      {
+        "name": "Kohlrabi",
+        "amount": "1 kleiner"
+      },
+      {
+        "name": "Tofu (natur)",
+        "amount": "150 g"
+      },
+      {
+        "name": "Kürbiskerne",
+        "amount": "30 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "2½ EL"
+      },
+      {
+        "name": "Basilikum",
+        "amount": "1 Bund"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Kohlrabi schälen und mit einem Spiralschneider zu Nudeln drehen oder in sehr feine Streifen schneiden.",
+      "Für das Pesto 20 g Kürbiskerne mit Basilikum, Zitronensaft, 2 EL Olivenöl und Salz im Zerkleinerer fein mixen.",
+      "Tofu würfeln und im restlichen Olivenöl in einer Pfanne knusprig braten, die übrigen Kürbiskerne kurz mitrösten.",
+      "Kohlrabi-Nudeln 1 Minute in der Pfanne schwenken, mit dem Pesto mischen, mit Pfeffer würzen und Tofu sowie Kürbiskerne darauf verteilen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "keto",
+      "low-carb"
+    ],
+    "allergens": [
+      "soja"
+    ],
+    "appliances": [
+      "blender",
+      "stove"
+    ]
+  },
+  {
+    "id": "rec_8232",
+    "title": "Fenchel-Tofu-Salat mit Pekannüssen, grünen Oliven und Minze",
+    "calories": 640,
+    "protein": 24,
+    "carbs": 9,
+    "fiber": 9,
+    "fat": 56,
+    "servingSizeGrams": 365,
+    "prepTimeMinutes": 20,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8232_g12_fenchel_tofu_salat_pekannuesse_gruene_oliven_minze.jpg",
+    "ingredients": [
+      {
+        "name": "Tofu (natur)",
+        "amount": "150 g"
+      },
+      {
+        "name": "Fenchel",
+        "amount": "½ Knolle"
+      },
+      {
+        "name": "Pekannüsse",
+        "amount": "30 g"
+      },
+      {
+        "name": "Grüne Oliven",
+        "amount": "30 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "2 EL"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Minze",
+        "amount": "1 Handvoll"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Tofu in Würfel schneiden und in 1 EL Olivenöl in einer Pfanne rundum goldbraun braten.",
+      "Pekannüsse grob hacken und in einer trockenen Pfanne kurz rösten.",
+      "Fenchel in sehr dünne Scheiben hobeln, Oliven halbieren und beides mit restlichem Olivenöl, Zitronensaft, Salz und Pfeffer mischen.",
+      "Tofu und Pekannüsse auf dem Salat verteilen und mit gezupfter Minze bestreuen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "glutenfrei",
+      "laktosefrei",
+      "keto",
+      "low-carb",
+      "mediterran"
+    ],
+    "allergens": [
+      "schalenfruechte",
+      "soja"
+    ],
+    "appliances": [
+      "stove"
+    ]
+  },
+  {
+    "id": "rec_8233",
+    "title": "Asiatischer Rettichsalat mit knusprigem Tofu und Macadamia-Ingwer-Dressing",
+    "calories": 565,
+    "protein": 24,
+    "carbs": 10,
+    "fiber": 6,
+    "fat": 48,
+    "servingSizeGrams": 380,
+    "prepTimeMinutes": 20,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8233_g12_asiatischer_rettichsalat_tofu_macadamia_ingwer.jpg",
+    "ingredients": [
+      {
+        "name": "Tofu (natur)",
+        "amount": "150 g"
+      },
+      {
+        "name": "Rettich",
+        "amount": "80 g"
+      },
+      {
+        "name": "Salatgurke",
+        "amount": "80 g"
+      },
+      {
+        "name": "Macadamianüsse",
+        "amount": "30 g"
+      },
+      {
+        "name": "Sesamöl",
+        "amount": "1½ EL"
+      },
+      {
+        "name": "Sojasauce",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Ingwer",
+        "amount": "1 Stück (2 cm)"
+      },
+      {
+        "name": "Limettensaft",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Koriander",
+        "amount": "einige Stängel"
+      }
+    ],
+    "instructions": [
+      "Tofu würfeln, trocken tupfen und in 1 EL Sesamöl in einer Pfanne knusprig braten.",
+      "Rettich und Gurke in feine Stifte schneiden.",
+      "Die Hälfte der Macadamianüsse fein hacken und mit geriebenem Ingwer, Sojasauce, Limettensaft und restlichem Sesamöl zu einem Dressing verrühren.",
+      "Gemüse mit dem Dressing mischen, Tofu darauf geben und mit den übrigen, grob gehackten Macadamianüssen und Koriander bestreuen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "laktosefrei",
+      "keto",
+      "low-carb"
+    ],
+    "allergens": [
+      "gluten",
+      "schalenfruechte",
+      "soja",
+      "sesam"
+    ],
+    "appliances": [
+      "stove"
+    ]
+  },
+  {
+    "id": "rec_8234",
+    "title": "Schoko-Avocado-Smoothie mit Mandelmus, Kokosmilch und Hanfsamen",
+    "calories": 640,
+    "protein": 17,
+    "carbs": 10,
+    "fiber": 14,
+    "fat": 57,
+    "servingSizeGrams": 450,
+    "prepTimeMinutes": 5,
+    "suitableMealTypes": [
+      "breakfast",
+      "snack"
+    ],
+    "timeOfDay": [
+      "morning",
+      "afternoon"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8234_g12_schoko_avocado_smoothie_mandelmus_kokos_hanf.jpg",
+    "ingredients": [
+      {
+        "name": "Avocado",
+        "amount": "½ große"
+      },
+      {
+        "name": "Kokosmilch",
+        "amount": "100 ml"
+      },
+      {
+        "name": "Mandeldrink (ungesüßt)",
+        "amount": "200 ml"
+      },
+      {
+        "name": "Mandelmus",
+        "amount": "2 EL"
+      },
+      {
+        "name": "Hanfsamen (geschält)",
+        "amount": "2 EL"
+      },
+      {
+        "name": "Backkakao",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Zimt",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Avocado halbieren, entkernen und das Fruchtfleisch in den Mixer geben.",
+      "Kokosmilch, Mandeldrink, Mandelmus, Backkakao, Zimt und 1 EL Hanfsamen dazugeben und alles 1 Minute cremig mixen.",
+      "In ein großes Glas füllen, mit den restlichen Hanfsamen bestreuen und sofort trinken."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "glutenfrei",
+      "laktosefrei",
+      "ballaststoffreich",
+      "keto",
+      "low-carb",
+      "paleo"
+    ],
+    "allergens": [
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "blender"
+    ]
+  },
+  {
+    "id": "rec_8235",
+    "title": "Mandarinen-Erdnuss-Haferglas über Nacht mit Erbsenprotein",
+    "calories": 510,
+    "protein": 34,
+    "carbs": 44,
+    "fiber": 13,
+    "fat": 18,
+    "servingSizeGrams": 440,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "breakfast"
+    ],
+    "timeOfDay": [
+      "morning"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8235_g12_mandarinen_erdnuss_haferglas_erbsenprotein.jpg",
+    "ingredients": [
+      {
+        "name": "Haferflocken (glutenfrei)",
+        "amount": "50 g"
+      },
+      {
+        "name": "Erbsenprotein (Pulver)",
+        "amount": "25 g"
+      },
+      {
+        "name": "Mandeldrink (ungesüßt)",
+        "amount": "220 ml"
+      },
+      {
+        "name": "Mandarinen",
+        "amount": "2 Stück"
+      },
+      {
+        "name": "Erdnussbutter",
+        "amount": "1½ EL"
+      },
+      {
+        "name": "Chiasamen",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Zimt",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Haferflocken, Erbsenprotein, Chiasamen und Zimt in einem großen Glas mischen.",
+      "Mandeldrink einrühren, bis sich das Proteinpulver gelöst hat, und das Glas verschlossen über Nacht in den Kühlschrank stellen.",
+      "Mandarinen schälen und in Spalten teilen.",
+      "Am Morgen durchrühren, Mandarinenspalten darauf legen und mit Erdnussbutter beträufeln."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "ballaststoffreich",
+      "low-fodmap",
+      "low-gi"
+    ],
+    "allergens": [
+      "schalenfruechte",
+      "erdnuss"
+    ],
+    "appliances": []
+  },
+  {
+    "id": "rec_8236",
+    "title": "Knusprige Buchweizenwaffeln mit Erbsenprotein, Heidelbeeren und Ahornsirup",
+    "calories": 555,
+    "protein": 34,
+    "carbs": 59,
+    "fiber": 15,
+    "fat": 19,
+    "servingSizeGrams": 465,
+    "prepTimeMinutes": 25,
+    "suitableMealTypes": [
+      "breakfast"
+    ],
+    "timeOfDay": [
+      "morning"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8236_g12_knusprige_buchweizenwaffeln_erbsenprotein_heidelbeeren.jpg",
+    "ingredients": [
+      {
+        "name": "Buchweizenmehl",
+        "amount": "60 g"
+      },
+      {
+        "name": "Erbsenprotein (Pulver)",
+        "amount": "25 g"
+      },
+      {
+        "name": "Mandeldrink (ungesüßt)",
+        "amount": "150 ml"
+      },
+      {
+        "name": "Leinsamen (geschrotet)",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Heidelbeeren",
+        "amount": "100 g"
+      },
+      {
+        "name": "Ahornsirup",
+        "amount": "1½ EL"
+      },
+      {
+        "name": "Rapsöl",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Hanfsamen (geschält)",
+        "amount": "1 EL"
+      }
+    ],
+    "instructions": [
+      "Leinsamen mit dem Mandeldrink verrühren und 5 Minuten quellen lassen.",
+      "Buchweizenmehl und Erbsenprotein unterrühren, bis ein dickflüssiger Teig entsteht.",
+      "Waffeleisen vorheizen, mit Rapsöl einpinseln und aus dem Teig 2 Waffeln jeweils 4 Minuten knusprig backen.",
+      "Waffeln mit Heidelbeeren und Hanfsamen belegen und mit Ahornsirup beträufeln."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "ballaststoffreich",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "waffle_maker"
+    ]
+  },
+  {
+    "id": "rec_8237",
+    "title": "Quinoa-Frühstücksteller mit gebratenem Tempeh, Tomate und Feldsalat",
+    "calories": 575,
+    "protein": 32,
+    "carbs": 42,
+    "fiber": 9,
+    "fat": 31,
+    "servingSizeGrams": 410,
+    "prepTimeMinutes": 20,
+    "suitableMealTypes": [
+      "breakfast",
+      "lunch"
+    ],
+    "timeOfDay": [
+      "morning",
+      "noon"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8237_g12_quinoa_fruehstuecksteller_tempeh_tomate_feldsalat.jpg",
+    "ingredients": [
+      {
+        "name": "Quinoa",
+        "amount": "50 g"
+      },
+      {
+        "name": "Wasser",
+        "amount": "100 ml"
+      },
+      {
+        "name": "Tempeh",
+        "amount": "100 g"
+      },
+      {
+        "name": "Tomate",
+        "amount": "1 mittelgroße"
+      },
+      {
+        "name": "Feldsalat",
+        "amount": "30 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Kürbiskerne",
+        "amount": "1½ EL"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Quinoa in einem Sieb abspülen und mit 100 ml Wasser und einer Prise Salz zugedeckt 15 Minuten garen.",
+      "Tempeh in Scheiben schneiden und im Olivenöl in einer Pfanne von beiden Seiten goldbraun braten, salzen und pfeffern.",
+      "Tomate in Spalten schneiden, Feldsalat waschen und Kürbiskerne kurz in der Pfanne rösten.",
+      "Quinoa mit Zitronensaft beträufeln, mit Tempeh, Tomate und Feldsalat auf einem Teller anrichten und mit Kürbiskernen bestreuen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "mediterran",
+      "low-fodmap",
+      "low-gi"
+    ],
+    "allergens": [
+      "soja"
+    ],
+    "appliances": [
+      "stove"
+    ]
+  },
+  {
+    "id": "rec_8238",
+    "title": "Tropischer Protein-Smoothie mit Ananas, Kiwi, Tofu und Hanfsamen",
+    "calories": 470,
+    "protein": 36,
+    "carbs": 27,
+    "fiber": 8,
+    "fat": 24,
+    "servingSizeGrams": 590,
+    "prepTimeMinutes": 5,
+    "suitableMealTypes": [
+      "breakfast",
+      "snack"
+    ],
+    "timeOfDay": [
+      "morning",
+      "afternoon"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8238_g12_tropischer_protein_smoothie_ananas_kiwi_tofu_hanf.jpg",
+    "ingredients": [
+      {
+        "name": "Tofu (natur)",
+        "amount": "150 g"
+      },
+      {
+        "name": "Ananas",
+        "amount": "100 g"
+      },
+      {
+        "name": "Kiwi",
+        "amount": "1 große"
+      },
+      {
+        "name": "Hanfsamen (geschält)",
+        "amount": "2 EL"
+      },
+      {
+        "name": "Erbsenprotein (Pulver)",
+        "amount": "10 g"
+      },
+      {
+        "name": "Mandeldrink (ungesüßt)",
+        "amount": "200 ml"
+      },
+      {
+        "name": "Limettensaft",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Ingwer",
+        "amount": "1 kleines Stück"
+      }
+    ],
+    "instructions": [
+      "Ananas würfeln, Kiwi schälen und grob schneiden, Ingwer schälen.",
+      "Obst, Ingwer, Tofu, Erbsenprotein, Hanfsamen, Limettensaft und Mandeldrink in den Mixer geben und 1 Minute fein mixen.",
+      "In ein großes Glas füllen und sofort trinken."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "dash",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "schalenfruechte",
+      "soja"
+    ],
+    "appliances": [
+      "blender"
+    ]
+  },
+  {
+    "id": "rec_8239",
+    "title": "Kartoffel-Tempeh-Hash mit Paprika, Zucchini und Kürbiskernen",
+    "calories": 630,
+    "protein": 35,
+    "carbs": 48,
+    "fiber": 13,
+    "fat": 34,
+    "servingSizeGrams": 525,
+    "prepTimeMinutes": 30,
+    "suitableMealTypes": [
+      "breakfast",
+      "lunch"
+    ],
+    "timeOfDay": [
+      "morning",
+      "noon"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8239_g12_kartoffel_tempeh_hash_paprika_zucchini_kuerbiskerne.jpg",
+    "ingredients": [
+      {
+        "name": "Kartoffeln",
+        "amount": "200 g"
+      },
+      {
+        "name": "Tempeh",
+        "amount": "100 g"
+      },
+      {
+        "name": "Paprika (rot)",
+        "amount": "½"
+      },
+      {
+        "name": "Zucchini",
+        "amount": "½ kleine"
+      },
+      {
+        "name": "Rapsöl",
+        "amount": "1½ EL"
+      },
+      {
+        "name": "Hefeflocken",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Kürbiskerne",
+        "amount": "1½ EL"
+      },
+      {
+        "name": "Schnittlauch",
+        "amount": "½ Bund"
+      },
+      {
+        "name": "Paprikapulver (geräuchert), Salz",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Kartoffeln waschen, in kleine Würfel schneiden und im Rapsöl in einer großen Pfanne zugedeckt 10 Minuten braten.",
+      "Tempeh, Paprika und Zucchini würfeln, zu den Kartoffeln geben und offen 8 Minuten weiterbraten, bis alles gebräunt ist.",
+      "Mit Paprikapulver, Salz und Hefeflocken würzen und die Kürbiskerne unterheben.",
+      "Mit fein geschnittenem Schnittlauch bestreut servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "ballaststoffreich",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "soja"
+    ],
+    "appliances": [
+      "stove"
+    ]
+  },
+  {
+    "id": "rec_8240",
+    "title": "Japanische Misosuppe mit Tofuwürfeln, Babyspinat, Nori und Reis",
+    "calories": 530,
+    "protein": 36,
+    "carbs": 56,
+    "fiber": 6,
+    "fat": 18,
+    "servingSizeGrams": 775,
+    "prepTimeMinutes": 20,
+    "suitableMealTypes": [
+      "breakfast",
+      "lunch"
+    ],
+    "timeOfDay": [
+      "morning",
+      "noon"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8240_g12_japanische_misosuppe_tofuwuerfel_babyspinat_nori_reis.jpg",
+    "ingredients": [
+      {
+        "name": "Tofu (natur)",
+        "amount": "200 g"
+      },
+      {
+        "name": "Sushireis",
+        "amount": "60 g"
+      },
+      {
+        "name": "Wasser",
+        "amount": "450 ml"
+      },
+      {
+        "name": "Miso (hell)",
+        "amount": "1½ EL"
+      },
+      {
+        "name": "Babyspinat",
+        "amount": "60 g"
+      },
+      {
+        "name": "Nori",
+        "amount": "1 Blatt"
+      },
+      {
+        "name": "Frühlingszwiebel (nur das Grün)",
+        "amount": "2 Stängel"
+      },
+      {
+        "name": "Sesam",
+        "amount": "1 TL"
+      }
+    ],
+    "instructions": [
+      "Sushireis abspülen und mit 100 ml Wasser zugedeckt 12 Minuten garen, dann 5 Minuten quellen lassen.",
+      "Restliche 350 ml Wasser in einem Topf erhitzen, Tofu würfeln und darin 3 Minuten ziehen lassen.",
+      "Topf vom Herd nehmen, Miso in einer Kelle Suppe glatt rühren, einrühren und den Babyspinat dazugeben.",
+      "Reis in eine große Schale geben, die Suppe darüber schöpfen und mit Nori-Streifen, Frühlingszwiebelgrün und Sesam bestreuen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "soja",
+      "sesam"
+    ],
+    "appliances": [
+      "stove"
+    ]
+  },
+  {
+    "id": "rec_8241",
+    "title": "Herzhafter Reisbrei mit Tofu, Babyspinat, Ingwer und Erdnüssen",
+    "calories": 575,
+    "protein": 38,
+    "carbs": 55,
+    "fiber": 6,
+    "fat": 22,
+    "servingSizeGrams": 860,
+    "prepTimeMinutes": 35,
+    "suitableMealTypes": [
+      "breakfast"
+    ],
+    "timeOfDay": [
+      "morning"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8241_g12_herzhafter_reisbrei_tofu_babyspinat_ingwer_erdnuesse.jpg",
+    "ingredients": [
+      {
+        "name": "Jasminreis",
+        "amount": "60 g"
+      },
+      {
+        "name": "Wasser",
+        "amount": "600 ml"
+      },
+      {
+        "name": "Tofu (natur)",
+        "amount": "200 g"
+      },
+      {
+        "name": "Babyspinat",
+        "amount": "60 g"
+      },
+      {
+        "name": "Ingwer",
+        "amount": "1 Stück (3 cm)"
+      },
+      {
+        "name": "Sojasauce",
+        "amount": "1½ EL"
+      },
+      {
+        "name": "Erdnüsse (geröstet)",
+        "amount": "1½ EL"
+      },
+      {
+        "name": "Chiliflocken",
+        "amount": "1 Prise"
+      },
+      {
+        "name": "Frühlingszwiebel (nur das Grün)",
+        "amount": "2 Stängel"
+      },
+      {
+        "name": "Koriander",
+        "amount": "einige Stängel"
+      }
+    ],
+    "instructions": [
+      "Jasminreis abspülen und mit 600 ml Wasser und fein geriebenem Ingwer in einem Topf aufkochen.",
+      "Bei kleiner Hitze 25 Minuten unter gelegentlichem Rühren köcheln lassen, bis ein sämiger Brei entsteht.",
+      "Tofu würfeln, mit dem Babyspinat in den Brei geben, 3 Minuten erwärmen und mit Sojasauce abschmecken.",
+      "Mit gehackten Erdnüssen, Frühlingszwiebelgrün, Koriander und Chiliflocken bestreuen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "laktosefrei",
+      "high-protein",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "gluten",
+      "soja",
+      "erdnuss"
+    ],
+    "appliances": [
+      "stove"
+    ]
+  },
+  {
+    "id": "rec_8242",
+    "title": "Süß-saure Tofu-Pfanne mit Paprika, Zucchini und Jasminreis",
+    "calories": 650,
+    "protein": 34,
+    "carbs": 71,
+    "fiber": 5,
+    "fat": 25,
+    "servingSizeGrams": 615,
+    "prepTimeMinutes": 25,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8242_g12_suess_saure_tofu_pfanne_paprika_zucchini_jasminreis.jpg",
+    "ingredients": [
+      {
+        "name": "Tofu (natur)",
+        "amount": "200 g"
+      },
+      {
+        "name": "Jasminreis",
+        "amount": "65 g"
+      },
+      {
+        "name": "Wasser",
+        "amount": "130 ml"
+      },
+      {
+        "name": "Zucchini",
+        "amount": "½ kleine"
+      },
+      {
+        "name": "Paprika (rot)",
+        "amount": "½ kleine"
+      },
+      {
+        "name": "Sojasauce",
+        "amount": "2 EL"
+      },
+      {
+        "name": "Ahornsirup",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Reisessig",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Rapsöl",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Speisestärke",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Chili",
+        "amount": "½ Schote"
+      }
+    ],
+    "instructions": [
+      "Jasminreis abspülen und mit 130 ml Wasser zugedeckt 12 Minuten garen.",
+      "Tofu würfeln, in der Speisestärke wenden und im Rapsöl in einer Pfanne rundum knusprig braten.",
+      "Paprika und Zucchini in Stücke schneiden, mit der gehackten Chili zum Tofu geben und 4 Minuten mitbraten.",
+      "Sojasauce, Ahornsirup und Reisessig verrühren, in die Pfanne gießen, kurz einkochen lassen und mit dem Reis servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "laktosefrei",
+      "high-protein",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "gluten",
+      "soja",
+      "sulfite"
+    ],
+    "appliances": [
+      "stove"
+    ]
+  },
+  {
+    "id": "rec_8243",
+    "title": "Pad Thai mit Tofu, Mungosprossen, Erdnüssen und Limette",
+    "calories": 685,
+    "protein": 36,
+    "carbs": 71,
+    "fiber": 8,
+    "fat": 28,
+    "servingSizeGrams": 525,
+    "prepTimeMinutes": 25,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8243_g12_pad_thai_tofu_mungosprossen_erdnuesse_limette.jpg",
+    "ingredients": [
+      {
+        "name": "Reisnudeln",
+        "amount": "60 g"
+      },
+      {
+        "name": "Tofu (natur)",
+        "amount": "180 g"
+      },
+      {
+        "name": "Mungosprossen",
+        "amount": "60 g"
+      },
+      {
+        "name": "Karotte",
+        "amount": "½"
+      },
+      {
+        "name": "Frühlingszwiebel (nur das Grün)",
+        "amount": "3 Stängel"
+      },
+      {
+        "name": "Erdnüsse (geröstet)",
+        "amount": "2 EL"
+      },
+      {
+        "name": "Tamarindenpaste",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Sojasauce",
+        "amount": "1½ EL"
+      },
+      {
+        "name": "Ahornsirup",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Rapsöl",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Limettensaft",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Chili",
+        "amount": "½ Schote"
+      }
+    ],
+    "instructions": [
+      "Reisnudeln nach Packungsangabe in heißem Wasser einweichen und abtropfen lassen.",
+      "Tofu würfeln und im Rapsöl in einem Wok rundum goldbraun braten, Karotte in feine Streifen schneiden und 2 Minuten mitbraten.",
+      "Tamarindenpaste, Sojasauce, Ahornsirup und Limettensaft verrühren, mit den Nudeln in den Wok geben und 2 Minuten schwenken.",
+      "Mungosprossen und Frühlingszwiebelgrün kurz unterheben und mit gehackten Erdnüssen und Chili bestreut servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "laktosefrei",
+      "high-protein",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "gluten",
+      "soja",
+      "erdnuss"
+    ],
+    "appliances": [
+      "stove"
+    ]
+  },
+  {
+    "id": "rec_8244",
+    "title": "Tempeh-Nasi-Goreng mit Pak Choi, Karotte und Gurke",
+    "calories": 660,
+    "protein": 38,
+    "carbs": 69,
+    "fiber": 11,
+    "fat": 27,
+    "servingSizeGrams": 595,
+    "prepTimeMinutes": 25,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8244_g12_tempeh_nasi_goreng_pak_choi_karotte_gurke.jpg",
+    "ingredients": [
+      {
+        "name": "Jasminreis",
+        "amount": "60 g"
+      },
+      {
+        "name": "Wasser",
+        "amount": "120 ml"
+      },
+      {
+        "name": "Tempeh",
+        "amount": "100 g"
+      },
+      {
+        "name": "Edamame (geschält)",
+        "amount": "60 g"
+      },
+      {
+        "name": "Pak Choi",
+        "amount": "100 g"
+      },
+      {
+        "name": "Karotte",
+        "amount": "½"
+      },
+      {
+        "name": "Salatgurke",
+        "amount": "60 g"
+      },
+      {
+        "name": "Sojasauce",
+        "amount": "2 EL"
+      },
+      {
+        "name": "Rapsöl",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Chili",
+        "amount": "½ Schote"
+      },
+      {
+        "name": "Erdnüsse (geröstet)",
+        "amount": "1½ EL"
+      }
+    ],
+    "instructions": [
+      "Jasminreis mit 120 ml Wasser zugedeckt 12 Minuten garen und auf einem Teller ausgebreitet abkühlen lassen.",
+      "Tempeh würfeln und im Rapsöl in einem Wok knusprig braten, Karotte würfeln, Pak Choi in Streifen schneiden und mit den Edamame 3 Minuten mitbraten.",
+      "Reis, Sojasauce und gehackte Chili dazugeben und alles 3 Minuten unter Rühren braten.",
+      "Mit Gurkenscheiben und gehackten Erdnüssen anrichten."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "laktosefrei",
+      "high-protein",
+      "ballaststoffreich",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "gluten",
+      "soja",
+      "erdnuss"
+    ],
+    "appliances": [
+      "stove"
+    ]
+  },
+  {
+    "id": "rec_8245",
+    "title": "Reispapierrollen mit Tofu, Kräutern und Erdnuss-Limetten-Dip",
+    "calories": 670,
+    "protein": 37,
+    "carbs": 69,
+    "fiber": 7,
+    "fat": 27,
+    "servingSizeGrams": 515,
+    "prepTimeMinutes": 30,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8245_g12_reispapierrollen_tofu_kraeuter_erdnuss_limetten_dip.jpg",
+    "ingredients": [
+      {
+        "name": "Reispapier",
+        "amount": "4 Blätter"
+      },
+      {
+        "name": "Tofu (natur)",
+        "amount": "200 g"
+      },
+      {
+        "name": "Reisnudeln",
+        "amount": "30 g"
+      },
+      {
+        "name": "Salatgurke",
+        "amount": "60 g"
+      },
+      {
+        "name": "Karotte",
+        "amount": "½"
+      },
+      {
+        "name": "Kopfsalat",
+        "amount": "4 Blätter"
+      },
+      {
+        "name": "Minze und Koriander",
+        "amount": "je einige Stängel"
+      },
+      {
+        "name": "Erdnussbutter",
+        "amount": "2½ EL"
+      },
+      {
+        "name": "Sojasauce",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Limettensaft",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Wasser",
+        "amount": "30 ml"
+      }
+    ],
+    "instructions": [
+      "Reisnudeln in heißem Wasser einweichen und abtropfen lassen, Tofu in Streifen schneiden und in einer beschichteten Pfanne ohne Fett goldbraun braten.",
+      "Gurke und Karotte in feine Stifte schneiden.",
+      "Reispapierblätter einzeln kurz in Wasser tauchen, mit Salat, Nudeln, Gemüse, Tofu, Minze und Koriander belegen und fest aufrollen.",
+      "Erdnussbutter mit Sojasauce, Limettensaft und 30 ml Wasser glatt rühren und als Dip dazu reichen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "laktosefrei",
+      "high-protein",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "gluten",
+      "soja",
+      "erdnuss"
+    ],
+    "appliances": [
+      "stove"
+    ]
+  },
+  {
+    "id": "rec_8246",
+    "title": "Bibimbap mit Tofu, Spinat, Karotte, Mungosprossen und Sesam",
+    "calories": 675,
+    "protein": 38,
+    "carbs": 68,
+    "fiber": 9,
+    "fat": 28,
+    "servingSizeGrams": 690,
+    "prepTimeMinutes": 35,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8246_g12_bibimbap_tofu_spinat_karotte_mungosprossen_sesam.jpg",
+    "ingredients": [
+      {
+        "name": "Rundkornreis",
+        "amount": "70 g"
+      },
+      {
+        "name": "Wasser",
+        "amount": "140 ml"
+      },
+      {
+        "name": "Tofu (natur)",
+        "amount": "200 g"
+      },
+      {
+        "name": "Babyspinat",
+        "amount": "80 g"
+      },
+      {
+        "name": "Karotte",
+        "amount": "1 kleine"
+      },
+      {
+        "name": "Mungosprossen",
+        "amount": "60 g"
+      },
+      {
+        "name": "Salatgurke",
+        "amount": "50 g"
+      },
+      {
+        "name": "Sojasauce",
+        "amount": "1½ EL"
+      },
+      {
+        "name": "Sesamöl",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Sesam",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Chiliflocken",
+        "amount": "1 Prise"
+      }
+    ],
+    "instructions": [
+      "Rundkornreis abspülen und mit 140 ml Wasser zugedeckt 15 Minuten garen.",
+      "Tofu in Scheiben schneiden, in der Hälfte des Sesamöls in einer Pfanne goldbraun braten und mit 1 EL Sojasauce ablöschen.",
+      "Spinat und Mungosprossen nacheinander im restlichen Sesamöl je 1 Minute anbraten, Karotte und Gurke in feine Streifen schneiden.",
+      "Reis in eine Schale geben, Gemüse und Tofu darauf anordnen und mit restlicher Sojasauce, Sesam und Chiliflocken würzen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "laktosefrei",
+      "high-protein",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "gluten",
+      "soja",
+      "sesam"
+    ],
+    "appliances": [
+      "stove"
+    ]
+  },
+  {
+    "id": "rec_8247",
+    "title": "Gado-Gado mit Tofu, Kartoffeln, grünen Bohnen und Erdnusssauce",
+    "calories": 605,
+    "protein": 42,
+    "carbs": 42,
+    "fiber": 13,
+    "fat": 30,
+    "servingSizeGrams": 680,
+    "prepTimeMinutes": 30,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8247_g12_gado_gado_tofu_kartoffeln_gruene_bohnen_erdnusssauce.jpg",
+    "ingredients": [
+      {
+        "name": "Tofu (natur)",
+        "amount": "200 g"
+      },
+      {
+        "name": "Kartoffeln",
+        "amount": "150 g"
+      },
+      {
+        "name": "Grüne Bohnen",
+        "amount": "100 g"
+      },
+      {
+        "name": "Karotte",
+        "amount": "½"
+      },
+      {
+        "name": "Salatgurke",
+        "amount": "60 g"
+      },
+      {
+        "name": "Mungosprossen",
+        "amount": "50 g"
+      },
+      {
+        "name": "Erdnussbutter",
+        "amount": "3 EL"
+      },
+      {
+        "name": "Sojasauce",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Limettensaft",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Chili",
+        "amount": "1 Prise"
+      },
+      {
+        "name": "Wasser",
+        "amount": "40 ml"
+      }
+    ],
+    "instructions": [
+      "Kartoffeln würfeln und in Salzwasser 12 Minuten kochen, grüne Bohnen und Karottenscheiben die letzten 5 Minuten mitgaren, dann abgießen.",
+      "Tofu in Würfel schneiden und in einer beschichteten Pfanne ohne Fett rundum goldbraun braten.",
+      "Erdnussbutter mit Sojasauce, Limettensaft, Chili und 40 ml warmem Wasser zu einer glatten Sauce rühren.",
+      "Gemüse, Tofu, Gurkenscheiben und Mungosprossen auf einem Teller anrichten und mit der Erdnusssauce beträufeln."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "laktosefrei",
+      "high-protein",
+      "ballaststoffreich",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "gluten",
+      "soja",
+      "erdnuss"
+    ],
+    "appliances": [
+      "stove"
+    ]
+  },
+  {
+    "id": "rec_8248",
+    "title": "Glasnudelsalat mit Tofu, Gurke, Minze und Erdnüssen",
+    "calories": 650,
+    "protein": 34,
+    "carbs": 63,
+    "fiber": 7,
+    "fat": 29,
+    "servingSizeGrams": 580,
+    "prepTimeMinutes": 20,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8248_g12_glasnudelsalat_tofu_gurke_minze_erdnuesse.jpg",
+    "ingredients": [
+      {
+        "name": "Glasnudeln",
+        "amount": "50 g"
+      },
+      {
+        "name": "Tofu (natur)",
+        "amount": "200 g"
+      },
+      {
+        "name": "Salatgurke",
+        "amount": "100 g"
+      },
+      {
+        "name": "Karotte",
+        "amount": "½"
+      },
+      {
+        "name": "Minze und Koriander",
+        "amount": "je ½ Bund"
+      },
+      {
+        "name": "Erdnüsse (geröstet)",
+        "amount": "2 EL"
+      },
+      {
+        "name": "Limettensaft",
+        "amount": "2 EL"
+      },
+      {
+        "name": "Sojasauce",
+        "amount": "1½ EL"
+      },
+      {
+        "name": "Ahornsirup",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Chili",
+        "amount": "½ Schote"
+      },
+      {
+        "name": "Sesamöl",
+        "amount": "1 TL"
+      }
+    ],
+    "instructions": [
+      "Glasnudeln mit kochendem Wasser übergießen, 5 Minuten ziehen lassen, abgießen, kalt abspülen und mit der Schere kürzen.",
+      "Tofu würfeln und im Sesamöl in einer Pfanne goldbraun braten.",
+      "Gurke und Karotte in feine Streifen schneiden, Limettensaft, Sojasauce, Ahornsirup und gehackte Chili zu einem Dressing verrühren.",
+      "Nudeln, Gemüse, Tofu, gezupfte Minze und Koriander mit dem Dressing mischen und mit gehackten Erdnüssen bestreuen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "laktosefrei",
+      "high-protein",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "gluten",
+      "soja",
+      "sesam",
+      "erdnuss"
+    ],
+    "appliances": [
+      "stove"
+    ]
+  },
+  {
+    "id": "rec_8249",
+    "title": "Tofu-Donburi mit Sesamspinat, Karotte und Ingwer-Soja-Glasur",
+    "calories": 645,
+    "protein": 37,
+    "carbs": 73,
+    "fiber": 7,
+    "fat": 22,
+    "servingSizeGrams": 605,
+    "prepTimeMinutes": 30,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8249_g12_tofu_donburi_sesamspinat_karotte_ingwer_soja.jpg",
+    "ingredients": [
+      {
+        "name": "Sushireis",
+        "amount": "70 g"
+      },
+      {
+        "name": "Wasser",
+        "amount": "140 ml"
+      },
+      {
+        "name": "Tofu (natur)",
+        "amount": "200 g"
+      },
+      {
+        "name": "Babyspinat",
+        "amount": "80 g"
+      },
+      {
+        "name": "Karotte",
+        "amount": "½"
+      },
+      {
+        "name": "Sojasauce",
+        "amount": "2 EL"
+      },
+      {
+        "name": "Ahornsirup",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Ingwer",
+        "amount": "1 Stück (3 cm)"
+      },
+      {
+        "name": "Reisessig",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Sesam",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Frühlingszwiebel (nur das Grün)",
+        "amount": "2 Stängel"
+      },
+      {
+        "name": "Rapsöl",
+        "amount": "1 TL"
+      }
+    ],
+    "instructions": [
+      "Sushireis abspülen, mit 140 ml Wasser zugedeckt 12 Minuten garen und mit dem Reisessig beträufeln.",
+      "Tofu in dicke Scheiben schneiden und im Rapsöl in einer Pfanne von beiden Seiten goldbraun braten.",
+      "Sojasauce, Ahornsirup und geriebenen Ingwer verrühren, in die Pfanne gießen und den Tofu darin 2 Minuten glasieren.",
+      "Babyspinat in einem Topf zusammenfallen lassen und mit dem Sesam mischen, Karotte fein raspeln.",
+      "Reis in eine Schale geben, Tofu, Sesamspinat und Karotte darauf anrichten und mit Frühlingszwiebelgrün bestreuen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "laktosefrei",
+      "high-protein",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "gluten",
+      "soja",
+      "sesam",
+      "sulfite"
+    ],
+    "appliances": [
+      "stove"
+    ]
+  },
+  {
+    "id": "rec_8250",
+    "title": "Buchweizen mit Miso-Tempeh, Spitzkohl und Karotte",
+    "calories": 640,
+    "protein": 32,
+    "carbs": 70,
+    "fiber": 16,
+    "fat": 27,
+    "servingSizeGrams": 495,
+    "prepTimeMinutes": 30,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8250_g12_buchweizen_miso_tempeh_spitzkohl_karotte.jpg",
+    "ingredients": [
+      {
+        "name": "Buchweizen",
+        "amount": "70 g"
+      },
+      {
+        "name": "Wasser",
+        "amount": "150 ml"
+      },
+      {
+        "name": "Tempeh",
+        "amount": "100 g"
+      },
+      {
+        "name": "Spitzkohl",
+        "amount": "75 g"
+      },
+      {
+        "name": "Karotte",
+        "amount": "1"
+      },
+      {
+        "name": "Miso (hell)",
+        "amount": "1½ EL"
+      },
+      {
+        "name": "Reisessig",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Sesamöl",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Sesam",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Ahornsirup",
+        "amount": "1 TL"
+      }
+    ],
+    "instructions": [
+      "Buchweizen abspülen und mit 150 ml Wasser zugedeckt 12 Minuten garen, dann 5 Minuten quellen lassen.",
+      "Miso mit Ahornsirup, Reisessig und der Hälfte des Sesamöls verrühren.",
+      "Tempeh in Scheiben schneiden, im restlichen Sesamöl in einer Pfanne goldbraun braten und mit der Hälfte der Misosauce glasieren.",
+      "Spitzkohl in feine Streifen schneiden, Karotte raspeln und beides mit der übrigen Misosauce mischen.",
+      "Buchweizen mit Gemüse und Tempeh in einer Schale anrichten und mit Sesam bestreuen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "ballaststoffreich",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "soja",
+      "sesam",
+      "sulfite"
+    ],
+    "appliances": [
+      "stove"
+    ]
+  },
+  {
+    "id": "rec_8251",
+    "title": "Curry-Reisnudeln nach Singapur-Art mit Tofu, Pak Choi und Chinakohl",
+    "calories": 615,
+    "protein": 34,
+    "carbs": 63,
+    "fiber": 5,
+    "fat": 25,
+    "servingSizeGrams": 575,
+    "prepTimeMinutes": 25,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8251_g12_curry_reisnudeln_singapur_tofu_pak_choi_chinakohl.jpg",
+    "ingredients": [
+      {
+        "name": "Reisnudeln",
+        "amount": "70 g"
+      },
+      {
+        "name": "Tofu (natur)",
+        "amount": "200 g"
+      },
+      {
+        "name": "Pak Choi",
+        "amount": "100 g"
+      },
+      {
+        "name": "Chinakohl",
+        "amount": "60 g"
+      },
+      {
+        "name": "Frühlingszwiebel (nur das Grün)",
+        "amount": "3 Stängel"
+      },
+      {
+        "name": "Sojasauce",
+        "amount": "1½ EL"
+      },
+      {
+        "name": "Rapsöl",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Currypulver, Salz",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Reisnudeln in heißem Wasser einweichen und abtropfen lassen.",
+      "Tofu würfeln und im Rapsöl in einem Wok rundum goldbraun braten.",
+      "Pak Choi und Chinakohl in Streifen schneiden, in den Wok geben, mit Currypulver bestäuben und 2 Minuten pfannenrühren.",
+      "Nudeln und Sojasauce dazugeben, alles 2 Minuten schwenken, salzen und mit Frühlingszwiebelgrün bestreuen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "laktosefrei",
+      "high-protein",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "gluten",
+      "soja"
+    ],
+    "appliances": [
+      "stove"
+    ]
+  },
+  {
+    "id": "rec_8252",
+    "title": "Tomaten-Tofu-Curry nach Chettinad-Art mit Basmatireis",
+    "calories": 635,
+    "protein": 33,
+    "carbs": 57,
+    "fiber": 5,
+    "fat": 30,
+    "servingSizeGrams": 625,
+    "prepTimeMinutes": 35,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8252_g12_tomaten_tofu_curry_chettinad_basmatireis.jpg",
+    "ingredients": [
+      {
+        "name": "Tofu (natur)",
+        "amount": "200 g"
+      },
+      {
+        "name": "Passierte Tomaten",
+        "amount": "150 g"
+      },
+      {
+        "name": "Kokosmilch (fettreduziert)",
+        "amount": "80 ml"
+      },
+      {
+        "name": "Basmatireis",
+        "amount": "60 g"
+      },
+      {
+        "name": "Wasser",
+        "amount": "120 ml"
+      },
+      {
+        "name": "Curryblätter",
+        "amount": "8 Blätter"
+      },
+      {
+        "name": "Rapsöl",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Schwarzer Pfeffer, Fenchelsaat, Kurkuma, Salz",
+        "amount": "nach Geschmack"
+      },
+      {
+        "name": "Koriander",
+        "amount": "½ Bund"
+      }
+    ],
+    "instructions": [
+      "Basmatireis abspülen und mit 120 ml Wasser zugedeckt 12 Minuten garen.",
+      "Rapsöl in einer Pfanne erhitzen, Fenchelsaat, grob zerstoßenen schwarzen Pfeffer und Curryblätter darin 1 Minute anrösten.",
+      "Tofu würfeln, mit Kurkuma und Salz in die Pfanne geben, passierte Tomaten und Kokosmilch angießen und 12 Minuten köcheln lassen.",
+      "Curry mit gehacktem Koriander bestreuen und mit dem Reis servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "soja"
+    ],
+    "appliances": [
+      "stove"
+    ]
+  },
+  {
+    "id": "rec_8253",
+    "title": "Aloo Palak mit Tofu, Kartoffeln, Blattspinat und Kreuzkümmel",
+    "calories": 570,
+    "protein": 35,
+    "carbs": 39,
+    "fiber": 10,
+    "fat": 30,
+    "servingSizeGrams": 660,
+    "prepTimeMinutes": 35,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8253_g12_aloo_palak_tofu_kartoffeln_blattspinat_kreuzkuemmel.jpg",
+    "ingredients": [
+      {
+        "name": "Kartoffeln",
+        "amount": "200 g"
+      },
+      {
+        "name": "Tofu (natur)",
+        "amount": "200 g"
+      },
+      {
+        "name": "Blattspinat",
+        "amount": "150 g"
+      },
+      {
+        "name": "Tomate",
+        "amount": "1 kleine"
+      },
+      {
+        "name": "Ingwer",
+        "amount": "1 Stück (3 cm)"
+      },
+      {
+        "name": "Rapsöl",
+        "amount": "1½ EL"
+      },
+      {
+        "name": "Kreuzkümmel, Garam Masala, Salz",
+        "amount": "nach Geschmack"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "1 TL"
+      }
+    ],
+    "instructions": [
+      "Kartoffeln in Würfel schneiden, in Salzwasser 10 Minuten vorkochen und abgießen.",
+      "Rapsöl in einer Pfanne erhitzen, Kreuzkümmel darin anrösten, geriebenen Ingwer und gewürfelte Tomate 3 Minuten mitbraten.",
+      "Tofu würfeln, mit den Kartoffeln und Garam Masala in die Pfanne geben und 6 Minuten braten.",
+      "Blattspinat grob hacken, unterheben, zusammenfallen lassen und mit Zitronensaft und Salz abschmecken."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "ballaststoffreich",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "soja"
+    ],
+    "appliances": [
+      "stove"
+    ]
+  },
+  {
+    "id": "rec_8254",
+    "title": "Gelbes Kürbis-Kokos-Curry mit Tempeh und Thai-Basilikum",
+    "calories": 670,
+    "protein": 36,
+    "carbs": 66,
+    "fiber": 8,
+    "fat": 29,
+    "servingSizeGrams": 645,
+    "prepTimeMinutes": 35,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8254_g12_gelbes_kuerbis_kokos_curry_tempeh_thai_basilikum.jpg",
+    "ingredients": [
+      {
+        "name": "Tempeh",
+        "amount": "100 g"
+      },
+      {
+        "name": "Tofu (natur)",
+        "amount": "80 g"
+      },
+      {
+        "name": "Butternut-Kürbis",
+        "amount": "150 g"
+      },
+      {
+        "name": "Kokosmilch (fettreduziert)",
+        "amount": "120 ml"
+      },
+      {
+        "name": "Jasminreis",
+        "amount": "55 g"
+      },
+      {
+        "name": "Wasser",
+        "amount": "110 ml"
+      },
+      {
+        "name": "Zitronengras",
+        "amount": "1 Stängel"
+      },
+      {
+        "name": "Thai-Basilikum",
+        "amount": "1 Handvoll"
+      },
+      {
+        "name": "Limettensaft",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Kokosöl",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Currypulver, Salz",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Jasminreis abspülen und mit 110 ml Wasser zugedeckt 12 Minuten garen.",
+      "Kürbis schälen und würfeln, Tempeh und Tofu ebenfalls würfeln und das Zitronengras andrücken.",
+      "Tempeh und Tofu im Kokosöl in einem Topf anbraten, Currypulver kurz mitrösten, Kürbis, Zitronengras und Kokosmilch dazugeben und 15 Minuten köcheln lassen.",
+      "Zitronengras entfernen, Curry mit Limettensaft und Salz abschmecken, mit Thai-Basilikum bestreuen und mit dem Reis servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "soja"
+    ],
+    "appliances": [
+      "stove"
+    ]
+  },
+  {
+    "id": "rec_8255",
+    "title": "Tofu-Biryani mit Karotte, grünen Bohnen, Mandeln und Minze",
+    "calories": 665,
+    "protein": 34,
+    "carbs": 64,
+    "fiber": 9,
+    "fat": 30,
+    "servingSizeGrams": 600,
+    "prepTimeMinutes": 40,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8255_g12_tofu_biryani_karotte_gruene_bohnen_mandeln_minze.jpg",
+    "ingredients": [
+      {
+        "name": "Basmatireis",
+        "amount": "65 g"
+      },
+      {
+        "name": "Wasser",
+        "amount": "130 ml"
+      },
+      {
+        "name": "Tofu (natur)",
+        "amount": "180 g"
+      },
+      {
+        "name": "Karotte",
+        "amount": "1 kleine"
+      },
+      {
+        "name": "Grüne Bohnen",
+        "amount": "80 g"
+      },
+      {
+        "name": "Kokosjoghurt",
+        "amount": "60 g"
+      },
+      {
+        "name": "Minze",
+        "amount": "einige Stängel"
+      },
+      {
+        "name": "Ingwer",
+        "amount": "1 Stück (2 cm)"
+      },
+      {
+        "name": "Rapsöl",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Kardamom, Zimt, Nelken, Salz",
+        "amount": "nach Geschmack"
+      },
+      {
+        "name": "Mandelblättchen",
+        "amount": "1 EL"
+      }
+    ],
+    "instructions": [
+      "Tofu würfeln und mit Kokosjoghurt, geriebenem Ingwer und Salz mischen.",
+      "Rapsöl in einem Topf erhitzen, Kardamom, Zimt und Nelken kurz anrösten, dann gewürfelte Karotte und halbierte grüne Bohnen 3 Minuten mitbraten.",
+      "Abgespülten Basmatireis, Tofu mit Marinade und 130 ml Wasser dazugeben, aufkochen und zugedeckt bei kleiner Hitze 15 Minuten garen.",
+      "Mandelblättchen in einer trockenen Pfanne rösten und mit gezupfter Minze über das Biryani streuen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "schalenfruechte",
+      "soja"
+    ],
+    "appliances": [
+      "stove"
+    ]
+  },
+  {
+    "id": "rec_8256",
+    "title": "Ras-el-Hanout-Tofu mit Kichererbsen, Ofenkarotten, Amaranth und Petersilie",
+    "calories": 670,
+    "protein": 36,
+    "carbs": 56,
+    "fiber": 13,
+    "fat": 33,
+    "servingSizeGrams": 565,
+    "prepTimeMinutes": 40,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8256_g12_ras_el_hanout_tofu_kichererbsen_ofenkarotten_amaranth.jpg",
+    "ingredients": [
+      {
+        "name": "Tofu (natur)",
+        "amount": "180 g"
+      },
+      {
+        "name": "Kichererbsen (Dose, abgetropft)",
+        "amount": "40 g"
+      },
+      {
+        "name": "Karotten",
+        "amount": "150 g"
+      },
+      {
+        "name": "Amaranth",
+        "amount": "60 g"
+      },
+      {
+        "name": "Wasser",
+        "amount": "150 ml"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1½ EL"
+      },
+      {
+        "name": "Petersilie",
+        "amount": "½ Bund"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Ras el Hanout, Salz",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Backofen auf 200 °C vorheizen. Karotten längs vierteln, Tofu würfeln und beides mit Kichererbsen, Olivenöl, Ras el Hanout und Salz auf einem Backblech mischen.",
+      "Alles im Ofen 25 Minuten rösten und nach der Hälfte der Zeit einmal wenden.",
+      "Amaranth abspülen und mit 150 ml Wasser zugedeckt 20 Minuten garen, bis das Wasser aufgenommen ist.",
+      "Amaranth mit Zitronensaft und gehackter Petersilie mischen und mit dem Ofengemüse und Tofu anrichten."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "ballaststoffreich",
+      "mediterran",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "soja"
+    ],
+    "appliances": [
+      "oven",
+      "stove"
+    ]
+  },
+  {
+    "id": "rec_8257",
+    "title": "Griechischer Hirse-Salat mit gebratenem Tofu, Gurke, Paprika und Oliven",
+    "calories": 640,
+    "protein": 35,
+    "carbs": 54,
+    "fiber": 10,
+    "fat": 31,
+    "servingSizeGrams": 685,
+    "prepTimeMinutes": 30,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8257_g12_griechischer_hirse_salat_tofu_gurke_paprika_oliven.jpg",
+    "ingredients": [
+      {
+        "name": "Hirse",
+        "amount": "60 g"
+      },
+      {
+        "name": "Wasser",
+        "amount": "130 ml"
+      },
+      {
+        "name": "Tofu (natur)",
+        "amount": "200 g"
+      },
+      {
+        "name": "Salatgurke",
+        "amount": "100 g"
+      },
+      {
+        "name": "Kirschtomaten",
+        "amount": "75 g"
+      },
+      {
+        "name": "Paprika (grün)",
+        "amount": "½"
+      },
+      {
+        "name": "Oliven (Kalamata)",
+        "amount": "30 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Rotweinessig",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Oregano, Salz",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Hirse heiß abspülen und mit 130 ml Wasser zugedeckt 10 Minuten garen, dann 10 Minuten quellen und abkühlen lassen.",
+      "Tofu würfeln und in 1 TL Olivenöl in einer Pfanne rundum kräftig braun braten, mit Oregano würzen.",
+      "Gurke und Paprika würfeln, Kirschtomaten halbieren und mit Oliven, Hirse, restlichem Olivenöl, Rotweinessig und Salz mischen.",
+      "Salat auf einen Teller geben und den warmen Tofu darauf verteilen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "ballaststoffreich",
+      "mediterran",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "soja",
+      "sulfite"
+    ],
+    "appliances": [
+      "stove"
+    ]
+  },
+  {
+    "id": "rec_8258",
+    "title": "Ofenkartoffeln mit Tempeh, grünen Bohnen und Schnittlauch-Kokos-Dip",
+    "calories": 665,
+    "protein": 33,
+    "carbs": 57,
+    "fiber": 15,
+    "fat": 35,
+    "servingSizeGrams": 580,
+    "prepTimeMinutes": 45,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8258_g12_ofenkartoffeln_tempeh_gruene_bohnen_schnittlauch_kokos_dip.jpg",
+    "ingredients": [
+      {
+        "name": "Kartoffeln",
+        "amount": "250 g"
+      },
+      {
+        "name": "Tempeh",
+        "amount": "100 g"
+      },
+      {
+        "name": "Grüne Bohnen",
+        "amount": "120 g"
+      },
+      {
+        "name": "Kokosjoghurt",
+        "amount": "80 g"
+      },
+      {
+        "name": "Schnittlauch",
+        "amount": "½ Bund"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1½ EL"
+      },
+      {
+        "name": "Hefeflocken",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Rosmarin, Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Backofen auf 200 °C vorheizen. Kartoffeln in Spalten schneiden, mit 1 EL Olivenöl, Rosmarin und Salz mischen und auf einem Backblech 20 Minuten backen.",
+      "Tempeh würfeln, grüne Bohnen putzen, beides mit dem restlichen Olivenöl zu den Kartoffeln geben und weitere 15 Minuten backen.",
+      "Kokosjoghurt mit Hefeflocken, fein geschnittenem Schnittlauch, Salz und Pfeffer verrühren.",
+      "Ofengemüse und Tempeh mit dem Dip servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "ballaststoffreich",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "soja"
+    ],
+    "appliances": [
+      "oven"
+    ]
+  },
+  {
+    "id": "rec_8259",
+    "title": "Glutenfreie Pasta mit Zucchini, Kirschtomaten, Tofu und Pinienkernen",
+    "calories": 690,
+    "protein": 37,
+    "carbs": 65,
+    "fiber": 8,
+    "fat": 31,
+    "servingSizeGrams": 595,
+    "prepTimeMinutes": 25,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8259_g12_glutenfreie_pasta_zucchini_kirschtomaten_tofu_pinienkerne.jpg",
+    "ingredients": [
+      {
+        "name": "Glutenfreie Nudeln",
+        "amount": "70 g"
+      },
+      {
+        "name": "Tofu (natur)",
+        "amount": "180 g"
+      },
+      {
+        "name": "Zucchini",
+        "amount": "1 kleine"
+      },
+      {
+        "name": "Kirschtomaten",
+        "amount": "75 g"
+      },
+      {
+        "name": "Pinienkerne",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Knoblauchöl",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Basilikum",
+        "amount": "einige Blätter"
+      },
+      {
+        "name": "Hefeflocken",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Glutenfreie Nudeln in reichlich Salzwasser nach Packungsangabe bissfest kochen und abgießen.",
+      "Tofu würfeln und im Knoblauchöl in einer Pfanne goldbraun braten, Zucchini würfeln und 4 Minuten mitbraten.",
+      "Kirschtomaten halbieren und 2 Minuten mitschwenken, Pinienkerne in einer trockenen Pfanne rösten.",
+      "Nudeln untermischen, mit Hefeflocken, Salz und Pfeffer würzen und mit Pinienkernen und Basilikum bestreuen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "schalenfruechte",
+      "soja"
+    ],
+    "appliances": [
+      "stove"
+    ]
+  },
+  {
+    "id": "rec_8260",
+    "title": "Cremiges Kürbis-Reis-Risotto mit gebratenem Tofu und Kürbiskernen",
+    "calories": 685,
+    "protein": 39,
+    "carbs": 68,
+    "fiber": 9,
+    "fat": 28,
+    "servingSizeGrams": 700,
+    "prepTimeMinutes": 40,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8260_g12_cremiges_kuerbis_reis_risotto_tofu_kuerbiskerne.jpg",
+    "ingredients": [
+      {
+        "name": "Risottoreis",
+        "amount": "70 g"
+      },
+      {
+        "name": "Wasser",
+        "amount": "350 ml"
+      },
+      {
+        "name": "Butternut-Kürbis",
+        "amount": "150 g"
+      },
+      {
+        "name": "Tofu (natur)",
+        "amount": "170 g"
+      },
+      {
+        "name": "Hefeflocken",
+        "amount": "1½ EL"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Salbei",
+        "amount": "6 Blätter"
+      },
+      {
+        "name": "Kürbiskerne",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Kürbis schälen und klein würfeln, das Wasser in einem kleinen Topf erhitzen.",
+      "Risottoreis und Kürbis in der Hälfte des Olivenöls in einem Topf 2 Minuten anschwitzen, dann das heiße Wasser nach und nach unter Rühren zugießen und 18 Minuten garen.",
+      "Tofu würfeln und mit den Salbeiblättern im restlichen Olivenöl in einer Pfanne knusprig braten, Kürbiskerne kurz mitrösten.",
+      "Hefeflocken unter das Risotto rühren, mit Salz und Pfeffer abschmecken und mit Tofu, Salbei und Kürbiskernen anrichten."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "soja"
+    ],
+    "appliances": [
+      "stove"
+    ]
+  },
+  {
+    "id": "rec_8261",
+    "title": "Polenta mit Ratatouille-Gemüse und gebratenem Tempeh",
+    "calories": 665,
+    "protein": 33,
+    "carbs": 68,
+    "fiber": 14,
+    "fat": 28,
+    "servingSizeGrams": 805,
+    "prepTimeMinutes": 35,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8261_g12_polenta_ratatouille_gemuese_gebratener_tempeh.jpg",
+    "ingredients": [
+      {
+        "name": "Polenta",
+        "amount": "60 g"
+      },
+      {
+        "name": "Wasser",
+        "amount": "250 ml"
+      },
+      {
+        "name": "Tempeh",
+        "amount": "100 g"
+      },
+      {
+        "name": "Aubergine",
+        "amount": "½ kleine"
+      },
+      {
+        "name": "Zucchini",
+        "amount": "½ kleine"
+      },
+      {
+        "name": "Paprika (gelb)",
+        "amount": "½"
+      },
+      {
+        "name": "Passierte Tomaten",
+        "amount": "100 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1½ EL"
+      },
+      {
+        "name": "Thymian",
+        "amount": "einige Zweige"
+      },
+      {
+        "name": "Hefeflocken",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Aubergine, Zucchini und Paprika würfeln und in 1 EL Olivenöl in einer Pfanne 8 Minuten braten, passierte Tomaten und Thymian dazugeben und 10 Minuten schmoren.",
+      "250 ml Wasser mit einer Prise Salz aufkochen, Polenta einrühren und bei kleiner Hitze 5 Minuten quellen lassen, dann die Hefeflocken unterrühren.",
+      "Tempeh in Scheiben schneiden und im restlichen Olivenöl in einer zweiten Pfanne goldbraun braten.",
+      "Polenta auf einen Teller geben, das Ratatouille darauf verteilen, mit Tempeh belegen und pfeffern."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "ballaststoffreich",
+      "mediterran",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "soja"
+    ],
+    "appliances": [
+      "stove"
+    ]
+  },
+  {
+    "id": "rec_8262",
+    "title": "Pfannen-Paella mit Tofu, roter Paprika, grünen Bohnen und Zitrone",
+    "calories": 675,
+    "protein": 35,
+    "carbs": 77,
+    "fiber": 8,
+    "fat": 25,
+    "servingSizeGrams": 715,
+    "prepTimeMinutes": 40,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8262_g12_pfannen_paella_tofu_rote_paprika_gruene_bohnen_zitrone.jpg",
+    "ingredients": [
+      {
+        "name": "Rundkornreis",
+        "amount": "80 g"
+      },
+      {
+        "name": "Wasser",
+        "amount": "250 ml"
+      },
+      {
+        "name": "Tofu (natur)",
+        "amount": "200 g"
+      },
+      {
+        "name": "Paprika (rot)",
+        "amount": "½"
+      },
+      {
+        "name": "Grüne Bohnen",
+        "amount": "80 g"
+      },
+      {
+        "name": "Tomate",
+        "amount": "1 kleine"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Safran, Paprikapulver, Salz",
+        "amount": "nach Geschmack"
+      },
+      {
+        "name": "Zitrone",
+        "amount": "1 Spalte"
+      },
+      {
+        "name": "Petersilie",
+        "amount": "einige Stängel"
+      }
+    ],
+    "instructions": [
+      "Tofu würfeln und im Olivenöl in einer weiten Pfanne goldbraun braten.",
+      "Paprika in Streifen schneiden, grüne Bohnen halbieren und beides 3 Minuten mitbraten.",
+      "Tomate reiben, mit Safran und Paprikapulver 1 Minute mitbraten, Reis einstreuen und mit 250 ml Wasser und Salz aufgießen.",
+      "Ohne Rühren 20 Minuten bei mittlerer Hitze garen, bis der Reis das Wasser aufgenommen hat, dann mit Petersilie bestreuen und mit Zitrone servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "soja"
+    ],
+    "appliances": [
+      "stove"
+    ]
+  },
+  {
+    "id": "rec_8263",
+    "title": "Ofen-Zucchinischiffchen mit Quinoa, Tofu, Basilikum und Kürbiskernen",
+    "calories": 635,
+    "protein": 40,
+    "carbs": 42,
+    "fiber": 12,
+    "fat": 32,
+    "servingSizeGrams": 660,
+    "prepTimeMinutes": 45,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8263_g12_ofen_zucchinischiffchen_quinoa_tofu_basilikum.jpg",
+    "ingredients": [
+      {
+        "name": "Zucchini",
+        "amount": "1 große"
+      },
+      {
+        "name": "Quinoa",
+        "amount": "50 g"
+      },
+      {
+        "name": "Wasser",
+        "amount": "100 ml"
+      },
+      {
+        "name": "Tofu (natur)",
+        "amount": "150 g"
+      },
+      {
+        "name": "Passierte Tomaten",
+        "amount": "120 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Hefeflocken",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Basilikum",
+        "amount": "einige Blätter"
+      },
+      {
+        "name": "Kürbiskerne",
+        "amount": "1½ EL"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Backofen auf 200 °C vorheizen. Quinoa abspülen und mit 100 ml Wasser zugedeckt 12 Minuten garen.",
+      "Zucchini längs halbieren, das Innere mit einem Löffel herauslösen und fein hacken, Tofu klein würfeln.",
+      "Zucchini-Inneres und Tofu im Olivenöl 4 Minuten braten, mit Quinoa, Hefeflocken, Salz und Pfeffer mischen und in die Zucchinihälften füllen.",
+      "Passierte Tomaten in eine Auflaufform geben, die Zucchini hineinsetzen, mit Kürbiskernen bestreuen, 20 Minuten backen und mit Basilikum servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "ballaststoffreich",
+      "mediterran",
+      "low-fodmap",
+      "low-gi"
+    ],
+    "allergens": [
+      "soja"
+    ],
+    "appliances": [
+      "oven",
+      "stove"
+    ]
+  },
+  {
+    "id": "rec_8264",
+    "title": "Lauwarmer Kartoffelsalat mit Tempeh, Edamame und Senf-Schnittlauch-Dressing",
+    "calories": 625,
+    "protein": 36,
+    "carbs": 55,
+    "fiber": 14,
+    "fat": 30,
+    "servingSizeGrams": 550,
+    "prepTimeMinutes": 30,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8264_g12_lauwarmer_kartoffelsalat_tempeh_edamame_senf_schnittlauch.jpg",
+    "ingredients": [
+      {
+        "name": "Kartoffeln",
+        "amount": "250 g"
+      },
+      {
+        "name": "Tempeh",
+        "amount": "100 g"
+      },
+      {
+        "name": "Edamame (geschält)",
+        "amount": "50 g"
+      },
+      {
+        "name": "Salatgurke",
+        "amount": "100 g"
+      },
+      {
+        "name": "Senf",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Rapsöl",
+        "amount": "1½ EL"
+      },
+      {
+        "name": "Apfelessig",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Schnittlauch",
+        "amount": "½ Bund"
+      },
+      {
+        "name": "Hefeflocken",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Kartoffeln würfeln und in Salzwasser 12 Minuten kochen, die Edamame die letzten 3 Minuten mitgaren, dann abgießen.",
+      "Tempeh würfeln und in 1 EL Rapsöl in einer Pfanne knusprig braten.",
+      "Senf, Apfelessig, restliches Rapsöl, Hefeflocken, Salz und Pfeffer verrühren und die Gurke in Scheiben schneiden.",
+      "Warme Kartoffeln und Edamame mit Dressing, Gurke und fein geschnittenem Schnittlauch mischen und den Tempeh darauf verteilen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "ballaststoffreich",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "soja",
+      "senf",
+      "sulfite"
+    ],
+    "appliances": [
+      "stove"
+    ]
+  },
+  {
+    "id": "rec_8265",
+    "title": "Herbstliche Quinoa-Schale mit Ofen-Tofu, Süßkartoffel, Grünkohl und Zitronen-Tahini",
+    "calories": 660,
+    "protein": 38,
+    "carbs": 56,
+    "fiber": 13,
+    "fat": 30,
+    "servingSizeGrams": 560,
+    "prepTimeMinutes": 35,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8265_g12_herbstliche_quinoa_schale_ofen_tofu_suesskartoffel_gruenkohl.jpg",
+    "ingredients": [
+      {
+        "name": "Quinoa",
+        "amount": "55 g"
+      },
+      {
+        "name": "Wasser",
+        "amount": "110 ml"
+      },
+      {
+        "name": "Süßkartoffel",
+        "amount": "75 g"
+      },
+      {
+        "name": "Tofu (natur)",
+        "amount": "180 g"
+      },
+      {
+        "name": "Grünkohl",
+        "amount": "60 g"
+      },
+      {
+        "name": "Karotte",
+        "amount": "½"
+      },
+      {
+        "name": "Tahini",
+        "amount": "1½ EL"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Salz",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Backofen auf 200 °C vorheizen. Süßkartoffel und Tofu würfeln, Karotte in Scheiben schneiden und alles mit Olivenöl und Salz auf einem Backblech 25 Minuten rösten.",
+      "Quinoa abspülen und mit 110 ml Wasser zugedeckt 12 Minuten garen.",
+      "Grünkohl von den Stielen zupfen, klein schneiden und mit etwas Salz weich kneten.",
+      "Tahini mit Zitronensaft glatt rühren, Quinoa, Grünkohl, Ofengemüse und Tofu in einer Schale anrichten und mit dem Dressing beträufeln."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "ballaststoffreich",
+      "mediterran",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "soja",
+      "sesam"
+    ],
+    "appliances": [
+      "oven",
+      "stove"
+    ]
+  },
+  {
+    "id": "rec_8266",
+    "title": "Maistortilla-Tacos mit Chili-Tofu, Ananas-Salsa und Koriander",
+    "calories": 530,
+    "protein": 31,
+    "carbs": 43,
+    "fiber": 8,
+    "fat": 26,
+    "servingSizeGrams": 445,
+    "prepTimeMinutes": 25,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8266_g12_maistortilla_tacos_chili_tofu_ananas_salsa_koriander.jpg",
+    "ingredients": [
+      {
+        "name": "Maistortillas",
+        "amount": "3 kleine"
+      },
+      {
+        "name": "Tofu (natur)",
+        "amount": "200 g"
+      },
+      {
+        "name": "Ananas",
+        "amount": "80 g"
+      },
+      {
+        "name": "Paprika (rot)",
+        "amount": "½ kleine"
+      },
+      {
+        "name": "Eisbergsalat",
+        "amount": "30 g"
+      },
+      {
+        "name": "Limettensaft",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Koriander",
+        "amount": "½ Bund"
+      },
+      {
+        "name": "Rapsöl",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Paprikapulver, Kreuzkümmel, Chili, Salz",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Tofu in kleine Würfel schneiden, im Rapsöl in einer Pfanne knusprig braten und mit Paprikapulver, Kreuzkümmel, Chili und Salz würzen.",
+      "Ananas und Paprika fein würfeln und mit Limettensaft und gehacktem Koriander zu einer Salsa mischen.",
+      "Maistortillas in einer trockenen Pfanne von beiden Seiten je 30 Sekunden erwärmen.",
+      "Tortillas mit Eisbergsalat, Tofu und Salsa füllen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "soja"
+    ],
+    "appliances": [
+      "stove"
+    ]
+  },
+  {
+    "id": "rec_8267",
+    "title": "Burrito-Bowl mit Limettenreis, Tempeh, Edamame, Paprika und Tomatensalsa",
+    "calories": 645,
+    "protein": 34,
+    "carbs": 75,
+    "fiber": 10,
+    "fat": 25,
+    "servingSizeGrams": 560,
+    "prepTimeMinutes": 30,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8267_g12_burrito_bowl_limettenreis_tempeh_edamame_tomatensalsa.jpg",
+    "ingredients": [
+      {
+        "name": "Basmatireis",
+        "amount": "70 g"
+      },
+      {
+        "name": "Wasser",
+        "amount": "140 ml"
+      },
+      {
+        "name": "Tempeh",
+        "amount": "100 g"
+      },
+      {
+        "name": "Edamame (geschält)",
+        "amount": "60 g"
+      },
+      {
+        "name": "Paprika (rot)",
+        "amount": "½"
+      },
+      {
+        "name": "Tomate",
+        "amount": "1 kleine"
+      },
+      {
+        "name": "Limettensaft",
+        "amount": "1½ EL"
+      },
+      {
+        "name": "Koriander",
+        "amount": "½ Bund"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Kreuzkümmel, Chili, Salz",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Basmatireis abspülen, mit 140 ml Wasser zugedeckt 12 Minuten garen und mit 1 EL Limettensaft und der Hälfte des Korianders mischen.",
+      "Tempeh würfeln und im Olivenöl in einer Pfanne knusprig braten, Paprika in Streifen schneiden und mit den Edamame 3 Minuten mitbraten, mit Kreuzkümmel, Chili und Salz würzen.",
+      "Tomate fein würfeln und mit restlichem Limettensaft, restlichem Koriander und Salz zu einer Salsa mischen.",
+      "Limettenreis in eine Schale geben und Tempeh, Gemüse und Salsa darauf anrichten."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "ballaststoffreich",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "soja"
+    ],
+    "appliances": [
+      "stove"
+    ]
+  },
+  {
+    "id": "rec_8268",
+    "title": "Kräuter-Quinoa-Tabouleh mit gebratenem Tofu, Radieschen und Minze",
+    "calories": 680,
+    "protein": 38,
+    "carbs": 51,
+    "fiber": 10,
+    "fat": 34,
+    "servingSizeGrams": 680,
+    "prepTimeMinutes": 25,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8268_g12_kraeuter_quinoa_tabouleh_tofu_radieschen_minze.jpg",
+    "ingredients": [
+      {
+        "name": "Quinoa",
+        "amount": "70 g"
+      },
+      {
+        "name": "Wasser",
+        "amount": "140 ml"
+      },
+      {
+        "name": "Tofu (natur)",
+        "amount": "200 g"
+      },
+      {
+        "name": "Petersilie",
+        "amount": "1 Bund"
+      },
+      {
+        "name": "Minze",
+        "amount": "½ Bund"
+      },
+      {
+        "name": "Tomate",
+        "amount": "1 kleine"
+      },
+      {
+        "name": "Salatgurke",
+        "amount": "80 g"
+      },
+      {
+        "name": "Radieschen",
+        "amount": "50 g"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "2 EL"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1½ EL"
+      },
+      {
+        "name": "Salz",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Quinoa abspülen, mit 140 ml Wasser zugedeckt 12 Minuten garen und abkühlen lassen.",
+      "Tofu würfeln und in 1 TL Olivenöl in einer Pfanne rundum goldbraun braten.",
+      "Petersilie und Minze fein hacken, Tomate, Gurke und Radieschen klein würfeln.",
+      "Quinoa mit Kräutern, Gemüse, Zitronensaft, restlichem Olivenöl und Salz mischen und den Tofu darauf verteilen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "ballaststoffreich",
+      "mediterran",
+      "low-fodmap",
+      "low-gi"
+    ],
+    "allergens": [
+      "soja"
+    ],
+    "appliances": [
+      "stove"
+    ]
+  },
+  {
+    "id": "rec_8269",
+    "title": "Erdnuss-Eintopf nach Maafe-Art mit Tofu, Süßkartoffel und Spinat",
+    "calories": 645,
+    "protein": 40,
+    "carbs": 42,
+    "fiber": 11,
+    "fat": 35,
+    "servingSizeGrams": 800,
+    "prepTimeMinutes": 40,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8269_g12_erdnuss_eintopf_maafe_tofu_suesskartoffel_spinat.jpg",
+    "ingredients": [
+      {
+        "name": "Tofu (natur)",
+        "amount": "200 g"
+      },
+      {
+        "name": "Süßkartoffel",
+        "amount": "75 g"
+      },
+      {
+        "name": "Kartoffeln",
+        "amount": "100 g"
+      },
+      {
+        "name": "Passierte Tomaten",
+        "amount": "100 g"
+      },
+      {
+        "name": "Erdnussbutter",
+        "amount": "3 EL"
+      },
+      {
+        "name": "Babyspinat",
+        "amount": "60 g"
+      },
+      {
+        "name": "Wasser",
+        "amount": "250 ml"
+      },
+      {
+        "name": "Ingwer",
+        "amount": "1 Stück (2 cm)"
+      },
+      {
+        "name": "Chili",
+        "amount": "½ Schote"
+      },
+      {
+        "name": "Rapsöl",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Salz",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Tofu würfeln und im Rapsöl in einem Topf anbraten, geriebenen Ingwer und gehackte Chili 1 Minute mitbraten.",
+      "Süßkartoffel und Kartoffeln schälen, würfeln und mit passierten Tomaten und 250 ml Wasser dazugeben.",
+      "Erdnussbutter einrühren und alles zugedeckt 20 Minuten köcheln lassen, bis die Kartoffeln weich sind.",
+      "Babyspinat unterrühren, zusammenfallen lassen und mit Salz abschmecken."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "ballaststoffreich",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "soja",
+      "erdnuss"
+    ],
+    "appliances": [
+      "stove"
+    ]
+  },
+  {
+    "id": "rec_8270",
+    "title": "Hirse-Pfanne mit Tempeh, Zucchini, Karotte und Petersilie",
+    "calories": 690,
+    "protein": 32,
+    "carbs": 66,
+    "fiber": 12,
+    "fat": 34,
+    "servingSizeGrams": 565,
+    "prepTimeMinutes": 25,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8270_g12_hirse_pfanne_tempeh_zucchini_karotte_petersilie.jpg",
+    "ingredients": [
+      {
+        "name": "Hirse",
+        "amount": "70 g"
+      },
+      {
+        "name": "Wasser",
+        "amount": "160 ml"
+      },
+      {
+        "name": "Tempeh",
+        "amount": "100 g"
+      },
+      {
+        "name": "Zucchini",
+        "amount": "1 kleine"
+      },
+      {
+        "name": "Karotte",
+        "amount": "1 kleine"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1½ EL"
+      },
+      {
+        "name": "Petersilie",
+        "amount": "½ Bund"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Kürbiskerne",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Paprikapulver, Salz",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Hirse heiß abspülen und mit 160 ml Wasser zugedeckt 10 Minuten garen, dann 10 Minuten quellen lassen.",
+      "Tempeh würfeln, in 1 EL Olivenöl in einer großen Pfanne goldbraun braten und mit Paprikapulver würzen.",
+      "Zucchini und Karotte würfeln, im restlichen Olivenöl 5 Minuten mitbraten und die Hirse untermischen.",
+      "Mit Zitronensaft, Salz und gehackter Petersilie abschmecken und mit gerösteten Kürbiskernen bestreuen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "ballaststoffreich",
+      "mediterran",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "soja"
+    ],
+    "appliances": [
+      "stove"
+    ]
+  },
+  {
+    "id": "rec_8271",
+    "title": "Blech-Tofu mit Rosmarinkartoffeln, Karotten und Pastinaken",
+    "calories": 660,
+    "protein": 38,
+    "carbs": 59,
+    "fiber": 15,
+    "fat": 30,
+    "servingSizeGrams": 655,
+    "prepTimeMinutes": 45,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8271_g12_blech_tofu_rosmarinkartoffeln_karotten_pastinaken.jpg",
+    "ingredients": [
+      {
+        "name": "Tofu (natur)",
+        "amount": "200 g"
+      },
+      {
+        "name": "Kartoffeln",
+        "amount": "250 g"
+      },
+      {
+        "name": "Karotten",
+        "amount": "1 große"
+      },
+      {
+        "name": "Pastinake",
+        "amount": "75 g"
+      },
+      {
+        "name": "Rapsöl",
+        "amount": "1½ EL"
+      },
+      {
+        "name": "Rosmarin",
+        "amount": "2 Zweige"
+      },
+      {
+        "name": "Hefeflocken",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Paprikapulver, Salz",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Backofen auf 200 °C vorheizen. Kartoffeln, Karotten und Pastinake in Spalten schneiden und mit 1 EL Rapsöl, Rosmarin und Salz auf einem Backblech mischen.",
+      "Das Gemüse im Ofen 20 Minuten rösten.",
+      "Tofu würfeln, mit restlichem Rapsöl, Hefeflocken und Paprikapulver mischen, auf dem Blech verteilen und alles weitere 20 Minuten goldbraun rösten."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "ballaststoffreich",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "soja"
+    ],
+    "appliances": [
+      "oven"
+    ]
+  },
+  {
+    "id": "rec_8272",
+    "title": "Chinakohl-Tempeh-Salat mit Edamame, Gurke und Limetten-Sesam-Vinaigrette",
+    "calories": 505,
+    "protein": 33,
+    "carbs": 28,
+    "fiber": 11,
+    "fat": 31,
+    "servingSizeGrams": 425,
+    "prepTimeMinutes": 20,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8272_g12_chinakohl_tempeh_salat_edamame_gurke_limetten_sesam.jpg",
+    "ingredients": [
+      {
+        "name": "Chinakohl",
+        "amount": "75 g"
+      },
+      {
+        "name": "Tempeh",
+        "amount": "100 g"
+      },
+      {
+        "name": "Edamame (geschält)",
+        "amount": "40 g"
+      },
+      {
+        "name": "Karotte",
+        "amount": "1 kleine"
+      },
+      {
+        "name": "Salatgurke",
+        "amount": "80 g"
+      },
+      {
+        "name": "Erdnüsse (geröstet)",
+        "amount": "2 EL"
+      },
+      {
+        "name": "Ingwer",
+        "amount": "1 Stück (2 cm)"
+      },
+      {
+        "name": "Sesam",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Limettensaft",
+        "amount": "1½ EL"
+      },
+      {
+        "name": "Sojasauce",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Ahornsirup",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Koriander",
+        "amount": "½ Bund"
+      },
+      {
+        "name": "Sesamöl",
+        "amount": "1 TL"
+      }
+    ],
+    "instructions": [
+      "Tempeh in dünne Scheiben schneiden, im Sesamöl in einer Pfanne knusprig braten und die Edamame 2 Minuten mitbraten.",
+      "Chinakohl in feine Streifen schneiden, Karotte und Gurke in Stifte schneiden.",
+      "Limettensaft, Sojasauce, Ahornsirup und geriebenen Ingwer zu einer Vinaigrette verrühren.",
+      "Gemüse mit der Vinaigrette mischen, Tempeh und Edamame darauf geben und mit Erdnüssen, Sesam und Koriander bestreuen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "laktosefrei",
+      "high-protein",
+      "ballaststoffreich",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "gluten",
+      "soja",
+      "sesam",
+      "erdnuss"
+    ],
+    "appliances": [
+      "stove"
+    ]
+  },
+  {
+    "id": "rec_8273",
+    "title": "Lauwarmer Buchweizensalat mit gebratenem Tofu, Gurke und Dill-Senf-Dressing",
+    "calories": 620,
+    "protein": 34,
+    "carbs": 51,
+    "fiber": 11,
+    "fat": 30,
+    "servingSizeGrams": 575,
+    "prepTimeMinutes": 25,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8273_g12_lauwarmer_buchweizensalat_tofu_gurke_dill_senf.jpg",
+    "ingredients": [
+      {
+        "name": "Buchweizen",
+        "amount": "70 g"
+      },
+      {
+        "name": "Wasser",
+        "amount": "150 ml"
+      },
+      {
+        "name": "Tofu (natur)",
+        "amount": "180 g"
+      },
+      {
+        "name": "Salatgurke",
+        "amount": "100 g"
+      },
+      {
+        "name": "Radieschen",
+        "amount": "60 g"
+      },
+      {
+        "name": "Dill",
+        "amount": "½ Bund"
+      },
+      {
+        "name": "Rapsöl",
+        "amount": "1½ EL"
+      },
+      {
+        "name": "Apfelessig",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Senf",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Buchweizen abspülen und mit 150 ml Wasser zugedeckt 12 Minuten garen.",
+      "Tofu würfeln und in 1 EL Rapsöl in einer Pfanne goldbraun braten.",
+      "Senf, Apfelessig, restliches Rapsöl, gehackten Dill, Salz und Pfeffer verrühren, Gurke und Radieschen in Scheiben schneiden.",
+      "Warmen Buchweizen mit Gemüse und Dressing mischen und den Tofu darauf verteilen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "ballaststoffreich",
+      "low-fodmap",
+      "low-gi"
+    ],
+    "allergens": [
+      "soja",
+      "senf",
+      "sulfite"
+    ],
+    "appliances": [
+      "stove"
+    ]
+  },
+  {
+    "id": "rec_8274",
+    "title": "Karotten-Ingwer-Suppe mit Kokos, Tofu und knusprigem Tempeh",
+    "calories": 655,
+    "protein": 40,
+    "carbs": 48,
+    "fiber": 15,
+    "fat": 34,
+    "servingSizeGrams": 930,
+    "prepTimeMinutes": 35,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8274_g12_karotten_ingwer_suppe_kokos_tofu_knuspriger_tempeh.jpg",
+    "ingredients": [
+      {
+        "name": "Karotten",
+        "amount": "250 g"
+      },
+      {
+        "name": "Kartoffeln",
+        "amount": "100 g"
+      },
+      {
+        "name": "Tofu (natur)",
+        "amount": "100 g"
+      },
+      {
+        "name": "Kokosmilch (fettreduziert)",
+        "amount": "100 ml"
+      },
+      {
+        "name": "Wasser",
+        "amount": "350 ml"
+      },
+      {
+        "name": "Ingwer",
+        "amount": "1 Stück (4 cm)"
+      },
+      {
+        "name": "Tempeh",
+        "amount": "100 g"
+      },
+      {
+        "name": "Rapsöl",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Kürbiskerne",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Salz",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Karotten und Kartoffeln schälen, würfeln und mit geriebenem Ingwer und 350 ml Wasser in einem Topf 20 Minuten weich kochen.",
+      "Tofu und Kokosmilch dazugeben, alles mit dem Stabmixer fein pürieren und mit Salz abschmecken.",
+      "Tempeh in kleine Würfel schneiden, im Rapsöl in einer Pfanne knusprig braten und die Kürbiskerne kurz mitrösten.",
+      "Suppe in eine Schale füllen und mit Tempeh und Kürbiskernen bestreuen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "ballaststoffreich",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "soja"
+    ],
+    "appliances": [
+      "blender",
+      "stove"
+    ]
+  },
+  {
+    "id": "rec_8275",
+    "title": "Minestrone mit glutenfreien Nudeln, Tofu und grünen Bohnen",
+    "calories": 680,
+    "protein": 41,
+    "carbs": 69,
+    "fiber": 12,
+    "fat": 26,
+    "servingSizeGrams": 1135,
+    "prepTimeMinutes": 35,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8275_g12_minestrone_glutenfreie_nudeln_tofu_gruene_bohnen.jpg",
+    "ingredients": [
+      {
+        "name": "Glutenfreie Nudeln",
+        "amount": "50 g"
+      },
+      {
+        "name": "Tofu (natur)",
+        "amount": "200 g"
+      },
+      {
+        "name": "Zucchini",
+        "amount": "½ kleine"
+      },
+      {
+        "name": "Kartoffeln",
+        "amount": "100 g"
+      },
+      {
+        "name": "Grüne Bohnen",
+        "amount": "80 g"
+      },
+      {
+        "name": "Passierte Tomaten",
+        "amount": "120 g"
+      },
+      {
+        "name": "Wasser",
+        "amount": "500 ml"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Petersilie",
+        "amount": "einige Stängel"
+      },
+      {
+        "name": "Hefeflocken",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Kartoffeln und Zucchini würfeln, grüne Bohnen in Stücke schneiden und alles im Olivenöl in einem Topf 3 Minuten anschwitzen.",
+      "Passierte Tomaten und 500 ml Wasser angießen, salzen und 10 Minuten köcheln lassen.",
+      "Glutenfreie Nudeln und gewürfelten Tofu dazugeben und weitere 10 Minuten garen, bis die Nudeln weich sind.",
+      "Mit Hefeflocken, Pfeffer und gehackter Petersilie abschmecken."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "ballaststoffreich",
+      "mediterran",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "soja"
+    ],
+    "appliances": [
+      "stove"
+    ]
+  },
+  {
+    "id": "rec_8276",
+    "title": "Ananas-Bratreis mit Edamame, Tofu, Karotte und Erdnüssen",
+    "calories": 650,
+    "protein": 37,
+    "carbs": 69,
+    "fiber": 10,
+    "fat": 25,
+    "servingSizeGrams": 575,
+    "prepTimeMinutes": 25,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8276_g12_ananas_bratreis_edamame_tofu_karotte_erdnuesse.jpg",
+    "ingredients": [
+      {
+        "name": "Jasminreis",
+        "amount": "60 g"
+      },
+      {
+        "name": "Wasser",
+        "amount": "120 ml"
+      },
+      {
+        "name": "Tofu (natur)",
+        "amount": "150 g"
+      },
+      {
+        "name": "Edamame (geschält)",
+        "amount": "70 g"
+      },
+      {
+        "name": "Ananas",
+        "amount": "80 g"
+      },
+      {
+        "name": "Karotte",
+        "amount": "½"
+      },
+      {
+        "name": "Frühlingszwiebel (nur das Grün)",
+        "amount": "2 Stängel"
+      },
+      {
+        "name": "Sojasauce",
+        "amount": "2 EL"
+      },
+      {
+        "name": "Rapsöl",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Erdnüsse (geröstet)",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Currypulver",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Jasminreis mit 120 ml Wasser zugedeckt 12 Minuten garen und abkühlen lassen.",
+      "Tofu würfeln und im Rapsöl in einem Wok goldbraun braten, Karotte würfeln und mit den Edamame 3 Minuten mitbraten.",
+      "Reis, gewürfelte Ananas, Currypulver und Sojasauce dazugeben und 3 Minuten unter Rühren braten.",
+      "Mit Frühlingszwiebelgrün und gehackten Erdnüssen bestreut servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "laktosefrei",
+      "high-protein",
+      "ballaststoffreich",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "gluten",
+      "soja",
+      "erdnuss"
+    ],
+    "appliances": [
+      "stove"
+    ]
+  },
+  {
+    "id": "rec_8277",
+    "title": "Auberginen-Curry mit Tofu, Tomate und Hirse",
+    "calories": 665,
+    "protein": 36,
+    "carbs": 56,
+    "fiber": 12,
+    "fat": 32,
+    "servingSizeGrams": 750,
+    "prepTimeMinutes": 35,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8277_g12_auberginen_curry_tofu_tomate_hirse.jpg",
+    "ingredients": [
+      {
+        "name": "Aubergine",
+        "amount": "½ große"
+      },
+      {
+        "name": "Tofu (natur)",
+        "amount": "200 g"
+      },
+      {
+        "name": "Tomaten",
+        "amount": "2 kleine"
+      },
+      {
+        "name": "Hirse",
+        "amount": "60 g"
+      },
+      {
+        "name": "Wasser",
+        "amount": "150 ml"
+      },
+      {
+        "name": "Kokosmilch (fettreduziert)",
+        "amount": "80 ml"
+      },
+      {
+        "name": "Ingwer",
+        "amount": "1 Stück (2 cm)"
+      },
+      {
+        "name": "Rapsöl",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Kreuzkümmel, Kurkuma, Salz",
+        "amount": "nach Geschmack"
+      },
+      {
+        "name": "Koriander",
+        "amount": "einige Stängel"
+      }
+    ],
+    "instructions": [
+      "Hirse heiß abspülen und mit 150 ml Wasser zugedeckt 10 Minuten garen, dann 10 Minuten quellen lassen.",
+      "Aubergine würfeln und im Rapsöl in einer Pfanne 6 Minuten braten, Kreuzkümmel, Kurkuma und geriebenen Ingwer kurz mitrösten.",
+      "Tomaten würfeln, mit dem gewürfelten Tofu und der Kokosmilch dazugeben, 10 Minuten köcheln lassen und mit Salz abschmecken.",
+      "Curry mit Koriander bestreuen und mit der Hirse servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "ballaststoffreich",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "soja"
+    ],
+    "appliances": [
+      "stove"
+    ]
+  },
+  {
+    "id": "rec_8278",
+    "title": "Sesam-Tempeh mit Kohlrabi-Karotten-Salat, Edamame und Vollkornreis",
+    "calories": 670,
+    "protein": 34,
+    "carbs": 73,
+    "fiber": 14,
+    "fat": 27,
+    "servingSizeGrams": 530,
+    "prepTimeMinutes": 40,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8278_g12_sesam_tempeh_kohlrabi_karotten_salat_edamame_vollkornreis.jpg",
+    "ingredients": [
+      {
+        "name": "Tempeh",
+        "amount": "100 g"
+      },
+      {
+        "name": "Vollkornreis",
+        "amount": "60 g"
+      },
+      {
+        "name": "Wasser",
+        "amount": "130 ml"
+      },
+      {
+        "name": "Edamame (geschält)",
+        "amount": "40 g"
+      },
+      {
+        "name": "Kohlrabi",
+        "amount": "½ kleiner"
+      },
+      {
+        "name": "Karotte",
+        "amount": "1"
+      },
+      {
+        "name": "Sesam",
+        "amount": "1½ EL"
+      },
+      {
+        "name": "Sojasauce",
+        "amount": "1½ EL"
+      },
+      {
+        "name": "Ahornsirup",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Reisessig",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Sesamöl",
+        "amount": "1 TL"
+      }
+    ],
+    "instructions": [
+      "Vollkornreis abspülen und mit 130 ml Wasser zugedeckt 30 Minuten garen, die Edamame die letzten 3 Minuten mitgaren.",
+      "Tempeh in Scheiben schneiden, mit 1 EL Sojasauce und dem Ahornsirup mischen, im Sesam wälzen und im Sesamöl in einer Pfanne goldbraun braten.",
+      "Kohlrabi und Karotte in feine Stifte schneiden und mit Reisessig und restlicher Sojasauce mischen.",
+      "Reis mit Edamame, Salat und Sesam-Tempeh auf einem Teller anrichten."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "laktosefrei",
+      "high-protein",
+      "ballaststoffreich",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "gluten",
+      "soja",
+      "sesam",
+      "sulfite"
+    ],
+    "appliances": [
+      "stove"
+    ]
+  },
+  {
+    "id": "rec_8279",
+    "title": "Patatas bravas mit gebratenem Tofu und Paprika-Tomaten-Sauce",
+    "calories": 690,
+    "protein": 36,
+    "carbs": 48,
+    "fiber": 10,
+    "fat": 39,
+    "servingSizeGrams": 645,
+    "prepTimeMinutes": 40,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8279_g12_patatas_bravas_gebratener_tofu_paprika_tomaten_sauce.jpg",
+    "ingredients": [
+      {
+        "name": "Kartoffeln",
+        "amount": "250 g"
+      },
+      {
+        "name": "Tofu (natur)",
+        "amount": "200 g"
+      },
+      {
+        "name": "Passierte Tomaten",
+        "amount": "100 g"
+      },
+      {
+        "name": "Paprika (rot)",
+        "amount": "½ kleine"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "2 EL"
+      },
+      {
+        "name": "Paprikapulver (geräuchert), Chili, Salz",
+        "amount": "nach Geschmack"
+      },
+      {
+        "name": "Schnittlauch",
+        "amount": "einige Halme"
+      },
+      {
+        "name": "Kürbiskerne",
+        "amount": "1 EL"
+      }
+    ],
+    "instructions": [
+      "Backofen auf 220 °C vorheizen. Kartoffeln würfeln, mit 1 EL Olivenöl und Salz mischen und auf einem Backblech 30 Minuten knusprig backen.",
+      "Tofu würfeln, im restlichen Olivenöl in einer Pfanne goldbraun braten und herausnehmen.",
+      "Paprika fein würfeln, in der Pfanne 3 Minuten braten, passierte Tomaten, Paprikapulver und Chili dazugeben und 5 Minuten zu einer dicken Sauce einkochen.",
+      "Kartoffeln und Tofu auf einem Teller anrichten, mit der Sauce beträufeln und mit Kürbiskernen und Schnittlauch bestreuen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "ballaststoffreich",
+      "mediterran",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "soja"
+    ],
+    "appliances": [
+      "oven",
+      "stove"
+    ]
   }
 ]
