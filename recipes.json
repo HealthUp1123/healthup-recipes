@@ -594060,5 +594060,3916 @@
       "sulfite"
     ],
     "appliances": []
+  },
+  {
+    "id": "rec_8130",
+    "title": "Erdnuss-Tofu-Reisbowl mit Brokkoli und Edamame",
+    "calories": 955,
+    "protein": 51,
+    "carbs": 94,
+    "fiber": 12,
+    "fat": 41,
+    "servingSizeGrams": 745,
+    "prepTimeMinutes": 30,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8130_g10_erdnuss_tofu_reisbowl_brokkoli_edamame.jpg",
+    "ingredients": [
+      {
+        "name": "Jasminreis",
+        "amount": "100 g"
+      },
+      {
+        "name": "Wasser",
+        "amount": "200 ml"
+      },
+      {
+        "name": "Tofu (natur)",
+        "amount": "200 g"
+      },
+      {
+        "name": "Brokkoli",
+        "amount": "120 g"
+      },
+      {
+        "name": "Edamame (geschält, TK)",
+        "amount": "60 g"
+      },
+      {
+        "name": "Erdnussbutter",
+        "amount": "1½ EL"
+      },
+      {
+        "name": "Sojasauce",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Limettensaft",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Rapsöl",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Ingwer",
+        "amount": "1 kleines Stück"
+      }
+    ],
+    "instructions": [
+      "Jasminreis mit dem Wasser in einem Topf aufkochen und zugedeckt bei kleiner Hitze 12 Minuten quellen lassen.",
+      "Tofu trocken tupfen, würfeln und im Rapsöl in einer Pfanne rundum goldbraun braten.",
+      "Brokkoli in Röschen teilen und mit den Edamame 4 Minuten in der Pfanne mitbraten.",
+      "Erdnussbutter mit Sojasauce, Limettensaft, geriebenem Ingwer und etwas Wasser vom Reis glatt rühren.",
+      "Reis in eine Schale geben, Tofu und Gemüse darauf verteilen und mit der Erdnusssauce beträufeln."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "laktosefrei",
+      "high-protein",
+      "ballaststoffreich"
+    ],
+    "allergens": [
+      "gluten",
+      "soja",
+      "erdnuss"
+    ],
+    "appliances": [
+      "stove"
+    ]
+  },
+  {
+    "id": "rec_8131",
+    "title": "Ofen-Tempeh mit Süßkartoffelspalten, Brokkoli und Tahini-Hirse",
+    "calories": 1005,
+    "protein": 46,
+    "carbs": 112,
+    "fiber": 21,
+    "fat": 43,
+    "servingSizeGrams": 760,
+    "prepTimeMinutes": 40,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8131_g10_ofen_tempeh_suesskartoffel_brokkoli_tahini_hirse.jpg",
+    "ingredients": [
+      {
+        "name": "Süßkartoffel",
+        "amount": "250 g"
+      },
+      {
+        "name": "Tempeh",
+        "amount": "150 g"
+      },
+      {
+        "name": "Brokkoli",
+        "amount": "100 g"
+      },
+      {
+        "name": "Hirse",
+        "amount": "60 g"
+      },
+      {
+        "name": "Wasser",
+        "amount": "180 ml"
+      },
+      {
+        "name": "Tahini",
+        "amount": "1½ EL"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Backofen auf 200 °C vorheizen. Süßkartoffel in Spalten schneiden, Tempeh in Scheiben schneiden, beides mit Olivenöl, Salz und Pfeffer auf einem Blech verteilen und 25 Minuten backen.",
+      "Brokkoli in Röschen teilen und für die letzten 10 Minuten mit auf das Blech geben.",
+      "Hirse heiß abspülen und mit dem Wasser in einem Topf zugedeckt 15 Minuten bei kleiner Hitze garen.",
+      "Tahini mit Zitronensaft, Salz und 2 EL kaltem Wasser glatt rühren und die Hälfte unter die Hirse mischen.",
+      "Hirse mit Süßkartoffeln, Tempeh und Brokkoli anrichten und mit der restlichen Tahini-Sauce beträufeln."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "ballaststoffreich",
+      "mediterran"
+    ],
+    "allergens": [
+      "soja",
+      "sesam"
+    ],
+    "appliances": [
+      "oven",
+      "stove"
+    ]
+  },
+  {
+    "id": "rec_8132",
+    "title": "Schwarze-Bohnen-Burrito mit Paprika, Reis und Guacamole",
+    "calories": 785,
+    "protein": 28,
+    "carbs": 124,
+    "fiber": 27,
+    "fat": 17,
+    "servingSizeGrams": 675,
+    "prepTimeMinutes": 30,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8132_g10_schwarze_bohnen_burrito_paprika_reis_guacamole.jpg",
+    "ingredients": [
+      {
+        "name": "Vollkorn-Weizentortillas",
+        "amount": "2 große"
+      },
+      {
+        "name": "Schwarze Bohnen (Dose, abgetropft)",
+        "amount": "150 g"
+      },
+      {
+        "name": "Basmatireis",
+        "amount": "50 g"
+      },
+      {
+        "name": "Wasser",
+        "amount": "100 ml"
+      },
+      {
+        "name": "Paprika (rot)",
+        "amount": "½ Schote"
+      },
+      {
+        "name": "Avocado",
+        "amount": "½ Frucht"
+      },
+      {
+        "name": "Tomate",
+        "amount": "1 kleine"
+      },
+      {
+        "name": "Limettensaft",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Koriander",
+        "amount": "einige Stängel"
+      },
+      {
+        "name": "Kreuzkümmel, Salz",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Basmatireis mit dem Wasser in einem Topf aufkochen und zugedeckt bei kleiner Hitze 12 Minuten quellen lassen.",
+      "Paprika würfeln und mit den schwarzen Bohnen, Kreuzkümmel und Salz in einer Pfanne 5 Minuten erhitzen.",
+      "Avocado mit Limettensaft und Salz zerdrücken, Tomate würfeln und Koriander hacken.",
+      "Vollkorn-Weizentortillas in der trockenen Pfanne kurz erwärmen, mit Reis, Bohnen, Tomate, Guacamole und Koriander füllen und fest einrollen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "laktosefrei",
+      "ballaststoffreich"
+    ],
+    "allergens": [
+      "gluten"
+    ],
+    "appliances": [
+      "stove"
+    ]
+  },
+  {
+    "id": "rec_8133",
+    "title": "Vollkornspaghetti mit Linsen-Gemüse-Ragù und Hefeflocken",
+    "calories": 845,
+    "protein": 37,
+    "carbs": 119,
+    "fiber": 24,
+    "fat": 20,
+    "servingSizeGrams": 760,
+    "prepTimeMinutes": 40,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8133_g10_vollkornspaghetti_linsen_gemuese_ragu.jpg",
+    "ingredients": [
+      {
+        "name": "Vollkornspaghetti",
+        "amount": "110 g"
+      },
+      {
+        "name": "Braune Linsen (trocken)",
+        "amount": "50 g"
+      },
+      {
+        "name": "Wasser",
+        "amount": "200 ml"
+      },
+      {
+        "name": "Passierte Tomaten",
+        "amount": "200 g"
+      },
+      {
+        "name": "Karotte",
+        "amount": "1 kleine"
+      },
+      {
+        "name": "Staudensellerie",
+        "amount": "1 Stange"
+      },
+      {
+        "name": "Zwiebel",
+        "amount": "½ mittelgroße"
+      },
+      {
+        "name": "Knoblauch",
+        "amount": "1 Zehe"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Tomatenmark",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Hefeflocken",
+        "amount": "2 EL"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Zwiebel, Knoblauch, Karotte und Staudensellerie fein würfeln und im Olivenöl in einem Topf 5 Minuten andünsten.",
+      "Tomatenmark kurz mitrösten, braune Linsen, passierte Tomaten und Wasser zugeben und zugedeckt 25 Minuten köcheln lassen, mit Salz und Pfeffer würzen.",
+      "Vollkornspaghetti in einem zweiten Topf nach Packungsangabe bissfest kochen und abgießen.",
+      "Spaghetti mit dem Ragù anrichten und mit Hefeflocken bestreuen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "laktosefrei",
+      "high-protein",
+      "ballaststoffreich",
+      "mediterran",
+      "low-gi"
+    ],
+    "allergens": [
+      "gluten",
+      "sellerie"
+    ],
+    "appliances": [
+      "stove"
+    ]
+  },
+  {
+    "id": "rec_8134",
+    "title": "Kichererbsen-Spinat-Curry mit Kokosmilch und Basmati",
+    "calories": 915,
+    "protein": 28,
+    "carbs": 121,
+    "fiber": 19,
+    "fat": 35,
+    "servingSizeGrams": 860,
+    "prepTimeMinutes": 35,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8134_g10_kichererbsen_spinat_curry_kokos_basmati.jpg",
+    "ingredients": [
+      {
+        "name": "Kichererbsen (Dose, abgetropft)",
+        "amount": "200 g"
+      },
+      {
+        "name": "Babyspinat",
+        "amount": "2 große Handvoll"
+      },
+      {
+        "name": "Kokosmilch",
+        "amount": "100 ml"
+      },
+      {
+        "name": "Passierte Tomaten",
+        "amount": "100 g"
+      },
+      {
+        "name": "Basmatireis",
+        "amount": "90 g"
+      },
+      {
+        "name": "Wasser",
+        "amount": "180 ml"
+      },
+      {
+        "name": "Zwiebel",
+        "amount": "½ große"
+      },
+      {
+        "name": "Rote Currypaste",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Rapsöl",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Ingwer",
+        "amount": "1 kleines Stück"
+      }
+    ],
+    "instructions": [
+      "Basmatireis mit dem Wasser in einem Topf aufkochen und zugedeckt bei kleiner Hitze 12 Minuten quellen lassen.",
+      "Zwiebel und Ingwer fein hacken und im Rapsöl in einer Pfanne 4 Minuten andünsten, Rote Currypaste kurz mitrösten.",
+      "Kichererbsen, passierte Tomaten und Kokosmilch zugeben und 10 Minuten köcheln lassen.",
+      "Babyspinat unterrühren, bis er zusammenfällt, und das Curry mit dem Reis servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "glutenfrei",
+      "laktosefrei",
+      "ballaststoffreich"
+    ],
+    "allergens": [],
+    "appliances": [
+      "stove"
+    ]
+  },
+  {
+    "id": "rec_8135",
+    "title": "Mung-Dal mit Kokosmilch, Tomate, Spinat und Basmati",
+    "calories": 895,
+    "protein": 31,
+    "carbs": 121,
+    "fiber": 18,
+    "fat": 32,
+    "servingSizeGrams": 1020,
+    "prepTimeMinutes": 40,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8135_g10_mung_dal_kokosmilch_tomate_spinat.jpg",
+    "ingredients": [
+      {
+        "name": "Gelbe Mungbohnen (geschält, trocken)",
+        "amount": "80 g"
+      },
+      {
+        "name": "Wasser",
+        "amount": "560 ml"
+      },
+      {
+        "name": "Basmatireis",
+        "amount": "80 g"
+      },
+      {
+        "name": "Kokosmilch",
+        "amount": "80 ml"
+      },
+      {
+        "name": "Babyspinat",
+        "amount": "2 Handvoll"
+      },
+      {
+        "name": "Tomate",
+        "amount": "1 mittelgroße"
+      },
+      {
+        "name": "Zwiebel",
+        "amount": "½ mittelgroße"
+      },
+      {
+        "name": "Rapsöl",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Ingwer",
+        "amount": "1 kleines Stück"
+      },
+      {
+        "name": "Kurkuma, Kreuzkümmel, Salz",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Gelbe Mungbohnen abspülen und mit 400 ml vom Wasser und Kurkuma in einem Topf 20 Minuten weich köcheln.",
+      "Basmatireis mit dem restlichen Wasser in einem zweiten Topf aufkochen und zugedeckt bei kleiner Hitze 12 Minuten quellen lassen.",
+      "Zwiebel und Ingwer hacken, Tomate würfeln und mit dem Kreuzkümmel im Rapsöl in einer Pfanne 5 Minuten braten.",
+      "Tomatenmischung, Kokosmilch und Babyspinat unter das Dal rühren, salzen und mit dem Reis servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "ballaststoffreich"
+    ],
+    "allergens": [],
+    "appliances": [
+      "stove"
+    ]
+  },
+  {
+    "id": "rec_8136",
+    "title": "Erdnuss-Udon mit Tofu, Paprika und Zuckerschoten",
+    "calories": 975,
+    "protein": 46,
+    "carbs": 114,
+    "fiber": 12,
+    "fat": 36,
+    "servingSizeGrams": 785,
+    "prepTimeMinutes": 25,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8136_g10_erdnuss_udon_tofu_paprika_zuckerschoten.jpg",
+    "ingredients": [
+      {
+        "name": "Udon-Nudeln",
+        "amount": "180 g"
+      },
+      {
+        "name": "Tofu (natur)",
+        "amount": "150 g"
+      },
+      {
+        "name": "Paprika (rot)",
+        "amount": "½ Schote"
+      },
+      {
+        "name": "Zuckerschoten",
+        "amount": "80 g"
+      },
+      {
+        "name": "Erdnussbutter",
+        "amount": "1½ EL"
+      },
+      {
+        "name": "Sojasauce",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Sesamöl",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Limettensaft",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Wasser",
+        "amount": "45 ml"
+      }
+    ],
+    "instructions": [
+      "Udon-Nudeln nach Packungsangabe zubereiten und abtropfen lassen.",
+      "Tofu würfeln und im Sesamöl in einem Wok rundum goldbraun braten.",
+      "Paprika in Streifen schneiden und mit den Zuckerschoten 3 Minuten mitbraten.",
+      "Erdnussbutter mit Sojasauce, Limettensaft und 3 EL warmem Wasser verrühren, mit den Nudeln in den Wok geben und alles gut durchschwenken."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "laktosefrei",
+      "high-protein",
+      "ballaststoffreich"
+    ],
+    "allergens": [
+      "gluten",
+      "soja",
+      "sesam",
+      "erdnuss"
+    ],
+    "appliances": [
+      "stove"
+    ]
+  },
+  {
+    "id": "rec_8137",
+    "title": "Gnocchi-Pfanne mit weißen Bohnen, Kirschtomaten und Pinienkernen",
+    "calories": 835,
+    "protein": 24,
+    "carbs": 118,
+    "fiber": 15,
+    "fat": 28,
+    "servingSizeGrams": 665,
+    "prepTimeMinutes": 25,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8137_g10_gnocchi_pfanne_weisse_bohnen_kirschtomaten.jpg",
+    "ingredients": [
+      {
+        "name": "Gnocchi (ohne Ei)",
+        "amount": "300 g"
+      },
+      {
+        "name": "Weiße Bohnen (Dose, abgetropft)",
+        "amount": "120 g"
+      },
+      {
+        "name": "Kirschtomaten",
+        "amount": "12 Stück"
+      },
+      {
+        "name": "Babyspinat",
+        "amount": "2 Handvoll"
+      },
+      {
+        "name": "Pinienkerne",
+        "amount": "15 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Basilikum",
+        "amount": "1 Handvoll"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Gnocchi im Olivenöl in einer großen Pfanne 6 Minuten goldbraun braten.",
+      "Kirschtomaten halbieren und mit den weißen Bohnen 4 Minuten mitbraten.",
+      "Babyspinat unterheben, bis er zusammenfällt, und mit Salz und Pfeffer würzen.",
+      "Pinienkerne in einer kleinen Pfanne ohne Fett rösten und mit Basilikum über die Gnocchi streuen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "laktosefrei",
+      "ballaststoffreich"
+    ],
+    "allergens": [
+      "gluten",
+      "schalenfruechte",
+      "sulfite"
+    ],
+    "appliances": [
+      "stove"
+    ]
+  },
+  {
+    "id": "rec_8138",
+    "title": "Quinoa-Chili mit Kidneybohnen, Süßkartoffel und Avocado",
+    "calories": 815,
+    "protein": 28,
+    "carbs": 110,
+    "fiber": 27,
+    "fat": 25,
+    "servingSizeGrams": 910,
+    "prepTimeMinutes": 45,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8138_g10_quinoa_chili_kidneybohnen_suesskartoffel.jpg",
+    "ingredients": [
+      {
+        "name": "Quinoa",
+        "amount": "70 g"
+      },
+      {
+        "name": "Kidneybohnen (Dose, abgetropft)",
+        "amount": "150 g"
+      },
+      {
+        "name": "Süßkartoffel",
+        "amount": "150 g"
+      },
+      {
+        "name": "Passierte Tomaten",
+        "amount": "200 g"
+      },
+      {
+        "name": "Wasser",
+        "amount": "150 ml"
+      },
+      {
+        "name": "Paprika (rot)",
+        "amount": "½ Schote"
+      },
+      {
+        "name": "Zwiebel",
+        "amount": "½ mittelgroße"
+      },
+      {
+        "name": "Avocado",
+        "amount": "½ kleine Frucht"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Chili, Kreuzkümmel, Salz",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Zwiebel, Paprika und Süßkartoffel würfeln und im Olivenöl in einem Topf 5 Minuten anbraten.",
+      "Quinoa abspülen und mit Kidneybohnen, passierten Tomaten und Wasser zugeben, mit Chili, Kreuzkümmel und Salz würzen.",
+      "Zugedeckt 20 Minuten köcheln lassen, bis Quinoa und Süßkartoffel weich sind.",
+      "Avocado in Scheiben schneiden und auf dem Chili servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "glutenfrei",
+      "laktosefrei",
+      "ballaststoffreich",
+      "mediterran"
+    ],
+    "allergens": [],
+    "appliances": [
+      "stove"
+    ]
+  },
+  {
+    "id": "rec_8139",
+    "title": "Tofu-Massaman-Curry mit Kartoffeln, Erdnüssen und Jasminreis",
+    "calories": 1015,
+    "protein": 40,
+    "carbs": 98,
+    "fiber": 9,
+    "fat": 52,
+    "servingSizeGrams": 835,
+    "prepTimeMinutes": 40,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8139_g10_tofu_massaman_curry_kartoffeln_erdnuesse.jpg",
+    "ingredients": [
+      {
+        "name": "Tofu (natur)",
+        "amount": "180 g"
+      },
+      {
+        "name": "Kartoffeln",
+        "amount": "150 g"
+      },
+      {
+        "name": "Kokosmilch",
+        "amount": "100 ml"
+      },
+      {
+        "name": "Massaman-Currypaste",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Erdnüsse (ungesalzen)",
+        "amount": "20 g"
+      },
+      {
+        "name": "Jasminreis",
+        "amount": "80 g"
+      },
+      {
+        "name": "Wasser",
+        "amount": "260 ml"
+      },
+      {
+        "name": "Zwiebel",
+        "amount": "½ kleine"
+      },
+      {
+        "name": "Rapsöl",
+        "amount": "2 TL"
+      }
+    ],
+    "instructions": [
+      "Jasminreis mit dem Wasser in einem Topf aufkochen und zugedeckt bei kleiner Hitze 12 Minuten quellen lassen.",
+      "Zwiebel in Spalten und Kartoffeln in Würfel schneiden, im Rapsöl in einem Topf 5 Minuten anbraten und die Massaman-Currypaste kurz mitrösten.",
+      "Kokosmilch und 100 ml Wasser angießen und 15 Minuten köcheln lassen, bis die Kartoffeln weich sind.",
+      "Tofu würfeln, im Curry 5 Minuten ziehen lassen und mit gehackten Erdnüssen bestreut zum Reis servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein"
+    ],
+    "allergens": [
+      "soja",
+      "erdnuss"
+    ],
+    "appliances": [
+      "stove"
+    ]
+  },
+  {
+    "id": "rec_8140",
+    "title": "Ofen-Falafel-Teller mit Bulgur, Rotkohl und Tahini-Sauce",
+    "calories": 785,
+    "protein": 29,
+    "carbs": 92,
+    "fiber": 25,
+    "fat": 32,
+    "servingSizeGrams": 660,
+    "prepTimeMinutes": 45,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8140_g10_ofen_falafel_bulgur_rotkohl_tahini.jpg",
+    "ingredients": [
+      {
+        "name": "Kichererbsen (Dose, abgetropft)",
+        "amount": "150 g"
+      },
+      {
+        "name": "Kichererbsenmehl",
+        "amount": "20 g"
+      },
+      {
+        "name": "Bulgur",
+        "amount": "70 g"
+      },
+      {
+        "name": "Wasser",
+        "amount": "170 ml"
+      },
+      {
+        "name": "Tahini",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Rotkohl",
+        "amount": "60 g"
+      },
+      {
+        "name": "Gurke",
+        "amount": "80 g"
+      },
+      {
+        "name": "Tomate",
+        "amount": "1 kleine"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Petersilie",
+        "amount": "1 Bund (klein)"
+      },
+      {
+        "name": "Kreuzkümmel, Salz",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Backofen auf 200 °C vorheizen. Kichererbsen mit Kichererbsenmehl, der Hälfte der Petersilie, Kreuzkümmel, Salz und 10 ml Olivenöl im Zerkleinerer grob pürieren, zu kleinen Bällchen formen und auf einem Blech 20 Minuten backen.",
+      "Bulgur mit 140 ml kochendem Wasser übergießen, salzen und zugedeckt 10 Minuten quellen lassen.",
+      "Rotkohl fein hobeln, Gurke und Tomate würfeln und mit dem restlichen Olivenöl, Salz und der übrigen Petersilie mischen.",
+      "Tahini mit dem restlichen Wasser und etwas Salz glatt rühren und Falafel mit Bulgur und Salat anrichten, mit der Sauce beträufeln."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "laktosefrei",
+      "ballaststoffreich",
+      "mediterran",
+      "low-gi"
+    ],
+    "allergens": [
+      "gluten",
+      "sesam"
+    ],
+    "appliances": [
+      "blender",
+      "oven"
+    ]
+  },
+  {
+    "id": "rec_8141",
+    "title": "Gebratener Reis mit Tofu, Erbsen, Karotte und Cashews",
+    "calories": 945,
+    "protein": 38,
+    "carbs": 102,
+    "fiber": 10,
+    "fat": 43,
+    "servingSizeGrams": 680,
+    "prepTimeMinutes": 30,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8141_g10_gebratener_reis_tofu_erbsen_cashews.jpg",
+    "ingredients": [
+      {
+        "name": "Jasminreis",
+        "amount": "100 g"
+      },
+      {
+        "name": "Wasser",
+        "amount": "200 ml"
+      },
+      {
+        "name": "Tofu (natur)",
+        "amount": "150 g"
+      },
+      {
+        "name": "Erbsen (TK)",
+        "amount": "80 g"
+      },
+      {
+        "name": "Karotte",
+        "amount": "1 kleine"
+      },
+      {
+        "name": "Cashewkerne",
+        "amount": "25 g"
+      },
+      {
+        "name": "Sojasauce",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Sesamöl",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Rapsöl",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Frühlingszwiebeln",
+        "amount": "2 Stangen"
+      }
+    ],
+    "instructions": [
+      "Jasminreis mit dem Wasser in einem Topf aufkochen, zugedeckt bei kleiner Hitze 12 Minuten quellen lassen und ausdampfen lassen.",
+      "Tofu würfeln und im Rapsöl in einem Wok goldbraun braten, Cashewkerne kurz mitrösten.",
+      "Karotte würfeln und mit den Erbsen 3 Minuten mitbraten.",
+      "Reis zugeben, mit Sojasauce und Sesamöl würzen, 3 Minuten unter Rühren braten und mit Ringen von den Frühlingszwiebeln bestreuen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "laktosefrei",
+      "high-protein",
+      "ballaststoffreich"
+    ],
+    "allergens": [
+      "gluten",
+      "schalenfruechte",
+      "soja",
+      "sesam"
+    ],
+    "appliances": [
+      "stove"
+    ]
+  },
+  {
+    "id": "rec_8142",
+    "title": "Pasta e ceci – Kichererbsen-Nudel-Eintopf mit Rosmarin",
+    "calories": 785,
+    "protein": 29,
+    "carbs": 116,
+    "fiber": 19,
+    "fat": 22,
+    "servingSizeGrams": 820,
+    "prepTimeMinutes": 35,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8142_g10_pasta_e_ceci_kichererbsen_rosmarin.jpg",
+    "ingredients": [
+      {
+        "name": "Nudeln (Ditalini)",
+        "amount": "90 g"
+      },
+      {
+        "name": "Kichererbsen (Dose, abgetropft)",
+        "amount": "200 g"
+      },
+      {
+        "name": "Passierte Tomaten",
+        "amount": "150 g"
+      },
+      {
+        "name": "Gemüsebrühe",
+        "amount": "300 ml"
+      },
+      {
+        "name": "Zwiebel",
+        "amount": "½ mittelgroße"
+      },
+      {
+        "name": "Karotte",
+        "amount": "½ mittelgroße"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Knoblauch",
+        "amount": "1 Zehe"
+      },
+      {
+        "name": "Rosmarin",
+        "amount": "1 Zweig"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Zwiebel, Karotte und Knoblauch fein würfeln und mit dem Rosmarin im Olivenöl in einem Topf 5 Minuten andünsten.",
+      "Kichererbsen, passierte Tomaten und Gemüsebrühe zugeben und 10 Minuten köcheln lassen.",
+      "Ein Drittel der Kichererbsen mit einer Gabel im Topf zerdrücken, die Nudeln zugeben und 10 Minuten bissfest mitgaren, dabei öfter umrühren.",
+      "Mit Salz und Pfeffer abschmecken und den Rosmarinzweig entfernen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "laktosefrei",
+      "ballaststoffreich"
+    ],
+    "allergens": [
+      "gluten"
+    ],
+    "appliances": [
+      "stove"
+    ]
+  },
+  {
+    "id": "rec_8143",
+    "title": "Tempeh-Teriyaki mit Sobanudeln, Pak Choi und Sesam",
+    "calories": 850,
+    "protein": 47,
+    "carbs": 99,
+    "fiber": 11,
+    "fat": 33,
+    "servingSizeGrams": 580,
+    "prepTimeMinutes": 30,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8143_g10_tempeh_teriyaki_sobanudeln_pak_choi.jpg",
+    "ingredients": [
+      {
+        "name": "Sobanudeln",
+        "amount": "100 g"
+      },
+      {
+        "name": "Tempeh",
+        "amount": "150 g"
+      },
+      {
+        "name": "Pak Choi",
+        "amount": "150 g"
+      },
+      {
+        "name": "Sojasauce",
+        "amount": "1½ EL"
+      },
+      {
+        "name": "Ahornsirup",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Ingwer",
+        "amount": "1 kleines Stück"
+      },
+      {
+        "name": "Sesam",
+        "amount": "10 g"
+      },
+      {
+        "name": "Rapsöl",
+        "amount": "2 TL"
+      }
+    ],
+    "instructions": [
+      "Sobanudeln nach Packungsangabe zubereiten, abgießen und kalt abspülen.",
+      "Tempeh in Scheiben schneiden und im Rapsöl in einer Pfanne von beiden Seiten 6 Minuten goldbraun braten.",
+      "Sojasauce mit Ahornsirup und geriebenem Ingwer verrühren, in die Pfanne geben und den Tempeh darin glasieren.",
+      "Pak Choi längs vierteln, 3 Minuten mitbraten und alles mit den Nudeln anrichten, mit Sesam bestreuen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "laktosefrei",
+      "high-protein",
+      "ballaststoffreich"
+    ],
+    "allergens": [
+      "gluten",
+      "soja",
+      "sesam"
+    ],
+    "appliances": [
+      "stove"
+    ]
+  },
+  {
+    "id": "rec_8144",
+    "title": "Westafrikanischer Süßkartoffel-Erdnuss-Eintopf mit Hirse",
+    "calories": 910,
+    "protein": 34,
+    "carbs": 136,
+    "fiber": 25,
+    "fat": 24,
+    "servingSizeGrams": 1120,
+    "prepTimeMinutes": 45,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8144_g10_westafrikanischer_suesskartoffel_erdnuss_eintopf.jpg",
+    "ingredients": [
+      {
+        "name": "Süßkartoffel",
+        "amount": "250 g"
+      },
+      {
+        "name": "Erdnussbutter",
+        "amount": "2 EL"
+      },
+      {
+        "name": "Passierte Tomaten",
+        "amount": "150 g"
+      },
+      {
+        "name": "Gemüsebrühe",
+        "amount": "250 ml"
+      },
+      {
+        "name": "Kichererbsen (Dose, abgetropft)",
+        "amount": "120 g"
+      },
+      {
+        "name": "Babyspinat",
+        "amount": "2 Handvoll"
+      },
+      {
+        "name": "Hirse",
+        "amount": "70 g"
+      },
+      {
+        "name": "Wasser",
+        "amount": "150 ml"
+      },
+      {
+        "name": "Zwiebel",
+        "amount": "½ mittelgroße"
+      },
+      {
+        "name": "Ingwer",
+        "amount": "1 kleines Stück"
+      }
+    ],
+    "instructions": [
+      "Zwiebel und Ingwer hacken, Süßkartoffel würfeln und mit passierten Tomaten und Gemüsebrühe in einem Topf 15 Minuten köcheln lassen.",
+      "Hirse heiß abspülen und mit dem Wasser in einem zweiten Topf zugedeckt 15 Minuten bei kleiner Hitze garen.",
+      "Erdnussbutter und Kichererbsen in den Eintopf rühren und 5 Minuten weiterköcheln lassen.",
+      "Babyspinat unterrühren, bis er zusammenfällt, und den Eintopf mit der Hirse servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "ballaststoffreich"
+    ],
+    "allergens": [
+      "erdnuss"
+    ],
+    "appliances": [
+      "stove"
+    ]
+  },
+  {
+    "id": "rec_8145",
+    "title": "Aufbau-Haferbrei mit Sojamilch, Banane, Erdnussbutter und Datteln",
+    "calories": 885,
+    "protein": 34,
+    "carbs": 106,
+    "fiber": 21,
+    "fat": 31,
+    "servingSizeGrams": 580,
+    "prepTimeMinutes": 15,
+    "suitableMealTypes": [
+      "breakfast"
+    ],
+    "timeOfDay": [
+      "morning"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8145_g10_aufbau_haferbrei_sojamilch_banane_erdnussbutter.jpg",
+    "ingredients": [
+      {
+        "name": "Haferflocken",
+        "amount": "100 g"
+      },
+      {
+        "name": "Sojadrink",
+        "amount": "300 ml"
+      },
+      {
+        "name": "Banane",
+        "amount": "1 große"
+      },
+      {
+        "name": "Erdnussbutter",
+        "amount": "2 EL"
+      },
+      {
+        "name": "Datteln",
+        "amount": "2 Stück"
+      },
+      {
+        "name": "Chiasamen",
+        "amount": "2 TL"
+      }
+    ],
+    "instructions": [
+      "Haferflocken mit dem Sojadrink in einem Topf aufkochen und unter Rühren 5 Minuten köcheln lassen.",
+      "Datteln entsteinen, klein schneiden und mit den Chiasamen unter den Brei rühren.",
+      "Banane in Scheiben schneiden.",
+      "Brei in eine Schale füllen, mit Banane belegen und die Erdnussbutter darüber geben."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "laktosefrei",
+      "high-protein",
+      "ballaststoffreich",
+      "dash"
+    ],
+    "allergens": [
+      "gluten",
+      "soja",
+      "erdnuss"
+    ],
+    "appliances": [
+      "stove"
+    ]
+  },
+  {
+    "id": "rec_8146",
+    "title": "Bulgur-Linsen-Pilaw mit Aubergine, Röstzwiebeln und Granatapfel",
+    "calories": 720,
+    "protein": 25,
+    "carbs": 93,
+    "fiber": 23,
+    "fat": 23,
+    "servingSizeGrams": 685,
+    "prepTimeMinutes": 45,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8146_g10_bulgur_linsen_pilaw_aubergine_granatapfel.jpg",
+    "ingredients": [
+      {
+        "name": "Bulgur",
+        "amount": "80 g"
+      },
+      {
+        "name": "Braune Linsen (trocken)",
+        "amount": "50 g"
+      },
+      {
+        "name": "Wasser",
+        "amount": "300 ml"
+      },
+      {
+        "name": "Aubergine",
+        "amount": "½ große"
+      },
+      {
+        "name": "Zwiebel",
+        "amount": "1 mittelgroße"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "4 TL"
+      },
+      {
+        "name": "Granatapfelkerne",
+        "amount": "2 EL"
+      },
+      {
+        "name": "Petersilie",
+        "amount": "1 Bund (klein)"
+      },
+      {
+        "name": "Kreuzkümmel, Salz",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Braune Linsen mit dem Wasser in einem Topf 10 Minuten köcheln lassen, dann Bulgur, Kreuzkümmel und Salz zugeben und zugedeckt bei kleiner Hitze 12 Minuten quellen lassen.",
+      "Aubergine würfeln und in der Hälfte des Olivenöls in einer Pfanne 8 Minuten goldbraun braten.",
+      "Zwiebel in feine Ringe schneiden und im restlichen Olivenöl 10 Minuten knusprig braun braten.",
+      "Aubergine unter den Pilaw heben, mit Röstzwiebeln, Granatapfelkernen und gehackter Petersilie bestreuen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "laktosefrei",
+      "ballaststoffreich",
+      "mediterran",
+      "low-gi"
+    ],
+    "allergens": [
+      "gluten"
+    ],
+    "appliances": [
+      "stove"
+    ]
+  },
+  {
+    "id": "rec_8147",
+    "title": "Koreanische Reisschale mit Gochujang-Tofu, Spinat und Sojasprossen",
+    "calories": 890,
+    "protein": 39,
+    "carbs": 99,
+    "fiber": 8,
+    "fat": 38,
+    "servingSizeGrams": 695,
+    "prepTimeMinutes": 35,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8147_g10_koreanische_reisschale_gochujang_tofu.jpg",
+    "ingredients": [
+      {
+        "name": "Sushireis",
+        "amount": "100 g"
+      },
+      {
+        "name": "Wasser",
+        "amount": "200 ml"
+      },
+      {
+        "name": "Tofu (natur)",
+        "amount": "150 g"
+      },
+      {
+        "name": "Babyspinat",
+        "amount": "2 Handvoll"
+      },
+      {
+        "name": "Karotte",
+        "amount": "1 kleine"
+      },
+      {
+        "name": "Sojasprossen",
+        "amount": "60 g"
+      },
+      {
+        "name": "Gochujang",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Sesamöl",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Rapsöl",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Sesam",
+        "amount": "5 g"
+      }
+    ],
+    "instructions": [
+      "Sushireis abspülen, mit dem Wasser in einem Topf aufkochen und zugedeckt bei kleiner Hitze 12 Minuten quellen lassen.",
+      "Tofu würfeln und im Rapsöl in einer Pfanne goldbraun braten, dann mit Gochujang und 1 EL Wasser glasieren.",
+      "Karotte in Stifte schneiden und mit Babyspinat und Sojasprossen im Sesamöl in der Pfanne 2 Minuten anbraten.",
+      "Reis in eine Schale geben, Gemüse und Tofu in Feldern darauf anrichten und mit Sesam bestreuen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "laktosefrei",
+      "high-protein"
+    ],
+    "allergens": [
+      "gluten",
+      "soja",
+      "sesam"
+    ],
+    "appliances": [
+      "stove"
+    ]
+  },
+  {
+    "id": "rec_8148",
+    "title": "Penne all'arrabbiata mit weißen Bohnen und Rucola",
+    "calories": 865,
+    "protein": 30,
+    "carbs": 116,
+    "fiber": 15,
+    "fat": 30,
+    "servingSizeGrams": 680,
+    "prepTimeMinutes": 25,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8148_g10_penne_arrabbiata_weisse_bohnen_rucola.jpg",
+    "ingredients": [
+      {
+        "name": "Penne",
+        "amount": "120 g"
+      },
+      {
+        "name": "Weiße Bohnen (Dose, abgetropft)",
+        "amount": "150 g"
+      },
+      {
+        "name": "Passierte Tomaten",
+        "amount": "200 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "4 TL"
+      },
+      {
+        "name": "Knoblauch",
+        "amount": "2 Zehen"
+      },
+      {
+        "name": "Chiliflocken",
+        "amount": "½ TL"
+      },
+      {
+        "name": "Rucola",
+        "amount": "1 Handvoll"
+      },
+      {
+        "name": "Pinienkerne",
+        "amount": "10 g"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Penne in einem Topf nach Packungsangabe bissfest kochen und abgießen.",
+      "Knoblauch in Scheiben schneiden und mit den Chiliflocken im Olivenöl in einer Pfanne 1 Minute anbraten.",
+      "Passierte Tomaten und weiße Bohnen zugeben, 8 Minuten köcheln lassen und mit Salz und Pfeffer würzen.",
+      "Penne in der Sauce schwenken, mit Rucola und Pinienkernen anrichten."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "laktosefrei",
+      "high-protein",
+      "ballaststoffreich"
+    ],
+    "allergens": [
+      "gluten",
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "stove"
+    ]
+  },
+  {
+    "id": "rec_8149",
+    "title": "Erdnuss-Kichererbsen-Wraps mit Rotkohl, Karotte und Reis",
+    "calories": 810,
+    "protein": 33,
+    "carbs": 124,
+    "fiber": 23,
+    "fat": 19,
+    "servingSizeGrams": 570,
+    "prepTimeMinutes": 30,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8149_g10_erdnuss_kichererbsen_wraps_rotkohl.jpg",
+    "ingredients": [
+      {
+        "name": "Vollkorn-Weizentortillas",
+        "amount": "2 große"
+      },
+      {
+        "name": "Kichererbsen (Dose, abgetropft)",
+        "amount": "150 g"
+      },
+      {
+        "name": "Rotkohl",
+        "amount": "80 g"
+      },
+      {
+        "name": "Basmatireis",
+        "amount": "40 g"
+      },
+      {
+        "name": "Wasser",
+        "amount": "100 ml"
+      },
+      {
+        "name": "Erdnussbutter",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Karotte",
+        "amount": "½ mittelgroße"
+      },
+      {
+        "name": "Limettensaft",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Sojasauce",
+        "amount": "2 TL"
+      }
+    ],
+    "instructions": [
+      "Basmatireis mit 80 ml vom Wasser in einem Topf aufkochen und zugedeckt bei kleiner Hitze 12 Minuten quellen lassen.",
+      "Kichererbsen in einer Pfanne 5 Minuten anrösten und mit Sojasauce ablöschen.",
+      "Erdnussbutter mit Limettensaft und dem restlichen Wasser glatt rühren, Rotkohl fein hobeln und Karotte raspeln.",
+      "Vollkorn-Weizentortillas mit Reis, Kichererbsen, Rotkohl und Karotte belegen, mit der Erdnusssauce beträufeln und einrollen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "laktosefrei",
+      "high-protein",
+      "ballaststoffreich"
+    ],
+    "allergens": [
+      "gluten",
+      "soja",
+      "erdnuss"
+    ],
+    "appliances": [
+      "stove"
+    ]
+  },
+  {
+    "id": "rec_8150",
+    "title": "Polenta mit Champignon-Borlotti-Ragout und Rosmarin",
+    "calories": 750,
+    "protein": 27,
+    "carbs": 101,
+    "fiber": 18,
+    "fat": 23,
+    "servingSizeGrams": 940,
+    "prepTimeMinutes": 40,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8150_g10_polenta_champignon_borlotti_ragout.jpg",
+    "ingredients": [
+      {
+        "name": "Polenta (Maisgrieß)",
+        "amount": "90 g"
+      },
+      {
+        "name": "Gemüsebrühe",
+        "amount": "400 ml"
+      },
+      {
+        "name": "Champignons",
+        "amount": "200 g"
+      },
+      {
+        "name": "Borlotti-Bohnen (Dose, abgetropft)",
+        "amount": "150 g"
+      },
+      {
+        "name": "Zwiebel",
+        "amount": "½ mittelgroße"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "4 TL"
+      },
+      {
+        "name": "Passierte Tomaten",
+        "amount": "100 g"
+      },
+      {
+        "name": "Rosmarin",
+        "amount": "1 Zweig"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Zwiebel würfeln, Champignons in Scheiben schneiden und in der Hälfte des Olivenöls in einer Pfanne 6 Minuten braten.",
+      "Borlotti-Bohnen, passierte Tomaten, gehackten Rosmarin und 100 ml von der Gemüsebrühe zugeben und 10 Minuten köcheln lassen, mit Salz und Pfeffer würzen.",
+      "Restliche Gemüsebrühe in einem Topf aufkochen, Polenta einrieseln lassen und unter Rühren 5 Minuten bei kleiner Hitze quellen lassen.",
+      "Restliches Olivenöl unter die Polenta rühren und mit dem Ragout servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "glutenfrei",
+      "laktosefrei",
+      "ballaststoffreich"
+    ],
+    "allergens": [],
+    "appliances": [
+      "stove"
+    ]
+  },
+  {
+    "id": "rec_8151",
+    "title": "Freekeh mit Röstblumenkohl, Paprika-Kichererbsen und Zitronen-Tahini",
+    "calories": 795,
+    "protein": 30,
+    "carbs": 86,
+    "fiber": 26,
+    "fat": 35,
+    "servingSizeGrams": 720,
+    "prepTimeMinutes": 45,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8151_g10_ofen_blumenkohl_freekeh_kichererbsen_tahini.jpg",
+    "ingredients": [
+      {
+        "name": "Freekeh",
+        "amount": "80 g"
+      },
+      {
+        "name": "Wasser",
+        "amount": "220 ml"
+      },
+      {
+        "name": "Blumenkohl",
+        "amount": "250 g"
+      },
+      {
+        "name": "Kichererbsen (Dose, abgetropft)",
+        "amount": "150 g"
+      },
+      {
+        "name": "Tahini",
+        "amount": "1½ EL"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Paprikapulver, Salz",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Backofen auf 220 °C vorheizen. Blumenkohl in Röschen teilen, mit Kichererbsen, Olivenöl, Paprikapulver und Salz auf einem Blech verteilen und 25 Minuten rösten.",
+      "Freekeh abspülen und mit 200 ml vom Wasser in einem Topf zugedeckt 20 Minuten köcheln lassen.",
+      "Tahini mit Zitronensaft, dem restlichen Wasser und einer Prise Salz glatt rühren.",
+      "Freekeh mit Blumenkohl und Kichererbsen anrichten und mit der Tahini-Sauce beträufeln."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "laktosefrei",
+      "high-protein",
+      "ballaststoffreich",
+      "mediterran",
+      "low-gi"
+    ],
+    "allergens": [
+      "gluten",
+      "sesam"
+    ],
+    "appliances": [
+      "oven",
+      "stove"
+    ]
+  },
+  {
+    "id": "rec_8152",
+    "title": "Buchweizen-Pilz-Pfanne mit Tofu, Dill und Sojajoghurt",
+    "calories": 720,
+    "protein": 41,
+    "carbs": 66,
+    "fiber": 16,
+    "fat": 31,
+    "servingSizeGrams": 710,
+    "prepTimeMinutes": 30,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8152_g10_buchweizen_pilz_pfanne_tofu_dill.jpg",
+    "ingredients": [
+      {
+        "name": "Buchweizen",
+        "amount": "90 g"
+      },
+      {
+        "name": "Wasser",
+        "amount": "180 ml"
+      },
+      {
+        "name": "Champignons",
+        "amount": "200 g"
+      },
+      {
+        "name": "Tofu (natur)",
+        "amount": "150 g"
+      },
+      {
+        "name": "Zwiebel",
+        "amount": "½ mittelgroße"
+      },
+      {
+        "name": "Rapsöl",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Dill",
+        "amount": "1 EL gehackt"
+      },
+      {
+        "name": "Sojajoghurt (natur)",
+        "amount": "4 EL"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Buchweizen abspülen und mit dem Wasser in einem Topf zugedeckt 12 Minuten bei kleiner Hitze garen.",
+      "Tofu würfeln und in der Hälfte des Rapsöls in einer Pfanne goldbraun braten, herausnehmen.",
+      "Zwiebel würfeln, Champignons vierteln und im restlichen Öl 7 Minuten braten.",
+      "Buchweizen und Tofu unterheben, mit Salz und Pfeffer würzen und mit Sojajoghurt und Dill servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "ballaststoffreich",
+      "low-gi"
+    ],
+    "allergens": [
+      "soja"
+    ],
+    "appliances": [
+      "stove"
+    ]
+  },
+  {
+    "id": "rec_8153",
+    "title": "Rice and Peas mit Kidneybohnen, Kokosmilch und gebratener Kochbanane",
+    "calories": 880,
+    "protein": 21,
+    "carbs": 138,
+    "fiber": 15,
+    "fat": 26,
+    "servingSizeGrams": 755,
+    "prepTimeMinutes": 40,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8153_g10_rice_and_peas_kidneybohnen_kochbanane.jpg",
+    "ingredients": [
+      {
+        "name": "Basmatireis",
+        "amount": "90 g"
+      },
+      {
+        "name": "Kokosmilch (light)",
+        "amount": "150 ml"
+      },
+      {
+        "name": "Wasser",
+        "amount": "100 ml"
+      },
+      {
+        "name": "Kidneybohnen (Dose, abgetropft)",
+        "amount": "150 g"
+      },
+      {
+        "name": "Kochbanane",
+        "amount": "1 kleine"
+      },
+      {
+        "name": "Rapsöl",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Frühlingszwiebeln",
+        "amount": "2 Stangen"
+      },
+      {
+        "name": "Piment, Thymian, Salz",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Basmatireis mit Kokosmilch, Wasser, Kidneybohnen, Piment, Thymian und Salz in einem Topf aufkochen.",
+      "Zugedeckt bei kleiner Hitze 15 Minuten quellen lassen.",
+      "Kochbanane schälen, schräg in Scheiben schneiden und im Rapsöl in einer Pfanne von beiden Seiten 6 Minuten goldbraun braten.",
+      "Reis mit der Kochbanane anrichten und mit Ringen von den Frühlingszwiebeln bestreuen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "glutenfrei",
+      "laktosefrei",
+      "ballaststoffreich"
+    ],
+    "allergens": [],
+    "appliances": [
+      "stove"
+    ]
+  },
+  {
+    "id": "rec_8154",
+    "title": "Paella mit Artischocken, Erbsen, weißen Bohnen und Paprika",
+    "calories": 780,
+    "protein": 25,
+    "carbs": 114,
+    "fiber": 19,
+    "fat": 23,
+    "servingSizeGrams": 830,
+    "prepTimeMinutes": 45,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8154_g10_paella_artischocken_erbsen_weisse_bohnen.jpg",
+    "ingredients": [
+      {
+        "name": "Rundkornreis",
+        "amount": "100 g"
+      },
+      {
+        "name": "Gemüsebrühe",
+        "amount": "300 ml"
+      },
+      {
+        "name": "Artischockenherzen (Glas, abgetropft)",
+        "amount": "100 g"
+      },
+      {
+        "name": "Erbsen (TK)",
+        "amount": "70 g"
+      },
+      {
+        "name": "Weiße Bohnen (Dose, abgetropft)",
+        "amount": "120 g"
+      },
+      {
+        "name": "Paprika (rot)",
+        "amount": "½ Schote"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "4 TL"
+      },
+      {
+        "name": "Tomate",
+        "amount": "1 kleine"
+      },
+      {
+        "name": "Safran, Paprikapulver, Salz",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Paprika in Streifen schneiden, Tomate reiben und beides im Olivenöl in einer großen Pfanne 5 Minuten braten.",
+      "Rundkornreis zugeben, kurz mitbraten und mit Safran, Paprikapulver und Salz würzen.",
+      "Gemüsebrühe angießen, Artischockenherzen und weiße Bohnen darauf verteilen und 15 Minuten ohne Rühren köcheln lassen.",
+      "Erbsen darüber streuen und weitere 5 Minuten garen, bis der Reis weich ist."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "glutenfrei",
+      "laktosefrei",
+      "ballaststoffreich"
+    ],
+    "allergens": [
+      "sulfite"
+    ],
+    "appliances": [
+      "stove"
+    ]
+  },
+  {
+    "id": "rec_8155",
+    "title": "Tempeh-Tacos mit Ananas, Avocado und Koriander",
+    "calories": 775,
+    "protein": 37,
+    "carbs": 78,
+    "fiber": 16,
+    "fat": 38,
+    "servingSizeGrams": 425,
+    "prepTimeMinutes": 30,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8155_g10_tempeh_tacos_ananas_avocado.jpg",
+    "ingredients": [
+      {
+        "name": "Maistortillas",
+        "amount": "4 kleine"
+      },
+      {
+        "name": "Tempeh",
+        "amount": "150 g"
+      },
+      {
+        "name": "Ananas",
+        "amount": "1 dicke Scheibe"
+      },
+      {
+        "name": "Avocado",
+        "amount": "½ kleine Frucht"
+      },
+      {
+        "name": "Rapsöl",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Limettensaft",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Koriander",
+        "amount": "einige Stängel"
+      },
+      {
+        "name": "Chili, Salz",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Tempeh in Streifen schneiden und im Rapsöl in einer Pfanne 6 Minuten knusprig braten, mit Chili, Salz und der Hälfte vom Limettensaft würzen.",
+      "Ananas würfeln und mit gehacktem Koriander und dem restlichen Limettensaft mischen.",
+      "Avocado in Scheiben schneiden und Maistortillas in der trockenen Pfanne kurz erwärmen.",
+      "Tortillas mit Tempeh, Avocado und Ananas-Salsa belegen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "ballaststoffreich"
+    ],
+    "allergens": [
+      "soja"
+    ],
+    "appliances": [
+      "stove"
+    ]
+  },
+  {
+    "id": "rec_8156",
+    "title": "Aloo Matar – Kartoffel-Erbsen-Curry mit Cashews und Chapati",
+    "calories": 795,
+    "protein": 25,
+    "carbs": 108,
+    "fiber": 20,
+    "fat": 28,
+    "servingSizeGrams": 770,
+    "prepTimeMinutes": 40,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8156_g10_aloo_matar_cashews_chapati.jpg",
+    "ingredients": [
+      {
+        "name": "Kartoffeln",
+        "amount": "250 g"
+      },
+      {
+        "name": "Erbsen (TK)",
+        "amount": "100 g"
+      },
+      {
+        "name": "Passierte Tomaten",
+        "amount": "150 g"
+      },
+      {
+        "name": "Zwiebel",
+        "amount": "½ mittelgroße"
+      },
+      {
+        "name": "Rapsöl",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Cashewkerne",
+        "amount": "20 g"
+      },
+      {
+        "name": "Chapati",
+        "amount": "2 Stück"
+      },
+      {
+        "name": "Ingwer",
+        "amount": "1 kleines Stück"
+      },
+      {
+        "name": "Garam Masala, Kurkuma, Salz",
+        "amount": "nach Geschmack"
+      },
+      {
+        "name": "Wasser",
+        "amount": "100 ml"
+      }
+    ],
+    "instructions": [
+      "Zwiebel und Ingwer fein hacken und im Rapsöl in einem Topf 5 Minuten andünsten, Garam Masala und Kurkuma kurz mitrösten.",
+      "Kartoffeln würfeln und mit passierten Tomaten und dem Wasser zugeben, zugedeckt 15 Minuten köcheln lassen.",
+      "Erbsen zugeben, 5 Minuten weiterköcheln lassen und mit Salz abschmecken.",
+      "Cashewkerne in einer Pfanne ohne Fett rösten, über das Curry streuen und mit den kurz erwärmten Chapati servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "laktosefrei",
+      "ballaststoffreich"
+    ],
+    "allergens": [
+      "gluten",
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "stove"
+    ]
+  },
+  {
+    "id": "rec_8157",
+    "title": "Paneer Tikka mit Erbsen-Basmati und Joghurtsauce",
+    "calories": 945,
+    "protein": 38,
+    "carbs": 92,
+    "fiber": 7,
+    "fat": 47,
+    "servingSizeGrams": 720,
+    "prepTimeMinutes": 40,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8157_g10_paneer_tikka_erbsen_basmati.jpg",
+    "ingredients": [
+      {
+        "name": "Paneer",
+        "amount": "120 g"
+      },
+      {
+        "name": "Basmatireis",
+        "amount": "90 g"
+      },
+      {
+        "name": "Wasser",
+        "amount": "180 ml"
+      },
+      {
+        "name": "Erbsen (TK)",
+        "amount": "80 g"
+      },
+      {
+        "name": "Joghurt (3,5 %)",
+        "amount": "3 EL"
+      },
+      {
+        "name": "Passierte Tomaten",
+        "amount": "100 g"
+      },
+      {
+        "name": "Sahne",
+        "amount": "2 EL"
+      },
+      {
+        "name": "Zwiebel",
+        "amount": "½ mittelgroße"
+      },
+      {
+        "name": "Ghee",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Garam Masala, Salz",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Basmatireis mit dem Wasser und den Erbsen in einem Topf aufkochen und zugedeckt bei kleiner Hitze 12 Minuten quellen lassen.",
+      "Paneer würfeln, mit der Hälfte vom Joghurt und Garam Masala mischen und im Ghee in einer Pfanne rundum goldbraun braten.",
+      "Zwiebel fein würfeln, in der Pfanne 4 Minuten mitbraten, passierte Tomaten und Sahne zugeben und 5 Minuten köcheln lassen, salzen.",
+      "Paneer in der Sauce mit dem Erbsenreis anrichten und mit dem restlichen Joghurt servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "glutenfrei",
+      "high-protein"
+    ],
+    "allergens": [
+      "milch"
+    ],
+    "appliances": [
+      "stove"
+    ]
+  },
+  {
+    "id": "rec_8158",
+    "title": "Halloumi mit Ofen-Aubergine, Linsen-Bulgur und Minzjoghurt",
+    "calories": 820,
+    "protein": 38,
+    "carbs": 71,
+    "fiber": 18,
+    "fat": 39,
+    "servingSizeGrams": 675,
+    "prepTimeMinutes": 45,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8158_g10_halloumi_ofen_aubergine_linsen_bulgur.jpg",
+    "ingredients": [
+      {
+        "name": "Halloumi",
+        "amount": "80 g"
+      },
+      {
+        "name": "Bulgur",
+        "amount": "70 g"
+      },
+      {
+        "name": "Braune Linsen (trocken)",
+        "amount": "30 g"
+      },
+      {
+        "name": "Wasser",
+        "amount": "250 ml"
+      },
+      {
+        "name": "Aubergine",
+        "amount": "½ große"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Joghurt (3,5 %)",
+        "amount": "3 EL"
+      },
+      {
+        "name": "Minze",
+        "amount": "einige Blätter"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Backofen auf 220 °C vorheizen. Aubergine würfeln, mit zwei Dritteln des Olivenöls, Salz und Pfeffer mischen und auf einem Blech 25 Minuten rösten.",
+      "Braune Linsen mit dem Wasser in einem Topf 10 Minuten köcheln lassen, Bulgur und Salz zugeben und zugedeckt bei kleiner Hitze 12 Minuten quellen lassen.",
+      "Halloumi in Scheiben schneiden und im restlichen Olivenöl in einer Pfanne von beiden Seiten 2 Minuten goldbraun braten.",
+      "Joghurt mit gehackter Minze und Salz verrühren und alles zusammen anrichten."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "high-protein",
+      "ballaststoffreich",
+      "low-gi"
+    ],
+    "allergens": [
+      "gluten",
+      "milch"
+    ],
+    "appliances": [
+      "oven",
+      "stove"
+    ]
+  },
+  {
+    "id": "rec_8159",
+    "title": "Shakshuka mit weißen Bohnen, Feta und Fladenbrot",
+    "calories": 900,
+    "protein": 44,
+    "carbs": 90,
+    "fiber": 17,
+    "fat": 37,
+    "servingSizeGrams": 815,
+    "prepTimeMinutes": 35,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8159_g10_shakshuka_weisse_bohnen_feta_fladenbrot.jpg",
+    "ingredients": [
+      {
+        "name": "Eier",
+        "amount": "2 Stück (Größe M)"
+      },
+      {
+        "name": "Weiße Bohnen (Dose, abgetropft)",
+        "amount": "150 g"
+      },
+      {
+        "name": "Passierte Tomaten",
+        "amount": "250 g"
+      },
+      {
+        "name": "Paprika (rot)",
+        "amount": "½ Schote"
+      },
+      {
+        "name": "Feta",
+        "amount": "40 g"
+      },
+      {
+        "name": "Fladenbrot",
+        "amount": "1 großes Stück"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Zwiebel",
+        "amount": "½ mittelgroße"
+      },
+      {
+        "name": "Kreuzkümmel, Salz",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Zwiebel und Paprika würfeln und im Olivenöl in einer Pfanne 6 Minuten braten, mit Kreuzkümmel und Salz würzen.",
+      "Passierte Tomaten und weiße Bohnen zugeben und 8 Minuten köcheln lassen.",
+      "Zwei Mulden in die Sauce drücken, die Eier hineinschlagen und zugedeckt bei kleiner Hitze 7 Minuten stocken lassen.",
+      "Feta darüber bröseln und mit dem Fladenbrot servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "high-protein",
+      "ballaststoffreich"
+    ],
+    "allergens": [
+      "gluten",
+      "milch",
+      "ei"
+    ],
+    "appliances": [
+      "stove"
+    ]
+  },
+  {
+    "id": "rec_8160",
+    "title": "Chicken Tikka Masala mit Basmati",
+    "calories": 820,
+    "protein": 54,
+    "carbs": 86,
+    "fiber": 4,
+    "fat": 28,
+    "servingSizeGrams": 770,
+    "prepTimeMinutes": 45,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8160_g10_chicken_tikka_masala_basmati.jpg",
+    "ingredients": [
+      {
+        "name": "Hähnchenbrustfilet",
+        "amount": "180 g"
+      },
+      {
+        "name": "Joghurt (3,5 %)",
+        "amount": "2½ EL"
+      },
+      {
+        "name": "Passierte Tomaten",
+        "amount": "150 g"
+      },
+      {
+        "name": "Sahne",
+        "amount": "40 ml"
+      },
+      {
+        "name": "Basmatireis",
+        "amount": "90 g"
+      },
+      {
+        "name": "Wasser",
+        "amount": "180 ml"
+      },
+      {
+        "name": "Zwiebel",
+        "amount": "½ große"
+      },
+      {
+        "name": "Ghee",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Ingwer",
+        "amount": "1 kleines Stück"
+      },
+      {
+        "name": "Knoblauch",
+        "amount": "1 Zehe"
+      },
+      {
+        "name": "Garam Masala, Salz",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Hähnchenbrustfilet würfeln, mit Joghurt, der Hälfte vom Garam Masala und Salz mischen und 15 Minuten marinieren.",
+      "Basmatireis mit dem Wasser in einem Topf aufkochen und zugedeckt bei kleiner Hitze 12 Minuten quellen lassen.",
+      "Hähnchen im Ghee in einer Pfanne rundum anbraten, Zwiebel, Ingwer und Knoblauch fein hacken und 4 Minuten mitbraten.",
+      "Passierte Tomaten, Sahne und restliches Garam Masala zugeben und 10 Minuten köcheln lassen, bis das Fleisch gar ist.",
+      "Das Curry mit dem Reis servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "high-protein"
+    ],
+    "allergens": [
+      "milch"
+    ],
+    "appliances": [
+      "stove"
+    ]
+  },
+  {
+    "id": "rec_8161",
+    "title": "Großer Hähnchen-Bohnen-Burrito mit Cheddar, Tomatensalsa und Sauerrahm",
+    "calories": 1000,
+    "protein": 64,
+    "carbs": 116,
+    "fiber": 12,
+    "fat": 30,
+    "servingSizeGrams": 665,
+    "prepTimeMinutes": 35,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8161_g10_grosser_haehnchen_bohnen_burrito_cheddar.jpg",
+    "ingredients": [
+      {
+        "name": "Weizentortillas (groß)",
+        "amount": "2 große"
+      },
+      {
+        "name": "Hähnchenbrustfilet",
+        "amount": "150 g"
+      },
+      {
+        "name": "Basmatireis",
+        "amount": "50 g"
+      },
+      {
+        "name": "Wasser",
+        "amount": "100 ml"
+      },
+      {
+        "name": "Schwarze Bohnen (Dose, abgetropft)",
+        "amount": "100 g"
+      },
+      {
+        "name": "Tomate",
+        "amount": "1 kleine"
+      },
+      {
+        "name": "Cheddar",
+        "amount": "30 g"
+      },
+      {
+        "name": "Saure Sahne",
+        "amount": "2 EL"
+      },
+      {
+        "name": "Rapsöl",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Kreuzkümmel, Salz",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Basmatireis mit dem Wasser in einem Topf aufkochen und zugedeckt bei kleiner Hitze 12 Minuten quellen lassen.",
+      "Hähnchenbrustfilet in Streifen schneiden, mit Kreuzkümmel und Salz würzen und im Rapsöl in einer Pfanne 6 Minuten durchbraten, schwarze Bohnen 2 Minuten mitbraten.",
+      "Tomate würfeln und Cheddar reiben.",
+      "Weizentortillas kurz in der trockenen Pfanne erwärmen, mit Reis, Hähnchen, Bohnen, Tomate, Cheddar und saurer Sahne füllen und fest einrollen."
+    ],
+    "dietTags": [
+      "high-protein",
+      "ballaststoffreich"
+    ],
+    "allergens": [
+      "gluten",
+      "milch"
+    ],
+    "appliances": [
+      "stove"
+    ]
+  },
+  {
+    "id": "rec_8162",
+    "title": "Hähnchen-Souvlaki mit Pita, Tzatziki und Kartoffelspalten aus dem Airfryer",
+    "calories": 795,
+    "protein": 56,
+    "carbs": 87,
+    "fiber": 12,
+    "fat": 23,
+    "servingSizeGrams": 700,
+    "prepTimeMinutes": 45,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8162_g10_haehnchen_souvlaki_pita_tzatziki_airfryer.jpg",
+    "ingredients": [
+      {
+        "name": "Hähnchenbrustfilet",
+        "amount": "170 g"
+      },
+      {
+        "name": "Vollkornpita",
+        "amount": "1 große"
+      },
+      {
+        "name": "Kartoffeln",
+        "amount": "250 g"
+      },
+      {
+        "name": "Joghurt (3,5 %)",
+        "amount": "4 EL"
+      },
+      {
+        "name": "Gurke",
+        "amount": "60 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Rote Zwiebel",
+        "amount": "¼ Stück"
+      },
+      {
+        "name": "Knoblauch",
+        "amount": "1 kleine Zehe"
+      },
+      {
+        "name": "Oregano, Salz",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Kartoffeln in Spalten schneiden, mit 5 ml Olivenöl und Salz mischen und im Airfryer bei 200 °C 20 Minuten knusprig garen.",
+      "Hähnchenbrustfilet würfeln, mit Oregano, Salz und dem restlichen Olivenöl mischen und in einer Pfanne 8 Minuten rundum durchbraten.",
+      "Gurke raspeln, ausdrücken und mit Joghurt, gepresstem Knoblauch und Salz zu Tzatziki verrühren.",
+      "Vollkornpita kurz in der Pfanne erwärmen, rote Zwiebel in Ringe schneiden und alles zusammen anrichten."
+    ],
+    "dietTags": [
+      "high-protein",
+      "ballaststoffreich",
+      "mediterran"
+    ],
+    "allergens": [
+      "gluten",
+      "milch"
+    ],
+    "appliances": [
+      "airfryer",
+      "stove"
+    ]
+  },
+  {
+    "id": "rec_8163",
+    "title": "Pad-Thai-Art Reisnudeln mit Hähnchen, Ei und Erdnüssen",
+    "calories": 960,
+    "protein": 63,
+    "carbs": 99,
+    "fiber": 6,
+    "fat": 34,
+    "servingSizeGrams": 630,
+    "prepTimeMinutes": 30,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8163_g10_pad_thai_art_reisnudeln_haehnchen_ei.jpg",
+    "ingredients": [
+      {
+        "name": "Reisnudeln",
+        "amount": "100 g"
+      },
+      {
+        "name": "Hähnchenbrustfilet",
+        "amount": "150 g"
+      },
+      {
+        "name": "Ei",
+        "amount": "1 Stück (Größe M)"
+      },
+      {
+        "name": "Sojasprossen",
+        "amount": "60 g"
+      },
+      {
+        "name": "Erdnüsse (ungesalzen)",
+        "amount": "25 g"
+      },
+      {
+        "name": "Karotte",
+        "amount": "½ mittelgroße"
+      },
+      {
+        "name": "Fischsauce",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Tamarindenpaste",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Limettensaft",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Rapsöl",
+        "amount": "2 TL"
+      }
+    ],
+    "instructions": [
+      "Reisnudeln nach Packungsangabe einweichen und abtropfen lassen.",
+      "Hähnchenbrustfilet in Streifen schneiden und im Rapsöl in einem Wok 5 Minuten durchbraten, Karotte in Streifen 2 Minuten mitbraten.",
+      "Alles an den Rand schieben, das Ei in den Wok schlagen und unter Rühren stocken lassen.",
+      "Nudeln, Sojasprossen, Fischsauce, Tamarindenpaste und Limettensaft zugeben, 2 Minuten schwenken und mit gehackten Erdnüssen bestreuen."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein"
+    ],
+    "allergens": [
+      "ei",
+      "fisch",
+      "erdnuss",
+      "soja"
+    ],
+    "appliances": [
+      "stove"
+    ]
+  },
+  {
+    "id": "rec_8164",
+    "title": "Hähnchen-Pesto-Pasta mit getrockneten Tomaten und Rucola",
+    "calories": 840,
+    "protein": 55,
+    "carbs": 99,
+    "fiber": 8,
+    "fat": 23,
+    "servingSizeGrams": 510,
+    "prepTimeMinutes": 25,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8164_g10_haehnchen_pesto_pasta_getrocknete_tomaten.jpg",
+    "ingredients": [
+      {
+        "name": "Fusilli",
+        "amount": "120 g"
+      },
+      {
+        "name": "Hähnchenbrustfilet",
+        "amount": "150 g"
+      },
+      {
+        "name": "Basilikumpesto",
+        "amount": "2 EL"
+      },
+      {
+        "name": "Getrocknete Tomaten (in Öl, abgetropft)",
+        "amount": "30 g"
+      },
+      {
+        "name": "Rucola",
+        "amount": "1 Handvoll"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Fusilli in einem Topf nach Packungsangabe bissfest kochen und abgießen.",
+      "Hähnchenbrustfilet in Streifen schneiden, salzen und pfeffern und im Olivenöl in einer Pfanne 6 Minuten durchbraten.",
+      "Getrocknete Tomaten in Streifen schneiden und mit Pasta und Basilikumpesto zum Hähnchen geben, alles gut vermengen.",
+      "Mit Rucola anrichten."
+    ],
+    "dietTags": [
+      "high-protein"
+    ],
+    "allergens": [
+      "gluten",
+      "milch",
+      "schalenfruechte",
+      "sulfite"
+    ],
+    "appliances": [
+      "stove"
+    ]
+  },
+  {
+    "id": "rec_8165",
+    "title": "Puten-Chili con Carne mit Kidneybohnen, Mais und Reis",
+    "calories": 880,
+    "protein": 62,
+    "carbs": 110,
+    "fiber": 16,
+    "fat": 19,
+    "servingSizeGrams": 990,
+    "prepTimeMinutes": 45,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8165_g10_puten_chili_con_carne_kidneybohnen_mais.jpg",
+    "ingredients": [
+      {
+        "name": "Putenhackfleisch",
+        "amount": "180 g"
+      },
+      {
+        "name": "Kidneybohnen (Dose, abgetropft)",
+        "amount": "150 g"
+      },
+      {
+        "name": "Passierte Tomaten",
+        "amount": "200 g"
+      },
+      {
+        "name": "Paprika (rot)",
+        "amount": "½ Schote"
+      },
+      {
+        "name": "Mais (Dose, abgetropft)",
+        "amount": "60 g"
+      },
+      {
+        "name": "Basmatireis",
+        "amount": "80 g"
+      },
+      {
+        "name": "Wasser",
+        "amount": "160 ml"
+      },
+      {
+        "name": "Zwiebel",
+        "amount": "½ mittelgroße"
+      },
+      {
+        "name": "Rapsöl",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Chili, Kreuzkümmel, Salz",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Basmatireis mit dem Wasser in einem Topf aufkochen und zugedeckt bei kleiner Hitze 12 Minuten quellen lassen.",
+      "Zwiebel und Paprika würfeln, Putenhackfleisch im Rapsöl in einem zweiten Topf krümelig braten und das Gemüse 3 Minuten mitbraten.",
+      "Passierte Tomaten, Kidneybohnen und Mais zugeben, mit Chili, Kreuzkümmel und Salz würzen und 15 Minuten köcheln lassen.",
+      "Das Chili mit dem Reis servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "ballaststoffreich"
+    ],
+    "allergens": [],
+    "appliances": [
+      "stove"
+    ]
+  },
+  {
+    "id": "rec_8166",
+    "title": "Putengeschnetzeltes mit Champignon-Rahmsauce und Spätzle",
+    "calories": 895,
+    "protein": 64,
+    "carbs": 75,
+    "fiber": 8,
+    "fat": 35,
+    "servingSizeGrams": 770,
+    "prepTimeMinutes": 30,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8166_g10_putengeschnetzeltes_champignon_rahm_spaetzle.jpg",
+    "ingredients": [
+      {
+        "name": "Putenbrust",
+        "amount": "180 g"
+      },
+      {
+        "name": "Champignons",
+        "amount": "150 g"
+      },
+      {
+        "name": "Sahne",
+        "amount": "60 ml"
+      },
+      {
+        "name": "Spätzle (Kühlregal)",
+        "amount": "250 g"
+      },
+      {
+        "name": "Zwiebel",
+        "amount": "½ mittelgroße"
+      },
+      {
+        "name": "Rapsöl",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Geflügelbrühe",
+        "amount": "100 ml"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Putenbrust in feine Streifen schneiden und im Rapsöl in einer Pfanne 4 Minuten scharf anbraten, herausnehmen.",
+      "Zwiebel würfeln, Champignons in Scheiben schneiden und in der Pfanne 5 Minuten braten.",
+      "Geflügelbrühe und Sahne angießen, 3 Minuten köcheln lassen, das Fleisch zurückgeben und mit Salz und Pfeffer würzen.",
+      "Spätzle in einer zweiten Pfanne 4 Minuten erhitzen und mit dem Geschnetzelten servieren."
+    ],
+    "dietTags": [
+      "high-protein"
+    ],
+    "allergens": [
+      "gluten",
+      "milch",
+      "ei"
+    ],
+    "appliances": [
+      "stove"
+    ]
+  },
+  {
+    "id": "rec_8167",
+    "title": "Bulgogi-Rindfleisch-Bowl mit Sushireis, Kimchi und Spiegelei",
+    "calories": 785,
+    "protein": 53,
+    "carbs": 89,
+    "fiber": 4,
+    "fat": 23,
+    "servingSizeGrams": 670,
+    "prepTimeMinutes": 35,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8167_g10_bulgogi_rindfleisch_bowl_kimchi_spiegelei.jpg",
+    "ingredients": [
+      {
+        "name": "Rindersteak (Hüfte)",
+        "amount": "160 g"
+      },
+      {
+        "name": "Sushireis",
+        "amount": "100 g"
+      },
+      {
+        "name": "Wasser",
+        "amount": "200 ml"
+      },
+      {
+        "name": "Kimchi",
+        "amount": "60 g"
+      },
+      {
+        "name": "Ei",
+        "amount": "1 Stück (Größe M)"
+      },
+      {
+        "name": "Babyspinat",
+        "amount": "2 Handvoll"
+      },
+      {
+        "name": "Sojasauce",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Sesamöl",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Honig",
+        "amount": "2 TL"
+      }
+    ],
+    "instructions": [
+      "Sushireis abspülen, mit dem Wasser in einem Topf aufkochen und zugedeckt bei kleiner Hitze 12 Minuten quellen lassen.",
+      "Rindersteak in hauchdünne Streifen schneiden und mit Sojasauce und Honig 10 Minuten marinieren.",
+      "Fleisch im Sesamöl in einer heißen Pfanne 3 Minuten scharf anbraten, herausnehmen und Babyspinat in der Pfanne kurz zusammenfallen lassen.",
+      "Das Ei in der Pfanne zu einem Spiegelei braten.",
+      "Reis mit Fleisch, Spinat, Kimchi und Spiegelei in einer Schale anrichten."
+    ],
+    "dietTags": [
+      "laktosefrei",
+      "high-protein"
+    ],
+    "allergens": [
+      "gluten",
+      "ei",
+      "soja",
+      "sesam"
+    ],
+    "appliances": [
+      "stove"
+    ]
+  },
+  {
+    "id": "rec_8168",
+    "title": "Beef Stroganoff mit Champignons und Bandnudeln",
+    "calories": 820,
+    "protein": 58,
+    "carbs": 86,
+    "fiber": 7,
+    "fat": 25,
+    "servingSizeGrams": 765,
+    "prepTimeMinutes": 35,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8168_g10_beef_stroganoff_champignons_bandnudeln.jpg",
+    "ingredients": [
+      {
+        "name": "Rinderhüftsteak",
+        "amount": "170 g"
+      },
+      {
+        "name": "Champignons",
+        "amount": "150 g"
+      },
+      {
+        "name": "Saure Sahne",
+        "amount": "3 EL"
+      },
+      {
+        "name": "Bandnudeln",
+        "amount": "110 g"
+      },
+      {
+        "name": "Zwiebel",
+        "amount": "½ große"
+      },
+      {
+        "name": "Rapsöl",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Senf (mittelscharf)",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Rinderbrühe",
+        "amount": "100 ml"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Bandnudeln in einem Topf nach Packungsangabe bissfest kochen und abgießen.",
+      "Rinderhüftsteak in feine Streifen schneiden und im Rapsöl in einer heißen Pfanne 2 Minuten scharf anbraten, herausnehmen.",
+      "Zwiebel würfeln, Champignons in Scheiben schneiden und 5 Minuten braten, mit Rinderbrühe ablöschen und Senf einrühren.",
+      "Saure Sahne unterrühren, das Fleisch zurückgeben, kurz erhitzen, mit Salz und Pfeffer würzen und mit den Nudeln servieren."
+    ],
+    "dietTags": [
+      "high-protein"
+    ],
+    "allergens": [
+      "gluten",
+      "milch",
+      "senf",
+      "sulfite"
+    ],
+    "appliances": [
+      "stove"
+    ]
+  },
+  {
+    "id": "rec_8169",
+    "title": "Rinder-Köfte mit Tomaten-Bulgur und Minzjoghurt",
+    "calories": 785,
+    "protein": 43,
+    "carbs": 62,
+    "fiber": 12,
+    "fat": 39,
+    "servingSizeGrams": 600,
+    "prepTimeMinutes": 40,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8169_g10_rinder_koefte_tomaten_bulgur_minzjoghurt.jpg",
+    "ingredients": [
+      {
+        "name": "Rinderhackfleisch (15 % Fett)",
+        "amount": "160 g"
+      },
+      {
+        "name": "Bulgur",
+        "amount": "80 g"
+      },
+      {
+        "name": "Wasser",
+        "amount": "160 ml"
+      },
+      {
+        "name": "Joghurt (3,5 %)",
+        "amount": "4 EL"
+      },
+      {
+        "name": "Tomate",
+        "amount": "1 kleine"
+      },
+      {
+        "name": "Zwiebel",
+        "amount": "½ kleine"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Minze",
+        "amount": "einige Blätter"
+      },
+      {
+        "name": "Petersilie",
+        "amount": "1 EL gehackt"
+      },
+      {
+        "name": "Kreuzkümmel, Salz",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Zwiebel fein reiben, mit Rinderhackfleisch, Petersilie, Kreuzkümmel und Salz verkneten und zu länglichen Köfte formen.",
+      "Tomate würfeln und mit Bulgur, Wasser und Salz in einem Topf aufkochen, zugedeckt bei kleiner Hitze 12 Minuten quellen lassen.",
+      "Köfte im Olivenöl in einer Pfanne rundum 8 Minuten durchbraten.",
+      "Joghurt mit gehackter Minze und Salz verrühren und mit Köfte und Bulgur servieren."
+    ],
+    "dietTags": [
+      "high-protein",
+      "ballaststoffreich",
+      "low-gi"
+    ],
+    "allergens": [
+      "gluten",
+      "milch"
+    ],
+    "appliances": [
+      "stove"
+    ]
+  },
+  {
+    "id": "rec_8170",
+    "title": "Rindergulasch-Eintopf mit Kartoffeln, Paprika und Vollkornbrot",
+    "calories": 755,
+    "protein": 52,
+    "carbs": 79,
+    "fiber": 15,
+    "fat": 24,
+    "servingSizeGrams": 1135,
+    "prepTimeMinutes": 90,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8170_g10_rindergulasch_eintopf_kartoffeln_paprika.jpg",
+    "ingredients": [
+      {
+        "name": "Rindergulasch",
+        "amount": "180 g"
+      },
+      {
+        "name": "Kartoffeln",
+        "amount": "250 g"
+      },
+      {
+        "name": "Paprika (rot)",
+        "amount": "1 kleine Schote"
+      },
+      {
+        "name": "Zwiebel",
+        "amount": "1 mittelgroße"
+      },
+      {
+        "name": "Passierte Tomaten",
+        "amount": "100 g"
+      },
+      {
+        "name": "Rinderbrühe",
+        "amount": "300 ml"
+      },
+      {
+        "name": "Rapsöl",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Vollkornbrot",
+        "amount": "1 Scheibe"
+      },
+      {
+        "name": "Paprikapulver, Kümmel, Salz",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Rindergulasch in einem Schmortopf im Rapsöl rundum kräftig anbraten.",
+      "Zwiebel würfeln, 5 Minuten mitbraten, mit Paprikapulver, Kümmel und Salz würzen und mit passierten Tomaten und Rinderbrühe ablöschen.",
+      "Zugedeckt bei kleiner Hitze 50 Minuten schmoren lassen.",
+      "Kartoffeln und Paprika würfeln, zugeben und weitere 20 Minuten köcheln lassen, bis alles weich ist.",
+      "Den Eintopf mit dem Vollkornbrot servieren."
+    ],
+    "dietTags": [
+      "laktosefrei",
+      "high-protein",
+      "ballaststoffreich"
+    ],
+    "allergens": [
+      "gluten"
+    ],
+    "appliances": [
+      "stove"
+    ]
+  },
+  {
+    "id": "rec_8171",
+    "title": "Rindfleisch-Burger mit Cheddar und Süßkartoffel-Pommes aus dem Airfryer",
+    "calories": 865,
+    "protein": 44,
+    "carbs": 78,
+    "fiber": 12,
+    "fat": 42,
+    "servingSizeGrams": 530,
+    "prepTimeMinutes": 35,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8171_g10_rindfleisch_burger_cheddar_suesskartoffel_airfryer.jpg",
+    "ingredients": [
+      {
+        "name": "Rinderhackfleisch (15 % Fett)",
+        "amount": "150 g"
+      },
+      {
+        "name": "Vollkornbrötchen",
+        "amount": "1 großes"
+      },
+      {
+        "name": "Süßkartoffel",
+        "amount": "200 g"
+      },
+      {
+        "name": "Tomate",
+        "amount": "2 Scheiben"
+      },
+      {
+        "name": "Kopfsalat",
+        "amount": "2 Blätter"
+      },
+      {
+        "name": "Cheddar",
+        "amount": "1 Scheibe"
+      },
+      {
+        "name": "Rapsöl",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Paprikapulver, Salz",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Süßkartoffel in Stifte schneiden, mit der Hälfte vom Rapsöl, Paprikapulver und Salz mischen und im Airfryer bei 200 °C 18 Minuten knusprig garen.",
+      "Rinderhackfleisch salzen, zu einem flachen Patty formen und im restlichen Rapsöl in einer Pfanne pro Seite 4 Minuten braten, Cheddar in der letzten Minute darauf schmelzen lassen.",
+      "Vollkornbrötchen aufschneiden und die Schnittflächen kurz in der Pfanne rösten.",
+      "Brötchen mit Kopfsalat, Tomate und dem Patty belegen und mit den Pommes servieren."
+    ],
+    "dietTags": [
+      "high-protein",
+      "ballaststoffreich"
+    ],
+    "allergens": [
+      "gluten",
+      "milch"
+    ],
+    "appliances": [
+      "airfryer",
+      "stove"
+    ]
+  },
+  {
+    "id": "rec_8172",
+    "title": "Lamm-Schmortopf mit Datteln, Karotten, Mandeln und Hirse",
+    "calories": 845,
+    "protein": 51,
+    "carbs": 90,
+    "fiber": 14,
+    "fat": 30,
+    "servingSizeGrams": 770,
+    "prepTimeMinutes": 90,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8172_g10_lamm_schmortopf_datteln_karotten_hirse.jpg",
+    "ingredients": [
+      {
+        "name": "Lammkeule (ohne Knochen)",
+        "amount": "170 g"
+      },
+      {
+        "name": "Karotte",
+        "amount": "1 große"
+      },
+      {
+        "name": "Datteln",
+        "amount": "3 Stück"
+      },
+      {
+        "name": "Hirse",
+        "amount": "80 g"
+      },
+      {
+        "name": "Wasser",
+        "amount": "160 ml"
+      },
+      {
+        "name": "Zwiebel",
+        "amount": "½ große"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Mandeln",
+        "amount": "15 g"
+      },
+      {
+        "name": "Gemüsebrühe",
+        "amount": "200 ml"
+      },
+      {
+        "name": "Ras el-Hanout, Salz",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Lammkeule würfeln und im Olivenöl in einem Schmortopf rundum anbraten, Zwiebel würfeln und 4 Minuten mitbraten.",
+      "Mit Ras el-Hanout und Salz würzen, Gemüsebrühe angießen und zugedeckt 50 Minuten schmoren lassen.",
+      "Karotte in Stücke schneiden, Datteln halbieren und beides zugeben, weitere 20 Minuten schmoren.",
+      "Hirse heiß abspülen und mit dem Wasser in einem Topf zugedeckt 15 Minuten garen.",
+      "Mandeln in einer Pfanne ohne Fett rösten und über das Lamm streuen, mit der Hirse servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "ballaststoffreich"
+    ],
+    "allergens": [
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "stove"
+    ]
+  },
+  {
+    "id": "rec_8173",
+    "title": "Lammhack-Moussaka mit Kartoffeln und Joghurthaube",
+    "calories": 775,
+    "protein": 45,
+    "carbs": 57,
+    "fiber": 13,
+    "fat": 38,
+    "servingSizeGrams": 930,
+    "prepTimeMinutes": 75,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8173_g10_lammhack_moussaka_kartoffeln_joghurthaube.jpg",
+    "ingredients": [
+      {
+        "name": "Lammhackfleisch",
+        "amount": "150 g"
+      },
+      {
+        "name": "Aubergine",
+        "amount": "½ große"
+      },
+      {
+        "name": "Kartoffeln",
+        "amount": "250 g"
+      },
+      {
+        "name": "Passierte Tomaten",
+        "amount": "150 g"
+      },
+      {
+        "name": "Joghurt (3,5 %)",
+        "amount": "4 EL"
+      },
+      {
+        "name": "Ei",
+        "amount": "½ Stück"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "4 TL"
+      },
+      {
+        "name": "Zwiebel",
+        "amount": "½ mittelgroße"
+      },
+      {
+        "name": "Zimt, Salz",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Backofen auf 200 °C vorheizen. Aubergine und Kartoffeln in Scheiben schneiden, mit der Hälfte des Olivenöls bestreichen und auf einem Blech 15 Minuten vorbacken.",
+      "Zwiebel würfeln und mit dem Lammhackfleisch im restlichen Öl in einer Pfanne krümelig braten, passierte Tomaten zugeben, mit Zimt, Salz und Pfeffer würzen und 10 Minuten köcheln lassen.",
+      "Kartoffeln, Aubergine und Hackfleischsauce in eine kleine Auflaufform schichten.",
+      "Joghurt mit dem Ei verquirlen, darüber streichen und 25 Minuten goldbraun backen."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "high-protein",
+      "ballaststoffreich"
+    ],
+    "allergens": [
+      "milch",
+      "ei"
+    ],
+    "appliances": [
+      "oven",
+      "stove"
+    ]
+  },
+  {
+    "id": "rec_8174",
+    "title": "Lamm-Biryani mit Erbsen, Karotten und Cashews",
+    "calories": 925,
+    "protein": 50,
+    "carbs": 100,
+    "fiber": 8,
+    "fat": 36,
+    "servingSizeGrams": 740,
+    "prepTimeMinutes": 60,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8174_g10_lamm_biryani_erbsen_karotten_cashews.jpg",
+    "ingredients": [
+      {
+        "name": "Lammfleisch (Schulter)",
+        "amount": "160 g"
+      },
+      {
+        "name": "Basmatireis",
+        "amount": "100 g"
+      },
+      {
+        "name": "Wasser",
+        "amount": "200 ml"
+      },
+      {
+        "name": "Joghurt (3,5 %)",
+        "amount": "3 EL"
+      },
+      {
+        "name": "Erbsen (TK)",
+        "amount": "60 g"
+      },
+      {
+        "name": "Karotte",
+        "amount": "½ mittelgroße"
+      },
+      {
+        "name": "Zwiebel",
+        "amount": "1 mittelgroße"
+      },
+      {
+        "name": "Ghee",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Cashewkerne",
+        "amount": "15 g"
+      },
+      {
+        "name": "Garam Masala, Salz",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Lammfleisch würfeln und mit Joghurt, Garam Masala und Salz 20 Minuten marinieren.",
+      "Zwiebel in Ringe schneiden und im Ghee in einem Topf 10 Minuten goldbraun braten, die Hälfte herausnehmen.",
+      "Lammfleisch zugeben und 8 Minuten anbraten, Karotte würfeln und mit Erbsen, Basmatireis und Wasser zugeben.",
+      "Aufkochen und zugedeckt bei kleiner Hitze 20 Minuten garen.",
+      "Mit den restlichen Zwiebeln und gerösteten Cashewkernen bestreut servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "high-protein"
+    ],
+    "allergens": [
+      "milch",
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "stove"
+    ]
+  },
+  {
+    "id": "rec_8175",
+    "title": "Lachs-Gnocchi-Pfanne mit Blattspinat und Zitronensahne",
+    "calories": 950,
+    "protein": 44,
+    "carbs": 95,
+    "fiber": 7,
+    "fat": 41,
+    "servingSizeGrams": 630,
+    "prepTimeMinutes": 25,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8175_g10_lachs_gnocchi_pfanne_spinat_zitronensahne.jpg",
+    "ingredients": [
+      {
+        "name": "Lachsfilet",
+        "amount": "150 g"
+      },
+      {
+        "name": "Gnocchi",
+        "amount": "280 g"
+      },
+      {
+        "name": "Babyspinat",
+        "amount": "2 große Handvoll"
+      },
+      {
+        "name": "Sahne",
+        "amount": "50 ml"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Zwiebel",
+        "amount": "¼ Stück"
+      },
+      {
+        "name": "Rapsöl",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Dill",
+        "amount": "einige Zweige"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Lachsfilet in Würfel schneiden, salzen und pfeffern.",
+      "Gnocchi im Rapsöl in einer großen Pfanne 6 Minuten goldbraun braten, Zwiebel fein würfeln und 2 Minuten mitbraten.",
+      "Sahne und Zitronensaft zugeben, den Lachs darauf legen und zugedeckt 5 Minuten gar ziehen lassen.",
+      "Babyspinat unterheben, bis er zusammenfällt, und mit gehacktem Dill bestreut servieren."
+    ],
+    "dietTags": [
+      "high-protein",
+      "pescetarisch"
+    ],
+    "allergens": [
+      "gluten",
+      "milch",
+      "fisch",
+      "sulfite"
+    ],
+    "appliances": [
+      "stove"
+    ]
+  },
+  {
+    "id": "rec_8176",
+    "title": "Fisch-Tacos mit Kabeljau, Rotkohl und Avocado-Limetten-Creme",
+    "calories": 745,
+    "protein": 44,
+    "carbs": 66,
+    "fiber": 13,
+    "fat": 34,
+    "servingSizeGrams": 515,
+    "prepTimeMinutes": 30,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8176_g10_fisch_tacos_kabeljau_rotkohl_avocado.jpg",
+    "ingredients": [
+      {
+        "name": "Kabeljaufilet",
+        "amount": "180 g"
+      },
+      {
+        "name": "Maistortillas",
+        "amount": "4 kleine"
+      },
+      {
+        "name": "Rotkohl",
+        "amount": "80 g"
+      },
+      {
+        "name": "Avocado",
+        "amount": "½ Frucht"
+      },
+      {
+        "name": "Saure Sahne",
+        "amount": "2 EL"
+      },
+      {
+        "name": "Limettensaft",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Rapsöl",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Weizenmehl",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Kabeljaufilet in Streifen schneiden, salzen, pfeffern und im Weizenmehl wenden.",
+      "Fisch im Rapsöl in einer Pfanne pro Seite 2 Minuten goldbraun braten.",
+      "Avocado mit saurer Sahne, Limettensaft und Salz zu einer Creme zerdrücken und Rotkohl fein hobeln.",
+      "Maistortillas in der trockenen Pfanne kurz erwärmen und mit Rotkohl, Fisch und Avocado-Creme belegen."
+    ],
+    "dietTags": [
+      "high-protein",
+      "ballaststoffreich",
+      "pescetarisch"
+    ],
+    "allergens": [
+      "gluten",
+      "milch",
+      "fisch"
+    ],
+    "appliances": [
+      "stove"
+    ]
+  },
+  {
+    "id": "rec_8177",
+    "title": "Garnelen-Kokos-Curry mit Zuckerschoten und Jasminreis",
+    "calories": 805,
+    "protein": 44,
+    "carbs": 86,
+    "fiber": 6,
+    "fat": 32,
+    "servingSizeGrams": 745,
+    "prepTimeMinutes": 35,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8177_g10_garnelen_kokos_curry_zuckerschoten_jasminreis.jpg",
+    "ingredients": [
+      {
+        "name": "Garnelen (roh, geschält)",
+        "amount": "180 g"
+      },
+      {
+        "name": "Kokosmilch",
+        "amount": "100 ml"
+      },
+      {
+        "name": "Rote Currypaste",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Paprika (rot)",
+        "amount": "½ Schote"
+      },
+      {
+        "name": "Jasminreis",
+        "amount": "90 g"
+      },
+      {
+        "name": "Wasser",
+        "amount": "180 ml"
+      },
+      {
+        "name": "Zuckerschoten",
+        "amount": "60 g"
+      },
+      {
+        "name": "Rapsöl",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Limettensaft",
+        "amount": "2 TL"
+      }
+    ],
+    "instructions": [
+      "Jasminreis mit dem Wasser in einem Topf aufkochen und zugedeckt bei kleiner Hitze 12 Minuten quellen lassen.",
+      "Rote Currypaste im Rapsöl in einer Pfanne 1 Minute anrösten, Paprika in Streifen zugeben und 3 Minuten braten.",
+      "Kokosmilch angießen, Zuckerschoten und Garnelen zugeben und 4 Minuten köcheln lassen, bis die Garnelen rosa sind.",
+      "Mit Limettensaft abschmecken und mit dem Reis servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "pescetarisch"
+    ],
+    "allergens": [
+      "krebstiere",
+      "sulfite"
+    ],
+    "appliances": [
+      "stove"
+    ]
+  },
+  {
+    "id": "rec_8178",
+    "title": "Seelachs in Panko aus dem Airfryer mit Kartoffeln und Erbsenpüree",
+    "calories": 845,
+    "protein": 60,
+    "carbs": 98,
+    "fiber": 15,
+    "fat": 22,
+    "servingSizeGrams": 760,
+    "prepTimeMinutes": 40,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8178_g10_seelachs_panko_airfryer_kartoffeln_erbsenpueree.jpg",
+    "ingredients": [
+      {
+        "name": "Seelachsfilet",
+        "amount": "200 g"
+      },
+      {
+        "name": "Kartoffeln",
+        "amount": "300 g"
+      },
+      {
+        "name": "Panko",
+        "amount": "40 g"
+      },
+      {
+        "name": "Ei",
+        "amount": "½ Stück"
+      },
+      {
+        "name": "Weizenmehl",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Erbsen (TK)",
+        "amount": "150 g"
+      },
+      {
+        "name": "Rapsöl",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Kartoffeln in Spalten schneiden, mit 5 ml Rapsöl und Salz mischen und im Airfryer bei 200 °C 20 Minuten garen.",
+      "Seelachsfilet salzen, nacheinander in Weizenmehl, verquirltem Ei und Panko wenden, mit dem restlichen Rapsöl beträufeln und im Airfryer bei 190 °C 10 Minuten goldbraun garen.",
+      "Erbsen in einem Topf mit wenig Wasser 5 Minuten garen, abgießen und mit Zitronensaft, Salz und Pfeffer grob zerstampfen.",
+      "Fisch mit Kartoffeln und Erbsenpüree anrichten."
+    ],
+    "dietTags": [
+      "laktosefrei",
+      "high-protein",
+      "ballaststoffreich",
+      "pescetarisch"
+    ],
+    "allergens": [
+      "gluten",
+      "ei",
+      "fisch"
+    ],
+    "appliances": [
+      "airfryer",
+      "stove"
+    ]
+  },
+  {
+    "id": "rec_8179",
+    "title": "Arroz con pollo – Hähnchen-Reis-Pfanne mit Paprika und Erbsen",
+    "calories": 825,
+    "protein": 53,
+    "carbs": 88,
+    "fiber": 8,
+    "fat": 27,
+    "servingSizeGrams": 845,
+    "prepTimeMinutes": 50,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8179_g10_arroz_con_pollo_haehnchenschenkel_safranreis.jpg",
+    "ingredients": [
+      {
+        "name": "Hähnchenschenkel (ohne Haut)",
+        "amount": "200 g"
+      },
+      {
+        "name": "Parboiled Reis",
+        "amount": "90 g"
+      },
+      {
+        "name": "Hühnerbrühe",
+        "amount": "250 ml"
+      },
+      {
+        "name": "Paprika (rot)",
+        "amount": "½ Schote"
+      },
+      {
+        "name": "Erbsen (TK)",
+        "amount": "60 g"
+      },
+      {
+        "name": "Tomate",
+        "amount": "1 kleine"
+      },
+      {
+        "name": "Zwiebel",
+        "amount": "½ mittelgroße"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Paprikapulver, Safran, Salz",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Hähnchenschenkel in Stücke schneiden, mit Paprikapulver und Salz würzen und im Olivenöl in einer tiefen Pfanne rundum 6 Minuten anbraten.",
+      "Zwiebel, Paprika und Tomate würfeln und 4 Minuten mitbraten.",
+      "Parboiled Reis und Safran zugeben, mit Hühnerbrühe ablöschen und zugedeckt bei kleiner Hitze 18 Minuten garen.",
+      "Erbsen unterheben und weitere 4 Minuten ziehen lassen."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "low-gi"
+    ],
+    "allergens": [],
+    "appliances": [
+      "stove"
+    ]
   }
 ]
