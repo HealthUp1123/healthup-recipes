@@ -578450,5 +578450,4284 @@
     "appliances": [
       "rice_cooker"
     ]
+  },
+  {
+    "id": "rec_7930",
+    "title": "Kuru Fasulye aus dem Schnellkochtopf mit Rindersucuk und Tomaten",
+    "calories": 430,
+    "protein": 25,
+    "carbs": 40,
+    "fiber": 14,
+    "fat": 18,
+    "servingSizeGrams": 530,
+    "prepTimeMinutes": 35,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7930_g06_kuru_fasulye_rindersucuk_tomaten.jpg",
+    "ingredients": [
+      {
+        "name": "Weiße Bohnen (abgetropft)",
+        "amount": "200 g"
+      },
+      {
+        "name": "Rindersucuk",
+        "amount": "40 g"
+      },
+      {
+        "name": "Zwiebel",
+        "amount": "1 kleine"
+      },
+      {
+        "name": "Knoblauch",
+        "amount": "1 Zehe"
+      },
+      {
+        "name": "Tomatenmark",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Paprikamark",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Tomate",
+        "amount": "1 mittelgroße"
+      },
+      {
+        "name": "Wasser",
+        "amount": "150 ml"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Petersilie (frisch)",
+        "amount": "1 EL, gehackt"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Zwiebel und Knoblauch fein würfeln, Rindersucuk in dünne Scheiben schneiden und alles im Schnellkochtopf auf der Anbratfunktion in Olivenöl 4 Minuten anbraten.",
+      "Tomatenmark und Paprikamark im Schnellkochtopf 1 Minute mitrösten, dann die gewürfelte Tomate, die weißen Bohnen, das Wasser und etwas Salz und Pfeffer zugeben.",
+      "Den Schnellkochtopf verschließen, alles 8 Minuten unter hohem Druck garen und den Druck danach 10 Minuten von selbst abbauen lassen.",
+      "Die Bohnen umrühren, mit gehackter Petersilie bestreuen und servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "ballaststoffreich",
+      "low-gi"
+    ],
+    "allergens": [],
+    "appliances": [
+      "pressure_cooker"
+    ]
+  },
+  {
+    "id": "rec_7931",
+    "title": "Rindergulasch aus dem Schnellkochtopf mit Paprika und Kartoffeln",
+    "calories": 480,
+    "protein": 41,
+    "carbs": 48,
+    "fiber": 10,
+    "fat": 13,
+    "servingSizeGrams": 780,
+    "prepTimeMinutes": 60,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7931_g06_rindergulasch_paprika_kartoffeln.jpg",
+    "ingredients": [
+      {
+        "name": "Rindergulasch",
+        "amount": "150 g"
+      },
+      {
+        "name": "Zwiebel",
+        "amount": "1 mittelgroße"
+      },
+      {
+        "name": "Knoblauch",
+        "amount": "1 Zehe"
+      },
+      {
+        "name": "Paprika (rot)",
+        "amount": "1 kleine"
+      },
+      {
+        "name": "Kartoffeln (festkochend)",
+        "amount": "2 mittelgroße"
+      },
+      {
+        "name": "Tomatenmark",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Paprikapulver (edelsüß)",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Rinderbrühe",
+        "amount": "200 ml"
+      },
+      {
+        "name": "Rapsöl",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Kümmel, Majoran",
+        "amount": "je 1 Prise"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Rindergulasch trocken tupfen und im Schnellkochtopf auf der Anbratfunktion in Rapsöl 5 Minuten rundum anbraten, dann herausnehmen.",
+      "Zwiebel und Knoblauch würfeln und im Schnellkochtopf 3 Minuten anbraten, Tomatenmark und Paprikapulver kurz mitrösten und mit der Rinderbrühe ablöschen.",
+      "Das Fleisch mit Kümmel, Majoran, Salz und Pfeffer zurück in den Schnellkochtopf geben, verschließen und 20 Minuten unter hohem Druck garen, dann den Druck über das Ventil ablassen.",
+      "Kartoffeln und Paprika würfeln, in den Schnellkochtopf geben, erneut verschließen und 6 Minuten unter hohem Druck garen, dann den Druck 5 Minuten von selbst abbauen lassen.",
+      "Das Gulasch umrühren, abschmecken und servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "ballaststoffreich"
+    ],
+    "allergens": [],
+    "appliances": [
+      "pressure_cooker"
+    ]
+  },
+  {
+    "id": "rec_7932",
+    "title": "Chili con Carne aus dem Schnellkochtopf mit Süßkartoffel und schwarzen Bohnen",
+    "calories": 445,
+    "protein": 37,
+    "carbs": 56,
+    "fiber": 17,
+    "fat": 7,
+    "servingSizeGrams": 660,
+    "prepTimeMinutes": 35,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7932_g06_chili_con_carne_suesskartoffel_schwarze_bohnen.jpg",
+    "ingredients": [
+      {
+        "name": "Rinderhackfleisch",
+        "amount": "110 g"
+      },
+      {
+        "name": "Zwiebel",
+        "amount": "1 kleine"
+      },
+      {
+        "name": "Knoblauch",
+        "amount": "1 Zehe"
+      },
+      {
+        "name": "Süßkartoffel",
+        "amount": "1 kleine"
+      },
+      {
+        "name": "Schwarze Bohnen (abgetropft)",
+        "amount": "120 g"
+      },
+      {
+        "name": "Paprika (rot)",
+        "amount": "1/2 große"
+      },
+      {
+        "name": "Passierte Tomaten",
+        "amount": "150 ml"
+      },
+      {
+        "name": "Wasser",
+        "amount": "60 ml"
+      },
+      {
+        "name": "Kreuzkümmel, Chilipulver, Oregano",
+        "amount": "je 1/2 TL"
+      },
+      {
+        "name": "Limettensaft",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Koriander (frisch)",
+        "amount": "1 EL, gehackt"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Zwiebel und Knoblauch würfeln und mit dem Rinderhackfleisch im Schnellkochtopf auf der Anbratfunktion 5 Minuten krümelig anbraten.",
+      "Süßkartoffel und Paprika würfeln und mit den schwarzen Bohnen, passierten Tomaten, Wasser, Kreuzkümmel, Chilipulver, Oregano und etwas Salz in den Schnellkochtopf geben.",
+      "Den Schnellkochtopf verschließen, alles 8 Minuten unter hohem Druck garen und den Druck danach 10 Minuten von selbst abbauen lassen.",
+      "Das Chili umrühren, mit Limettensaft abschmecken und mit gehacktem Koriander bestreuen."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "ballaststoffreich"
+    ],
+    "allergens": [],
+    "appliances": [
+      "pressure_cooker"
+    ]
+  },
+  {
+    "id": "rec_7933",
+    "title": "Nohutlu Kuzu – Lamm-Kichererbsen-Eintopf aus dem Schnellkochtopf mit Tomaten",
+    "calories": 435,
+    "protein": 36,
+    "carbs": 40,
+    "fiber": 12,
+    "fat": 15,
+    "servingSizeGrams": 665,
+    "prepTimeMinutes": 45,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7933_g06_nohutlu_kuzu_lamm_kichererbsen_tomaten.jpg",
+    "ingredients": [
+      {
+        "name": "Lammkeule (ohne Knochen)",
+        "amount": "110 g"
+      },
+      {
+        "name": "Kichererbsen (abgetropft)",
+        "amount": "150 g"
+      },
+      {
+        "name": "Zwiebel",
+        "amount": "1 kleine"
+      },
+      {
+        "name": "Knoblauch",
+        "amount": "1 Zehe"
+      },
+      {
+        "name": "Tomate",
+        "amount": "1 große"
+      },
+      {
+        "name": "Paprikamark",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Wasser",
+        "amount": "200 ml"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Kreuzkümmel, Chiliflocken",
+        "amount": "je 1/2 TL"
+      },
+      {
+        "name": "Petersilie (frisch)",
+        "amount": "1 EL, gehackt"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Lammkeule in Würfel schneiden und im Schnellkochtopf auf der Anbratfunktion in Olivenöl 5 Minuten rundum anbraten.",
+      "Zwiebel und Knoblauch würfeln, im Schnellkochtopf 2 Minuten mitbraten, Paprikamark unterrühren und mit dem Wasser ablöschen.",
+      "Kreuzkümmel, Chiliflocken, Salz und Pfeffer zugeben, den Schnellkochtopf verschließen, das Lamm 20 Minuten unter hohem Druck garen und den Druck über das Ventil ablassen.",
+      "Kichererbsen und die gewürfelte Tomate zugeben, den Schnellkochtopf erneut verschließen, 5 Minuten unter hohem Druck garen und den Druck 10 Minuten von selbst abbauen lassen.",
+      "Den Eintopf umrühren und mit Petersilie bestreut servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "ballaststoffreich",
+      "low-gi"
+    ],
+    "allergens": [],
+    "appliances": [
+      "pressure_cooker"
+    ]
+  },
+  {
+    "id": "rec_7934",
+    "title": "Rindfleisch-Curry aus dem Schnellkochtopf mit Kartoffeln und Spinat",
+    "calories": 435,
+    "protein": 36,
+    "carbs": 37,
+    "fiber": 8,
+    "fat": 15,
+    "servingSizeGrams": 615,
+    "prepTimeMinutes": 55,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7934_g06_rindfleisch_curry_kartoffeln_spinat.jpg",
+    "ingredients": [
+      {
+        "name": "Rindergulasch",
+        "amount": "130 g"
+      },
+      {
+        "name": "Kartoffeln (festkochend)",
+        "amount": "1 große"
+      },
+      {
+        "name": "Babyspinat",
+        "amount": "2 Handvoll"
+      },
+      {
+        "name": "Zwiebel",
+        "amount": "1 kleine"
+      },
+      {
+        "name": "Knoblauch",
+        "amount": "1 Zehe"
+      },
+      {
+        "name": "Ingwer (frisch)",
+        "amount": "2 cm"
+      },
+      {
+        "name": "Passierte Tomaten",
+        "amount": "100 ml"
+      },
+      {
+        "name": "Kokosmilch (light)",
+        "amount": "60 ml"
+      },
+      {
+        "name": "Wasser",
+        "amount": "100 ml"
+      },
+      {
+        "name": "Currypulver, Garam Masala",
+        "amount": "je 1 TL"
+      },
+      {
+        "name": "Rapsöl",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Koriander (frisch)",
+        "amount": "1 EL, gehackt"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Rindergulasch im Schnellkochtopf auf der Anbratfunktion in Rapsöl 5 Minuten rundum anbraten.",
+      "Zwiebel, Knoblauch und Ingwer fein hacken, im Schnellkochtopf 2 Minuten mitbraten und Currypulver und Garam Masala kurz mitrösten.",
+      "Passierte Tomaten, Wasser und etwas Salz zugeben, den Schnellkochtopf verschließen, 20 Minuten unter hohem Druck garen und den Druck über das Ventil ablassen.",
+      "Kartoffeln würfeln und mit der Kokosmilch zugeben, den Schnellkochtopf erneut verschließen, 5 Minuten unter hohem Druck garen und den Druck 5 Minuten von selbst abbauen lassen.",
+      "Den Spinat im offenen Schnellkochtopf unterrühren, bis er zusammenfällt, und das Curry mit Koriander bestreut servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein"
+    ],
+    "allergens": [],
+    "appliances": [
+      "pressure_cooker"
+    ]
+  },
+  {
+    "id": "rec_7935",
+    "title": "Etli Kapuska aus dem Schnellkochtopf – Weißkohl-Eintopf mit Rinderhack und Reis",
+    "calories": 400,
+    "protein": 31,
+    "carbs": 39,
+    "fiber": 8,
+    "fat": 12,
+    "servingSizeGrams": 660,
+    "prepTimeMinutes": 30,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7935_g06_etli_kapuska_weisskohl_rinderhack_reis.jpg",
+    "ingredients": [
+      {
+        "name": "Rinderhackfleisch",
+        "amount": "100 g"
+      },
+      {
+        "name": "Weißkohl",
+        "amount": "1/4 kleiner Kopf"
+      },
+      {
+        "name": "Zwiebel",
+        "amount": "1 kleine"
+      },
+      {
+        "name": "Rundkornreis",
+        "amount": "25 g"
+      },
+      {
+        "name": "Tomatenmark",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Paprikamark",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Wasser",
+        "amount": "200 ml"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Chiliflocken",
+        "amount": "1/2 TL"
+      },
+      {
+        "name": "Joghurt (1,5 % Fett)",
+        "amount": "3 EL"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Zwiebel würfeln und mit dem Rinderhackfleisch im Schnellkochtopf auf der Anbratfunktion in Olivenöl 5 Minuten krümelig anbraten.",
+      "Tomatenmark und Paprikamark im Schnellkochtopf 1 Minute mitrösten, dann den in Streifen geschnittenen Weißkohl, den abgespülten Rundkornreis, das Wasser, Chiliflocken und etwas Salz zugeben.",
+      "Den Schnellkochtopf verschließen, alles 6 Minuten unter hohem Druck garen und den Druck danach 10 Minuten von selbst abbauen lassen.",
+      "Die Kapuska umrühren und mit Joghurt servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "high-protein",
+      "volumenreich"
+    ],
+    "allergens": [
+      "milch"
+    ],
+    "appliances": [
+      "pressure_cooker"
+    ]
+  },
+  {
+    "id": "rec_7936",
+    "title": "Graupensuppe aus dem Schnellkochtopf mit Rindfleisch und Wurzelgemüse",
+    "calories": 440,
+    "protein": 32,
+    "carbs": 62,
+    "fiber": 12,
+    "fat": 6,
+    "servingSizeGrams": 800,
+    "prepTimeMinutes": 50,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7936_g06_graupensuppe_rindfleisch_wurzelgemuese.jpg",
+    "ingredients": [
+      {
+        "name": "Rindfleisch (Suppenfleisch, mager)",
+        "amount": "110 g"
+      },
+      {
+        "name": "Perlgraupen",
+        "amount": "40 g"
+      },
+      {
+        "name": "Karotte",
+        "amount": "1 mittelgroße"
+      },
+      {
+        "name": "Knollensellerie",
+        "amount": "60 g"
+      },
+      {
+        "name": "Pastinake",
+        "amount": "1 kleine"
+      },
+      {
+        "name": "Kartoffeln (festkochend)",
+        "amount": "1 mittelgroße"
+      },
+      {
+        "name": "Wasser",
+        "amount": "400 ml"
+      },
+      {
+        "name": "Lorbeer, Majoran",
+        "amount": "1 Blatt, 1 Prise"
+      },
+      {
+        "name": "Petersilie (frisch)",
+        "amount": "1 EL, gehackt"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Rindfleisch in Würfel schneiden und mit dem Wasser, Lorbeer und etwas Salz im verschlossenen Schnellkochtopf 15 Minuten unter hohem Druck garen, dann den Druck über das Ventil ablassen.",
+      "Graupen abspülen, Karotte, Sellerie, Pastinake und Kartoffel würfeln und alles in den Schnellkochtopf geben.",
+      "Den Schnellkochtopf verschließen, alles 12 Minuten unter hohem Druck garen und den Druck danach 10 Minuten von selbst abbauen lassen.",
+      "Lorbeer entfernen, die Suppe mit Majoran, Salz und Pfeffer abschmecken und mit Petersilie bestreuen."
+    ],
+    "dietTags": [
+      "laktosefrei",
+      "high-protein",
+      "ballaststoffreich"
+    ],
+    "allergens": [
+      "gluten",
+      "sellerie"
+    ],
+    "appliances": [
+      "pressure_cooker"
+    ]
+  },
+  {
+    "id": "rec_7937",
+    "title": "Etli Taze Fasulye aus dem Schnellkochtopf – Lamm mit grünen Bohnen und Tomaten",
+    "calories": 385,
+    "protein": 33,
+    "carbs": 38,
+    "fiber": 12,
+    "fat": 11,
+    "servingSizeGrams": 770,
+    "prepTimeMinutes": 45,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7937_g06_etli_taze_fasulye_lamm_gruene_bohnen.jpg",
+    "ingredients": [
+      {
+        "name": "Lammkeule (ohne Knochen)",
+        "amount": "110 g"
+      },
+      {
+        "name": "Grüne Bohnen",
+        "amount": "220 g"
+      },
+      {
+        "name": "Tomate",
+        "amount": "1 große"
+      },
+      {
+        "name": "Zwiebel",
+        "amount": "1 kleine"
+      },
+      {
+        "name": "Kartoffeln (festkochend)",
+        "amount": "1 mittelgroße"
+      },
+      {
+        "name": "Tomatenmark",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Wasser",
+        "amount": "120 ml"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Dill (frisch)",
+        "amount": "1 EL, gehackt"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Lammkeule in kleine Würfel schneiden und im Schnellkochtopf auf der Anbratfunktion in Olivenöl 5 Minuten rundum anbraten.",
+      "Die gewürfelte Zwiebel im Schnellkochtopf 2 Minuten mitbraten, Tomatenmark unterrühren und mit dem Wasser ablöschen.",
+      "Den Schnellkochtopf verschließen, das Lamm 18 Minuten unter hohem Druck garen und den Druck über das Ventil ablassen.",
+      "Grüne Bohnen halbieren, Kartoffel und Tomate würfeln, mit etwas Salz zugeben, den Schnellkochtopf erneut verschließen, 4 Minuten unter hohem Druck garen und den Druck 5 Minuten von selbst abbauen lassen.",
+      "Mit Dill bestreuen und servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "ballaststoffreich",
+      "volumenreich"
+    ],
+    "allergens": [],
+    "appliances": [
+      "pressure_cooker"
+    ]
+  },
+  {
+    "id": "rec_7938",
+    "title": "Rinderhack-Linsen-Ragout aus dem Schnellkochtopf mit Vollkornnudeln und Zucchini",
+    "calories": 550,
+    "protein": 38,
+    "carbs": 78,
+    "fiber": 15,
+    "fat": 7,
+    "servingSizeGrams": 745,
+    "prepTimeMinutes": 30,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7938_g06_rinderhack_linsen_ragout_vollkornnudeln_zucchini.jpg",
+    "ingredients": [
+      {
+        "name": "Rinderhackfleisch",
+        "amount": "80 g"
+      },
+      {
+        "name": "Rote Linsen",
+        "amount": "25 g"
+      },
+      {
+        "name": "Vollkornnudeln (Penne)",
+        "amount": "70 g"
+      },
+      {
+        "name": "Passierte Tomaten",
+        "amount": "200 ml"
+      },
+      {
+        "name": "Wasser",
+        "amount": "200 ml"
+      },
+      {
+        "name": "Zwiebel",
+        "amount": "1 kleine"
+      },
+      {
+        "name": "Knoblauch",
+        "amount": "1 Zehe"
+      },
+      {
+        "name": "Karotte",
+        "amount": "1 kleine"
+      },
+      {
+        "name": "Zucchini",
+        "amount": "1/2 kleine"
+      },
+      {
+        "name": "Oregano (getrocknet)",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Basilikum (frisch)",
+        "amount": "ein paar Blätter"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Zwiebel, Knoblauch und Karotte fein würfeln und mit dem Rinderhackfleisch im Schnellkochtopf auf der Anbratfunktion 5 Minuten krümelig anbraten.",
+      "Passierte Tomaten, Wasser, rote Linsen, Vollkornnudeln, gewürfelte Zucchini, Oregano und etwas Salz zugeben und umrühren, bis die Nudeln mit Flüssigkeit bedeckt sind.",
+      "Den Schnellkochtopf verschließen, alles 5 Minuten unter hohem Druck garen und den Druck danach sofort über das Ventil ablassen.",
+      "Das Ragout im offenen Schnellkochtopf 2 Minuten ziehen lassen, umrühren und mit Basilikum servieren."
+    ],
+    "dietTags": [
+      "laktosefrei",
+      "high-protein",
+      "ballaststoffreich",
+      "low-gi"
+    ],
+    "allergens": [
+      "gluten"
+    ],
+    "appliances": [
+      "pressure_cooker"
+    ]
+  },
+  {
+    "id": "rec_7939",
+    "title": "Rindfleisch-Borschtsch aus dem Schnellkochtopf mit Roter Bete und Weißkohl",
+    "calories": 360,
+    "protein": 29,
+    "carbs": 39,
+    "fiber": 11,
+    "fat": 8,
+    "servingSizeGrams": 870,
+    "prepTimeMinutes": 45,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7939_g06_rindfleisch_borschtsch_rote_bete_weisskohl.jpg",
+    "ingredients": [
+      {
+        "name": "Rindfleisch (Suppenfleisch, mager)",
+        "amount": "100 g"
+      },
+      {
+        "name": "Rote Bete (roh)",
+        "amount": "1 kleine Knolle"
+      },
+      {
+        "name": "Weißkohl",
+        "amount": "100 g"
+      },
+      {
+        "name": "Kartoffeln (festkochend)",
+        "amount": "1 mittelgroße"
+      },
+      {
+        "name": "Karotte",
+        "amount": "1 kleine"
+      },
+      {
+        "name": "Zwiebel",
+        "amount": "1 kleine"
+      },
+      {
+        "name": "Tomatenmark",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Wasser",
+        "amount": "350 ml"
+      },
+      {
+        "name": "Apfelessig",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Saure Sahne",
+        "amount": "2 EL"
+      },
+      {
+        "name": "Dill (frisch)",
+        "amount": "1 EL, gehackt"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Rindfleisch in Würfel schneiden und mit dem Wasser und etwas Salz im verschlossenen Schnellkochtopf 15 Minuten unter hohem Druck garen, dann den Druck über das Ventil ablassen.",
+      "Rote Bete, Kartoffel, Karotte und Zwiebel würfeln, Weißkohl in feine Streifen schneiden und mit dem Tomatenmark in den Schnellkochtopf geben.",
+      "Den Schnellkochtopf verschließen, alles 6 Minuten unter hohem Druck garen und den Druck danach 10 Minuten von selbst abbauen lassen.",
+      "Den Borschtsch mit Apfelessig, Salz und Pfeffer abschmecken und mit saurer Sahne und Dill servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "ballaststoffreich",
+      "volumenreich"
+    ],
+    "allergens": [
+      "milch",
+      "sulfite"
+    ],
+    "appliances": [
+      "pressure_cooker"
+    ]
+  },
+  {
+    "id": "rec_7940",
+    "title": "Pulled Chicken BBQ-Art aus dem Schnellkochtopf mit Krautsalat",
+    "calories": 360,
+    "protein": 38,
+    "carbs": 27,
+    "fiber": 7,
+    "fat": 10,
+    "servingSizeGrams": 515,
+    "prepTimeMinutes": 40,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7940_g06_pulled_chicken_bbq_krautsalat.jpg",
+    "ingredients": [
+      {
+        "name": "Hähnchenschenkel (ohne Haut)",
+        "amount": "160 g"
+      },
+      {
+        "name": "Passierte Tomaten",
+        "amount": "80 ml"
+      },
+      {
+        "name": "Tomatenmark",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Honig",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Apfelessig",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Paprikapulver (geräuchert)",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Wasser",
+        "amount": "60 ml"
+      },
+      {
+        "name": "Zwiebel",
+        "amount": "1 kleine"
+      },
+      {
+        "name": "Knoblauch",
+        "amount": "1 Zehe"
+      },
+      {
+        "name": "Weißkohl",
+        "amount": "100 g"
+      },
+      {
+        "name": "Karotte",
+        "amount": "1/2 kleine"
+      },
+      {
+        "name": "Joghurt (1,5 % Fett)",
+        "amount": "2 EL"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Zwiebel und Knoblauch fein würfeln und mit passierten Tomaten, Tomatenmark, Honig, der Hälfte des Apfelessigs, Paprikapulver, Wasser und etwas Salz im Schnellkochtopf verrühren.",
+      "Die Hähnchenschenkel in die Sauce legen, den Schnellkochtopf verschließen, 15 Minuten unter hohem Druck garen und den Druck 10 Minuten von selbst abbauen lassen.",
+      "Das Fleisch herausnehmen und mit zwei Gabeln zerzupfen, die Sauce im offenen Schnellkochtopf auf der Anbratfunktion 4 Minuten einkochen lassen und das Fleisch untermischen.",
+      "Weißkohl und Karotte fein raspeln, mit Joghurt, dem restlichen Apfelessig, Salz und Pfeffer mischen und zum Pulled Chicken servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "high-protein",
+      "volumenreich"
+    ],
+    "allergens": [
+      "milch",
+      "sulfite"
+    ],
+    "appliances": [
+      "pressure_cooker"
+    ]
+  },
+  {
+    "id": "rec_7941",
+    "title": "Nohutlu Tavuklu Pilav aus dem Schnellkochtopf – Hähnchenreis mit Kichererbsen",
+    "calories": 520,
+    "protein": 40,
+    "carbs": 67,
+    "fiber": 7,
+    "fat": 10,
+    "servingSizeGrams": 510,
+    "prepTimeMinutes": 30,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7941_g06_nohutlu_tavuklu_pilav_haehnchenreis_kichererbsen.jpg",
+    "ingredients": [
+      {
+        "name": "Hähnchenbrust",
+        "amount": "120 g"
+      },
+      {
+        "name": "Basmatireis",
+        "amount": "60 g"
+      },
+      {
+        "name": "Kichererbsen (abgetropft)",
+        "amount": "80 g"
+      },
+      {
+        "name": "Hühnerbrühe",
+        "amount": "100 ml"
+      },
+      {
+        "name": "Zwiebel",
+        "amount": "1/2 kleine"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Tomate",
+        "amount": "1 mittelgroße"
+      },
+      {
+        "name": "Petersilie (frisch)",
+        "amount": "1 EL, gehackt"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Hähnchenbrust würfeln und mit der gewürfelten Zwiebel im Schnellkochtopf auf der Anbratfunktion in Olivenöl 4 Minuten anbraten.",
+      "Basmatireis abspülen und mit Kichererbsen, Hühnerbrühe, etwas Salz und Pfeffer in den Schnellkochtopf geben und glatt streichen.",
+      "Den Schnellkochtopf verschließen, alles 4 Minuten unter hohem Druck garen und den Druck danach 10 Minuten von selbst abbauen lassen.",
+      "Den Pilav mit einer Gabel auflockern und mit gewürfelter Tomate und Petersilie servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "mediterran"
+    ],
+    "allergens": [],
+    "appliances": [
+      "pressure_cooker"
+    ]
+  },
+  {
+    "id": "rec_7942",
+    "title": "Arroz con Pollo aus dem Schnellkochtopf mit Paprika und Erbsen",
+    "calories": 535,
+    "protein": 38,
+    "carbs": 65,
+    "fiber": 7,
+    "fat": 13,
+    "servingSizeGrams": 615,
+    "prepTimeMinutes": 35,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7942_g06_arroz_con_pollo_paprika_erbsen.jpg",
+    "ingredients": [
+      {
+        "name": "Hähnchenschenkel (ohne Haut)",
+        "amount": "130 g"
+      },
+      {
+        "name": "Rundkornreis",
+        "amount": "60 g"
+      },
+      {
+        "name": "Paprika (rot)",
+        "amount": "1/2 große"
+      },
+      {
+        "name": "Erbsen (TK)",
+        "amount": "60 g"
+      },
+      {
+        "name": "Tomate",
+        "amount": "1 mittelgroße"
+      },
+      {
+        "name": "Zwiebel",
+        "amount": "1 kleine"
+      },
+      {
+        "name": "Knoblauch",
+        "amount": "1 Zehe"
+      },
+      {
+        "name": "Hühnerbrühe",
+        "amount": "140 ml"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Kurkuma, Paprikapulver, Kreuzkümmel",
+        "amount": "je 1/2 TL"
+      },
+      {
+        "name": "Koriander (frisch)",
+        "amount": "1 EL, gehackt"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Hähnchenschenkel in Stücke schneiden, salzen und im Schnellkochtopf auf der Anbratfunktion in Olivenöl 5 Minuten anbraten.",
+      "Zwiebel, Knoblauch, Paprika und Tomate würfeln, im Schnellkochtopf 2 Minuten mitbraten und Kurkuma, Paprikapulver und Kreuzkümmel unterrühren.",
+      "Rundkornreis, Erbsen und Hühnerbrühe zugeben, den Schnellkochtopf verschließen, 6 Minuten unter hohem Druck garen und den Druck 10 Minuten von selbst abbauen lassen.",
+      "Den Reis auflockern und mit Koriander bestreut servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "mediterran"
+    ],
+    "allergens": [],
+    "appliances": [
+      "pressure_cooker"
+    ]
+  },
+  {
+    "id": "rec_7943",
+    "title": "Hähnchen-Kichererbsen-Curry aus dem Schnellkochtopf mit Spinat und Joghurt",
+    "calories": 430,
+    "protein": 45,
+    "carbs": 36,
+    "fiber": 11,
+    "fat": 11,
+    "servingSizeGrams": 600,
+    "prepTimeMinutes": 30,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7943_g06_haehnchen_kichererbsen_curry_spinat_joghurt.jpg",
+    "ingredients": [
+      {
+        "name": "Hähnchenbrust",
+        "amount": "130 g"
+      },
+      {
+        "name": "Kichererbsen (abgetropft)",
+        "amount": "100 g"
+      },
+      {
+        "name": "Babyspinat",
+        "amount": "2 Handvoll"
+      },
+      {
+        "name": "Passierte Tomaten",
+        "amount": "150 ml"
+      },
+      {
+        "name": "Joghurt (1,5 % Fett)",
+        "amount": "3 EL"
+      },
+      {
+        "name": "Zwiebel",
+        "amount": "1 kleine"
+      },
+      {
+        "name": "Knoblauch",
+        "amount": "1 Zehe"
+      },
+      {
+        "name": "Ingwer (frisch)",
+        "amount": "2 cm"
+      },
+      {
+        "name": "Garam Masala, Kurkuma",
+        "amount": "je 1 TL"
+      },
+      {
+        "name": "Wasser",
+        "amount": "50 ml"
+      },
+      {
+        "name": "Rapsöl",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Zwiebel, Knoblauch und Ingwer fein hacken, im Schnellkochtopf auf der Anbratfunktion in Rapsöl 3 Minuten anbraten und Garam Masala und Kurkuma kurz mitrösten.",
+      "Hähnchenbrust würfeln und mit Kichererbsen, passierten Tomaten, Wasser und etwas Salz in den Schnellkochtopf geben.",
+      "Den Schnellkochtopf verschließen, alles 6 Minuten unter hohem Druck garen und den Druck danach 5 Minuten von selbst abbauen lassen.",
+      "Den Spinat im offenen Schnellkochtopf unterrühren, bis er zusammenfällt, dann den Joghurt einrühren und das Curry servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "high-protein",
+      "ballaststoffreich",
+      "low-gi"
+    ],
+    "allergens": [
+      "milch"
+    ],
+    "appliances": [
+      "pressure_cooker"
+    ]
+  },
+  {
+    "id": "rec_7944",
+    "title": "Hähnchen-Zitronen-Reissuppe aus dem Schnellkochtopf mit Möhren und Dill",
+    "calories": 350,
+    "protein": 34,
+    "carbs": 34,
+    "fiber": 5,
+    "fat": 8,
+    "servingSizeGrams": 685,
+    "prepTimeMinutes": 35,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7944_g06_haehnchen_zitronen_reissuppe_moehren_dill.jpg",
+    "ingredients": [
+      {
+        "name": "Hähnchenbrust",
+        "amount": "130 g"
+      },
+      {
+        "name": "Rundkornreis",
+        "amount": "30 g"
+      },
+      {
+        "name": "Karotte",
+        "amount": "1 mittelgroße"
+      },
+      {
+        "name": "Staudensellerie",
+        "amount": "1 Stange"
+      },
+      {
+        "name": "Zwiebel",
+        "amount": "1/2 kleine"
+      },
+      {
+        "name": "Wasser",
+        "amount": "400 ml"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Dill (frisch)",
+        "amount": "1 EL, gehackt"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Zwiebel, Karotte und Staudensellerie würfeln und im Schnellkochtopf auf der Anbratfunktion in Olivenöl 3 Minuten anbraten.",
+      "Die ganze Hähnchenbrust, den abgespülten Rundkornreis, das Wasser und etwas Salz zugeben.",
+      "Den Schnellkochtopf verschließen, alles 8 Minuten unter hohem Druck garen und den Druck danach 10 Minuten von selbst abbauen lassen.",
+      "Die Hähnchenbrust herausnehmen, mit zwei Gabeln zerzupfen und zurück in die Suppe geben, dann mit Zitronensaft, Salz und Pfeffer abschmecken und mit Dill bestreuen."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "kalorienarm",
+      "mediterran",
+      "volumenreich"
+    ],
+    "allergens": [
+      "sellerie"
+    ],
+    "appliances": [
+      "pressure_cooker"
+    ]
+  },
+  {
+    "id": "rec_7945",
+    "title": "Puten-Chili aus dem Schnellkochtopf mit weißen Bohnen und Mais",
+    "calories": 455,
+    "protein": 43,
+    "carbs": 42,
+    "fiber": 13,
+    "fat": 12,
+    "servingSizeGrams": 620,
+    "prepTimeMinutes": 30,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7945_g06_puten_chili_weisse_bohnen_mais.jpg",
+    "ingredients": [
+      {
+        "name": "Putenhackfleisch",
+        "amount": "120 g"
+      },
+      {
+        "name": "Weiße Bohnen (abgetropft)",
+        "amount": "150 g"
+      },
+      {
+        "name": "Mais (abgetropft)",
+        "amount": "60 g"
+      },
+      {
+        "name": "Paprika (grün)",
+        "amount": "1/2 große"
+      },
+      {
+        "name": "Zwiebel",
+        "amount": "1 kleine"
+      },
+      {
+        "name": "Knoblauch",
+        "amount": "1 Zehe"
+      },
+      {
+        "name": "Gemüsebrühe",
+        "amount": "150 ml"
+      },
+      {
+        "name": "Kreuzkümmel, Oregano, Chiliflocken",
+        "amount": "je 1/2 TL"
+      },
+      {
+        "name": "Limettensaft",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Joghurt (1,5 % Fett)",
+        "amount": "2 EL"
+      },
+      {
+        "name": "Koriander (frisch)",
+        "amount": "1 EL, gehackt"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Zwiebel und Knoblauch würfeln und mit dem Putenhackfleisch im Schnellkochtopf auf der Anbratfunktion in Olivenöl 5 Minuten krümelig anbraten.",
+      "Gewürfelte Paprika, weiße Bohnen, Mais, Gemüsebrühe, Kreuzkümmel, Oregano, Chiliflocken und etwas Salz zugeben.",
+      "Den Schnellkochtopf verschließen, alles 6 Minuten unter hohem Druck garen und den Druck danach 10 Minuten von selbst abbauen lassen.",
+      "Einen Teil der Bohnen mit einem Löffel zerdrücken, damit das Chili bindet, mit Limettensaft abschmecken und mit Joghurt und Koriander servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "high-protein",
+      "ballaststoffreich",
+      "mediterran",
+      "low-gi"
+    ],
+    "allergens": [
+      "milch"
+    ],
+    "appliances": [
+      "pressure_cooker"
+    ]
+  },
+  {
+    "id": "rec_7946",
+    "title": "Hähnchen-Cacciatore aus dem Schnellkochtopf mit Champignons, Oliven und Kartoffeln",
+    "calories": 450,
+    "protein": 38,
+    "carbs": 38,
+    "fiber": 9,
+    "fat": 15,
+    "servingSizeGrams": 660,
+    "prepTimeMinutes": 40,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7946_g06_haehnchen_cacciatore_champignons_oliven_kartoffeln.jpg",
+    "ingredients": [
+      {
+        "name": "Hähnchenschenkel (ohne Haut)",
+        "amount": "140 g"
+      },
+      {
+        "name": "Passierte Tomaten",
+        "amount": "150 ml"
+      },
+      {
+        "name": "Champignons",
+        "amount": "100 g"
+      },
+      {
+        "name": "Paprika (rot)",
+        "amount": "1/2 kleine"
+      },
+      {
+        "name": "Kartoffeln (festkochend)",
+        "amount": "1 große"
+      },
+      {
+        "name": "Oliven (schwarz)",
+        "amount": "5 Stück"
+      },
+      {
+        "name": "Zwiebel",
+        "amount": "1 kleine"
+      },
+      {
+        "name": "Knoblauch",
+        "amount": "1 Zehe"
+      },
+      {
+        "name": "Wasser",
+        "amount": "50 ml"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Oregano, Rosmarin",
+        "amount": "je 1/2 TL"
+      },
+      {
+        "name": "Basilikum (frisch)",
+        "amount": "ein paar Blätter"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Hähnchenschenkel salzen und im Schnellkochtopf auf der Anbratfunktion in Olivenöl 5 Minuten rundum anbraten.",
+      "Zwiebel, Knoblauch und Paprika würfeln, Champignons vierteln und alles im Schnellkochtopf 2 Minuten mitbraten.",
+      "Passierte Tomaten, Wasser, Oliven, Oregano, Rosmarin und die gewürfelten Kartoffeln zugeben, den Schnellkochtopf verschließen, 10 Minuten unter hohem Druck garen und den Druck 10 Minuten von selbst abbauen lassen.",
+      "Das Cacciatore abschmecken und mit Basilikum servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "mediterran"
+    ],
+    "allergens": [],
+    "appliances": [
+      "pressure_cooker"
+    ]
+  },
+  {
+    "id": "rec_7947",
+    "title": "Hähnchen-Linsen-Eintopf aus dem Schnellkochtopf mit Süßkartoffel und Spinat",
+    "calories": 460,
+    "protein": 40,
+    "carbs": 51,
+    "fiber": 10,
+    "fat": 8,
+    "servingSizeGrams": 640,
+    "prepTimeMinutes": 35,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7947_g06_haehnchen_linsen_eintopf_suesskartoffel_spinat.jpg",
+    "ingredients": [
+      {
+        "name": "Hähnchenbrust",
+        "amount": "100 g"
+      },
+      {
+        "name": "Berglinsen",
+        "amount": "40 g"
+      },
+      {
+        "name": "Süßkartoffel",
+        "amount": "1 kleine"
+      },
+      {
+        "name": "Babyspinat",
+        "amount": "1 Handvoll"
+      },
+      {
+        "name": "Zwiebel",
+        "amount": "1 kleine"
+      },
+      {
+        "name": "Knoblauch",
+        "amount": "1 Zehe"
+      },
+      {
+        "name": "Hühnerbrühe",
+        "amount": "250 ml"
+      },
+      {
+        "name": "Kurkuma, Kreuzkümmel, Paprikapulver",
+        "amount": "je 1/2 TL"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Zwiebel und Knoblauch würfeln, im Schnellkochtopf auf der Anbratfunktion in Olivenöl 3 Minuten anbraten und Kurkuma, Kreuzkümmel und Paprikapulver kurz mitrösten.",
+      "Hähnchenbrust und Süßkartoffel würfeln und mit den abgespülten Berglinsen, der Hühnerbrühe und etwas Salz in den Schnellkochtopf geben.",
+      "Den Schnellkochtopf verschließen, alles 10 Minuten unter hohem Druck garen und den Druck danach 10 Minuten von selbst abbauen lassen.",
+      "Den Spinat im offenen Schnellkochtopf unterrühren, bis er zusammenfällt, und den Eintopf mit Zitronensaft abschmecken."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "ballaststoffreich",
+      "mediterran"
+    ],
+    "allergens": [],
+    "appliances": [
+      "pressure_cooker"
+    ]
+  },
+  {
+    "id": "rec_7948",
+    "title": "Puten-Stroganoff aus dem Schnellkochtopf mit Champignons, Gewürzgurke und Kartoffeln",
+    "calories": 440,
+    "protein": 51,
+    "carbs": 37,
+    "fiber": 9,
+    "fat": 8,
+    "servingSizeGrams": 740,
+    "prepTimeMinutes": 30,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7948_g06_puten_stroganoff_champignons_gewuerzgurke_kartoffeln.jpg",
+    "ingredients": [
+      {
+        "name": "Putenbrust",
+        "amount": "140 g"
+      },
+      {
+        "name": "Champignons",
+        "amount": "150 g"
+      },
+      {
+        "name": "Kartoffeln (festkochend)",
+        "amount": "2 kleine"
+      },
+      {
+        "name": "Zwiebel",
+        "amount": "1 kleine"
+      },
+      {
+        "name": "Gewürzgurke",
+        "amount": "1 kleine"
+      },
+      {
+        "name": "Senf (mittelscharf)",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Hühnerbrühe",
+        "amount": "120 ml"
+      },
+      {
+        "name": "Skyr",
+        "amount": "3 EL"
+      },
+      {
+        "name": "Paprikapulver (edelsüß)",
+        "amount": "1/2 TL"
+      },
+      {
+        "name": "Rapsöl",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Petersilie (frisch)",
+        "amount": "1 EL, gehackt"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Putenbrust in Streifen schneiden, im Schnellkochtopf auf der Anbratfunktion in Rapsöl 3 Minuten anbraten und herausnehmen.",
+      "Zwiebel würfeln, Champignons in Scheiben schneiden, beides im Schnellkochtopf 3 Minuten anbraten und Paprikapulver, Senf, Hühnerbrühe und die gewürfelten Kartoffeln zugeben.",
+      "Den Schnellkochtopf verschließen, alles 5 Minuten unter hohem Druck garen und den Druck danach sofort über das Ventil ablassen.",
+      "Das Fleisch und die gewürfelte Gewürzgurke unterrühren und im offenen Schnellkochtopf auf der Anbratfunktion 3 Minuten fertig garen.",
+      "Den Schnellkochtopf ausschalten, den Skyr einrühren, abschmecken und mit Petersilie bestreuen."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "high-protein"
+    ],
+    "allergens": [
+      "milch",
+      "senf",
+      "sulfite"
+    ],
+    "appliances": [
+      "pressure_cooker"
+    ]
+  },
+  {
+    "id": "rec_7949",
+    "title": "Hähnchen-Kokos-Suppe aus dem Schnellkochtopf mit Pak Choi, Zitronengras und Glasnudeln",
+    "calories": 375,
+    "protein": 34,
+    "carbs": 37,
+    "fiber": 2,
+    "fat": 9,
+    "servingSizeGrams": 655,
+    "prepTimeMinutes": 30,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7949_g06_haehnchen_kokos_suppe_pak_choi_zitronengras_glasnudeln.jpg",
+    "ingredients": [
+      {
+        "name": "Hähnchenbrust",
+        "amount": "120 g"
+      },
+      {
+        "name": "Kokosmilch (light)",
+        "amount": "100 ml"
+      },
+      {
+        "name": "Hühnerbrühe",
+        "amount": "250 ml"
+      },
+      {
+        "name": "Pak Choi",
+        "amount": "1 kleiner Kopf"
+      },
+      {
+        "name": "Glasnudeln",
+        "amount": "30 g"
+      },
+      {
+        "name": "Zitronengras",
+        "amount": "1 Stängel"
+      },
+      {
+        "name": "Ingwer (frisch)",
+        "amount": "2 cm"
+      },
+      {
+        "name": "Tamari (glutenfrei)",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Limettensaft",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Chili (rot)",
+        "amount": "1/2 Schote"
+      },
+      {
+        "name": "Koriander (frisch)",
+        "amount": "1 EL, gehackt"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Zitronengras andrücken, Ingwer in Scheiben schneiden und mit Hühnerbrühe, Kokosmilch, Tamari und der ganzen Hähnchenbrust in den Schnellkochtopf geben.",
+      "Den Schnellkochtopf verschließen, alles 8 Minuten unter hohem Druck garen und den Druck danach 5 Minuten von selbst abbauen lassen.",
+      "Die Hähnchenbrust herausnehmen und in Streifen schneiden, Zitronengras entfernen und Glasnudeln und den geviertelten Pak Choi im offenen Schnellkochtopf auf der Anbratfunktion 4 Minuten in der Suppe garen.",
+      "Das Hähnchen zurückgeben, die Suppe mit Limettensaft abschmecken und mit Chili und Koriander servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "volumenreich"
+    ],
+    "allergens": [
+      "soja"
+    ],
+    "appliances": [
+      "pressure_cooker"
+    ]
+  },
+  {
+    "id": "rec_7950",
+    "title": "Kabeljau aus dem Schnellkochtopf mit Fenchel, Kartoffeln und Oliven im Tomatensud",
+    "calories": 410,
+    "protein": 35,
+    "carbs": 39,
+    "fiber": 10,
+    "fat": 12,
+    "servingSizeGrams": 775,
+    "prepTimeMinutes": 30,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7950_g06_kabeljau_fenchel_kartoffeln_oliven_tomatensud.jpg",
+    "ingredients": [
+      {
+        "name": "Kabeljaufilet",
+        "amount": "150 g"
+      },
+      {
+        "name": "Fenchel",
+        "amount": "1/2 Knolle"
+      },
+      {
+        "name": "Kartoffeln (festkochend)",
+        "amount": "2 kleine"
+      },
+      {
+        "name": "Tomate",
+        "amount": "2 kleine"
+      },
+      {
+        "name": "Oliven (schwarz)",
+        "amount": "5 Stück"
+      },
+      {
+        "name": "Gemüsebrühe",
+        "amount": "150 ml"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Knoblauch",
+        "amount": "1 Zehe"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Petersilie (frisch)",
+        "amount": "1 EL, gehackt"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Fenchel in Streifen und Kartoffeln in dünne Scheiben schneiden, Knoblauch hacken und alles im Schnellkochtopf auf der Anbratfunktion in Olivenöl 3 Minuten anbraten.",
+      "Gewürfelte Tomate, Oliven, Gemüsebrühe und etwas Salz zugeben, den Schnellkochtopf verschließen, 4 Minuten unter hohem Druck garen und den Druck über das Ventil ablassen.",
+      "Das gesalzene Kabeljaufilet auf das Gemüse legen, den Schnellkochtopf erneut verschließen, 2 Minuten unter hohem Druck garen und den Druck sofort über das Ventil ablassen.",
+      "Mit Zitronensaft beträufeln und mit Petersilie bestreuen."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "ballaststoffreich",
+      "mediterran",
+      "pescetarisch"
+    ],
+    "allergens": [
+      "fisch"
+    ],
+    "appliances": [
+      "pressure_cooker"
+    ]
+  },
+  {
+    "id": "rec_7951",
+    "title": "Garnelen-Jambalaya aus dem Schnellkochtopf mit Paprika und Staudensellerie",
+    "calories": 455,
+    "protein": 30,
+    "carbs": 63,
+    "fiber": 6,
+    "fat": 8,
+    "servingSizeGrams": 615,
+    "prepTimeMinutes": 30,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7951_g06_garnelen_jambalaya_gruene_paprika_sellerie_reis.jpg",
+    "ingredients": [
+      {
+        "name": "Garnelen (geschält)",
+        "amount": "120 g"
+      },
+      {
+        "name": "Parboiled Reis",
+        "amount": "60 g"
+      },
+      {
+        "name": "Paprika (grün)",
+        "amount": "1/2 große"
+      },
+      {
+        "name": "Staudensellerie",
+        "amount": "1 Stange"
+      },
+      {
+        "name": "Zwiebel",
+        "amount": "1 kleine"
+      },
+      {
+        "name": "Knoblauch",
+        "amount": "1 Zehe"
+      },
+      {
+        "name": "Tomate",
+        "amount": "1 mittelgroße"
+      },
+      {
+        "name": "Gemüsebrühe",
+        "amount": "150 ml"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Cajun-Gewürz",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Frühlingszwiebel",
+        "amount": "1 Stange"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Zwiebel, Knoblauch, Paprika und Staudensellerie würfeln, im Schnellkochtopf auf der Anbratfunktion in Olivenöl 4 Minuten anbraten und das Cajun-Gewürz kurz mitrösten.",
+      "Parboiled Reis, gewürfelte Tomate, Gemüsebrühe und etwas Salz zugeben, den Schnellkochtopf verschließen, 5 Minuten unter hohem Druck garen und den Druck über das Ventil ablassen.",
+      "Die Garnelen unter den Reis heben und im geschlossenen Schnellkochtopf ohne Druck 5 Minuten in der Restwärme garen.",
+      "Den Jambalaya auflockern und mit Frühlingszwiebelringen bestreuen."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "mediterran",
+      "pescetarisch",
+      "low-gi"
+    ],
+    "allergens": [
+      "krebstiere",
+      "sellerie",
+      "sulfite"
+    ],
+    "appliances": [
+      "pressure_cooker"
+    ]
+  },
+  {
+    "id": "rec_7952",
+    "title": "Lachs-Kartoffel-Lauch-Suppe aus dem Schnellkochtopf mit Dill",
+    "calories": 465,
+    "protein": 30,
+    "carbs": 37,
+    "fiber": 6,
+    "fat": 20,
+    "servingSizeGrams": 760,
+    "prepTimeMinutes": 30,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7952_g06_lachs_kartoffel_lauch_suppe_dill.jpg",
+    "ingredients": [
+      {
+        "name": "Lachsfilet (ohne Haut)",
+        "amount": "100 g"
+      },
+      {
+        "name": "Kartoffeln (festkochend)",
+        "amount": "2 kleine"
+      },
+      {
+        "name": "Lauch",
+        "amount": "1/2 Stange"
+      },
+      {
+        "name": "Gemüsebrühe",
+        "amount": "300 ml"
+      },
+      {
+        "name": "Milch (1,5 % Fett)",
+        "amount": "100 ml"
+      },
+      {
+        "name": "Dill (frisch)",
+        "amount": "1 EL, gehackt"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Lauch in Ringe schneiden und im Schnellkochtopf auf der Anbratfunktion in Olivenöl 3 Minuten anbraten.",
+      "Kartoffeln würfeln, mit der Gemüsebrühe und etwas Salz zugeben, den Schnellkochtopf verschließen, 6 Minuten unter hohem Druck garen und den Druck über das Ventil ablassen.",
+      "Einen Teil der Kartoffeln mit einem Kartoffelstampfer grob zerdrücken, die Milch zugießen und das gewürfelte Lachsfilet im offenen Schnellkochtopf auf der Anbratfunktion 4 Minuten gar ziehen lassen.",
+      "Die Suppe mit Zitronensaft, Salz und Pfeffer abschmecken und mit Dill bestreuen."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "high-protein",
+      "mediterran",
+      "pescetarisch"
+    ],
+    "allergens": [
+      "milch",
+      "fisch"
+    ],
+    "appliances": [
+      "pressure_cooker"
+    ]
+  },
+  {
+    "id": "rec_7953",
+    "title": "Seelachs-Curry aus dem Schnellkochtopf mit Süßkartoffel, Paprika und Spinat",
+    "calories": 355,
+    "protein": 31,
+    "carbs": 39,
+    "fiber": 8,
+    "fat": 7,
+    "servingSizeGrams": 600,
+    "prepTimeMinutes": 25,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7953_g06_seelachs_curry_suesskartoffel_paprika_spinat.jpg",
+    "ingredients": [
+      {
+        "name": "Seelachsfilet",
+        "amount": "140 g"
+      },
+      {
+        "name": "Süßkartoffel",
+        "amount": "1 kleine"
+      },
+      {
+        "name": "Babyspinat",
+        "amount": "1 Handvoll"
+      },
+      {
+        "name": "Kokosmilch (light)",
+        "amount": "80 ml"
+      },
+      {
+        "name": "Currypaste (gelb)",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Gemüsebrühe",
+        "amount": "100 ml"
+      },
+      {
+        "name": "Paprika (rot)",
+        "amount": "1/2 kleine"
+      },
+      {
+        "name": "Limettensaft",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Koriander (frisch)",
+        "amount": "1 EL, gehackt"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Süßkartoffel und Paprika würfeln und mit Kokosmilch, Currypaste, Gemüsebrühe und etwas Salz im Schnellkochtopf verrühren.",
+      "Den Schnellkochtopf verschließen, alles 3 Minuten unter hohem Druck garen und den Druck danach sofort über das Ventil ablassen.",
+      "Das Seelachsfilet in Stücke schneiden, mit dem Spinat zugeben und im offenen Schnellkochtopf auf der Anbratfunktion 4 Minuten sanft gar ziehen lassen.",
+      "Das Curry mit Limettensaft abschmecken und mit Koriander bestreuen."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "pescetarisch",
+      "volumenreich"
+    ],
+    "allergens": [
+      "fisch"
+    ],
+    "appliances": [
+      "pressure_cooker"
+    ]
+  },
+  {
+    "id": "rec_7954",
+    "title": "Tintenfisch-Eintopf aus dem Schnellkochtopf mit Kartoffeln und Erbsen",
+    "calories": 450,
+    "protein": 40,
+    "carbs": 47,
+    "fiber": 12,
+    "fat": 11,
+    "servingSizeGrams": 705,
+    "prepTimeMinutes": 35,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7954_g06_tintenfisch_eintopf_kartoffeln_erbsen.jpg",
+    "ingredients": [
+      {
+        "name": "Tintenfischtuben",
+        "amount": "180 g"
+      },
+      {
+        "name": "Kartoffeln (festkochend)",
+        "amount": "1 große"
+      },
+      {
+        "name": "Erbsen (TK)",
+        "amount": "80 g"
+      },
+      {
+        "name": "Passierte Tomaten",
+        "amount": "120 ml"
+      },
+      {
+        "name": "Zwiebel",
+        "amount": "1 kleine"
+      },
+      {
+        "name": "Knoblauch",
+        "amount": "1 Zehe"
+      },
+      {
+        "name": "Wasser",
+        "amount": "80 ml"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Karotte",
+        "amount": "1 kleine"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Petersilie (frisch)",
+        "amount": "1 EL, gehackt"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Tintenfischtuben in Ringe schneiden, Zwiebel und Knoblauch hacken und alles im Schnellkochtopf auf der Anbratfunktion in Olivenöl 4 Minuten anbraten.",
+      "Gewürfelte Karotte, passierte Tomaten, Wasser und etwas Salz zugeben, den Schnellkochtopf verschließen, 12 Minuten unter hohem Druck garen und den Druck über das Ventil ablassen.",
+      "Gewürfelte Kartoffeln und Erbsen zugeben, den Schnellkochtopf erneut verschließen, 4 Minuten unter hohem Druck garen und den Druck 5 Minuten von selbst abbauen lassen.",
+      "Mit Zitronensaft beträufeln, mit Petersilie bestreuen und servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "ballaststoffreich",
+      "mediterran",
+      "pescetarisch"
+    ],
+    "allergens": [
+      "weichtiere"
+    ],
+    "appliances": [
+      "pressure_cooker"
+    ]
+  },
+  {
+    "id": "rec_7955",
+    "title": "Rinder-Tajine aus dem Schnellkochtopf mit Aprikosen, Karotten, Kürbis und Mandeln",
+    "calories": 410,
+    "protein": 33,
+    "carbs": 32,
+    "fiber": 9,
+    "fat": 16,
+    "servingSizeGrams": 500,
+    "prepTimeMinutes": 50,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7955_g06_rinder_tajine_aprikosen_karotten_kuerbis_mandeln.jpg",
+    "ingredients": [
+      {
+        "name": "Rindergulasch",
+        "amount": "130 g"
+      },
+      {
+        "name": "Aprikosen (getrocknet)",
+        "amount": "3 Stück"
+      },
+      {
+        "name": "Karotte",
+        "amount": "1 mittelgroße"
+      },
+      {
+        "name": "Hokkaido-Kürbis",
+        "amount": "120 g"
+      },
+      {
+        "name": "Zwiebel",
+        "amount": "1 kleine"
+      },
+      {
+        "name": "Knoblauch",
+        "amount": "1 Zehe"
+      },
+      {
+        "name": "Wasser",
+        "amount": "150 ml"
+      },
+      {
+        "name": "Ras el Hanout, Zimt",
+        "amount": "je 1/2 TL"
+      },
+      {
+        "name": "Mandeln (gehobelt)",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Koriander (frisch)",
+        "amount": "1 EL, gehackt"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Rindergulasch im Schnellkochtopf auf der Anbratfunktion in Olivenöl 5 Minuten rundum anbraten und die gewürfelte Zwiebel und den gehackten Knoblauch 2 Minuten mitbraten.",
+      "Ras el Hanout und Zimt unterrühren, mit dem Wasser ablöschen, etwas Salz zugeben, den Schnellkochtopf verschließen, 20 Minuten unter hohem Druck garen und den Druck über das Ventil ablassen.",
+      "Karotte in dicke Scheiben schneiden, Kürbis würfeln, Aprikosen halbieren und alles zugeben, den Schnellkochtopf erneut verschließen, 4 Minuten unter hohem Druck garen und den Druck 5 Minuten von selbst abbauen lassen.",
+      "Die Tajine mit gehobelten Mandeln und Koriander bestreut servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein"
+    ],
+    "allergens": [
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "pressure_cooker"
+    ]
+  },
+  {
+    "id": "rec_7956",
+    "title": "Hähnchen-Erdnuss-Eintopf aus dem Schnellkochtopf mit Süßkartoffel und Weißkohl",
+    "calories": 465,
+    "protein": 36,
+    "carbs": 38,
+    "fiber": 9,
+    "fat": 18,
+    "servingSizeGrams": 660,
+    "prepTimeMinutes": 35,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7956_g06_haehnchen_erdnuss_eintopf_suesskartoffel_weisskohl.jpg",
+    "ingredients": [
+      {
+        "name": "Hähnchenschenkel (ohne Haut)",
+        "amount": "130 g"
+      },
+      {
+        "name": "Erdnussbutter (ohne Zucker)",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Süßkartoffel",
+        "amount": "1 kleine"
+      },
+      {
+        "name": "Passierte Tomaten",
+        "amount": "100 ml"
+      },
+      {
+        "name": "Weißkohl",
+        "amount": "80 g"
+      },
+      {
+        "name": "Zwiebel",
+        "amount": "1 kleine"
+      },
+      {
+        "name": "Ingwer (frisch)",
+        "amount": "1 cm"
+      },
+      {
+        "name": "Hühnerbrühe",
+        "amount": "150 ml"
+      },
+      {
+        "name": "Chiliflocken",
+        "amount": "1 Prise"
+      },
+      {
+        "name": "Rapsöl",
+        "amount": "1/2 TL"
+      },
+      {
+        "name": "Koriander (frisch)",
+        "amount": "1 EL, gehackt"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Hähnchenschenkel in Stücke schneiden und mit der gewürfelten Zwiebel und dem geriebenen Ingwer im Schnellkochtopf auf der Anbratfunktion in Rapsöl 5 Minuten anbraten.",
+      "Erdnussbutter mit Hühnerbrühe und passierten Tomaten glatt rühren und mit der gewürfelten Süßkartoffel, dem in Streifen geschnittenen Weißkohl, Chiliflocken und etwas Salz in den Schnellkochtopf geben.",
+      "Den Schnellkochtopf verschließen, alles 8 Minuten unter hohem Druck garen und den Druck danach 10 Minuten von selbst abbauen lassen.",
+      "Den Eintopf umrühren und mit Koriander servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein"
+    ],
+    "allergens": [
+      "erdnuss"
+    ],
+    "appliances": [
+      "pressure_cooker"
+    ]
+  },
+  {
+    "id": "rec_7957",
+    "title": "Hähnchen-Biryani aus dem Schnellkochtopf mit Joghurt, Erbsen und Minze",
+    "calories": 515,
+    "protein": 35,
+    "carbs": 64,
+    "fiber": 5,
+    "fat": 13,
+    "servingSizeGrams": 495,
+    "prepTimeMinutes": 40,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7957_g06_haehnchen_biryani_joghurt_erbsen_minze.jpg",
+    "ingredients": [
+      {
+        "name": "Hähnchenschenkel (ohne Haut)",
+        "amount": "120 g"
+      },
+      {
+        "name": "Basmatireis",
+        "amount": "65 g"
+      },
+      {
+        "name": "Joghurt (1,5 % Fett)",
+        "amount": "3 EL"
+      },
+      {
+        "name": "Erbsen (TK)",
+        "amount": "50 g"
+      },
+      {
+        "name": "Zwiebel",
+        "amount": "1 kleine"
+      },
+      {
+        "name": "Knoblauch",
+        "amount": "1 Zehe"
+      },
+      {
+        "name": "Ingwer (frisch)",
+        "amount": "1 cm"
+      },
+      {
+        "name": "Wasser",
+        "amount": "90 ml"
+      },
+      {
+        "name": "Garam Masala, Kurkuma, Kardamom",
+        "amount": "je 1/2 TL"
+      },
+      {
+        "name": "Rapsöl",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Minze (frisch)",
+        "amount": "ein paar Blätter"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Hähnchenschenkel in Stücke schneiden und mit Joghurt, Garam Masala, Kurkuma, Kardamom, geriebenem Ingwer, gehacktem Knoblauch und etwas Salz vermischen.",
+      "Zwiebel in Streifen schneiden, im Schnellkochtopf auf der Anbratfunktion in Rapsöl 5 Minuten goldbraun anbraten und das marinierte Hähnchen 2 Minuten mitbraten.",
+      "Den abgespülten Basmatireis, die Erbsen und das Wasser darauf verteilen, ohne umzurühren, den Schnellkochtopf verschließen, 5 Minuten unter hohem Druck garen und den Druck 10 Minuten von selbst abbauen lassen.",
+      "Das Biryani vorsichtig auflockern und mit Minze servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "high-protein"
+    ],
+    "allergens": [
+      "milch"
+    ],
+    "appliances": [
+      "pressure_cooker"
+    ]
+  },
+  {
+    "id": "rec_7958",
+    "title": "Grüner Bohneneintopf aus dem Schnellkochtopf mit Rindfleisch und Bohnenkraut",
+    "calories": 405,
+    "protein": 33,
+    "carbs": 43,
+    "fiber": 11,
+    "fat": 11,
+    "servingSizeGrams": 840,
+    "prepTimeMinutes": 45,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7958_g06_gruener_bohneneintopf_rindfleisch_bohnenkraut.jpg",
+    "ingredients": [
+      {
+        "name": "Rindfleisch (Suppenfleisch, mager)",
+        "amount": "100 g"
+      },
+      {
+        "name": "Grüne Bohnen",
+        "amount": "200 g"
+      },
+      {
+        "name": "Kartoffeln (festkochend)",
+        "amount": "2 kleine"
+      },
+      {
+        "name": "Zwiebel",
+        "amount": "1 kleine"
+      },
+      {
+        "name": "Rinderbrühe",
+        "amount": "300 ml"
+      },
+      {
+        "name": "Bohnenkraut (getrocknet)",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Rapsöl",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Petersilie (frisch)",
+        "amount": "1 EL, gehackt"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Rindfleisch in Würfel schneiden und mit der gewürfelten Zwiebel im Schnellkochtopf auf der Anbratfunktion in Rapsöl 4 Minuten anbraten.",
+      "Mit der Rinderbrühe ablöschen, Bohnenkraut und etwas Salz zugeben, den Schnellkochtopf verschließen, 15 Minuten unter hohem Druck garen und den Druck über das Ventil ablassen.",
+      "Grüne Bohnen in Stücke brechen, Kartoffeln würfeln und zugeben, den Schnellkochtopf erneut verschließen, 5 Minuten unter hohem Druck garen und den Druck 5 Minuten von selbst abbauen lassen.",
+      "Den Eintopf abschmecken und mit Petersilie bestreuen."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "ballaststoffreich"
+    ],
+    "allergens": [],
+    "appliances": [
+      "pressure_cooker"
+    ]
+  },
+  {
+    "id": "rec_7959",
+    "title": "Putenbällchen aus dem Schnellkochtopf in Tomatensauce mit Zucchini",
+    "calories": 360,
+    "protein": 36,
+    "carbs": 25,
+    "fiber": 7,
+    "fat": 12,
+    "servingSizeGrams": 600,
+    "prepTimeMinutes": 35,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7959_g06_putenbaellchen_tomatensauce_zucchini.jpg",
+    "ingredients": [
+      {
+        "name": "Putenhackfleisch",
+        "amount": "130 g"
+      },
+      {
+        "name": "Haferflocken (glutenfrei)",
+        "amount": "2 EL"
+      },
+      {
+        "name": "Zwiebel",
+        "amount": "1 kleine"
+      },
+      {
+        "name": "Knoblauch",
+        "amount": "1 Zehe"
+      },
+      {
+        "name": "Passierte Tomaten",
+        "amount": "200 ml"
+      },
+      {
+        "name": "Zucchini",
+        "amount": "1 kleine"
+      },
+      {
+        "name": "Wasser",
+        "amount": "50 ml"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Oregano (getrocknet)",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Basilikum (frisch)",
+        "amount": "ein paar Blätter"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Die Hälfte der Zwiebel fein reiben, mit Putenhackfleisch, Haferflocken, Oregano, Salz und Pfeffer verkneten und zu 8 Bällchen formen.",
+      "Die restliche Zwiebel und den Knoblauch würfeln, im Schnellkochtopf auf der Anbratfunktion in Olivenöl 2 Minuten anbraten und passierte Tomaten und Wasser zugeben.",
+      "Die Bällchen und die gewürfelte Zucchini in die Sauce legen, den Schnellkochtopf verschließen, 6 Minuten unter hohem Druck garen und den Druck 10 Minuten von selbst abbauen lassen.",
+      "Mit Basilikum servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "mediterran",
+      "low-gi",
+      "volumenreich"
+    ],
+    "allergens": [],
+    "appliances": [
+      "pressure_cooker"
+    ]
+  },
+  {
+    "id": "rec_7960",
+    "title": "Barbunya-Eintopf aus dem Schnellkochtopf mit Kartoffeln, Staudensellerie und Dill",
+    "calories": 475,
+    "protein": 20,
+    "carbs": 63,
+    "fiber": 21,
+    "fat": 14,
+    "servingSizeGrams": 675,
+    "prepTimeMinutes": 30,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7960_g06_barbunya_eintopf_kartoffeln_staudensellerie_dill.jpg",
+    "ingredients": [
+      {
+        "name": "Borlottibohnen (abgetropft)",
+        "amount": "200 g"
+      },
+      {
+        "name": "Karotte",
+        "amount": "1 mittelgroße"
+      },
+      {
+        "name": "Kartoffeln (festkochend)",
+        "amount": "1 mittelgroße"
+      },
+      {
+        "name": "Staudensellerie",
+        "amount": "1 Stange"
+      },
+      {
+        "name": "Paprika (grün)",
+        "amount": "1/2 kleine"
+      },
+      {
+        "name": "Zwiebel",
+        "amount": "1 kleine"
+      },
+      {
+        "name": "Knoblauch",
+        "amount": "1 Zehe"
+      },
+      {
+        "name": "Tomatenmark",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Wasser",
+        "amount": "150 ml"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Dill (frisch)",
+        "amount": "1 EL, gehackt"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Zwiebel, Knoblauch, Karotte, Kartoffel, Staudensellerie und Paprika würfeln und im Schnellkochtopf auf der Anbratfunktion in Olivenöl 3 Minuten anbraten.",
+      "Tomatenmark unterrühren und Borlottibohnen, Wasser und etwas Salz zugeben.",
+      "Den Schnellkochtopf verschließen, alles 5 Minuten unter hohem Druck garen und den Druck danach 10 Minuten von selbst abbauen lassen.",
+      "Den Eintopf umrühren und mit Dill bestreut servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "glutenfrei",
+      "laktosefrei",
+      "ballaststoffreich",
+      "mediterran"
+    ],
+    "allergens": [
+      "sellerie"
+    ],
+    "appliances": [
+      "pressure_cooker"
+    ]
+  },
+  {
+    "id": "rec_7961",
+    "title": "Rote-Linsen-Dal aus dem Schnellkochtopf mit Zucchini und Kokos",
+    "calories": 410,
+    "protein": 21,
+    "carbs": 50,
+    "fiber": 12,
+    "fat": 10,
+    "servingSizeGrams": 625,
+    "prepTimeMinutes": 30,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7961_g06_rote_linsen_dal_zucchini_kokos.jpg",
+    "ingredients": [
+      {
+        "name": "Rote Linsen",
+        "amount": "70 g"
+      },
+      {
+        "name": "Kokosmilch (light)",
+        "amount": "60 ml"
+      },
+      {
+        "name": "Zucchini",
+        "amount": "1/2 mittelgroße"
+      },
+      {
+        "name": "Tomate",
+        "amount": "1 mittelgroße"
+      },
+      {
+        "name": "Zwiebel",
+        "amount": "1 kleine"
+      },
+      {
+        "name": "Knoblauch",
+        "amount": "1 Zehe"
+      },
+      {
+        "name": "Ingwer (frisch)",
+        "amount": "2 cm"
+      },
+      {
+        "name": "Wasser",
+        "amount": "250 ml"
+      },
+      {
+        "name": "Kurkuma, Kreuzkümmel, Bockshornklee",
+        "amount": "je 1/2 TL"
+      },
+      {
+        "name": "Kokosöl",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Koriander (frisch)",
+        "amount": "1 EL, gehackt"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Zwiebel, Knoblauch und Ingwer fein hacken, im Schnellkochtopf auf der Anbratfunktion in Kokosöl 3 Minuten anbraten und Kurkuma, Kreuzkümmel und Bockshornklee kurz mitrösten.",
+      "Rote Linsen abspülen und mit gewürfelter Zucchini, gewürfelter Tomate, Wasser, Kokosmilch und etwas Salz in den Schnellkochtopf geben.",
+      "Den Schnellkochtopf verschließen, alles 6 Minuten unter hohem Druck garen und den Druck danach 10 Minuten von selbst abbauen lassen.",
+      "Das Dal umrühren, mit Zitronensaft abschmecken und mit Koriander bestreuen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "glutenfrei",
+      "laktosefrei",
+      "ballaststoffreich",
+      "low-gi"
+    ],
+    "allergens": [],
+    "appliances": [
+      "pressure_cooker"
+    ]
+  },
+  {
+    "id": "rec_7962",
+    "title": "Chana Masala aus dem Schnellkochtopf mit Süßkartoffel und Tomaten",
+    "calories": 440,
+    "protein": 17,
+    "carbs": 66,
+    "fiber": 17,
+    "fat": 13,
+    "servingSizeGrams": 540,
+    "prepTimeMinutes": 30,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7962_g06_chana_masala_suesskartoffel_tomaten.jpg",
+    "ingredients": [
+      {
+        "name": "Kichererbsen (abgetropft)",
+        "amount": "180 g"
+      },
+      {
+        "name": "Süßkartoffel",
+        "amount": "1 kleine"
+      },
+      {
+        "name": "Tomate",
+        "amount": "2 kleine"
+      },
+      {
+        "name": "Zwiebel",
+        "amount": "1 kleine"
+      },
+      {
+        "name": "Knoblauch",
+        "amount": "1 Zehe"
+      },
+      {
+        "name": "Ingwer (frisch)",
+        "amount": "2 cm"
+      },
+      {
+        "name": "Wasser",
+        "amount": "80 ml"
+      },
+      {
+        "name": "Chana Masala, Kurkuma",
+        "amount": "je 1 TL"
+      },
+      {
+        "name": "Rapsöl",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Koriander (frisch)",
+        "amount": "1 EL, gehackt"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Zwiebel, Knoblauch und Ingwer fein hacken, im Schnellkochtopf auf der Anbratfunktion in Rapsöl 3 Minuten anbraten und Chana Masala und Kurkuma kurz mitrösten.",
+      "Kichererbsen, gewürfelte Süßkartoffel, gewürfelte Tomaten, Wasser und etwas Salz zugeben.",
+      "Den Schnellkochtopf verschließen, alles 6 Minuten unter hohem Druck garen und den Druck danach 10 Minuten von selbst abbauen lassen.",
+      "Einige Kichererbsen mit einem Löffel zerdrücken, damit die Sauce bindet, mit Zitronensaft abschmecken und mit Koriander bestreuen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "glutenfrei",
+      "laktosefrei",
+      "ballaststoffreich"
+    ],
+    "allergens": [],
+    "appliances": [
+      "pressure_cooker"
+    ]
+  },
+  {
+    "id": "rec_7963",
+    "title": "Chili sin Carne aus dem Schnellkochtopf mit Linsen, Kidneybohnen und Mais",
+    "calories": 465,
+    "protein": 25,
+    "carbs": 66,
+    "fiber": 19,
+    "fat": 8,
+    "servingSizeGrams": 650,
+    "prepTimeMinutes": 30,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7963_g06_chili_sin_carne_linsen_kidneybohnen_mais.jpg",
+    "ingredients": [
+      {
+        "name": "Berglinsen",
+        "amount": "40 g"
+      },
+      {
+        "name": "Kidneybohnen (abgetropft)",
+        "amount": "120 g"
+      },
+      {
+        "name": "Mais (abgetropft)",
+        "amount": "60 g"
+      },
+      {
+        "name": "Passierte Tomaten",
+        "amount": "200 ml"
+      },
+      {
+        "name": "Paprika (rot)",
+        "amount": "1/2 große"
+      },
+      {
+        "name": "Zwiebel",
+        "amount": "1 kleine"
+      },
+      {
+        "name": "Knoblauch",
+        "amount": "1 Zehe"
+      },
+      {
+        "name": "Wasser",
+        "amount": "150 ml"
+      },
+      {
+        "name": "Kakaopulver (ungesüßt)",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Kreuzkümmel, Chilipulver, Oregano",
+        "amount": "je 1/2 TL"
+      },
+      {
+        "name": "Rapsöl",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Koriander (frisch)",
+        "amount": "1 EL, gehackt"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Zwiebel und Knoblauch würfeln, im Schnellkochtopf auf der Anbratfunktion in Rapsöl 3 Minuten anbraten und Kreuzkümmel, Chilipulver, Oregano und Kakao kurz mitrösten.",
+      "Abgespülte Berglinsen, Kidneybohnen, Mais, gewürfelte Paprika, passierte Tomaten, Wasser und etwas Salz zugeben und gut umrühren.",
+      "Den Schnellkochtopf verschließen, alles 10 Minuten unter hohem Druck garen und den Druck danach 10 Minuten von selbst abbauen lassen.",
+      "Das Chili abschmecken und mit Koriander bestreuen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "glutenfrei",
+      "laktosefrei",
+      "ballaststoffreich",
+      "low-gi"
+    ],
+    "allergens": [],
+    "appliances": [
+      "pressure_cooker"
+    ]
+  },
+  {
+    "id": "rec_7964",
+    "title": "Linsen-Gemüse-Eintopf aus dem Schnellkochtopf mit Kartoffeln, Möhren und Lauch",
+    "calories": 450,
+    "protein": 23,
+    "carbs": 67,
+    "fiber": 15,
+    "fat": 7,
+    "servingSizeGrams": 705,
+    "prepTimeMinutes": 35,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7964_g06_linsen_gemuese_eintopf_kartoffeln_moehren_lauch.jpg",
+    "ingredients": [
+      {
+        "name": "Tellerlinsen",
+        "amount": "60 g"
+      },
+      {
+        "name": "Kartoffeln (festkochend)",
+        "amount": "1 große"
+      },
+      {
+        "name": "Karotte",
+        "amount": "1 mittelgroße"
+      },
+      {
+        "name": "Lauch",
+        "amount": "1/3 Stange"
+      },
+      {
+        "name": "Knollensellerie",
+        "amount": "50 g"
+      },
+      {
+        "name": "Gemüsebrühe",
+        "amount": "350 ml"
+      },
+      {
+        "name": "Apfelessig",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Majoran, Lorbeer",
+        "amount": "1 Prise, 1 Blatt"
+      },
+      {
+        "name": "Petersilie (frisch)",
+        "amount": "1 EL, gehackt"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Lauch in Ringe schneiden, Karotte, Sellerie und Kartoffeln würfeln und im Schnellkochtopf auf der Anbratfunktion in Olivenöl 3 Minuten anbraten.",
+      "Tellerlinsen abspülen und mit Gemüsebrühe, Majoran und Lorbeer zugeben.",
+      "Den Schnellkochtopf verschließen, alles 10 Minuten unter hohem Druck garen und den Druck danach 10 Minuten von selbst abbauen lassen.",
+      "Lorbeer entfernen, den Eintopf mit Apfelessig, Salz und Pfeffer abschmecken und mit Petersilie bestreuen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "glutenfrei",
+      "laktosefrei",
+      "ballaststoffreich",
+      "mediterran"
+    ],
+    "allergens": [
+      "sellerie",
+      "sulfite"
+    ],
+    "appliances": [
+      "pressure_cooker"
+    ]
+  },
+  {
+    "id": "rec_7965",
+    "title": "Schwarze-Bohnen-Suppe aus dem Schnellkochtopf mit Paprika, Avocado und Limette",
+    "calories": 400,
+    "protein": 19,
+    "carbs": 48,
+    "fiber": 24,
+    "fat": 13,
+    "servingSizeGrams": 730,
+    "prepTimeMinutes": 30,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7965_g06_schwarze_bohnen_suppe_paprika_avocado_limette.jpg",
+    "ingredients": [
+      {
+        "name": "Schwarze Bohnen (abgetropft)",
+        "amount": "240 g"
+      },
+      {
+        "name": "Paprika (rot)",
+        "amount": "1/2 große"
+      },
+      {
+        "name": "Zwiebel",
+        "amount": "1 kleine"
+      },
+      {
+        "name": "Knoblauch",
+        "amount": "1 Zehe"
+      },
+      {
+        "name": "Tomate",
+        "amount": "1 mittelgroße"
+      },
+      {
+        "name": "Gemüsebrühe",
+        "amount": "250 ml"
+      },
+      {
+        "name": "Kreuzkümmel, Oregano",
+        "amount": "je 1/2 TL"
+      },
+      {
+        "name": "Avocado",
+        "amount": "1/4 Avocado"
+      },
+      {
+        "name": "Limettensaft",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Koriander (frisch)",
+        "amount": "1 EL, gehackt"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Zwiebel, Knoblauch und Paprika würfeln, im Schnellkochtopf auf der Anbratfunktion in Olivenöl 3 Minuten anbraten und Kreuzkümmel und Oregano kurz mitrösten.",
+      "Schwarze Bohnen, gewürfelte Tomate, Gemüsebrühe und etwas Salz zugeben.",
+      "Den Schnellkochtopf verschließen, alles 6 Minuten unter hohem Druck garen und den Druck danach 10 Minuten von selbst abbauen lassen.",
+      "Etwa die Hälfte der Bohnen mit einem Kartoffelstampfer grob zerdrücken, mit Limettensaft abschmecken und mit Avocadowürfeln und Koriander servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "glutenfrei",
+      "laktosefrei",
+      "ballaststoffreich",
+      "mediterran",
+      "low-gi",
+      "volumenreich"
+    ],
+    "allergens": [],
+    "appliances": [
+      "pressure_cooker"
+    ]
+  },
+  {
+    "id": "rec_7966",
+    "title": "Gelbe-Erbsen-Eintopf aus dem Schnellkochtopf mit Möhren, Kartoffeln und Majoran",
+    "calories": 445,
+    "protein": 22,
+    "carbs": 72,
+    "fiber": 17,
+    "fat": 7,
+    "servingSizeGrams": 620,
+    "prepTimeMinutes": 40,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7966_g06_gelbe_erbsen_eintopf_moehren_kartoffeln_majoran.jpg",
+    "ingredients": [
+      {
+        "name": "Gelbe Schälerbsen",
+        "amount": "70 g"
+      },
+      {
+        "name": "Kartoffeln (festkochend)",
+        "amount": "1 mittelgroße"
+      },
+      {
+        "name": "Karotte",
+        "amount": "1 mittelgroße"
+      },
+      {
+        "name": "Zwiebel",
+        "amount": "1 kleine"
+      },
+      {
+        "name": "Gemüsebrühe",
+        "amount": "400 ml"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Majoran (getrocknet)",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Petersilie (frisch)",
+        "amount": "1 EL, gehackt"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Zwiebel, Karotte und Kartoffeln würfeln und im Schnellkochtopf auf der Anbratfunktion in Olivenöl 3 Minuten anbraten.",
+      "Gelbe Schälerbsen abspülen und mit Gemüsebrühe und Majoran zugeben.",
+      "Den Schnellkochtopf verschließen, alles 12 Minuten unter hohem Druck garen und den Druck danach 15 Minuten von selbst abbauen lassen.",
+      "Den Eintopf kräftig umrühren, damit er sämig wird, abschmecken und mit Petersilie bestreuen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "glutenfrei",
+      "laktosefrei",
+      "ballaststoffreich",
+      "mediterran"
+    ],
+    "allergens": [],
+    "appliances": [
+      "pressure_cooker"
+    ]
+  },
+  {
+    "id": "rec_7967",
+    "title": "Harira-Art Kichererbsen-Linsen-Suppe aus dem Schnellkochtopf mit Tomaten und Kräutern",
+    "calories": 360,
+    "protein": 19,
+    "carbs": 48,
+    "fiber": 14,
+    "fat": 9,
+    "servingSizeGrams": 710,
+    "prepTimeMinutes": 30,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7967_g06_harira_kichererbsen_linsen_suppe_tomaten_kraeuter.jpg",
+    "ingredients": [
+      {
+        "name": "Kichererbsen (abgetropft)",
+        "amount": "100 g"
+      },
+      {
+        "name": "Rote Linsen",
+        "amount": "30 g"
+      },
+      {
+        "name": "Staudensellerie",
+        "amount": "1 Stange"
+      },
+      {
+        "name": "Tomate",
+        "amount": "2 kleine"
+      },
+      {
+        "name": "Tomatenmark",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Zwiebel",
+        "amount": "1 kleine"
+      },
+      {
+        "name": "Gemüsebrühe",
+        "amount": "350 ml"
+      },
+      {
+        "name": "Ras el Hanout, Kurkuma",
+        "amount": "je 1/2 TL"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Koriander und Petersilie (frisch)",
+        "amount": "2 EL, gehackt"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Zwiebel und Staudensellerie würfeln, im Schnellkochtopf auf der Anbratfunktion in Olivenöl 3 Minuten anbraten und Tomatenmark, Ras el Hanout und Kurkuma kurz mitrösten.",
+      "Kichererbsen, abgespülte rote Linsen, gewürfelte Tomaten, Gemüsebrühe und etwas Salz zugeben.",
+      "Den Schnellkochtopf verschließen, alles 6 Minuten unter hohem Druck garen und den Druck danach 10 Minuten von selbst abbauen lassen.",
+      "Die Suppe mit Zitronensaft abschmecken und mit den gehackten Kräutern bestreuen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "glutenfrei",
+      "laktosefrei",
+      "ballaststoffreich",
+      "mediterran",
+      "low-gi",
+      "volumenreich"
+    ],
+    "allergens": [
+      "sellerie"
+    ],
+    "appliances": [
+      "pressure_cooker"
+    ]
+  },
+  {
+    "id": "rec_7968",
+    "title": "Grünes Tofu-Kürbis-Curry aus dem Schnellkochtopf mit Paprika und Thai-Basilikum",
+    "calories": 340,
+    "protein": 24,
+    "carbs": 19,
+    "fiber": 7,
+    "fat": 18,
+    "servingSizeGrams": 585,
+    "prepTimeMinutes": 25,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7968_g06_gruenes_tofu_kuerbis_curry_paprika_thai_basilikum.jpg",
+    "ingredients": [
+      {
+        "name": "Tofu (natur, fest)",
+        "amount": "150g"
+      },
+      {
+        "name": "Hokkaido-Kürbis",
+        "amount": "150 g"
+      },
+      {
+        "name": "Paprika (rot)",
+        "amount": "1/2 große"
+      },
+      {
+        "name": "Currypaste (grün)",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Kokosmilch (light)",
+        "amount": "100 ml"
+      },
+      {
+        "name": "Gemüsebrühe",
+        "amount": "80 ml"
+      },
+      {
+        "name": "Tamari (glutenfrei)",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Limettensaft",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Thai-Basilikum",
+        "amount": "ein paar Blätter"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Die Currypaste im Schnellkochtopf auf der Anbratfunktion 1 Minute anrösten und mit Kokosmilch und Gemüsebrühe ablöschen.",
+      "Kürbis und Tofu würfeln, Paprika in Streifen schneiden und mit Tamari in den Schnellkochtopf geben.",
+      "Den Schnellkochtopf verschließen, alles 3 Minuten unter hohem Druck garen und den Druck danach sofort über das Ventil ablassen.",
+      "Das Curry mit Limettensaft abschmecken und mit Thai-Basilikum servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "glutenfrei",
+      "laktosefrei",
+      "kalorienarm",
+      "low-carb",
+      "volumenreich"
+    ],
+    "allergens": [
+      "soja"
+    ],
+    "appliances": [
+      "pressure_cooker"
+    ]
+  },
+  {
+    "id": "rec_7969",
+    "title": "Mung-Dal-Khichdi aus dem Schnellkochtopf mit Möhren, Erbsen und Spinat",
+    "calories": 425,
+    "protein": 19,
+    "carbs": 65,
+    "fiber": 13,
+    "fat": 10,
+    "servingSizeGrams": 455,
+    "prepTimeMinutes": 30,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7969_g06_mung_dal_khichdi_moehren_erbsen_spinat.jpg",
+    "ingredients": [
+      {
+        "name": "Mung Dal (gelbe Mungbohnen, geschält)",
+        "amount": "45 g"
+      },
+      {
+        "name": "Basmatireis",
+        "amount": "35 g"
+      },
+      {
+        "name": "Karotte",
+        "amount": "1 kleine"
+      },
+      {
+        "name": "Erbsen (TK)",
+        "amount": "50 g"
+      },
+      {
+        "name": "Babyspinat",
+        "amount": "1 Handvoll"
+      },
+      {
+        "name": "Ingwer (frisch)",
+        "amount": "1 cm"
+      },
+      {
+        "name": "Wasser",
+        "amount": "300 ml"
+      },
+      {
+        "name": "Kurkuma, Kreuzkümmel",
+        "amount": "je 1/2 TL"
+      },
+      {
+        "name": "Rapsöl",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Koriander (frisch)",
+        "amount": "1 EL, gehackt"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Kreuzkümmel im Schnellkochtopf auf der Anbratfunktion in Rapsöl 1 Minute anrösten und geriebenen Ingwer und Kurkuma kurz mitrösten.",
+      "Mung Dal und Basmatireis zusammen abspülen und mit gewürfelter Karotte, Erbsen, Wasser und etwas Salz in den Schnellkochtopf geben.",
+      "Den Schnellkochtopf verschließen, alles 8 Minuten unter hohem Druck garen und den Druck danach 10 Minuten von selbst abbauen lassen.",
+      "Den Spinat im offenen Schnellkochtopf unterrühren, bis er zusammenfällt, das Khichdi mit Zitronensaft abschmecken und mit Koriander bestreuen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "glutenfrei",
+      "laktosefrei",
+      "ballaststoffreich"
+    ],
+    "allergens": [],
+    "appliances": [
+      "pressure_cooker"
+    ]
+  },
+  {
+    "id": "rec_7970",
+    "title": "Kürbis-Linsen-Suppe aus dem Schnellkochtopf mit Ingwer und Kürbiskernen",
+    "calories": 430,
+    "protein": 21,
+    "carbs": 48,
+    "fiber": 12,
+    "fat": 14,
+    "servingSizeGrams": 720,
+    "prepTimeMinutes": 30,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7970_g06_kuerbis_linsen_suppe_ingwer_kuerbiskerne.jpg",
+    "ingredients": [
+      {
+        "name": "Hokkaido-Kürbis",
+        "amount": "250 g"
+      },
+      {
+        "name": "Rote Linsen",
+        "amount": "50 g"
+      },
+      {
+        "name": "Zwiebel",
+        "amount": "1 kleine"
+      },
+      {
+        "name": "Ingwer (frisch)",
+        "amount": "2 cm"
+      },
+      {
+        "name": "Gemüsebrühe",
+        "amount": "350 ml"
+      },
+      {
+        "name": "Kokosmilch (light)",
+        "amount": "50 ml"
+      },
+      {
+        "name": "Kürbiskerne",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Currypulver",
+        "amount": "1/2 TL"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Zwiebel und Ingwer würfeln, im Schnellkochtopf auf der Anbratfunktion in Olivenöl 3 Minuten anbraten und das Currypulver kurz mitrösten.",
+      "Kürbis würfeln und mit abgespülten roten Linsen, Gemüsebrühe und etwas Salz zugeben.",
+      "Den Schnellkochtopf verschließen, alles 6 Minuten unter hohem Druck garen und den Druck danach 10 Minuten von selbst abbauen lassen.",
+      "Die Suppe mit einem Kartoffelstampfer fein zerdrücken, die Kokosmilch einrühren und mit Kürbiskernen bestreut servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "glutenfrei",
+      "laktosefrei",
+      "ballaststoffreich"
+    ],
+    "allergens": [],
+    "appliances": [
+      "pressure_cooker"
+    ]
+  },
+  {
+    "id": "rec_7971",
+    "title": "Rajma aus dem Schnellkochtopf – Kidneybohnen-Curry mit Spinat und Joghurt",
+    "calories": 345,
+    "protein": 20,
+    "carbs": 45,
+    "fiber": 16,
+    "fat": 8,
+    "servingSizeGrams": 520,
+    "prepTimeMinutes": 25,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7971_g06_rajma_kidneybohnen_curry_spinat_joghurt.jpg",
+    "ingredients": [
+      {
+        "name": "Kidneybohnen (abgetropft)",
+        "amount": "200 g"
+      },
+      {
+        "name": "Babyspinat",
+        "amount": "1 Handvoll"
+      },
+      {
+        "name": "Tomate",
+        "amount": "1 große"
+      },
+      {
+        "name": "Zwiebel",
+        "amount": "1 kleine"
+      },
+      {
+        "name": "Knoblauch",
+        "amount": "1 Zehe"
+      },
+      {
+        "name": "Ingwer (frisch)",
+        "amount": "1 cm"
+      },
+      {
+        "name": "Wasser",
+        "amount": "80 ml"
+      },
+      {
+        "name": "Rajma Masala, Kurkuma",
+        "amount": "je 1/2 TL"
+      },
+      {
+        "name": "Ghee",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Joghurt (1,5 % Fett)",
+        "amount": "3 EL"
+      },
+      {
+        "name": "Koriander (frisch)",
+        "amount": "1 EL, gehackt"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Zwiebel, Knoblauch und Ingwer fein hacken, im Schnellkochtopf auf der Anbratfunktion in Ghee 3 Minuten anbraten und Rajma Masala und Kurkuma kurz mitrösten.",
+      "Kidneybohnen, gewürfelte Tomate, Wasser und etwas Salz zugeben.",
+      "Den Schnellkochtopf verschließen, alles 6 Minuten unter hohem Druck garen und den Druck danach 10 Minuten von selbst abbauen lassen.",
+      "Einige Bohnen mit einem Löffel zerdrücken, den Spinat im offenen Schnellkochtopf unterrühren, bis er zusammenfällt, und das Curry mit Joghurt und Koriander servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "glutenfrei",
+      "kalorienarm",
+      "ballaststoffreich",
+      "low-gi",
+      "volumenreich"
+    ],
+    "allergens": [
+      "milch"
+    ],
+    "appliances": [
+      "pressure_cooker"
+    ]
+  },
+  {
+    "id": "rec_7972",
+    "title": "Aloo Gobi Chana aus dem Schnellkochtopf – Kartoffel-Blumenkohl-Curry mit Kichererbsen und Joghurt",
+    "calories": 415,
+    "protein": 18,
+    "carbs": 57,
+    "fiber": 15,
+    "fat": 13,
+    "servingSizeGrams": 720,
+    "prepTimeMinutes": 25,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7972_g06_aloo_gobi_chana_kartoffel_blumenkohl_joghurt.jpg",
+    "ingredients": [
+      {
+        "name": "Kartoffeln (festkochend)",
+        "amount": "1 große"
+      },
+      {
+        "name": "Blumenkohl",
+        "amount": "150 g"
+      },
+      {
+        "name": "Kichererbsen (abgetropft)",
+        "amount": "100 g"
+      },
+      {
+        "name": "Tomate",
+        "amount": "1 mittelgroße"
+      },
+      {
+        "name": "Zwiebel",
+        "amount": "1 kleine"
+      },
+      {
+        "name": "Ingwer (frisch)",
+        "amount": "1 cm"
+      },
+      {
+        "name": "Wasser",
+        "amount": "80 ml"
+      },
+      {
+        "name": "Kurkuma, Kreuzkümmel, Koriandersaat",
+        "amount": "je 1/2 TL"
+      },
+      {
+        "name": "Rapsöl",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Joghurt (1,5 % Fett)",
+        "amount": "4 EL"
+      },
+      {
+        "name": "Koriander (frisch)",
+        "amount": "1 EL, gehackt"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Zwiebel und Ingwer fein hacken, im Schnellkochtopf auf der Anbratfunktion in Rapsöl 3 Minuten anbraten und Kurkuma, Kreuzkümmel und Koriandersaat kurz mitrösten.",
+      "Kartoffeln würfeln, Blumenkohl in Röschen teilen und mit Kichererbsen, gewürfelter Tomate, Wasser und etwas Salz in den Schnellkochtopf geben.",
+      "Den Schnellkochtopf verschließen, alles 3 Minuten unter hohem Druck garen und den Druck danach sofort über das Ventil ablassen.",
+      "Das Curry vorsichtig umrühren und mit Joghurt und Koriander servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "glutenfrei",
+      "ballaststoffreich"
+    ],
+    "allergens": [
+      "milch"
+    ],
+    "appliances": [
+      "pressure_cooker"
+    ]
+  },
+  {
+    "id": "rec_7973",
+    "title": "Minestrone aus dem Schnellkochtopf mit weißen Bohnen und Vollkornnudeln",
+    "calories": 450,
+    "protein": 20,
+    "carbs": 63,
+    "fiber": 17,
+    "fat": 11,
+    "servingSizeGrams": 950,
+    "prepTimeMinutes": 25,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7973_g06_minestrone_weisse_bohnen_vollkornnudeln.jpg",
+    "ingredients": [
+      {
+        "name": "Weiße Bohnen (abgetropft)",
+        "amount": "120 g"
+      },
+      {
+        "name": "Vollkornnudeln (Ditalini)",
+        "amount": "40 g"
+      },
+      {
+        "name": "Zucchini",
+        "amount": "1/2 kleine"
+      },
+      {
+        "name": "Karotte",
+        "amount": "1 kleine"
+      },
+      {
+        "name": "Staudensellerie",
+        "amount": "1 Stange"
+      },
+      {
+        "name": "Tomate",
+        "amount": "1 mittelgroße"
+      },
+      {
+        "name": "Passierte Tomaten",
+        "amount": "100 ml"
+      },
+      {
+        "name": "Gemüsebrühe",
+        "amount": "350 ml"
+      },
+      {
+        "name": "Zwiebel",
+        "amount": "1/2 kleine"
+      },
+      {
+        "name": "Knoblauch",
+        "amount": "1 Zehe"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Basilikum (frisch)",
+        "amount": "ein paar Blätter"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Zwiebel, Knoblauch, Karotte und Staudensellerie würfeln und im Schnellkochtopf auf der Anbratfunktion in Olivenöl 3 Minuten anbraten.",
+      "Gewürfelte Zucchini und Tomate, passierte Tomaten, weiße Bohnen, Vollkornnudeln, Gemüsebrühe und etwas Salz zugeben.",
+      "Den Schnellkochtopf verschließen, alles 4 Minuten unter hohem Druck garen und den Druck danach sofort über das Ventil ablassen.",
+      "Die Minestrone abschmecken und mit Basilikum servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "laktosefrei",
+      "ballaststoffreich",
+      "mediterran",
+      "low-gi"
+    ],
+    "allergens": [
+      "gluten",
+      "sellerie"
+    ],
+    "appliances": [
+      "pressure_cooker"
+    ]
+  },
+  {
+    "id": "rec_7974",
+    "title": "Pilzgulasch aus dem Schnellkochtopf mit Kartoffeln, Paprika und Skyr",
+    "calories": 410,
+    "protein": 24,
+    "carbs": 50,
+    "fiber": 14,
+    "fat": 10,
+    "servingSizeGrams": 780,
+    "prepTimeMinutes": 30,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7974_g06_pilzgulasch_kartoffeln_paprika_skyr.jpg",
+    "ingredients": [
+      {
+        "name": "Champignons",
+        "amount": "250 g"
+      },
+      {
+        "name": "Kartoffeln (festkochend)",
+        "amount": "2 mittelgroße"
+      },
+      {
+        "name": "Paprika (rot)",
+        "amount": "1/2 große"
+      },
+      {
+        "name": "Zwiebel",
+        "amount": "1 kleine"
+      },
+      {
+        "name": "Knoblauch",
+        "amount": "1 Zehe"
+      },
+      {
+        "name": "Tomatenmark",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Paprikapulver (edelsüß)",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Gemüsebrühe",
+        "amount": "150 ml"
+      },
+      {
+        "name": "Skyr",
+        "amount": "4 EL"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Kümmel, Majoran",
+        "amount": "je 1 Prise"
+      },
+      {
+        "name": "Petersilie (frisch)",
+        "amount": "1 EL, gehackt"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Zwiebel und Knoblauch würfeln, im Schnellkochtopf auf der Anbratfunktion in Olivenöl 3 Minuten anbraten und die geviertelten Champignons 4 Minuten mitbraten.",
+      "Tomatenmark und Paprikapulver im Schnellkochtopf kurz mitrösten und gewürfelte Kartoffeln und Paprika, Gemüsebrühe, Kümmel, Majoran und etwas Salz zugeben.",
+      "Den Schnellkochtopf verschließen, alles 6 Minuten unter hohem Druck garen und den Druck danach 5 Minuten von selbst abbauen lassen.",
+      "Das Gulasch abschmecken und mit Skyr und Petersilie servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "glutenfrei",
+      "ballaststoffreich",
+      "mediterran"
+    ],
+    "allergens": [
+      "milch"
+    ],
+    "appliances": [
+      "pressure_cooker"
+    ]
+  },
+  {
+    "id": "rec_7975",
+    "title": "Erbsen-Zitronen-Risotto aus dem Schnellkochtopf mit Ricotta und Minze",
+    "calories": 505,
+    "protein": 19,
+    "carbs": 71,
+    "fiber": 7,
+    "fat": 15,
+    "servingSizeGrams": 480,
+    "prepTimeMinutes": 25,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7975_g06_erbsen_zitronen_risotto_ricotta_minze.jpg",
+    "ingredients": [
+      {
+        "name": "Risottoreis",
+        "amount": "70 g"
+      },
+      {
+        "name": "Erbsen (TK)",
+        "amount": "100 g"
+      },
+      {
+        "name": "Gemüsebrühe",
+        "amount": "220 ml"
+      },
+      {
+        "name": "Ricotta",
+        "amount": "3 EL"
+      },
+      {
+        "name": "Zwiebel",
+        "amount": "1/2 kleine"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Zitrone (Saft und Abrieb)",
+        "amount": "1/2 Zitrone"
+      },
+      {
+        "name": "Minze (frisch)",
+        "amount": "ein paar Blätter"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Zwiebel fein würfeln, im Schnellkochtopf auf der Anbratfunktion in Olivenöl 2 Minuten anbraten und den Risottoreis 1 Minute mitrösten.",
+      "Gemüsebrühe und etwas Salz zugeben, den Schnellkochtopf verschließen, 6 Minuten unter hohem Druck garen und den Druck sofort über das Ventil ablassen.",
+      "Die Erbsen unterrühren und im offenen Schnellkochtopf auf der Anbratfunktion 2 Minuten cremig rühren.",
+      "Ricotta, Zitronensaft und Zitronenabrieb unterziehen und das Risotto mit Minze servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "glutenfrei"
+    ],
+    "allergens": [
+      "milch"
+    ],
+    "appliances": [
+      "pressure_cooker"
+    ]
+  },
+  {
+    "id": "rec_7976",
+    "title": "Auberginen-Linsen-Eintopf aus dem Schnellkochtopf mit Tomaten und Minze",
+    "calories": 380,
+    "protein": 18,
+    "carbs": 47,
+    "fiber": 15,
+    "fat": 10,
+    "servingSizeGrams": 665,
+    "prepTimeMinutes": 35,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7976_g06_auberginen_linsen_eintopf_tomaten_minze.jpg",
+    "ingredients": [
+      {
+        "name": "Berglinsen",
+        "amount": "50 g"
+      },
+      {
+        "name": "Aubergine",
+        "amount": "1 kleine"
+      },
+      {
+        "name": "Tomate",
+        "amount": "2 kleine"
+      },
+      {
+        "name": "Paprika (grün)",
+        "amount": "1/2 kleine"
+      },
+      {
+        "name": "Zwiebel",
+        "amount": "1 kleine"
+      },
+      {
+        "name": "Knoblauch",
+        "amount": "1 Zehe"
+      },
+      {
+        "name": "Wasser",
+        "amount": "200 ml"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Paprikamark",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Minze (frisch)",
+        "amount": "ein paar Blätter"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Aubergine würfeln, im Schnellkochtopf auf der Anbratfunktion in Olivenöl 4 Minuten anbraten und gewürfelte Zwiebel, Knoblauch und Paprika 2 Minuten mitbraten.",
+      "Paprikamark unterrühren und abgespülte Berglinsen, gewürfelte Tomaten, Wasser und etwas Salz zugeben.",
+      "Den Schnellkochtopf verschließen, alles 10 Minuten unter hohem Druck garen und den Druck danach 10 Minuten von selbst abbauen lassen.",
+      "Den Eintopf umrühren und mit Minze bestreut servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "glutenfrei",
+      "laktosefrei",
+      "ballaststoffreich",
+      "mediterran",
+      "low-gi",
+      "volumenreich"
+    ],
+    "allergens": [],
+    "appliances": [
+      "pressure_cooker"
+    ]
+  },
+  {
+    "id": "rec_7977",
+    "title": "Grünkohl-Kartoffel-Eintopf aus dem Schnellkochtopf mit weißen Bohnen und Räuchertofu",
+    "calories": 460,
+    "protein": 30,
+    "carbs": 52,
+    "fiber": 17,
+    "fat": 14,
+    "servingSizeGrams": 820,
+    "prepTimeMinutes": 30,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7977_g06_gruenkohl_kartoffel_eintopf_weisse_bohnen_raeuchertofu.jpg",
+    "ingredients": [
+      {
+        "name": "Grünkohl",
+        "amount": "150 g"
+      },
+      {
+        "name": "Kartoffeln (festkochend)",
+        "amount": "2 kleine"
+      },
+      {
+        "name": "Weiße Bohnen (abgetropft)",
+        "amount": "100 g"
+      },
+      {
+        "name": "Räuchertofu",
+        "amount": "60 g"
+      },
+      {
+        "name": "Zwiebel",
+        "amount": "1 kleine"
+      },
+      {
+        "name": "Gemüsebrühe",
+        "amount": "300 ml"
+      },
+      {
+        "name": "Senf (mittelscharf)",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Muskat",
+        "amount": "1 Prise"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Zwiebel und Räuchertofu würfeln und im Schnellkochtopf auf der Anbratfunktion in Olivenöl 4 Minuten anbraten.",
+      "Grünkohl von den Stielen zupfen und klein schneiden, Kartoffeln würfeln und mit weißen Bohnen, Gemüsebrühe, Muskat und etwas Salz in den Schnellkochtopf geben.",
+      "Den Schnellkochtopf verschließen, alles 6 Minuten unter hohem Druck garen und den Druck danach 5 Minuten von selbst abbauen lassen.",
+      "Den Senf einrühren, einige Kartoffeln am Rand zerdrücken und den Eintopf abschmecken."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "ballaststoffreich",
+      "mediterran"
+    ],
+    "allergens": [
+      "soja",
+      "senf",
+      "sulfite"
+    ],
+    "appliances": [
+      "pressure_cooker"
+    ]
+  },
+  {
+    "id": "rec_7978",
+    "title": "Shakshuka-Art Tomaten-Paprika-Eintopf aus dem Schnellkochtopf mit Kichererbsen und Eiern",
+    "calories": 465,
+    "protein": 26,
+    "carbs": 40,
+    "fiber": 12,
+    "fat": 22,
+    "servingSizeGrams": 650,
+    "prepTimeMinutes": 25,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7978_g06_shakshuka_tomaten_paprika_eintopf_kichererbsen_eier.jpg",
+    "ingredients": [
+      {
+        "name": "Passierte Tomaten",
+        "amount": "150 ml"
+      },
+      {
+        "name": "Tomate",
+        "amount": "1 mittelgroße"
+      },
+      {
+        "name": "Paprika (rot)",
+        "amount": "1 kleine"
+      },
+      {
+        "name": "Kichererbsen (abgetropft)",
+        "amount": "100 g"
+      },
+      {
+        "name": "Eier",
+        "amount": "2 Stück (Größe M)"
+      },
+      {
+        "name": "Zwiebel",
+        "amount": "1 kleine"
+      },
+      {
+        "name": "Knoblauch",
+        "amount": "1 Zehe"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Kreuzkümmel, Paprikapulver",
+        "amount": "je 1/2 TL"
+      },
+      {
+        "name": "Petersilie (frisch)",
+        "amount": "1 EL, gehackt"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Zwiebel, Knoblauch und Paprika würfeln, im Schnellkochtopf auf der Anbratfunktion in Olivenöl 4 Minuten anbraten und Kreuzkümmel und Paprikapulver kurz mitrösten.",
+      "Passierte Tomaten, gewürfelte Tomate, Kichererbsen und etwas Salz zugeben, den Schnellkochtopf verschließen, 3 Minuten unter hohem Druck garen und den Druck über das Ventil ablassen.",
+      "Mit einem Löffel 2 Mulden in die Sauce drücken, die Eier hineinschlagen, den Schnellkochtopf verschließen, 1 Minute unter niedrigem Druck garen und den Druck sofort über das Ventil ablassen.",
+      "Mit Petersilie bestreuen und servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "glutenfrei",
+      "laktosefrei",
+      "ballaststoffreich",
+      "low-gi"
+    ],
+    "allergens": [
+      "ei"
+    ],
+    "appliances": [
+      "pressure_cooker"
+    ]
+  },
+  {
+    "id": "rec_7979",
+    "title": "Miso-Gemüsesuppe aus dem Schnellkochtopf mit Tofu, Shiitake und Udon",
+    "calories": 470,
+    "protein": 30,
+    "carbs": 61,
+    "fiber": 9,
+    "fat": 11,
+    "servingSizeGrams": 830,
+    "prepTimeMinutes": 20,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7979_g06_miso_gemuesesuppe_tofu_shiitake_udon.jpg",
+    "ingredients": [
+      {
+        "name": "Tofu (natur, fest)",
+        "amount": "120g"
+      },
+      {
+        "name": "Shiitake",
+        "amount": "4 Stück"
+      },
+      {
+        "name": "Pak Choi",
+        "amount": "1 kleiner Kopf"
+      },
+      {
+        "name": "Zuckerschoten",
+        "amount": "60 g"
+      },
+      {
+        "name": "Udon-Nudeln (frisch)",
+        "amount": "80 g"
+      },
+      {
+        "name": "Miso (hell)",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Wasser",
+        "amount": "400 ml"
+      },
+      {
+        "name": "Ingwer (frisch)",
+        "amount": "1 cm"
+      },
+      {
+        "name": "Frühlingszwiebel",
+        "amount": "1 Stange"
+      }
+    ],
+    "instructions": [
+      "Ingwer in feine Streifen und Shiitake in Scheiben schneiden und mit dem Wasser in den Schnellkochtopf geben.",
+      "Den Schnellkochtopf verschließen, alles 3 Minuten unter hohem Druck garen und den Druck danach sofort über das Ventil ablassen.",
+      "Udon-Nudeln, gewürfelten Tofu, Zuckerschoten und den geviertelten Pak Choi zugeben und im offenen Schnellkochtopf auf der Anbratfunktion 3 Minuten erhitzen.",
+      "Den Schnellkochtopf ausschalten, das Miso mit etwas Suppe glatt rühren, einrühren und die Suppe mit Frühlingszwiebelringen servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "laktosefrei",
+      "high-protein"
+    ],
+    "allergens": [
+      "gluten",
+      "soja"
+    ],
+    "appliances": [
+      "pressure_cooker"
+    ]
   }
 ]
