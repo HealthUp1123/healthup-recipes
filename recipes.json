@@ -574271,5 +574271,4184 @@
     "appliances": [
       "airfryer"
     ]
+  },
+  {
+    "id": "rec_7880",
+    "title": "Hähnchenreis Hainan-Art aus dem Reiskocher mit Pak Choi, Gurke und Ingwer-Chili-Dip",
+    "calories": 495,
+    "protein": 43,
+    "carbs": 64,
+    "fiber": 4,
+    "fat": 6,
+    "servingSizeGrams": 605,
+    "prepTimeMinutes": 45,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7880_g05_haehnchenreis_hainan_pak_choi_ingwer_chili_dip.jpg",
+    "ingredients": [
+      {
+        "name": "Jasminreis",
+        "amount": "70 g"
+      },
+      {
+        "name": "Hühnerbrühe",
+        "amount": "140 ml"
+      },
+      {
+        "name": "Ingwer (frisch)",
+        "amount": "2 cm"
+      },
+      {
+        "name": "Knoblauch",
+        "amount": "1 Zehe"
+      },
+      {
+        "name": "Hähnchenbrust",
+        "amount": "140 g"
+      },
+      {
+        "name": "Pak Choi",
+        "amount": "1 kleiner Kopf"
+      },
+      {
+        "name": "Gurke",
+        "amount": "1/4 Gurke"
+      },
+      {
+        "name": "Frühlingszwiebel",
+        "amount": "1 Stange"
+      },
+      {
+        "name": "Tamari (glutenfrei)",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Limettensaft",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Chili (rot)",
+        "amount": "1/2 Schote"
+      },
+      {
+        "name": "Sesamöl (geröstet)",
+        "amount": "1/2 TL"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Jasminreis kalt abspülen, bis er nicht mehr trüb ist, und mit der Hühnerbrühe, der Hälfte des Ingwers in Scheiben und dem angedrückten Knoblauch in den Reiskocher geben.",
+      "Hähnchenbrust salzen, auf den Reis legen und alles im geschlossenen Reiskocher mit dem Reisprogramm garen.",
+      "Nach etwa 15 Minuten den längs halbierten Pak Choi auf den Reis legen und im Reiskocher fertig garen, dann 5 Minuten auf Warmhalten ruhen lassen.",
+      "Restlichen Ingwer fein reiben und mit Tamari, Limettensaft, fein gehackter Chili, Sesamöl und Frühlingszwiebel in feinen Ringen zu einem Dip verrühren.",
+      "Hähnchen in Scheiben schneiden, Gurke in Scheiben schneiden und mit Reis, Pak Choi und Dip anrichten, mit Pfeffer würzen."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein"
+    ],
+    "allergens": [
+      "sesam",
+      "soja"
+    ],
+    "appliances": [
+      "rice_cooker"
+    ]
+  },
+  {
+    "id": "rec_7881",
+    "title": "Rindfleisch-Pilz-Takikomi-Gohan aus dem Reiskocher mit Karotte und Edamame",
+    "calories": 515,
+    "protein": 38,
+    "carbs": 68,
+    "fiber": 7,
+    "fat": 10,
+    "servingSizeGrams": 500,
+    "prepTimeMinutes": 40,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7881_g05_rindfleisch_pilz_takikomi_gohan_karotte_edamame.jpg",
+    "ingredients": [
+      {
+        "name": "Sushireis",
+        "amount": "70 g"
+      },
+      {
+        "name": "Wasser",
+        "amount": "140 ml"
+      },
+      {
+        "name": "Tamari (glutenfrei)",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Ingwer (frisch)",
+        "amount": "1 cm"
+      },
+      {
+        "name": "Rinderhüfte",
+        "amount": "110 g"
+      },
+      {
+        "name": "Shiitake",
+        "amount": "60 g"
+      },
+      {
+        "name": "Karotte",
+        "amount": "1/2"
+      },
+      {
+        "name": "Edamame (geschält, TK)",
+        "amount": "50g"
+      },
+      {
+        "name": "Frühlingszwiebel",
+        "amount": "1/2 Stange"
+      },
+      {
+        "name": "Sesam",
+        "amount": "1 TL"
+      }
+    ],
+    "instructions": [
+      "Sushireis kalt abspülen, bis er nicht mehr trüb ist, und mit Wasser, Tamari und fein geriebenem Ingwer in den Reiskocher geben.",
+      "Rinderhüfte in dünne Streifen schneiden, Shiitake in Scheiben schneiden, Karotte in feine Stifte schneiden und alles mit den Edamame auf dem Reis verteilen, ohne umzurühren.",
+      "Den Reiskocher schließen und alles mit dem Reisprogramm garen, anschließend 10 Minuten im Reiskocher auf Warmhalten ruhen lassen.",
+      "Alles locker vermischen, in eine Schale füllen und mit Frühlingszwiebel in Ringen und Sesam bestreuen."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein"
+    ],
+    "allergens": [
+      "soja",
+      "sesam"
+    ],
+    "appliances": [
+      "rice_cooker"
+    ]
+  },
+  {
+    "id": "rec_7882",
+    "title": "Orientalischer Gewürzreis mit Pute, Aprikosen und Mandeln aus dem Reiskocher",
+    "calories": 550,
+    "protein": 42,
+    "carbs": 75,
+    "fiber": 7,
+    "fat": 9,
+    "servingSizeGrams": 500,
+    "prepTimeMinutes": 40,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7882_g05_orientalischer_gewuerzreis_pute_aprikosen_mandeln.jpg",
+    "ingredients": [
+      {
+        "name": "Basmatireis",
+        "amount": "70 g"
+      },
+      {
+        "name": "Gemüsebrühe",
+        "amount": "140 ml"
+      },
+      {
+        "name": "Putenbrust",
+        "amount": "130 g"
+      },
+      {
+        "name": "Zwiebel",
+        "amount": "1/2"
+      },
+      {
+        "name": "Karotte",
+        "amount": "1 kleine"
+      },
+      {
+        "name": "Aprikosen (getrocknet)",
+        "amount": "3 Stück"
+      },
+      {
+        "name": "Zimt, Kreuzkümmel, Kardamom",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Mandeln",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Petersilie (frisch)",
+        "amount": "2 EL, gehackt"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Basmatireis kalt abspülen und mit der Gemüsebrühe, Zimt, Kreuzkümmel, Kardamom und etwas Salz in den Reiskocher geben.",
+      "Zwiebel fein würfeln, Karotte grob raspeln, Aprikosen in Streifen schneiden und alles unter den Reis rühren.",
+      "Putenbrust in mundgerechte Würfel schneiden, salzen und pfeffern, auf dem Reis verteilen und alles im geschlossenen Reiskocher mit dem Reisprogramm garen.",
+      "Mandeln grob hacken, den Gewürzreis auflockern, mit Zitronensaft beträufeln und mit Mandeln und gehackter Petersilie bestreuen."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein"
+    ],
+    "allergens": [
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "rice_cooker"
+    ]
+  },
+  {
+    "id": "rec_7883",
+    "title": "Lamm-Okra-Tomaten-Reis aus dem Reiskocher mit Koriander und Zitrone",
+    "calories": 500,
+    "protein": 33,
+    "carbs": 64,
+    "fiber": 7,
+    "fat": 12,
+    "servingSizeGrams": 580,
+    "prepTimeMinutes": 45,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7883_g05_lamm_okra_tomaten_reis_koriander_zitrone.jpg",
+    "ingredients": [
+      {
+        "name": "Basmatireis",
+        "amount": "65 g"
+      },
+      {
+        "name": "Wasser",
+        "amount": "100 ml"
+      },
+      {
+        "name": "Passierte Tomaten",
+        "amount": "80 ml"
+      },
+      {
+        "name": "Tomatenmark",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Lammkeule (ohne Knochen)",
+        "amount": "110 g"
+      },
+      {
+        "name": "Okra",
+        "amount": "120 g"
+      },
+      {
+        "name": "Zwiebel",
+        "amount": "1/2 kleine"
+      },
+      {
+        "name": "Knoblauch",
+        "amount": "1 Zehe"
+      },
+      {
+        "name": "Paprikapulver (edelsüß), Kreuzkümmel",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Koriander (frisch)",
+        "amount": "1 EL, gehackt"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Basmatireis kalt abspülen und mit Wasser, passierten Tomaten, Tomatenmark, Olivenöl, Paprikapulver, Kreuzkümmel und etwas Salz im Reiskocher verrühren.",
+      "Lammkeule in kleine Würfel schneiden, Zwiebel fein würfeln, Knoblauch hacken und alles mit Salz und Pfeffer gewürzt unter den Reis mischen.",
+      "Okra putzen, die Stielansätze abschneiden, die Schoten ganz auf den Reis legen und alles im geschlossenen Reiskocher mit dem Reisprogramm garen.",
+      "Den Reis 10 Minuten im Reiskocher auf Warmhalten ruhen lassen, mit Zitronensaft beträufeln und mit gehacktem Koriander bestreuen."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein"
+    ],
+    "allergens": [],
+    "appliances": [
+      "rice_cooker"
+    ]
+  },
+  {
+    "id": "rec_7884",
+    "title": "Mexikanischer Tomatenreis mit Hähnchen, schwarzen Bohnen und Mais aus dem Reiskocher",
+    "calories": 515,
+    "protein": 41,
+    "carbs": 76,
+    "fiber": 11,
+    "fat": 4,
+    "servingSizeGrams": 630,
+    "prepTimeMinutes": 40,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7884_g05_mexikanischer_tomatenreis_haehnchen_bohnen_mais.jpg",
+    "ingredients": [
+      {
+        "name": "Basmatireis",
+        "amount": "60 g"
+      },
+      {
+        "name": "Wasser",
+        "amount": "80 ml"
+      },
+      {
+        "name": "Passierte Tomaten",
+        "amount": "80 ml"
+      },
+      {
+        "name": "Hähnchenbrust",
+        "amount": "120 g"
+      },
+      {
+        "name": "Schwarze Bohnen (abgetropft)",
+        "amount": "80 g"
+      },
+      {
+        "name": "Mais (abgetropft)",
+        "amount": "50 g"
+      },
+      {
+        "name": "Paprika (rot)",
+        "amount": "1/2"
+      },
+      {
+        "name": "Zwiebel",
+        "amount": "1/2 kleine"
+      },
+      {
+        "name": "Knoblauch",
+        "amount": "1 Zehe"
+      },
+      {
+        "name": "Paprikapulver (edelsüß), Kreuzkümmel",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Limettensaft",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Koriander (frisch)",
+        "amount": "1 EL, gehackt"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Basmatireis kalt abspülen und mit Wasser, passierten Tomaten, Paprikapulver, Kreuzkümmel und etwas Salz im Reiskocher verrühren.",
+      "Zwiebel und Paprika fein würfeln, Knoblauch hacken und mit schwarzen Bohnen und Mais unter den Reis mischen.",
+      "Hähnchenbrust in Würfel schneiden, salzen und pfeffern, auf dem Reis verteilen und alles im geschlossenen Reiskocher mit dem Reisprogramm garen.",
+      "Alles locker vermischen, mit Limettensaft beträufeln und mit gehacktem Koriander bestreuen."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "ballaststoffreich"
+    ],
+    "allergens": [],
+    "appliances": [
+      "rice_cooker"
+    ]
+  },
+  {
+    "id": "rec_7885",
+    "title": "Gedämpfter Klebreis mit Hähnchen, Shiitake und Ingwer aus dem Dampfgarer (Lo-Mai-Gai-Art)",
+    "calories": 515,
+    "protein": 35,
+    "carbs": 71,
+    "fiber": 5,
+    "fat": 10,
+    "servingSizeGrams": 470,
+    "prepTimeMinutes": 60,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7885_g05_gedaempfter_klebreis_haehnchen_shiitake_lo_mai_gai.jpg",
+    "ingredients": [
+      {
+        "name": "Klebreis",
+        "amount": "75 g"
+      },
+      {
+        "name": "Wasser",
+        "amount": "90 ml"
+      },
+      {
+        "name": "Hähnchenschenkel (ohne Haut)",
+        "amount": "120 g"
+      },
+      {
+        "name": "Shiitake",
+        "amount": "50 g"
+      },
+      {
+        "name": "Ingwer (frisch)",
+        "amount": "1,5 cm"
+      },
+      {
+        "name": "Tamari (glutenfrei)",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Sesamöl (geröstet)",
+        "amount": "1/2 TL"
+      },
+      {
+        "name": "Zuckerschoten",
+        "amount": "1 Handvoll"
+      },
+      {
+        "name": "Frühlingszwiebel",
+        "amount": "1 Stange"
+      }
+    ],
+    "instructions": [
+      "Klebreis kalt abspülen, bis er nicht mehr trüb ist, und mit dem Wasser in eine hitzefeste Schale geben.",
+      "Hähnchenschenkel in kleine Stücke schneiden, Shiitake in Scheiben schneiden, Ingwer fein reiben und alles mit Tamari und Sesamöl mischen und auf dem Reis verteilen.",
+      "Die Schale in den Dampfgarer stellen und alles zugedeckt 35 Minuten im Dampfgarer garen, bis der Reis weich und klebrig ist.",
+      "Die Zuckerschoten für die letzten 5 Minuten neben die Schale in den Dampfgarer legen und mitgaren.",
+      "Den Klebreis locker vermischen, mit den Zuckerschoten anrichten und mit Frühlingszwiebel in Ringen bestreuen."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein"
+    ],
+    "allergens": [
+      "sesam",
+      "soja"
+    ],
+    "appliances": [
+      "rice_cooker"
+    ]
+  },
+  {
+    "id": "rec_7886",
+    "title": "Griechischer Zitronen-Oregano-Hähnchenreis aus dem Reiskocher mit Zucchini und Tzatziki",
+    "calories": 515,
+    "protein": 41,
+    "carbs": 64,
+    "fiber": 3,
+    "fat": 9,
+    "servingSizeGrams": 640,
+    "prepTimeMinutes": 40,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7886_g05_griechischer_zitronen_oregano_haehnchenreis_zucchini_tzatziki.jpg",
+    "ingredients": [
+      {
+        "name": "Basmatireis",
+        "amount": "65 g"
+      },
+      {
+        "name": "Gemüsebrühe",
+        "amount": "130 ml"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Oregano (getrocknet)",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Hähnchenbrust",
+        "amount": "130 g"
+      },
+      {
+        "name": "Zucchini",
+        "amount": "1/2"
+      },
+      {
+        "name": "Zwiebel",
+        "amount": "1/2 kleine"
+      },
+      {
+        "name": "Knoblauch",
+        "amount": "1 Zehe"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Joghurt (1,5 % Fett)",
+        "amount": "4 EL"
+      },
+      {
+        "name": "Gurke",
+        "amount": "1 Stück (ca. 5 cm)"
+      },
+      {
+        "name": "Dill (frisch)",
+        "amount": "1 EL, gehackt"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Basmatireis kalt abspülen und mit der Gemüsebrühe, der Hälfte des Zitronensafts, Oregano, Olivenöl und fein gewürfelter Zwiebel in den Reiskocher geben.",
+      "Hähnchenbrust in Würfel schneiden, mit Salz, Pfeffer und dem Großteil des gehackten Knoblauchs würzen und mit der gewürfelten Zucchini auf dem Reis verteilen.",
+      "Den Reiskocher schließen und alles mit dem Reisprogramm garen.",
+      "Für das Tzatziki Gurke fein raspeln und mit Joghurt, dem restlichen Knoblauch, gehacktem Dill und Salz verrühren.",
+      "Den Hähnchenreis auflockern, mit dem restlichen Zitronensaft beträufeln und mit dem Tzatziki servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "high-protein"
+    ],
+    "allergens": [
+      "milch"
+    ],
+    "appliances": [
+      "rice_cooker"
+    ]
+  },
+  {
+    "id": "rec_7887",
+    "title": "Estamboli Polo aus dem Reiskocher – persischer Tomatenreis mit Rinderhack und Kartoffeln",
+    "calories": 525,
+    "protein": 33,
+    "carbs": 72,
+    "fiber": 5,
+    "fat": 11,
+    "servingSizeGrams": 565,
+    "prepTimeMinutes": 45,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7887_g05_estamboli_polo_tomatenreis_rinderhack_kartoffeln.jpg",
+    "ingredients": [
+      {
+        "name": "Basmatireis",
+        "amount": "60 g"
+      },
+      {
+        "name": "Wasser",
+        "amount": "110 ml"
+      },
+      {
+        "name": "Tomatenmark",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Rinderhackfleisch",
+        "amount": "110 g"
+      },
+      {
+        "name": "Kartoffeln (festkochend)",
+        "amount": "1 mittelgroße"
+      },
+      {
+        "name": "Zwiebel",
+        "amount": "1/2"
+      },
+      {
+        "name": "Kurkuma, Zimt",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Rapsöl",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Gurke",
+        "amount": "1/4 Gurke"
+      },
+      {
+        "name": "Petersilie (frisch)",
+        "amount": "1 EL, gehackt"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Den Boden des Reiskochers mit dem Rapsöl benetzen, Basmatireis kalt abspülen und mit Wasser, Tomatenmark, Kurkuma, Zimt und etwas Salz im Reiskocher verrühren.",
+      "Zwiebel fein würfeln und mit Rinderhackfleisch, Salz und Pfeffer verkneten, Kartoffeln schälen und in kleine Würfel schneiden.",
+      "Kartoffeln und Hackfleisch in kleinen Stücken auf dem Reis verteilen und alles im geschlossenen Reiskocher mit dem Reisprogramm garen.",
+      "Den Reis 10 Minuten im Reiskocher auf Warmhalten ruhen lassen, locker vermischen und mit Petersilie und Gurkenscheiben servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein"
+    ],
+    "allergens": [],
+    "appliances": [
+      "rice_cooker"
+    ]
+  },
+  {
+    "id": "rec_7888",
+    "title": "Hähnchen-Kokos-Curryreis aus dem Reiskocher mit grünen Bohnen und Koriander",
+    "calories": 505,
+    "protein": 39,
+    "carbs": 65,
+    "fiber": 7,
+    "fat": 8,
+    "servingSizeGrams": 620,
+    "prepTimeMinutes": 40,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7888_g05_haehnchen_kokos_curryreis_gruene_bohnen_koriander.jpg",
+    "ingredients": [
+      {
+        "name": "Jasminreis",
+        "amount": "65 g"
+      },
+      {
+        "name": "Wasser",
+        "amount": "60 ml"
+      },
+      {
+        "name": "Kokosmilch (light)",
+        "amount": "80 ml"
+      },
+      {
+        "name": "Currypaste (gelb)",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Hähnchenbrust",
+        "amount": "130 g"
+      },
+      {
+        "name": "Grüne Bohnen",
+        "amount": "120 g"
+      },
+      {
+        "name": "Paprika (rot)",
+        "amount": "1/2"
+      },
+      {
+        "name": "Ingwer (frisch)",
+        "amount": "1 cm"
+      },
+      {
+        "name": "Limettensaft",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Koriander (frisch)",
+        "amount": "1 EL, gehackt"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Jasminreis kalt abspülen und mit Wasser, Kokosmilch, Currypaste, fein geriebenem Ingwer und etwas Salz im Reiskocher verrühren.",
+      "Hähnchenbrust in Streifen schneiden, salzen und auf dem Reis verteilen, grüne Bohnen halbieren, Paprika in Streifen schneiden und beides daraufgeben.",
+      "Den Reiskocher schließen und alles mit dem Reisprogramm garen, anschließend 5 Minuten im Reiskocher auf Warmhalten ruhen lassen.",
+      "Alles locker vermischen, mit Limettensaft beträufeln und mit gehacktem Koriander bestreuen."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein"
+    ],
+    "allergens": [],
+    "appliances": [
+      "rice_cooker"
+    ]
+  },
+  {
+    "id": "rec_7889",
+    "title": "Rindersucuk-Pilav mit weißen Bohnen und Paprika aus dem Reiskocher",
+    "calories": 560,
+    "protein": 27,
+    "carbs": 77,
+    "fiber": 11,
+    "fat": 15,
+    "servingSizeGrams": 620,
+    "prepTimeMinutes": 40,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7889_g05_rindersucuk_pilav_weisse_bohnen_paprika.jpg",
+    "ingredients": [
+      {
+        "name": "Basmatireis",
+        "amount": "60 g"
+      },
+      {
+        "name": "Wasser",
+        "amount": "110 ml"
+      },
+      {
+        "name": "Paprikamark",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Rindersucuk",
+        "amount": "45 g"
+      },
+      {
+        "name": "Weiße Bohnen (abgetropft)",
+        "amount": "120 g"
+      },
+      {
+        "name": "Paprika (rot)",
+        "amount": "1/2 große"
+      },
+      {
+        "name": "Zwiebel",
+        "amount": "1/2 kleine"
+      },
+      {
+        "name": "Tomate",
+        "amount": "1 mittelgroße"
+      },
+      {
+        "name": "Joghurt (1,5 % Fett)",
+        "amount": "3 EL"
+      },
+      {
+        "name": "Petersilie (frisch)",
+        "amount": "1 EL, gehackt"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Basmatireis kalt abspülen und mit Wasser, Paprikamark und etwas Salz im Reiskocher verrühren.",
+      "Rindersucuk in dünne Scheiben schneiden, Paprika und Zwiebel würfeln und mit den weißen Bohnen auf dem Reis verteilen.",
+      "Den Reiskocher schließen und alles mit dem Reisprogramm garen, anschließend 10 Minuten im Reiskocher auf Warmhalten ruhen lassen.",
+      "Tomate würfeln, den Pilav locker vermischen, mit Tomate und Petersilie bestreuen und mit Joghurt servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "ballaststoffreich"
+    ],
+    "allergens": [
+      "milch"
+    ],
+    "appliances": [
+      "rice_cooker"
+    ]
+  },
+  {
+    "id": "rec_7890",
+    "title": "Lachs-Teriyaki-Bowl aus dem Reiskocher mit Vollkornreis, Brokkoli und Zuckerschoten",
+    "calories": 605,
+    "protein": 37,
+    "carbs": 66,
+    "fiber": 9,
+    "fat": 19,
+    "servingSizeGrams": 570,
+    "prepTimeMinutes": 55,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7890_g05_lachs_teriyaki_bowl_vollkornreis_brokkoli_zuckerschoten.jpg",
+    "ingredients": [
+      {
+        "name": "Vollkornreis",
+        "amount": "65 g"
+      },
+      {
+        "name": "Wasser",
+        "amount": "130 ml"
+      },
+      {
+        "name": "Lachsfilet (ohne Haut)",
+        "amount": "120 g"
+      },
+      {
+        "name": "Tamari (glutenfrei)",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Ahornsirup",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Ingwer (frisch)",
+        "amount": "1 cm"
+      },
+      {
+        "name": "Knoblauch",
+        "amount": "1 Zehe"
+      },
+      {
+        "name": "Brokkoli",
+        "amount": "120 g"
+      },
+      {
+        "name": "Zuckerschoten",
+        "amount": "1 Handvoll"
+      },
+      {
+        "name": "Sesam",
+        "amount": "1 TL"
+      }
+    ],
+    "instructions": [
+      "Vollkornreis kalt abspülen und mit dem Wasser in den Reiskocher geben, den Reiskocher schließen und das Programm für Vollkornreis starten.",
+      "Tamari mit Ahornsirup, fein geriebenem Ingwer und gepresstem Knoblauch zu einer Teriyaki-Sauce verrühren und das Lachsfilet darin wenden.",
+      "Brokkoli in Röschen teilen und Zuckerschoten putzen.",
+      "Etwa 15 Minuten vor Ende der Garzeit Lachs, Brokkoli und Zuckerschoten in den Dampfaufsatz legen, auf den Reiskocher setzen und im geschlossenen Reiskocher fertig garen.",
+      "Vollkornreis in eine Schale füllen, Lachs, Brokkoli und Zuckerschoten darauf anrichten, mit der restlichen Teriyaki-Sauce beträufeln und mit Sesam bestreuen."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "pescetarisch"
+    ],
+    "allergens": [
+      "fisch",
+      "sesam",
+      "soja"
+    ],
+    "appliances": [
+      "rice_cooker"
+    ]
+  },
+  {
+    "id": "rec_7891",
+    "title": "Gedämpfter Kabeljau mit Ingwer-Frühlingszwiebel-Sauce, Jasminreis und Zuckerschoten aus dem Reiskocher",
+    "calories": 495,
+    "protein": 38,
+    "carbs": 63,
+    "fiber": 5,
+    "fat": 9,
+    "servingSizeGrams": 525,
+    "prepTimeMinutes": 40,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7891_g05_gedaempfter_kabeljau_ingwer_fruehlingszwiebel_zuckerschoten.jpg",
+    "ingredients": [
+      {
+        "name": "Jasminreis",
+        "amount": "70 g"
+      },
+      {
+        "name": "Wasser",
+        "amount": "140 ml"
+      },
+      {
+        "name": "Kabeljaufilet",
+        "amount": "160 g"
+      },
+      {
+        "name": "Ingwer (frisch)",
+        "amount": "2 cm"
+      },
+      {
+        "name": "Frühlingszwiebel",
+        "amount": "2 Stangen"
+      },
+      {
+        "name": "Zuckerschoten",
+        "amount": "100 g"
+      },
+      {
+        "name": "Tamari (glutenfrei)",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Rapsöl",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Sesamöl (geröstet)",
+        "amount": "1/2 TL"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Jasminreis kalt abspülen und mit dem Wasser in den Reiskocher geben, den Reiskocher schließen und das Reisprogramm starten.",
+      "Kabeljaufilet salzen, auf einen Teller im Dampfaufsatz legen und mit der Hälfte des Ingwers in feinen Streifen belegen.",
+      "Etwa 12 Minuten vor Ende der Garzeit den Dampfaufsatz mit Fisch und Zuckerschoten auf den Reiskocher setzen und im geschlossenen Reiskocher fertig garen.",
+      "Restlichen Ingwer und Frühlingszwiebel in feine Streifen schneiden und mit Tamari, Rapsöl und Sesamöl zu einer Sauce verrühren.",
+      "Kabeljau mit Reis und Zuckerschoten anrichten und die Ingwer-Frühlingszwiebel-Sauce über den Fisch geben."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "pescetarisch"
+    ],
+    "allergens": [
+      "fisch",
+      "sesam",
+      "soja"
+    ],
+    "appliances": [
+      "rice_cooker"
+    ]
+  },
+  {
+    "id": "rec_7892",
+    "title": "Seelachs aus dem Dampfgarer mit Petersilien-Chimichurri, Kartoffeln und grünen Bohnen",
+    "calories": 430,
+    "protein": 37,
+    "carbs": 42,
+    "fiber": 9,
+    "fat": 12,
+    "servingSizeGrams": 565,
+    "prepTimeMinutes": 35,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7892_g05_seelachs_dampfgarer_petersilien_chimichurri_kartoffeln.jpg",
+    "ingredients": [
+      {
+        "name": "Seelachsfilet",
+        "amount": "160 g"
+      },
+      {
+        "name": "Kartoffeln (festkochend)",
+        "amount": "2 mittelgroße"
+      },
+      {
+        "name": "Grüne Bohnen",
+        "amount": "150 g"
+      },
+      {
+        "name": "Petersilie (frisch)",
+        "amount": "1/2 Bund"
+      },
+      {
+        "name": "Knoblauch",
+        "amount": "1 Zehe"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Rotweinessig",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Oregano (getrocknet), Chiliflocken",
+        "amount": "1/2 TL"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Kartoffeln schälen, in Viertel schneiden und im Dampfgarer 10 Minuten dämpfen.",
+      "Grüne Bohnen putzen, zu den Kartoffeln in den Dampfgarer geben und alles weitere 8 Minuten dämpfen.",
+      "Seelachsfilet salzen und pfeffern, auf einer zweiten Ebene in den Dampfgarer legen und alles zusammen 8 bis 10 Minuten im Dampfgarer garen, bis der Fisch gerade durch ist.",
+      "Petersilie und Knoblauch fein hacken und mit Olivenöl, Rotweinessig, Oregano, Chiliflocken und Salz zu einem Chimichurri verrühren.",
+      "Seelachs mit Kartoffeln und grünen Bohnen anrichten und das Chimichurri darüber verteilen."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "mediterran",
+      "pescetarisch"
+    ],
+    "allergens": [
+      "fisch",
+      "sulfite"
+    ],
+    "appliances": [
+      "rice_cooker"
+    ]
+  },
+  {
+    "id": "rec_7893",
+    "title": "Forellenfilet aus dem Dampfgarer auf Zitronen-Hirse mit Fenchel und Dill",
+    "calories": 500,
+    "protein": 37,
+    "carbs": 47,
+    "fiber": 8,
+    "fat": 17,
+    "servingSizeGrams": 505,
+    "prepTimeMinutes": 40,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7893_g05_forellenfilet_dampfgarer_zitronen_hirse_fenchel.jpg",
+    "ingredients": [
+      {
+        "name": "Hirse",
+        "amount": "60 g"
+      },
+      {
+        "name": "Wasser",
+        "amount": "120 ml"
+      },
+      {
+        "name": "Forellenfilet (ohne Haut)",
+        "amount": "140 g"
+      },
+      {
+        "name": "Fenchel",
+        "amount": "150 g"
+      },
+      {
+        "name": "Zitrone (Saft und Abrieb)",
+        "amount": "1/2 Zitrone"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Dill (frisch)",
+        "amount": "2 EL, gehackt"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Hirse in einem Sieb heiß abspülen und mit Wasser und etwas Salz in die Reisschale des Dampfgarers geben.",
+      "Die Hirse im Dampfgarer 25 Minuten garen.",
+      "Fenchel in dünne Spalten schneiden und Forellenfilet salzen, beides in den Dampfgarer legen und 10 Minuten dämpfen, bis der Fisch gar ist, die Hirse in dieser Zeit im Dampfgarer weitergaren.",
+      "Hirse mit Zitronenabrieb, Zitronensaft, Olivenöl, gehacktem Dill und Pfeffer mischen und mit Fenchel und Forelle anrichten."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "mediterran",
+      "pescetarisch"
+    ],
+    "allergens": [
+      "fisch"
+    ],
+    "appliances": [
+      "rice_cooker"
+    ]
+  },
+  {
+    "id": "rec_7894",
+    "title": "Doradenfilet aus dem Dampfgarer mit Wildreis, Zucchini, Kapern und Zitrone",
+    "calories": 515,
+    "protein": 40,
+    "carbs": 57,
+    "fiber": 6,
+    "fat": 15,
+    "servingSizeGrams": 545,
+    "prepTimeMinutes": 50,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7894_g05_doradenfilet_dampfgarer_wildreis_zucchini_kapern.jpg",
+    "ingredients": [
+      {
+        "name": "Wildreis-Mischung",
+        "amount": "70 g"
+      },
+      {
+        "name": "Wasser",
+        "amount": "140 ml"
+      },
+      {
+        "name": "Doradenfilet (ohne Haut)",
+        "amount": "150 g"
+      },
+      {
+        "name": "Zucchini",
+        "amount": "150 g"
+      },
+      {
+        "name": "Kapern",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Petersilie (frisch)",
+        "amount": "1 EL, gehackt"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Wildreis-Mischung kalt abspülen und mit Wasser und etwas Salz in die Reisschale des Dampfgarers geben.",
+      "Die Wildreis-Mischung im Dampfgarer 35 Minuten garen.",
+      "Zucchini in Scheiben schneiden, Doradenfilet salzen und pfeffern und beides für die letzten 10 Minuten in den Dampfgarer legen und mitgaren.",
+      "Kapern hacken und mit Olivenöl, Zitronensaft und gehackter Petersilie verrühren.",
+      "Wildreis mit Zucchini und Dorade anrichten und die Kapern-Zitronen-Sauce über den Fisch geben."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "mediterran",
+      "pescetarisch"
+    ],
+    "allergens": [
+      "fisch",
+      "sulfite"
+    ],
+    "appliances": [
+      "rice_cooker"
+    ]
+  },
+  {
+    "id": "rec_7895",
+    "title": "Kokos-Limetten-Reis mit Garnelen, Paprika und Koriander aus dem Reiskocher",
+    "calories": 470,
+    "protein": 32,
+    "carbs": 67,
+    "fiber": 4,
+    "fat": 7,
+    "servingSizeGrams": 575,
+    "prepTimeMinutes": 35,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7895_g05_kokos_limetten_reis_garnelen_paprika_koriander.jpg",
+    "ingredients": [
+      {
+        "name": "Jasminreis",
+        "amount": "70 g"
+      },
+      {
+        "name": "Wasser",
+        "amount": "70 ml"
+      },
+      {
+        "name": "Kokosmilch (light)",
+        "amount": "80 ml"
+      },
+      {
+        "name": "Zitronengras",
+        "amount": "1 Stange"
+      },
+      {
+        "name": "Garnelen (roh, geschält)",
+        "amount": "140 g"
+      },
+      {
+        "name": "Paprika (rot)",
+        "amount": "1 kleine"
+      },
+      {
+        "name": "Frühlingszwiebel",
+        "amount": "1 Stange"
+      },
+      {
+        "name": "Limette (Saft und Abrieb)",
+        "amount": "1/2 Limette"
+      },
+      {
+        "name": "Koriander (frisch)",
+        "amount": "1 EL, gehackt"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Jasminreis kalt abspülen und mit Wasser, Kokosmilch, dem angedrückten Zitronengras, Limettenabrieb und etwas Salz in den Reiskocher geben.",
+      "Den Reiskocher schließen und das Reisprogramm starten.",
+      "Paprika in Streifen schneiden und Garnelen salzen, beides etwa 8 Minuten vor Ende der Garzeit auf den Reis legen und im geschlossenen Reiskocher fertig garen, bis die Garnelen rosa sind.",
+      "Zitronengras entfernen, alles mit Limettensaft beträufeln und mit Frühlingszwiebel in Ringen und gehacktem Koriander bestreuen."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "pescetarisch"
+    ],
+    "allergens": [
+      "krebstiere",
+      "sulfite"
+    ],
+    "appliances": [
+      "rice_cooker"
+    ]
+  },
+  {
+    "id": "rec_7896",
+    "title": "Lachs auf Zitronen-Quinoa mit grünem Spargel und Erbsen aus dem Reiskocher",
+    "calories": 515,
+    "protein": 37,
+    "carbs": 44,
+    "fiber": 10,
+    "fat": 19,
+    "servingSizeGrams": 490,
+    "prepTimeMinutes": 35,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7896_g05_lachs_zitronen_quinoa_gruener_spargel_erbsen.jpg",
+    "ingredients": [
+      {
+        "name": "Quinoa",
+        "amount": "60 g"
+      },
+      {
+        "name": "Gemüsebrühe",
+        "amount": "120 ml"
+      },
+      {
+        "name": "Lachsfilet (ohne Haut)",
+        "amount": "110 g"
+      },
+      {
+        "name": "Spargel (grün)",
+        "amount": "120 g"
+      },
+      {
+        "name": "Erbsen (TK)",
+        "amount": "60 g"
+      },
+      {
+        "name": "Zitrone (Saft und Abrieb)",
+        "amount": "1/2 Zitrone"
+      },
+      {
+        "name": "Dill (frisch)",
+        "amount": "1 EL, gehackt"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Quinoa in einem Sieb gründlich abspülen und mit der Gemüsebrühe und dem Zitronenabrieb in den Reiskocher geben, den Reiskocher schließen und das Reisprogramm starten.",
+      "Spargel unten schälen und in Stücke schneiden, Lachsfilet salzen und pfeffern.",
+      "Etwa 12 Minuten vor Ende der Garzeit Lachs, Spargel und Erbsen in den Dampfaufsatz legen, auf den Reiskocher setzen und im geschlossenen Reiskocher fertig garen.",
+      "Quinoa mit Zitronensaft und gehacktem Dill mischen und mit Spargel, Erbsen und Lachs anrichten."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "ballaststoffreich",
+      "pescetarisch",
+      "low-gi"
+    ],
+    "allergens": [
+      "fisch"
+    ],
+    "appliances": [
+      "rice_cooker"
+    ]
+  },
+  {
+    "id": "rec_7897",
+    "title": "Gedämpfter Wolfsbarsch Thai-Art mit Limetten-Knoblauch-Chili-Sauce, Jasminreis und Brokkoli aus dem Reiskocher",
+    "calories": 515,
+    "protein": 38,
+    "carbs": 67,
+    "fiber": 6,
+    "fat": 9,
+    "servingSizeGrams": 545,
+    "prepTimeMinutes": 40,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7897_g05_gedaempfter_wolfsbarsch_thai_limetten_chili_brokkoli.jpg",
+    "ingredients": [
+      {
+        "name": "Jasminreis",
+        "amount": "70 g"
+      },
+      {
+        "name": "Wasser",
+        "amount": "140 ml"
+      },
+      {
+        "name": "Wolfsbarschfilet (ohne Haut)",
+        "amount": "150 g"
+      },
+      {
+        "name": "Brokkoli",
+        "amount": "130 g"
+      },
+      {
+        "name": "Limettensaft",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Knoblauch",
+        "amount": "1 Zehe"
+      },
+      {
+        "name": "Chili (rot)",
+        "amount": "1/2 Schote"
+      },
+      {
+        "name": "Kokosblütenzucker",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Tamari (glutenfrei)",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Koriander (frisch)",
+        "amount": "1 EL, gehackt"
+      },
+      {
+        "name": "Rapsöl",
+        "amount": "1 TL"
+      }
+    ],
+    "instructions": [
+      "Jasminreis kalt abspülen und mit dem Wasser in den Reiskocher geben, den Reiskocher schließen und das Reisprogramm starten.",
+      "Wolfsbarschfilet mit dem Rapsöl bestreichen und mit den Brokkoliröschen in den Dampfaufsatz legen.",
+      "Etwa 10 Minuten vor Ende der Garzeit den Dampfaufsatz auf den Reiskocher setzen und Fisch und Brokkoli im geschlossenen Reiskocher fertig garen.",
+      "Knoblauch und Chili fein hacken und mit Limettensaft, Tamari und Kokosblütenzucker zu einer Sauce verrühren.",
+      "Wolfsbarsch mit Reis und Brokkoli anrichten, die Sauce über den Fisch geben und mit gehacktem Koriander bestreuen."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "pescetarisch"
+    ],
+    "allergens": [
+      "fisch",
+      "soja"
+    ],
+    "appliances": [
+      "rice_cooker"
+    ]
+  },
+  {
+    "id": "rec_7898",
+    "title": "Rotbarsch Bhapa-Art aus dem Dampfgarer in Senf-Kokos-Sauce mit Basmatireis und Spinat",
+    "calories": 470,
+    "protein": 39,
+    "carbs": 54,
+    "fiber": 5,
+    "fat": 10,
+    "servingSizeGrams": 585,
+    "prepTimeMinutes": 45,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7898_g05_rotbarsch_bhapa_senf_kokos_basmatireis_spinat.jpg",
+    "ingredients": [
+      {
+        "name": "Basmatireis",
+        "amount": "65 g"
+      },
+      {
+        "name": "Wasser",
+        "amount": "130 ml"
+      },
+      {
+        "name": "Rotbarschfilet",
+        "amount": "150 g"
+      },
+      {
+        "name": "Senf (mittelscharf)",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Kokosmilch (light)",
+        "amount": "60 ml"
+      },
+      {
+        "name": "Kurkuma, Chiliflocken",
+        "amount": "1/2 TL"
+      },
+      {
+        "name": "Chili (rot)",
+        "amount": "1/2 Schote"
+      },
+      {
+        "name": "Spinat",
+        "amount": "150 g"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Basmatireis kalt abspülen und mit Wasser und etwas Salz in die Reisschale des Dampfgarers geben und im Dampfgarer 25 Minuten garen.",
+      "Senf mit Kokosmilch, Kurkuma, Chiliflocken und Salz verrühren, Rotbarschfilet in eine kleine hitzefeste Schale legen und mit der Sauce bedecken, die in Ringe geschnittene Chili darauflegen.",
+      "Die Schale für die letzten 12 Minuten in den Dampfgarer stellen und den Fisch zugedeckt im Dampfgarer garen.",
+      "Spinat in den letzten 3 Minuten im Dampfgarer zusammenfallen lassen, mit Zitronensaft und Salz würzen und mit Reis und Fisch samt Sauce anrichten."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "pescetarisch"
+    ],
+    "allergens": [
+      "fisch",
+      "senf",
+      "sulfite"
+    ],
+    "appliances": [
+      "rice_cooker"
+    ]
+  },
+  {
+    "id": "rec_7899",
+    "title": "Saiblingsfilet aus dem Dampfgarer mit Kohlrabi, Möhren und Petersilienreis",
+    "calories": 575,
+    "protein": 45,
+    "carbs": 66,
+    "fiber": 10,
+    "fat": 13,
+    "servingSizeGrams": 670,
+    "prepTimeMinutes": 40,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7899_g05_saiblingsfilet_dampfgarer_kohlrabi_moehren_petersilienreis.jpg",
+    "ingredients": [
+      {
+        "name": "Basmatireis",
+        "amount": "65 g"
+      },
+      {
+        "name": "Wasser",
+        "amount": "130 ml"
+      },
+      {
+        "name": "Saiblingsfilet (ohne Haut)",
+        "amount": "140 g"
+      },
+      {
+        "name": "Kohlrabi",
+        "amount": "150 g"
+      },
+      {
+        "name": "Möhren",
+        "amount": "100 g"
+      },
+      {
+        "name": "Petersilie (frisch)",
+        "amount": "2 EL, gehackt"
+      },
+      {
+        "name": "Skyr",
+        "amount": "3 EL"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Basmatireis kalt abspülen und mit Wasser und etwas Salz in die Reisschale des Dampfgarers geben und im Dampfgarer 25 Minuten garen.",
+      "Kohlrabi und Möhren schälen und in Stifte schneiden und für die letzten 15 Minuten in den Dampfgarer legen.",
+      "Saiblingsfilet salzen und pfeffern und für die letzten 8 Minuten in den Dampfgarer legen und gar dämpfen.",
+      "Skyr mit Zitronensaft, der Hälfte der Petersilie und Salz verrühren, den Reis mit Olivenöl und der restlichen Petersilie mischen und alles mit Gemüse und Fisch anrichten."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "high-protein",
+      "ballaststoffreich",
+      "pescetarisch"
+    ],
+    "allergens": [
+      "milch",
+      "fisch"
+    ],
+    "appliances": [
+      "rice_cooker"
+    ]
+  },
+  {
+    "id": "rec_7900",
+    "title": "Kichererbsen-Kurkuma-Reis aus dem Reiskocher mit Blumenkohl und Koriander-Sojajoghurt",
+    "calories": 510,
+    "protein": 21,
+    "carbs": 79,
+    "fiber": 14,
+    "fat": 11,
+    "servingSizeGrams": 615,
+    "prepTimeMinutes": 40,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7900_g05_kichererbsen_kurkuma_reis_blumenkohl_koriander_sojajoghurt.jpg",
+    "ingredients": [
+      {
+        "name": "Basmatireis",
+        "amount": "60 g"
+      },
+      {
+        "name": "Wasser",
+        "amount": "120 ml"
+      },
+      {
+        "name": "Kichererbsen (abgetropft)",
+        "amount": "120 g"
+      },
+      {
+        "name": "Blumenkohl",
+        "amount": "150 g"
+      },
+      {
+        "name": "Zwiebel",
+        "amount": "1/2 kleine"
+      },
+      {
+        "name": "Knoblauch",
+        "amount": "1 Zehe"
+      },
+      {
+        "name": "Kurkuma, Kreuzkümmel",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Sojajoghurt (natur, ungesüßt)",
+        "amount": "100g"
+      },
+      {
+        "name": "Koriander (frisch)",
+        "amount": "2 EL, gehackt"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Basmatireis kalt abspülen und mit Wasser, Kurkuma, Kreuzkümmel, Olivenöl und etwas Salz im Reiskocher verrühren.",
+      "Zwiebel fein würfeln, Knoblauch hacken, Blumenkohl in kleine Röschen teilen und alles mit den Kichererbsen auf dem Reis verteilen.",
+      "Den Reiskocher schließen und alles mit dem Reisprogramm garen, anschließend 5 Minuten im Reiskocher auf Warmhalten ruhen lassen.",
+      "Sojajoghurt mit der Hälfte des Korianders, Zitronensaft und Salz verrühren, den Reis locker vermischen, mit dem restlichen Koriander bestreuen und mit dem Koriander-Sojajoghurt servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "glutenfrei",
+      "laktosefrei",
+      "ballaststoffreich",
+      "mediterran"
+    ],
+    "allergens": [
+      "soja"
+    ],
+    "appliances": [
+      "rice_cooker"
+    ]
+  },
+  {
+    "id": "rec_7901",
+    "title": "Bulgur-Mujaddara aus dem Reiskocher mit Berglinsen, Zwiebeln und Rettich-Petersilien-Salat",
+    "calories": 550,
+    "protein": 25,
+    "carbs": 75,
+    "fiber": 17,
+    "fat": 14,
+    "servingSizeGrams": 645,
+    "prepTimeMinutes": 50,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7901_g05_bulgur_mujaddara_berglinsen_rettich_petersilien_salat.jpg",
+    "ingredients": [
+      {
+        "name": "Berglinsen (trocken)",
+        "amount": "50 g"
+      },
+      {
+        "name": "Bulgur (grob)",
+        "amount": "50 g"
+      },
+      {
+        "name": "Wasser",
+        "amount": "150 ml"
+      },
+      {
+        "name": "Zwiebel",
+        "amount": "1 mittelgroße"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Kreuzkümmel, Zimt",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Rettich",
+        "amount": "100 g"
+      },
+      {
+        "name": "Tomate",
+        "amount": "1 mittelgroße"
+      },
+      {
+        "name": "Petersilie (frisch)",
+        "amount": "1/2 Bund"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Sojajoghurt (natur, ungesüßt)",
+        "amount": "80g"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Berglinsen abspülen und mit Bulgur, Wasser, Kreuzkümmel, Zimt und etwas Salz in den Reiskocher geben.",
+      "Zwiebel in dünne Halbringe schneiden, mit der Hälfte des Olivenöls mischen und auf der Mischung verteilen.",
+      "Den Reiskocher schließen und alles mit dem Reisprogramm garen, anschließend 10 Minuten im Reiskocher auf Warmhalten ruhen lassen.",
+      "Rettich in feine Stifte schneiden, Tomate würfeln, Petersilie hacken und alles mit Zitronensaft, dem restlichen Olivenöl und Salz zu einem Salat mischen.",
+      "Mujaddara locker vermischen und mit dem Salat und dem Sojajoghurt servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "laktosefrei",
+      "ballaststoffreich",
+      "mediterran",
+      "low-gi"
+    ],
+    "allergens": [
+      "gluten",
+      "soja"
+    ],
+    "appliances": [
+      "rice_cooker"
+    ]
+  },
+  {
+    "id": "rec_7902",
+    "title": "Mediterraner Tomaten-Oliven-Reis mit Zitronen-Oregano-Tofu und Paprika aus dem Reiskocher",
+    "calories": 530,
+    "protein": 27,
+    "carbs": 59,
+    "fiber": 6,
+    "fat": 20,
+    "servingSizeGrams": 565,
+    "prepTimeMinutes": 40,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7902_g05_mediterraner_tomaten_oliven_reis_zitronen_oregano_tofu.jpg",
+    "ingredients": [
+      {
+        "name": "Basmatireis",
+        "amount": "60 g"
+      },
+      {
+        "name": "Wasser",
+        "amount": "70 ml"
+      },
+      {
+        "name": "Passierte Tomaten",
+        "amount": "80 ml"
+      },
+      {
+        "name": "Tofu (natur, fest)",
+        "amount": "150g"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Oregano (getrocknet)",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Knoblauch",
+        "amount": "1 Zehe"
+      },
+      {
+        "name": "Paprika (rot)",
+        "amount": "1 kleine"
+      },
+      {
+        "name": "Oliven (schwarz)",
+        "amount": "6 Stück"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Petersilie (frisch)",
+        "amount": "1 EL, gehackt"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Tofu in Würfel schneiden und mit Zitronensaft, Oregano, gepresstem Knoblauch, Olivenöl und Salz mischen.",
+      "Basmatireis kalt abspülen und mit Wasser, passierten Tomaten und etwas Salz im Reiskocher verrühren.",
+      "Paprika würfeln, Oliven halbieren und mit dem marinierten Tofu auf dem Reis verteilen und alles im geschlossenen Reiskocher mit dem Reisprogramm garen.",
+      "Den Reis 5 Minuten im Reiskocher auf Warmhalten ruhen lassen, locker vermischen und mit gehackter Petersilie bestreuen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "glutenfrei",
+      "laktosefrei",
+      "mediterran"
+    ],
+    "allergens": [
+      "soja"
+    ],
+    "appliances": [
+      "rice_cooker"
+    ]
+  },
+  {
+    "id": "rec_7903",
+    "title": "Gedämpfter Seidentofu mit Shiitake-Sauce, Pak Choi und Jasminreis aus dem Reiskocher",
+    "calories": 550,
+    "protein": 29,
+    "carbs": 77,
+    "fiber": 9,
+    "fat": 14,
+    "servingSizeGrams": 715,
+    "prepTimeMinutes": 40,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7903_g05_gedaempfter_seidentofu_shiitake_sauce_pak_choi.jpg",
+    "ingredients": [
+      {
+        "name": "Jasminreis",
+        "amount": "70 g"
+      },
+      {
+        "name": "Wasser",
+        "amount": "140 ml"
+      },
+      {
+        "name": "Seidentofu",
+        "amount": "200g"
+      },
+      {
+        "name": "Edamame (geschält, TK)",
+        "amount": "70g"
+      },
+      {
+        "name": "Shiitake",
+        "amount": "80 g"
+      },
+      {
+        "name": "Pak Choi",
+        "amount": "1 kleiner Kopf"
+      },
+      {
+        "name": "Ingwer (frisch)",
+        "amount": "1,5 cm"
+      },
+      {
+        "name": "Tamari (glutenfrei)",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Speisestärke",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Sesamöl (geröstet)",
+        "amount": "1/2 TL"
+      },
+      {
+        "name": "Frühlingszwiebel",
+        "amount": "1 Stange"
+      }
+    ],
+    "instructions": [
+      "Jasminreis kalt abspülen und mit dem Wasser in den Reiskocher geben, die Edamame daraufstreuen, den Reiskocher schließen und das Reisprogramm starten.",
+      "Seidentofu vorsichtig in eine flache hitzefeste Schale legen, Shiitake in Scheiben schneiden, mit Tamari, fein geriebenem Ingwer und Speisestärke mischen und über den Tofu geben.",
+      "Etwa 12 Minuten vor Ende der Garzeit die Schale und den längs halbierten Pak Choi in den Dampfaufsatz stellen, auf den Reiskocher setzen und im geschlossenen Reiskocher fertig garen.",
+      "Tofu mit der Shiitake-Sauce, Reis mit Edamame und Pak Choi anrichten, mit Sesamöl beträufeln und mit Frühlingszwiebel in Ringen bestreuen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "glutenfrei",
+      "laktosefrei"
+    ],
+    "allergens": [
+      "soja",
+      "sesam"
+    ],
+    "appliances": [
+      "rice_cooker"
+    ]
+  },
+  {
+    "id": "rec_7904",
+    "title": "Räuchertofu aus dem Dampfgarer mit Roter Bete, Kartoffeln und Meerrettich-Sojajoghurt",
+    "calories": 525,
+    "protein": 34,
+    "carbs": 45,
+    "fiber": 11,
+    "fat": 22,
+    "servingSizeGrams": 590,
+    "prepTimeMinutes": 45,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7904_g05_raeuchertofu_dampfgarer_rote_bete_kartoffeln_meerrettich.jpg",
+    "ingredients": [
+      {
+        "name": "Räuchertofu",
+        "amount": "140g"
+      },
+      {
+        "name": "Rote Bete (roh)",
+        "amount": "1 mittelgroße"
+      },
+      {
+        "name": "Kartoffeln (festkochend)",
+        "amount": "2 kleine"
+      },
+      {
+        "name": "Sojajoghurt (natur, ungesüßt)",
+        "amount": "100g"
+      },
+      {
+        "name": "Meerrettich (gerieben)",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Dill (frisch)",
+        "amount": "1 EL, gehackt"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Rote Bete und Kartoffeln schälen, in Spalten schneiden und im Dampfgarer 15 Minuten dämpfen.",
+      "Räuchertofu in Scheiben schneiden, dazulegen und alles weitere 10 Minuten im Dampfgarer garen, bis das Gemüse weich ist.",
+      "Sojajoghurt mit Meerrettich, gehacktem Dill und Salz verrühren.",
+      "Gemüse mit Olivenöl, Salz und Pfeffer würzen und mit Räuchertofu und Meerrettich-Sojajoghurt anrichten."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "ballaststoffreich",
+      "mediterran"
+    ],
+    "allergens": [
+      "soja",
+      "sulfite"
+    ],
+    "appliances": [
+      "rice_cooker"
+    ]
+  },
+  {
+    "id": "rec_7905",
+    "title": "Rote-Linsen-Hirse aus dem Reiskocher mit Kürbis, Ingwer und Spinat",
+    "calories": 450,
+    "protein": 22,
+    "carbs": 67,
+    "fiber": 14,
+    "fat": 7,
+    "servingSizeGrams": 600,
+    "prepTimeMinutes": 40,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7905_g05_rote_linsen_hirse_kuerbis_ingwer_spinat.jpg",
+    "ingredients": [
+      {
+        "name": "Rote Linsen",
+        "amount": "50 g"
+      },
+      {
+        "name": "Hirse",
+        "amount": "40 g"
+      },
+      {
+        "name": "Wasser",
+        "amount": "160 ml"
+      },
+      {
+        "name": "Kokosmilch (light)",
+        "amount": "60 ml"
+      },
+      {
+        "name": "Kürbis (Hokkaido)",
+        "amount": "150 g"
+      },
+      {
+        "name": "Zwiebel",
+        "amount": "1/2 kleine"
+      },
+      {
+        "name": "Ingwer (frisch)",
+        "amount": "1,5 cm"
+      },
+      {
+        "name": "Garam Masala",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Spinat",
+        "amount": "80 g"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Koriander (frisch)",
+        "amount": "1 EL, gehackt"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Rote Linsen und Hirse in einem Sieb abspülen und mit Wasser, Kokosmilch, Garam Masala und etwas Salz in den Reiskocher geben.",
+      "Kürbis entkernen und mit Schale in kleine Würfel schneiden, Zwiebel fein würfeln, Ingwer fein reiben und alles unterrühren.",
+      "Den Reiskocher schließen und alles mit dem Reisprogramm garen.",
+      "Spinat unterheben und 5 Minuten im Reiskocher auf Warmhalten zusammenfallen lassen, mit Zitronensaft und Salz abschmecken und mit Koriander bestreuen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "glutenfrei",
+      "laktosefrei",
+      "ballaststoffreich"
+    ],
+    "allergens": [],
+    "appliances": [
+      "rice_cooker"
+    ]
+  },
+  {
+    "id": "rec_7906",
+    "title": "Artischocken-Erbsen-Reis aus dem Reiskocher mit weißen Bohnen, Zitrone und Minze",
+    "calories": 500,
+    "protein": 21,
+    "carbs": 77,
+    "fiber": 16,
+    "fat": 10,
+    "servingSizeGrams": 535,
+    "prepTimeMinutes": 35,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7906_g05_artischocken_erbsen_reis_weisse_bohnen_zitrone_minze.jpg",
+    "ingredients": [
+      {
+        "name": "Basmatireis",
+        "amount": "60 g"
+      },
+      {
+        "name": "Gemüsebrühe",
+        "amount": "120 ml"
+      },
+      {
+        "name": "Artischockenherzen (abgetropft)",
+        "amount": "4 Stück"
+      },
+      {
+        "name": "Erbsen (TK)",
+        "amount": "80 g"
+      },
+      {
+        "name": "Weiße Bohnen (abgetropft)",
+        "amount": "100 g"
+      },
+      {
+        "name": "Zwiebel",
+        "amount": "1/2 kleine"
+      },
+      {
+        "name": "Knoblauch",
+        "amount": "1 Zehe"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Zitrone (Saft und Abrieb)",
+        "amount": "1/2 Zitrone"
+      },
+      {
+        "name": "Minze (frisch)",
+        "amount": "1 EL, gehackt"
+      },
+      {
+        "name": "Dill (frisch)",
+        "amount": "1 EL, gehackt"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Basmatireis kalt abspülen und mit der Gemüsebrühe, fein gewürfelter Zwiebel, gehacktem Knoblauch und der Hälfte des Olivenöls in den Reiskocher geben.",
+      "Artischockenherzen vierteln und mit den Erbsen und weißen Bohnen auf dem Reis verteilen.",
+      "Den Reiskocher schließen und alles mit dem Reisprogramm garen, anschließend 5 Minuten im Reiskocher auf Warmhalten ruhen lassen.",
+      "Mit Zitronensaft, Zitronenabrieb, dem restlichen Olivenöl, gehackter Minze und Dill vermischen und mit Salz und Pfeffer abschmecken."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "glutenfrei",
+      "laktosefrei",
+      "ballaststoffreich",
+      "mediterran"
+    ],
+    "allergens": [],
+    "appliances": [
+      "rice_cooker"
+    ]
+  },
+  {
+    "id": "rec_7907",
+    "title": "Bisi Bele Bath aus dem Reiskocher – Linsen-Gemüse-Reis mit Tamarinde und Erdnüssen",
+    "calories": 560,
+    "protein": 24,
+    "carbs": 85,
+    "fiber": 16,
+    "fat": 14,
+    "servingSizeGrams": 550,
+    "prepTimeMinutes": 45,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7907_g05_bisi_bele_bath_linsen_gemuese_reis_tamarinde.jpg",
+    "ingredients": [
+      {
+        "name": "Basmatireis",
+        "amount": "45 g"
+      },
+      {
+        "name": "Toor Dal (gelbe Linsen)",
+        "amount": "45 g"
+      },
+      {
+        "name": "Wasser",
+        "amount": "200 ml"
+      },
+      {
+        "name": "Karotte",
+        "amount": "1 kleine"
+      },
+      {
+        "name": "Grüne Bohnen",
+        "amount": "60 g"
+      },
+      {
+        "name": "Erbsen (TK)",
+        "amount": "50 g"
+      },
+      {
+        "name": "Tomate",
+        "amount": "1 mittelgroße"
+      },
+      {
+        "name": "Tamarindenpaste",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Sambarpulver (Gewürzmischung)",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Rapsöl",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Erdnüsse (ungesalzen)",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Koriander (frisch)",
+        "amount": "1 EL, gehackt"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Basmatireis und Toor Dal in einem Sieb abspülen und mit dem Wasser, Sambarpulver, Tamarindenpaste, Rapsöl und etwas Salz in den Reiskocher geben.",
+      "Karotte würfeln, grüne Bohnen in Stücke schneiden, Tomate würfeln und alles mit den Erbsen unterrühren.",
+      "Den Reiskocher schließen und alles mit dem Programm für Porridge oder Eintopf garen, bis Reis und Linsen weich und sämig sind.",
+      "Erdnüsse grob hacken, Bisi Bele Bath kräftig durchrühren, mit Salz abschmecken und mit Erdnüssen und Koriander bestreuen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "glutenfrei",
+      "laktosefrei",
+      "ballaststoffreich"
+    ],
+    "allergens": [
+      "erdnuss"
+    ],
+    "appliances": [
+      "rice_cooker"
+    ]
+  },
+  {
+    "id": "rec_7908",
+    "title": "Soja-Biryani aus dem Reiskocher mit Sojaschnetzeln, Erbsen, Cashews und Minz-Sojajoghurt",
+    "calories": 540,
+    "protein": 37,
+    "carbs": 71,
+    "fiber": 14,
+    "fat": 10,
+    "servingSizeGrams": 550,
+    "prepTimeMinutes": 45,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7908_g05_soja_biryani_sojaschnetzel_erbsen_cashews_minze.jpg",
+    "ingredients": [
+      {
+        "name": "Basmatireis",
+        "amount": "60 g"
+      },
+      {
+        "name": "Wasser",
+        "amount": "170 ml"
+      },
+      {
+        "name": "Sojaschnetzel (trocken)",
+        "amount": "40 g"
+      },
+      {
+        "name": "Zwiebel",
+        "amount": "1 kleine"
+      },
+      {
+        "name": "Ingwer (frisch)",
+        "amount": "1 cm"
+      },
+      {
+        "name": "Knoblauch",
+        "amount": "1 Zehe"
+      },
+      {
+        "name": "Biryani-Gewürz (Garam Masala, Kurkuma, Kardamom)",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Sojajoghurt (natur, ungesüßt)",
+        "amount": "120g"
+      },
+      {
+        "name": "Erbsen (TK)",
+        "amount": "60 g"
+      },
+      {
+        "name": "Cashewkerne",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Minze (frisch)",
+        "amount": "1 EL, gehackt"
+      },
+      {
+        "name": "Koriander (frisch)",
+        "amount": "1 EL, gehackt"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Sojaschnetzel mit der Hälfte des Sojajoghurts, Biryani-Gewürz, fein geriebenem Ingwer, gepresstem Knoblauch und Salz mischen und 10 Minuten ziehen lassen.",
+      "Basmatireis kalt abspülen und mit Wasser und etwas Salz in den Reiskocher geben, die marinierten Sojaschnetzel, die in Halbringe geschnittene Zwiebel und die Erbsen darauf verteilen.",
+      "Den Reiskocher schließen und alles mit dem Reisprogramm garen, anschließend 10 Minuten im Reiskocher auf Warmhalten ruhen lassen.",
+      "Restlichen Sojajoghurt mit der Hälfte der Minze und Salz verrühren, Cashewkerne grob hacken und das Biryani mit Cashews, Koriander und der restlichen Minze bestreuen und mit dem Minz-Sojajoghurt servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "ballaststoffreich"
+    ],
+    "allergens": [
+      "schalenfruechte",
+      "soja"
+    ],
+    "appliances": [
+      "rice_cooker"
+    ]
+  },
+  {
+    "id": "rec_7909",
+    "title": "Nasi Liwet aus dem Reiskocher mit Zitronengras, Tempeh und Gurken-Sambal-Salat",
+    "calories": 540,
+    "protein": 29,
+    "carbs": 72,
+    "fiber": 6,
+    "fat": 16,
+    "servingSizeGrams": 545,
+    "prepTimeMinutes": 40,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7909_g05_nasi_liwet_zitronengras_tempeh_gurken_sambal.jpg",
+    "ingredients": [
+      {
+        "name": "Jasminreis",
+        "amount": "65 g"
+      },
+      {
+        "name": "Wasser",
+        "amount": "80 ml"
+      },
+      {
+        "name": "Kokosmilch (light)",
+        "amount": "60 ml"
+      },
+      {
+        "name": "Zitronengras",
+        "amount": "1 Stange"
+      },
+      {
+        "name": "Ingwer (frisch)",
+        "amount": "1 cm"
+      },
+      {
+        "name": "Knoblauch",
+        "amount": "1 Zehe"
+      },
+      {
+        "name": "Tempeh",
+        "amount": "110 g"
+      },
+      {
+        "name": "Tamari (glutenfrei)",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Gurke",
+        "amount": "1/3 Gurke"
+      },
+      {
+        "name": "Sambal Oelek",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Limettensaft",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Frühlingszwiebel",
+        "amount": "1 Stange"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Jasminreis kalt abspülen und mit Wasser, Kokosmilch, dem angedrückten Zitronengras, Ingwer in Scheiben, gepresstem Knoblauch und etwas Salz in den Reiskocher geben.",
+      "Tempeh in Würfel schneiden, mit Tamari mischen, auf dem Reis verteilen und alles im geschlossenen Reiskocher mit dem Reisprogramm garen.",
+      "Gurke würfeln und mit Sambal Oelek, Limettensaft, Frühlingszwiebel in Ringen und Salz zu einem Salat mischen.",
+      "Zitronengras und Ingwer entfernen, den Reis mit Tempeh locker vermischen und mit dem Gurken-Sambal-Salat servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "glutenfrei",
+      "laktosefrei"
+    ],
+    "allergens": [
+      "soja",
+      "sulfite"
+    ],
+    "appliances": [
+      "rice_cooker"
+    ]
+  },
+  {
+    "id": "rec_7910",
+    "title": "Buchweizen-Karotten-Pilav aus dem Reiskocher mit Feta, Walnüssen und Dill",
+    "calories": 555,
+    "protein": 20,
+    "carbs": 59,
+    "fiber": 12,
+    "fat": 26,
+    "servingSizeGrams": 425,
+    "prepTimeMinutes": 35,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7910_g05_buchweizen_karotten_pilav_feta_walnuesse_dill.jpg",
+    "ingredients": [
+      {
+        "name": "Buchweizen",
+        "amount": "70 g"
+      },
+      {
+        "name": "Wasser",
+        "amount": "110 ml"
+      },
+      {
+        "name": "Karotte",
+        "amount": "1 große"
+      },
+      {
+        "name": "Zwiebel",
+        "amount": "1/2"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Feta",
+        "amount": "50 g"
+      },
+      {
+        "name": "Walnüsse",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Dill (frisch)",
+        "amount": "1 EL, gehackt"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Buchweizen in einem Sieb abspülen und mit Wasser, Olivenöl und etwas Salz in den Reiskocher geben.",
+      "Karotte grob raspeln, Zwiebel fein würfeln und beides unterrühren.",
+      "Den Reiskocher schließen und alles mit dem Reisprogramm garen, anschließend 5 Minuten im Reiskocher auf Warmhalten ruhen lassen.",
+      "Walnüsse grob hacken, den Buchweizen mit Zitronensaft und Pfeffer vermischen und mit zerbröckeltem Feta, Walnüssen und gehacktem Dill bestreuen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "glutenfrei",
+      "ballaststoffreich",
+      "low-gi"
+    ],
+    "allergens": [
+      "milch",
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "rice_cooker"
+    ]
+  },
+  {
+    "id": "rec_7911",
+    "title": "Quinoa-Pilav aus dem Reiskocher mit Paprika, Aubergine, weißen Bohnen und Minzjoghurt",
+    "calories": 475,
+    "protein": 22,
+    "carbs": 62,
+    "fiber": 15,
+    "fat": 11,
+    "servingSizeGrams": 620,
+    "prepTimeMinutes": 35,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7911_g05_quinoa_pilav_paprika_aubergine_weisse_bohnen_minzjoghurt.jpg",
+    "ingredients": [
+      {
+        "name": "Quinoa",
+        "amount": "60 g"
+      },
+      {
+        "name": "Gemüsebrühe",
+        "amount": "120 ml"
+      },
+      {
+        "name": "Paprika (rot)",
+        "amount": "1 kleine"
+      },
+      {
+        "name": "Aubergine",
+        "amount": "1/2 kleine"
+      },
+      {
+        "name": "Weiße Bohnen (abgetropft)",
+        "amount": "100 g"
+      },
+      {
+        "name": "Paprikapulver (edelsüß), Kreuzkümmel",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Joghurt (1,5 % Fett)",
+        "amount": "100 g"
+      },
+      {
+        "name": "Minze (frisch)",
+        "amount": "1 EL, gehackt"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Quinoa in einem Sieb gründlich abspülen und mit der Gemüsebrühe, Paprikapulver, Kreuzkümmel und Olivenöl in den Reiskocher geben.",
+      "Paprika und Aubergine würfeln und mit den weißen Bohnen auf der Quinoa verteilen.",
+      "Den Reiskocher schließen und alles mit dem Reisprogramm garen.",
+      "Joghurt mit gehackter Minze, Zitronensaft und Salz verrühren, den Pilav locker vermischen und mit dem Minzjoghurt servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "glutenfrei",
+      "ballaststoffreich",
+      "mediterran",
+      "low-gi"
+    ],
+    "allergens": [
+      "milch"
+    ],
+    "appliances": [
+      "rice_cooker"
+    ]
+  },
+  {
+    "id": "rec_7912",
+    "title": "Belugalinsen-Vollkornreis-Bowl aus dem Reiskocher mit Rotkohl, Granatapfel, Rucola und Tahin-Zitronen-Dressing",
+    "calories": 465,
+    "protein": 20,
+    "carbs": 65,
+    "fiber": 12,
+    "fat": 11,
+    "servingSizeGrams": 430,
+    "prepTimeMinutes": 55,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7912_g05_belugalinsen_vollkornreis_bowl_rotkohl_granatapfel_tahin.jpg",
+    "ingredients": [
+      {
+        "name": "Belugalinsen",
+        "amount": "45 g"
+      },
+      {
+        "name": "Vollkornreis",
+        "amount": "45 g"
+      },
+      {
+        "name": "Wasser",
+        "amount": "160 ml"
+      },
+      {
+        "name": "Rotkohl",
+        "amount": "1 Handvoll"
+      },
+      {
+        "name": "Granatapfelkerne",
+        "amount": "2 EL"
+      },
+      {
+        "name": "Rucola",
+        "amount": "30 g"
+      },
+      {
+        "name": "Tahin",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Knoblauch",
+        "amount": "1 Zehe"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Belugalinsen und Vollkornreis in einem Sieb abspülen und mit dem Wasser und etwas Salz in den Reiskocher geben.",
+      "Den Reiskocher schließen und alles mit dem Programm für Vollkornreis garen, anschließend 10 Minuten im Reiskocher auf Warmhalten ruhen lassen.",
+      "Tahin mit Zitronensaft, gepresstem Knoblauch, Salz und 2 EL kaltem Wasser zu einem cremigen Dressing verrühren, Rotkohl fein hobeln.",
+      "Linsen-Reis in eine Schale geben, mit Rotkohl, Rucola und Granatapfelkernen belegen und mit dem Dressing beträufeln."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "glutenfrei",
+      "laktosefrei",
+      "ballaststoffreich"
+    ],
+    "allergens": [
+      "sesam"
+    ],
+    "appliances": [
+      "rice_cooker"
+    ]
+  },
+  {
+    "id": "rec_7913",
+    "title": "Graupen-Pilav aus dem Reiskocher mit Rosenkohl, Apfel, Haselnüssen und Bergkäse",
+    "calories": 505,
+    "protein": 22,
+    "carbs": 64,
+    "fiber": 16,
+    "fat": 16,
+    "servingSizeGrams": 475,
+    "prepTimeMinutes": 50,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7913_g05_graupen_pilav_rosenkohl_apfel_haselnuesse_bergkaese.jpg",
+    "ingredients": [
+      {
+        "name": "Perlgraupen",
+        "amount": "60 g"
+      },
+      {
+        "name": "Gemüsebrühe",
+        "amount": "130 ml"
+      },
+      {
+        "name": "Rosenkohl",
+        "amount": "150 g"
+      },
+      {
+        "name": "Zwiebel",
+        "amount": "1/2 kleine"
+      },
+      {
+        "name": "Thymian (getrocknet)",
+        "amount": "1/2 TL"
+      },
+      {
+        "name": "Apfel",
+        "amount": "1/2"
+      },
+      {
+        "name": "Haselnüsse",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Bergkäse",
+        "amount": "25 g"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Perlgraupen abspülen und mit der Gemüsebrühe, fein gewürfelter Zwiebel und Thymian in den Reiskocher geben.",
+      "Rosenkohl putzen, halbieren und auf den Graupen verteilen.",
+      "Den Reiskocher schließen und alles mit dem Programm für Vollkornreis garen, bis die Graupen weich sind.",
+      "Apfel in kleine Würfel schneiden, Haselnüsse grob hacken, Bergkäse reiben und alles unter den Pilav mischen, mit Salz und Pfeffer abschmecken."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "ballaststoffreich",
+      "low-gi"
+    ],
+    "allergens": [
+      "gluten",
+      "milch",
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "rice_cooker"
+    ]
+  },
+  {
+    "id": "rec_7914",
+    "title": "Paneer-Erbsen-Pulao aus dem Reiskocher mit Möhren, Cashews und Kreuzkümmel",
+    "calories": 655,
+    "protein": 30,
+    "carbs": 71,
+    "fiber": 8,
+    "fat": 28,
+    "servingSizeGrams": 535,
+    "prepTimeMinutes": 40,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7914_g05_paneer_erbsen_pulao_moehren_cashews_kreuzkuemmel.jpg",
+    "ingredients": [
+      {
+        "name": "Basmatireis",
+        "amount": "60 g"
+      },
+      {
+        "name": "Wasser",
+        "amount": "120 ml"
+      },
+      {
+        "name": "Paneer",
+        "amount": "80 g"
+      },
+      {
+        "name": "Erbsen (TK)",
+        "amount": "80 g"
+      },
+      {
+        "name": "Karotte",
+        "amount": "1 kleine"
+      },
+      {
+        "name": "Zwiebel",
+        "amount": "1/2"
+      },
+      {
+        "name": "Ingwer (frisch)",
+        "amount": "1 cm"
+      },
+      {
+        "name": "Kreuzkümmel, Garam Masala, Kurkuma",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Rapsöl",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Cashewkerne",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Joghurt (1,5 % Fett)",
+        "amount": "3 EL"
+      },
+      {
+        "name": "Koriander (frisch)",
+        "amount": "1 EL, gehackt"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Basmatireis kalt abspülen und mit Wasser, Kreuzkümmel, Garam Masala, Kurkuma, Rapsöl und etwas Salz im Reiskocher verrühren.",
+      "Zwiebel fein würfeln, Ingwer fein hacken, Karotte klein würfeln, Paneer in Würfel schneiden und alles mit den Erbsen auf dem Reis verteilen.",
+      "Den Reiskocher schließen und alles mit dem Reisprogramm garen, anschließend 5 Minuten im Reiskocher auf Warmhalten ruhen lassen.",
+      "Cashewkerne grob hacken, den Pulao locker vermischen, mit Cashewkernen und Koriander bestreuen und mit Joghurt servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "glutenfrei",
+      "high-protein"
+    ],
+    "allergens": [
+      "milch",
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "rice_cooker"
+    ]
+  },
+  {
+    "id": "rec_7915",
+    "title": "Kinoko-Gohan aus dem Reiskocher – japanischer Pilzreis mit Austernpilzen, Shiitake und Tofu",
+    "calories": 525,
+    "protein": 33,
+    "carbs": 70,
+    "fiber": 9,
+    "fat": 12,
+    "servingSizeGrams": 530,
+    "prepTimeMinutes": 40,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7915_g05_kinoko_gohan_pilzreis_austernpilze_shiitake_tofu.jpg",
+    "ingredients": [
+      {
+        "name": "Sushireis",
+        "amount": "70 g"
+      },
+      {
+        "name": "Wasser",
+        "amount": "130 ml"
+      },
+      {
+        "name": "Tamari (glutenfrei)",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Ingwer (frisch)",
+        "amount": "1 cm"
+      },
+      {
+        "name": "Austernpilze",
+        "amount": "80 g"
+      },
+      {
+        "name": "Shiitake",
+        "amount": "60 g"
+      },
+      {
+        "name": "Tofu (natur, fest)",
+        "amount": "120g"
+      },
+      {
+        "name": "Edamame (geschält, TK)",
+        "amount": "50g"
+      },
+      {
+        "name": "Frühlingszwiebel",
+        "amount": "1 Stange"
+      },
+      {
+        "name": "Nori",
+        "amount": "1/2 Blatt"
+      }
+    ],
+    "instructions": [
+      "Sushireis kalt abspülen, bis er nicht mehr trüb ist, und mit Wasser, Tamari und fein geriebenem Ingwer in den Reiskocher geben.",
+      "Austernpilze in Streifen zupfen, Shiitake in Scheiben schneiden, Tofu würfeln und alles mit den Edamame auf dem Reis verteilen, ohne umzurühren.",
+      "Den Reiskocher schließen und alles mit dem Reisprogramm garen, anschließend 10 Minuten im Reiskocher auf Warmhalten ruhen lassen.",
+      "Alles locker vermischen, in eine Schale füllen und mit Frühlingszwiebel in Ringen und Nori in feinen Streifen bestreuen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein"
+    ],
+    "allergens": [
+      "soja"
+    ],
+    "appliances": [
+      "rice_cooker"
+    ]
+  },
+  {
+    "id": "rec_7916",
+    "title": "Linsen-Mangold-Reis mit Zitrone und Feta aus dem Reiskocher",
+    "calories": 505,
+    "protein": 23,
+    "carbs": 64,
+    "fiber": 8,
+    "fat": 15,
+    "servingSizeGrams": 500,
+    "prepTimeMinutes": 40,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7916_g05_linsen_mangold_reis_zitrone_feta.jpg",
+    "ingredients": [
+      {
+        "name": "Basmatireis",
+        "amount": "45 g"
+      },
+      {
+        "name": "Rote Linsen",
+        "amount": "40 g"
+      },
+      {
+        "name": "Wasser",
+        "amount": "160 ml"
+      },
+      {
+        "name": "Mangold",
+        "amount": "150 g"
+      },
+      {
+        "name": "Zwiebel",
+        "amount": "1/2"
+      },
+      {
+        "name": "Knoblauch",
+        "amount": "1 Zehe"
+      },
+      {
+        "name": "Kreuzkümmel",
+        "amount": "1/2 TL"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Zitrone (Saft und Abrieb)",
+        "amount": "1/2 Zitrone"
+      },
+      {
+        "name": "Feta",
+        "amount": "40 g"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Basmatireis und rote Linsen in einem Sieb abspülen und mit Wasser, Kreuzkümmel, Olivenöl und etwas Salz in den Reiskocher geben.",
+      "Mangoldstiele in feine Streifen schneiden, Zwiebel fein würfeln, Knoblauch hacken und alles unterrühren, die Mangoldblätter grob schneiden und obenauf legen.",
+      "Den Reiskocher schließen und alles mit dem Reisprogramm garen, anschließend 5 Minuten im Reiskocher auf Warmhalten ruhen lassen.",
+      "Alles mit Zitronensaft und Zitronenabrieb vermischen, mit Salz und Pfeffer abschmecken und mit zerbröckeltem Feta bestreuen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "glutenfrei"
+    ],
+    "allergens": [
+      "milch"
+    ],
+    "appliances": [
+      "rice_cooker"
+    ]
+  },
+  {
+    "id": "rec_7917",
+    "title": "Wildreis-Kürbis-Pilav aus dem Reiskocher mit Grünkohl, Rosinen und Kürbiskernen",
+    "calories": 575,
+    "protein": 24,
+    "carbs": 87,
+    "fiber": 16,
+    "fat": 15,
+    "servingSizeGrams": 545,
+    "prepTimeMinutes": 50,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7917_g05_wildreis_kuerbis_pilav_gruenkohl_rosinen_kuerbiskerne.jpg",
+    "ingredients": [
+      {
+        "name": "Wildreis-Mischung",
+        "amount": "60 g"
+      },
+      {
+        "name": "Gemüsebrühe",
+        "amount": "120 ml"
+      },
+      {
+        "name": "Kürbis (Hokkaido)",
+        "amount": "150 g"
+      },
+      {
+        "name": "Kichererbsen (abgetropft)",
+        "amount": "80 g"
+      },
+      {
+        "name": "Zwiebel",
+        "amount": "1/2 kleine"
+      },
+      {
+        "name": "Grünkohl",
+        "amount": "50 g"
+      },
+      {
+        "name": "Rosinen",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Kürbiskerne",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Apfelessig",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Ahornsirup",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Wildreis-Mischung abspülen und mit der Gemüsebrühe, fein gewürfelter Zwiebel und den Rosinen in den Reiskocher geben.",
+      "Kürbis entkernen, mit Schale würfeln und mit den Kichererbsen auf dem Reis verteilen und alles im geschlossenen Reiskocher mit dem Programm für Vollkornreis garen.",
+      "Grünkohl fein schneiden, unterheben und 5 Minuten im Reiskocher auf Warmhalten zusammenfallen lassen.",
+      "Olivenöl mit Apfelessig, Ahornsirup und Salz verrühren, über den Pilav geben und mit Kürbiskernen bestreuen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "glutenfrei",
+      "laktosefrei",
+      "ballaststoffreich",
+      "mediterran"
+    ],
+    "allergens": [
+      "sulfite"
+    ],
+    "appliances": [
+      "rice_cooker"
+    ]
+  },
+  {
+    "id": "rec_7918",
+    "title": "Arroz verde aus dem Reiskocher mit Spinat, Koriander, Pintobohnen und Avocado",
+    "calories": 480,
+    "protein": 21,
+    "carbs": 76,
+    "fiber": 18,
+    "fat": 10,
+    "servingSizeGrams": 510,
+    "prepTimeMinutes": 35,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7918_g05_arroz_verde_spinat_koriander_pintobohnen_avocado.jpg",
+    "ingredients": [
+      {
+        "name": "Basmatireis",
+        "amount": "60 g"
+      },
+      {
+        "name": "Gemüsebrühe",
+        "amount": "120 ml"
+      },
+      {
+        "name": "Spinat",
+        "amount": "80 g"
+      },
+      {
+        "name": "Koriander (frisch)",
+        "amount": "1/2 Bund"
+      },
+      {
+        "name": "Jalapeño",
+        "amount": "1 kleine"
+      },
+      {
+        "name": "Knoblauch",
+        "amount": "1 Zehe"
+      },
+      {
+        "name": "Zwiebel",
+        "amount": "1/2 kleine"
+      },
+      {
+        "name": "Pintobohnen (abgetropft)",
+        "amount": "120 g"
+      },
+      {
+        "name": "Avocado",
+        "amount": "1/3"
+      },
+      {
+        "name": "Limettensaft",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Spinat, Koriander, Jalapeño und Knoblauch sehr fein hacken und mit der Gemüsebrühe zu einer grünen Würzbrühe verrühren.",
+      "Basmatireis kalt abspülen und mit der grünen Würzbrühe, fein gewürfelter Zwiebel und etwas Salz in den Reiskocher geben, die Pintobohnen darauf verteilen.",
+      "Den Reiskocher schließen und alles mit dem Reisprogramm garen, anschließend 5 Minuten im Reiskocher auf Warmhalten ruhen lassen.",
+      "Avocado in Scheiben schneiden, den Reis locker vermischen, mit Limettensaft beträufeln und mit der Avocado anrichten."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "glutenfrei",
+      "laktosefrei",
+      "ballaststoffreich"
+    ],
+    "allergens": [],
+    "appliances": [
+      "rice_cooker"
+    ]
+  },
+  {
+    "id": "rec_7919",
+    "title": "Cremige Polenta aus dem Reiskocher mit gedämpftem Brokkoli, Kirschtomaten und Mozzarella",
+    "calories": 435,
+    "protein": 22,
+    "carbs": 55,
+    "fiber": 8,
+    "fat": 13,
+    "servingSizeGrams": 590,
+    "prepTimeMinutes": 40,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7919_g05_cremige_polenta_brokkoli_kirschtomaten_mozzarella.jpg",
+    "ingredients": [
+      {
+        "name": "Polenta (Maisgrieß)",
+        "amount": "60 g"
+      },
+      {
+        "name": "Gemüsebrühe",
+        "amount": "210 ml"
+      },
+      {
+        "name": "Brokkoli",
+        "amount": "150 g"
+      },
+      {
+        "name": "Kirschtomaten",
+        "amount": "100 g"
+      },
+      {
+        "name": "Mozzarella",
+        "amount": "1/2 Kugel"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Basilikum (frisch)",
+        "amount": "einige Blätter"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Polenta mit der Gemüsebrühe und etwas Salz im Reiskocher glatt rühren, den Reiskocher schließen und alles mit dem Programm für Porridge garen, dabei nach 10 Minuten einmal umrühren.",
+      "Brokkoli in Röschen teilen und Kirschtomaten halbieren, beides in den Dampfaufsatz legen und für die letzten 10 Minuten auf dem Reiskocher mitgaren.",
+      "Mozzarella in Stücke zupfen und die Polenta mit Olivenöl und Pfeffer cremig rühren.",
+      "Polenta in eine Schale geben, mit Brokkoli, Kirschtomaten und Mozzarella belegen und mit Basilikum bestreuen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "glutenfrei"
+    ],
+    "allergens": [
+      "milch"
+    ],
+    "appliances": [
+      "rice_cooker"
+    ]
+  },
+  {
+    "id": "rec_7920",
+    "title": "Gedämpfte Hähnchenbrust aus dem Dampfgarer mit Brokkoli, Süßkartoffel und Erdnuss-Limetten-Sauce",
+    "calories": 490,
+    "protein": 47,
+    "carbs": 49,
+    "fiber": 12,
+    "fat": 11,
+    "servingSizeGrams": 565,
+    "prepTimeMinutes": 35,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7920_g05_gedaempfte_haehnchenbrust_brokkoli_suesskartoffel_erdnuss.jpg",
+    "ingredients": [
+      {
+        "name": "Hähnchenbrust",
+        "amount": "150 g"
+      },
+      {
+        "name": "Süßkartoffel",
+        "amount": "1 mittelgroße"
+      },
+      {
+        "name": "Brokkoli",
+        "amount": "150 g"
+      },
+      {
+        "name": "Erdnussmus",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Limettensaft",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Tamari (glutenfrei)",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Wasser",
+        "amount": "20 ml"
+      },
+      {
+        "name": "Koriander (frisch)",
+        "amount": "1 EL, gehackt"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Süßkartoffel schälen, in Würfel schneiden und im Dampfgarer 8 Minuten dämpfen.",
+      "Hähnchenbrust salzen und pfeffern, mit den Brokkoliröschen dazulegen und alles weitere 14 Minuten im Dampfgarer garen, bis das Hähnchen durch ist.",
+      "Erdnussmus mit Limettensaft, Tamari und dem Wasser zu einer glatten Sauce verrühren.",
+      "Hähnchen in Scheiben schneiden, mit Süßkartoffel und Brokkoli anrichten, mit der Sauce beträufeln und mit Koriander bestreuen."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "ballaststoffreich"
+    ],
+    "allergens": [
+      "erdnuss",
+      "soja"
+    ],
+    "appliances": [
+      "rice_cooker"
+    ]
+  },
+  {
+    "id": "rec_7921",
+    "title": "Puten-Spinat-Röllchen aus dem Dampfgarer mit Möhren und Buchweizen",
+    "calories": 520,
+    "protein": 54,
+    "carbs": 53,
+    "fiber": 12,
+    "fat": 9,
+    "servingSizeGrams": 595,
+    "prepTimeMinutes": 45,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7921_g05_puten_spinat_roellchen_dampfgarer_moehren_buchweizen.jpg",
+    "ingredients": [
+      {
+        "name": "Buchweizen",
+        "amount": "60 g"
+      },
+      {
+        "name": "Wasser",
+        "amount": "90 ml"
+      },
+      {
+        "name": "Putenbrust (dünne Schnitzel)",
+        "amount": "140 g"
+      },
+      {
+        "name": "Spinat",
+        "amount": "60 g"
+      },
+      {
+        "name": "Möhren",
+        "amount": "150 g"
+      },
+      {
+        "name": "Skyr",
+        "amount": "4 EL"
+      },
+      {
+        "name": "Senf (mittelscharf)",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Petersilie (frisch)",
+        "amount": "1 EL, gehackt"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Buchweizen abspülen und mit Wasser und etwas Salz in die Reisschale des Dampfgarers geben und im Dampfgarer 20 Minuten garen.",
+      "Putenschnitzel salzen und pfeffern, dünn mit Senf bestreichen, mit Spinatblättern belegen, aufrollen und mit Holzspießchen fixieren.",
+      "Möhren in Scheiben schneiden und mit den Röllchen für die letzten 14 Minuten in den Dampfgarer legen und gar dämpfen.",
+      "Skyr mit gehackter Petersilie und Salz verrühren, den Buchweizen mit Olivenöl mischen und alles mit den aufgeschnittenen Röllchen und Möhren anrichten."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "high-protein",
+      "ballaststoffreich",
+      "mediterran",
+      "low-gi"
+    ],
+    "allergens": [
+      "milch",
+      "senf",
+      "sulfite"
+    ],
+    "appliances": [
+      "rice_cooker"
+    ]
+  },
+  {
+    "id": "rec_7922",
+    "title": "Hähnchen-Wirsing-Päckchen aus dem Dampfgarer mit Kartoffeln und Paprika-Skyr",
+    "calories": 395,
+    "protein": 49,
+    "carbs": 40,
+    "fiber": 10,
+    "fat": 3,
+    "servingSizeGrams": 605,
+    "prepTimeMinutes": 45,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7922_g05_haehnchen_wirsing_paeckchen_kartoffeln_paprika_skyr.jpg",
+    "ingredients": [
+      {
+        "name": "Wirsing",
+        "amount": "4 große Blätter"
+      },
+      {
+        "name": "Hähnchenbrust",
+        "amount": "140 g"
+      },
+      {
+        "name": "Möhren",
+        "amount": "1 kleine"
+      },
+      {
+        "name": "Kartoffeln (festkochend)",
+        "amount": "2 mittelgroße"
+      },
+      {
+        "name": "Skyr",
+        "amount": "4 EL"
+      },
+      {
+        "name": "Paprikapulver (edelsüß)",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Schnittlauch (frisch)",
+        "amount": "1 EL, in Röllchen"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Kartoffeln schälen, halbieren und im Dampfgarer 10 Minuten dämpfen, die Wirsingblätter für die letzten 3 Minuten dazulegen.",
+      "Hähnchenbrust in Streifen schneiden, Möhren fein raspeln und beides mit Salz, Pfeffer und der Hälfte des Paprikapulvers mischen.",
+      "Die Füllung auf die Wirsingblätter verteilen, zu Päckchen falten und neben den Kartoffeln weitere 15 Minuten im Dampfgarer garen.",
+      "Skyr mit dem restlichen Paprikapulver und Salz verrühren und mit den Wirsingpäckchen und Kartoffeln anrichten, mit Schnittlauch bestreuen."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "high-protein",
+      "ballaststoffreich",
+      "volumenreich"
+    ],
+    "allergens": [
+      "milch"
+    ],
+    "appliances": [
+      "rice_cooker"
+    ]
+  },
+  {
+    "id": "rec_7923",
+    "title": "Perlenbällchen aus dem Dampfgarer – Rinderhackbällchen im Klebreismantel mit Pak Choi und Ingwer-Dip",
+    "calories": 460,
+    "protein": 37,
+    "carbs": 58,
+    "fiber": 3,
+    "fat": 9,
+    "servingSizeGrams": 475,
+    "prepTimeMinutes": 60,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7923_g05_perlenbaellchen_rinderhack_klebreis_pak_choi_ingwer_dip.jpg",
+    "ingredients": [
+      {
+        "name": "Klebreis",
+        "amount": "60 g"
+      },
+      {
+        "name": "Wasser",
+        "amount": "70 ml"
+      },
+      {
+        "name": "Rinderhackfleisch",
+        "amount": "130 g"
+      },
+      {
+        "name": "Ingwer (frisch)",
+        "amount": "2 cm"
+      },
+      {
+        "name": "Frühlingszwiebel",
+        "amount": "1 Stange"
+      },
+      {
+        "name": "Tamari (glutenfrei)",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Speisestärke",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Pak Choi",
+        "amount": "1 Kopf"
+      },
+      {
+        "name": "Reisessig",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Sesamöl (geröstet)",
+        "amount": "1/2 TL"
+      }
+    ],
+    "instructions": [
+      "Klebreis abspülen und im Wasser 30 Minuten einweichen lassen, bis er das Wasser aufgenommen hat.",
+      "Rinderhackfleisch mit der Hälfte des fein geriebenen Ingwers, der Hälfte der Frühlingszwiebel in feinen Ringen, der Hälfte der Tamari und der Speisestärke verkneten und zu 8 Bällchen formen.",
+      "Die Bällchen im eingeweichten Klebreis wälzen, mit etwas Abstand in den Dampfgarer setzen und 25 Minuten im Dampfgarer garen, den Pak Choi für die letzten 6 Minuten dazulegen.",
+      "Restlichen Ingwer und restliche Tamari mit Reisessig und Sesamöl zu einem Dip verrühren und mit den Perlenbällchen, Pak Choi und der restlichen Frühlingszwiebel servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein"
+    ],
+    "allergens": [
+      "sesam",
+      "soja",
+      "sulfite"
+    ],
+    "appliances": [
+      "rice_cooker"
+    ]
+  },
+  {
+    "id": "rec_7924",
+    "title": "Ras-el-Hanout-Reis aus dem Reiskocher mit Kabeljau, Kichererbsen, Paprika und Zitrone",
+    "calories": 565,
+    "protein": 39,
+    "carbs": 70,
+    "fiber": 10,
+    "fat": 15,
+    "servingSizeGrams": 620,
+    "prepTimeMinutes": 40,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7924_g05_ras_el_hanout_reis_kabeljau_kichererbsen_paprika.jpg",
+    "ingredients": [
+      {
+        "name": "Basmatireis",
+        "amount": "55 g"
+      },
+      {
+        "name": "Wasser",
+        "amount": "110 ml"
+      },
+      {
+        "name": "Tomate",
+        "amount": "1 mittelgroße"
+      },
+      {
+        "name": "Paprika (rot)",
+        "amount": "1/2"
+      },
+      {
+        "name": "Kichererbsen (abgetropft)",
+        "amount": "100 g"
+      },
+      {
+        "name": "Knoblauch",
+        "amount": "1 Zehe"
+      },
+      {
+        "name": "Ras el Hanout",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Kabeljaufilet",
+        "amount": "140 g"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Koriander (frisch)",
+        "amount": "1 EL, gehackt"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Basmatireis kalt abspülen und mit Wasser, gewürfelter Tomate und Paprika, Kichererbsen, gehacktem Knoblauch, Ras el Hanout, Olivenöl und etwas Salz in den Reiskocher geben.",
+      "Den Reiskocher schließen und das Reisprogramm starten.",
+      "Etwa 10 Minuten vor Ende der Garzeit das gesalzene Kabeljaufilet auf den Reis legen und im geschlossenen Reiskocher fertig garen.",
+      "Den Kabeljau in große Stücke teilen, mit dem Reis anrichten, mit Zitronensaft beträufeln und mit Koriander bestreuen."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "ballaststoffreich",
+      "mediterran",
+      "pescetarisch"
+    ],
+    "allergens": [
+      "fisch"
+    ],
+    "appliances": [
+      "rice_cooker"
+    ]
+  },
+  {
+    "id": "rec_7925",
+    "title": "Kimchi-Bap aus dem Reiskocher mit Hähnchenbrust, Zucchini, Ei und Sesam-Würzsauce",
+    "calories": 505,
+    "protein": 39,
+    "carbs": 57,
+    "fiber": 4,
+    "fat": 12,
+    "servingSizeGrams": 560,
+    "prepTimeMinutes": 40,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7925_g05_kimchi_bap_haehnchenbrust_zucchini_ei_sesam.jpg",
+    "ingredients": [
+      {
+        "name": "Sushireis",
+        "amount": "65 g"
+      },
+      {
+        "name": "Wasser",
+        "amount": "120 ml"
+      },
+      {
+        "name": "Kimchi",
+        "amount": "80 g"
+      },
+      {
+        "name": "Hähnchenbrust",
+        "amount": "100 g"
+      },
+      {
+        "name": "Zucchini",
+        "amount": "1/2"
+      },
+      {
+        "name": "Eier",
+        "amount": "1 Stück (Größe M)"
+      },
+      {
+        "name": "Tamari (glutenfrei)",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Frühlingszwiebel",
+        "amount": "1 Stange"
+      },
+      {
+        "name": "Sesamöl (geröstet)",
+        "amount": "1/2 TL"
+      },
+      {
+        "name": "Sesam",
+        "amount": "1 TL"
+      }
+    ],
+    "instructions": [
+      "Sushireis kalt abspülen und mit dem Wasser in den Reiskocher geben, Kimchi grob hacken und auf dem Reis verteilen.",
+      "Hähnchenbrust in dünne Streifen schneiden, Zucchini in Halbmonde schneiden, beides salzen und auf dem Kimchi verteilen.",
+      "Das Ei in den Dampfaufsatz legen, auf den Reiskocher setzen und alles im geschlossenen Reiskocher mit dem Reisprogramm garen.",
+      "Tamari mit Frühlingszwiebel in feinen Ringen, Sesamöl und Sesam zu einer Würzsauce verrühren.",
+      "Den Kimchi-Reis locker vermischen, in eine Schale füllen, das gepellte und halbierte Ei daraufsetzen und mit der Würzsauce beträufeln."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein"
+    ],
+    "allergens": [
+      "ei",
+      "sesam",
+      "soja"
+    ],
+    "appliances": [
+      "rice_cooker"
+    ]
+  },
+  {
+    "id": "rec_7926",
+    "title": "Gedämpfte Aubergine aus dem Dampfgarer mit Sesam-Knoblauch-Sauce, Edamame und Jasminreis",
+    "calories": 520,
+    "protein": 22,
+    "carbs": 72,
+    "fiber": 14,
+    "fat": 14,
+    "servingSizeGrams": 610,
+    "prepTimeMinutes": 40,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7926_g05_gedaempfte_aubergine_sesam_knoblauch_edamame_jasminreis.jpg",
+    "ingredients": [
+      {
+        "name": "Jasminreis",
+        "amount": "65 g"
+      },
+      {
+        "name": "Wasser",
+        "amount": "130 ml"
+      },
+      {
+        "name": "Aubergine",
+        "amount": "1 mittelgroße"
+      },
+      {
+        "name": "Edamame (geschält, TK)",
+        "amount": "100g"
+      },
+      {
+        "name": "Knoblauch",
+        "amount": "1 Zehe"
+      },
+      {
+        "name": "Chili (rot)",
+        "amount": "1/2 Schote"
+      },
+      {
+        "name": "Tamari (glutenfrei)",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Reisessig",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Ahornsirup",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Sesamöl (geröstet)",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Sesam",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Frühlingszwiebel",
+        "amount": "1 Stange"
+      }
+    ],
+    "instructions": [
+      "Jasminreis kalt abspülen und mit Wasser in die Reisschale des Dampfgarers geben und im Dampfgarer 25 Minuten garen.",
+      "Aubergine längs vierteln und in fingerlange Stücke schneiden, mit den Edamame für die letzten 12 Minuten in den Dampfgarer legen und weich dämpfen.",
+      "Knoblauch und Chili fein hacken und mit Tamari, Reisessig, Ahornsirup, Sesamöl und Sesam zu einer Sauce verrühren.",
+      "Aubergine mit der Sauce übergießen und mit Reis und Edamame anrichten, mit Frühlingszwiebel in Ringen bestreuen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "glutenfrei",
+      "laktosefrei",
+      "ballaststoffreich"
+    ],
+    "allergens": [
+      "soja",
+      "sesam",
+      "sulfite"
+    ],
+    "appliances": [
+      "rice_cooker"
+    ]
+  },
+  {
+    "id": "rec_7927",
+    "title": "Heilbutt aus dem Dampfgarer mit Miso-Ingwer-Glasur, Sushireis und Gurken-Rettich-Salat",
+    "calories": 475,
+    "protein": 36,
+    "carbs": 69,
+    "fiber": 4,
+    "fat": 5,
+    "servingSizeGrams": 580,
+    "prepTimeMinutes": 40,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7927_g05_heilbutt_dampfgarer_miso_ingwer_sushireis_gurken_rettich.jpg",
+    "ingredients": [
+      {
+        "name": "Sushireis",
+        "amount": "70 g"
+      },
+      {
+        "name": "Wasser",
+        "amount": "120 ml"
+      },
+      {
+        "name": "Heilbuttfilet",
+        "amount": "150 g"
+      },
+      {
+        "name": "Miso (hell)",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Ingwer (frisch)",
+        "amount": "1 cm"
+      },
+      {
+        "name": "Ahornsirup",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Gurke",
+        "amount": "1/3 Gurke"
+      },
+      {
+        "name": "Rettich",
+        "amount": "80 g"
+      },
+      {
+        "name": "Reisessig",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Sesam",
+        "amount": "1 TL"
+      }
+    ],
+    "instructions": [
+      "Sushireis kalt abspülen, bis er nicht mehr trüb ist, mit Wasser in die Reisschale des Dampfgarers geben und im Dampfgarer 25 Minuten garen.",
+      "Miso mit fein geriebenem Ingwer und Ahornsirup verrühren und das Heilbuttfilet damit bestreichen.",
+      "Den Fisch auf einem Stück Backpapier für die letzten 10 Minuten in den Dampfgarer legen und gar dämpfen.",
+      "Gurke und Rettich in dünne Scheiben hobeln und mit Reisessig und etwas Salz mischen, Heilbutt mit Reis und Salat anrichten und mit Sesam bestreuen."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "pescetarisch"
+    ],
+    "allergens": [
+      "fisch",
+      "soja",
+      "sesam",
+      "sulfite"
+    ],
+    "appliances": [
+      "rice_cooker"
+    ]
+  },
+  {
+    "id": "rec_7928",
+    "title": "Sekihan-Art Adzuki-Reis aus dem Reiskocher mit Sesam-Spinat und Tofu",
+    "calories": 630,
+    "protein": 35,
+    "carbs": 77,
+    "fiber": 14,
+    "fat": 17,
+    "servingSizeGrams": 575,
+    "prepTimeMinutes": 40,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7928_g05_sekihan_adzuki_reis_sesam_spinat_tofu.jpg",
+    "ingredients": [
+      {
+        "name": "Klebreis",
+        "amount": "40 g"
+      },
+      {
+        "name": "Sushireis",
+        "amount": "30 g"
+      },
+      {
+        "name": "Wasser",
+        "amount": "110 ml"
+      },
+      {
+        "name": "Adzukibohnen (abgetropft)",
+        "amount": "100 g"
+      },
+      {
+        "name": "Tofu (natur, fest)",
+        "amount": "120g"
+      },
+      {
+        "name": "Tamari (glutenfrei)",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Spinat",
+        "amount": "150 g"
+      },
+      {
+        "name": "Sesam",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Sesamöl (geröstet)",
+        "amount": "1/2 TL"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Klebreis und Sushireis zusammen kalt abspülen und mit Wasser und etwas Salz in den Reiskocher geben, die Adzukibohnen unterrühren.",
+      "Tofu in Würfel schneiden, mit der Hälfte der Tamari mischen und auf dem Reis verteilen.",
+      "Den Reiskocher schließen und alles mit dem Reisprogramm garen, den Spinat für die letzten 5 Minuten in den Dampfaufsatz legen und auf dem Reiskocher mitgaren.",
+      "Spinat leicht ausdrücken und mit der restlichen Tamari, Sesamöl und der Hälfte des Sesams mischen, den Adzuki-Reis mit dem restlichen Sesam bestreuen und mit Spinat und Tofu anrichten."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "ballaststoffreich"
+    ],
+    "allergens": [
+      "soja",
+      "sesam"
+    ],
+    "appliances": [
+      "rice_cooker"
+    ]
+  },
+  {
+    "id": "rec_7929",
+    "title": "Gedämpftes Eier-Gemüse-Omelett aus dem Reiskocher mit Paprika, Erbsen, Feta und Basmatireis",
+    "calories": 555,
+    "protein": 29,
+    "carbs": 54,
+    "fiber": 6,
+    "fat": 23,
+    "servingSizeGrams": 480,
+    "prepTimeMinutes": 40,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_7929_g05_gedaempftes_eier_gemuese_omelett_paprika_erbsen_feta.jpg",
+    "ingredients": [
+      {
+        "name": "Basmatireis",
+        "amount": "55 g"
+      },
+      {
+        "name": "Wasser",
+        "amount": "110 ml"
+      },
+      {
+        "name": "Eier",
+        "amount": "2 Stück (Größe M)"
+      },
+      {
+        "name": "Paprika (rot)",
+        "amount": "1/2"
+      },
+      {
+        "name": "Erbsen (TK)",
+        "amount": "60 g"
+      },
+      {
+        "name": "Feta",
+        "amount": "40 g"
+      },
+      {
+        "name": "Frühlingszwiebel",
+        "amount": "1 Stange"
+      },
+      {
+        "name": "Rapsöl",
+        "amount": "1/2 TL"
+      },
+      {
+        "name": "Schnittlauch (frisch)",
+        "amount": "1 EL, in Röllchen"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Basmatireis kalt abspülen und mit Wasser und etwas Salz in den Reiskocher geben, den Reiskocher schließen und das Reisprogramm starten.",
+      "Eier mit Salz und Pfeffer verquirlen, Paprika fein würfeln, Frühlingszwiebel in Ringe schneiden und mit den Erbsen und dem zerbröckelten Feta unter die Eier rühren.",
+      "Eine kleine hitzefeste Schale mit dem Rapsöl ausstreichen, die Eiermasse hineingießen, die Schale etwa 15 Minuten vor Ende der Garzeit in den Dampfaufsatz stellen und das Omelett im geschlossenen Reiskocher stocken lassen.",
+      "Das Omelett aus der Schale lösen, in Stücke schneiden, mit dem Reis anrichten und mit Schnittlauch bestreuen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "glutenfrei"
+    ],
+    "allergens": [
+      "milch",
+      "ei"
+    ],
+    "appliances": [
+      "rice_cooker"
+    ]
   }
 ]
