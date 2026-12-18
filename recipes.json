@@ -616755,5 +616755,3681 @@
     "appliances": [
       "microwave"
     ]
+  },
+  {
+    "id": "rec_8430",
+    "title": "Klare Hähnchen-Spargel-Suppe mit Reisnudeln und Schnittlauch",
+    "calories": 235,
+    "protein": 27,
+    "carbs": 25,
+    "fiber": 3,
+    "fat": 2,
+    "servingSizeGrams": 540,
+    "prepTimeMinutes": 11,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8430_p003_klare_haehnchen_spargel_suppe_reisnudeln.jpg",
+    "ingredients": [
+      {
+        "name": "Gemüsebrühe",
+        "amount": "300 ml"
+      },
+      {
+        "name": "Hähnchenbrust",
+        "amount": "95 g"
+      },
+      {
+        "name": "Spargel (grün)",
+        "amount": "110 g"
+      },
+      {
+        "name": "Reisnudeln",
+        "amount": "25 g"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Schnittlauch",
+        "amount": "½ Bund"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Grünen Spargel an den Enden kürzen und in feine Stücke schneiden, Hähnchenbrust klein würfeln und Schnittlauch in Röllchen schneiden.",
+      "Reisnudeln, Spargelstücke und Gemüsebrühe in eine große mikrowellengeeignete Schüssel geben und abgedeckt 4 Minuten bei 800 Watt in der Mikrowelle garen.",
+      "Hähnchenwürfel, Salz und Pfeffer unterheben und abgedeckt weitere 3 Minuten bei 800 Watt in der Mikrowelle durchgaren.",
+      "Mit Zitronensaft abschmecken und mit Schnittlauchröllchen bestreut heiß servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "kalorienarm",
+      "volumenreich"
+    ],
+    "allergens": [],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_8431",
+    "title": "Kohlrabi-Kartoffel-Suppe mit Hüttenkäse und Dill",
+    "calories": 225,
+    "protein": 17,
+    "carbs": 25,
+    "fiber": 7,
+    "fat": 6,
+    "servingSizeGrams": 610,
+    "prepTimeMinutes": 13,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8431_p003_kohlrabi_kartoffel_suppe_huettenkaese_dill.jpg",
+    "ingredients": [
+      {
+        "name": "Gemüsebrühe",
+        "amount": "300 ml"
+      },
+      {
+        "name": "Kohlrabi",
+        "amount": "140 g"
+      },
+      {
+        "name": "Kartoffel",
+        "amount": "100 g"
+      },
+      {
+        "name": "Hüttenkäse",
+        "amount": "90 g"
+      },
+      {
+        "name": "Rapsöl",
+        "amount": "4 g"
+      },
+      {
+        "name": "Dill",
+        "amount": "einige Zweige"
+      },
+      {
+        "name": "Muskat, Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Kohlrabi und Kartoffel schälen und sehr klein würfeln, Dill fein hacken.",
+      "Kohlrabi, Kartoffelwürfel, Gemüsebrühe, Rapsöl, Muskat, Salz und Pfeffer in einer mikrowellengeeigneten Schüssel mischen.",
+      "Abgedeckt 7 Minuten bei 800 Watt in der Mikrowelle garen, dabei einmal umrühren, bis das Gemüse weich ist.",
+      "Hüttenkäse in die Mitte löffeln und mit frischem Dill bestreut heiß servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "glutenfrei",
+      "kalorienarm"
+    ],
+    "allergens": [
+      "milch"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_8432",
+    "title": "Mangold-Weiße-Bohnen-Suppe mit Tomatenmark und Oregano",
+    "calories": 220,
+    "protein": 14,
+    "carbs": 25,
+    "fiber": 10,
+    "fat": 6,
+    "servingSizeGrams": 530,
+    "prepTimeMinutes": 11,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8432_p003_mangold_weisse_bohnen_suppe_oregano.jpg",
+    "ingredients": [
+      {
+        "name": "Gemüsebrühe",
+        "amount": "280 ml"
+      },
+      {
+        "name": "Weiße Bohnen (Dose)",
+        "amount": "140 g"
+      },
+      {
+        "name": "Mangold",
+        "amount": "110 g"
+      },
+      {
+        "name": "Tomatenmark",
+        "amount": "1½ EL"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Oregano, Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Mangold gründlich waschen, Stiele fein würfeln, Blätter in Streifen schneiden und weiße Bohnen abspülen.",
+      "Gemüsebrühe, Tomatenmark, Olivenöl, Oregano, Salz und Pfeffer in einer mikrowellengeeigneten Schüssel glatt rühren, Mangoldstiele und weiße Bohnen unterheben.",
+      "Abgedeckt 5 Minuten bei 800 Watt in der Mikrowelle garen, dann Mangoldblätter unterheben und weitere 2 Minuten bei 800 Watt erwärmen.",
+      "Mit Zitronensaft abschmecken und heiß servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "glutenfrei",
+      "laktosefrei",
+      "kalorienarm",
+      "ballaststoffreich",
+      "mediterran",
+      "low-gi",
+      "volumenreich"
+    ],
+    "allergens": [],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_8433",
+    "title": "Klare Kabeljau-Lauch-Suppe mit Karotte und Petersilie",
+    "calories": 220,
+    "protein": 27,
+    "carbs": 10,
+    "fiber": 5,
+    "fat": 7,
+    "servingSizeGrams": 590,
+    "prepTimeMinutes": 11,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8433_p003_klare_kabeljau_lauch_suppe_karotte.jpg",
+    "ingredients": [
+      {
+        "name": "Gemüsebrühe",
+        "amount": "280 ml"
+      },
+      {
+        "name": "Kabeljaufilet",
+        "amount": "130 g"
+      },
+      {
+        "name": "Lauch",
+        "amount": "100 g"
+      },
+      {
+        "name": "Karotte",
+        "amount": "70 g"
+      },
+      {
+        "name": "Rapsöl",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Petersilie",
+        "amount": "einige Zweige"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Lauch gründlich waschen und in feine Ringe schneiden, Karotte sehr dünn scheibeln und Kabeljaufilet in mundgerechte Würfel teilen.",
+      "Lauch, Karotte, Gemüsebrühe, Rapsöl, Salz und Pfeffer in einer mikrowellengeeigneten Schüssel mischen und abgedeckt 5 Minuten bei 800 Watt in der Mikrowelle garen.",
+      "Kabeljauwürfel einlegen und abgedeckt weitere 2 Minuten bei 600 Watt in der Mikrowelle sanft gar ziehen lassen.",
+      "Mit Zitronensaft abschmecken und mit gehackter Petersilie bestreut servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "kalorienarm",
+      "low-carb",
+      "pescetarisch",
+      "volumenreich"
+    ],
+    "allergens": [
+      "fisch"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_8434",
+    "title": "Puten-Blumenkohl-Suppe mit Erbsen und Muskat",
+    "calories": 245,
+    "protein": 33,
+    "carbs": 11,
+    "fiber": 7,
+    "fat": 6,
+    "servingSizeGrams": 590,
+    "prepTimeMinutes": 12,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8434_p003_puten_blumenkohl_suppe_erbsen_muskat.jpg",
+    "ingredients": [
+      {
+        "name": "Gemüsebrühe",
+        "amount": "280 ml"
+      },
+      {
+        "name": "Putenbrust",
+        "amount": "105 g"
+      },
+      {
+        "name": "Blumenkohl",
+        "amount": "130 g"
+      },
+      {
+        "name": "Erbsen (TK)",
+        "amount": "70 g"
+      },
+      {
+        "name": "Rapsöl",
+        "amount": "4 g"
+      },
+      {
+        "name": "Petersilie",
+        "amount": "einige Zweige"
+      },
+      {
+        "name": "Muskat, Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Blumenkohl in sehr kleine Röschen teilen und Putenbrust fein würfeln.",
+      "Blumenkohl, Erbsen, Gemüsebrühe, Rapsöl, Muskat, Salz und Pfeffer in einer mikrowellengeeigneten Schüssel mischen und abgedeckt 5 Minuten bei 800 Watt in der Mikrowelle garen.",
+      "Putenwürfel unterheben und abgedeckt weitere 3 Minuten bei 800 Watt in der Mikrowelle durchgaren.",
+      "Kurz durchrühren und mit gehackter Petersilie bestreut heiß servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "kalorienarm",
+      "low-carb",
+      "volumenreich"
+    ],
+    "allergens": [],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_8435",
+    "title": "Würzige Chinakohl-Shiitake-Brühe mit Tofu und Reisessig",
+    "calories": 250,
+    "protein": 21,
+    "carbs": 12,
+    "fiber": 5,
+    "fat": 13,
+    "servingSizeGrams": 630,
+    "prepTimeMinutes": 11,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8435_p003_chinakohl_shiitake_bruehe_tofu_reisessig.jpg",
+    "ingredients": [
+      {
+        "name": "Gemüsebrühe",
+        "amount": "300 ml"
+      },
+      {
+        "name": "Tofu (natur)",
+        "amount": "120 g"
+      },
+      {
+        "name": "Chinakohl",
+        "amount": "120 g"
+      },
+      {
+        "name": "Shiitake",
+        "amount": "65 g"
+      },
+      {
+        "name": "Sojasauce",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Reisessig",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Sesamöl",
+        "amount": "4 g"
+      },
+      {
+        "name": "Frühlingszwiebel",
+        "amount": "1 Stängel"
+      }
+    ],
+    "instructions": [
+      "Chinakohl in Streifen, Shiitake in dünne Scheiben, Tofu in Würfel und Frühlingszwiebel in Ringe schneiden.",
+      "Chinakohl, Shiitake, Sojasauce, Reisessig, Sesamöl und Gemüsebrühe in einer großen mikrowellengeeigneten Schüssel mischen und abgedeckt 5 Minuten bei 800 Watt in der Mikrowelle garen.",
+      "Tofuwürfel einlegen und abgedeckt weitere 2 Minuten bei 800 Watt in der Mikrowelle erwärmen.",
+      "Mit Frühlingszwiebelringen bestreut heiß servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "laktosefrei",
+      "kalorienarm",
+      "low-carb",
+      "volumenreich"
+    ],
+    "allergens": [
+      "gluten",
+      "soja",
+      "sesam",
+      "sulfite"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_8436",
+    "title": "Spinat-Ei-Suppe mit Basmatireis und Zitrone",
+    "calories": 285,
+    "protein": 20,
+    "carbs": 23,
+    "fiber": 2,
+    "fat": 11,
+    "servingSizeGrams": 525,
+    "prepTimeMinutes": 11,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8436_p003_spinat_ei_suppe_basmati_zitrone.jpg",
+    "ingredients": [
+      {
+        "name": "Gemüsebrühe",
+        "amount": "300 ml"
+      },
+      {
+        "name": "Ei",
+        "amount": "2 Stück"
+      },
+      {
+        "name": "Spinat",
+        "amount": "90 g"
+      },
+      {
+        "name": "Basmatireis",
+        "amount": "25 g"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "12 g"
+      },
+      {
+        "name": "Muskat, Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Basmatireis abspülen, Spinat grob hacken und die Eier in einer Tasse mit Salz, Pfeffer und Muskat verquirlen.",
+      "Basmatireis und Gemüsebrühe in eine große mikrowellengeeignete Schüssel geben und abgedeckt 6 Minuten bei 800 Watt in der Mikrowelle garen.",
+      "Spinat unter die heiße Brühe rühren, die verquirlten Eier langsam einfließen lassen und vorsichtig durchziehen.",
+      "Abgedeckt 1 Minute bei 600 Watt in der Mikrowelle stocken lassen, mit Zitronensaft abschmecken und sofort servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "glutenfrei",
+      "laktosefrei",
+      "kalorienarm",
+      "volumenreich"
+    ],
+    "allergens": [
+      "ei"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_8437",
+    "title": "Spitzkohl-Linsen-Suppe mit Staudensellerie und Majoran",
+    "calories": 265,
+    "protein": 12,
+    "carbs": 30,
+    "fiber": 11,
+    "fat": 8,
+    "servingSizeGrams": 610,
+    "prepTimeMinutes": 11,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8437_p003_spitzkohl_linsen_suppe_sellerie_majoran.jpg",
+    "ingredients": [
+      {
+        "name": "Gemüsebrühe",
+        "amount": "280 ml"
+      },
+      {
+        "name": "Linsen (gegart, Dose)",
+        "amount": "100 g"
+      },
+      {
+        "name": "Kartoffel",
+        "amount": "65 g"
+      },
+      {
+        "name": "Spitzkohl",
+        "amount": "110 g"
+      },
+      {
+        "name": "Staudensellerie",
+        "amount": "65 g"
+      },
+      {
+        "name": "Apfelessig",
+        "amount": "8 g"
+      },
+      {
+        "name": "Rapsöl",
+        "amount": "7 g"
+      },
+      {
+        "name": "Majoran, Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Kartoffel schälen und sehr klein würfeln, Spitzkohl in feine Streifen und Staudensellerie in dünne Scheiben schneiden, Linsen abspülen.",
+      "Kartoffelwürfel, Spitzkohl, Staudensellerie, Linsen, Gemüsebrühe, Rapsöl, Majoran, Salz und Pfeffer in einer mikrowellengeeigneten Schüssel mischen.",
+      "Abgedeckt 6 Minuten bei 800 Watt in der Mikrowelle garen, bis der Kohl weich ist.",
+      "Mit Apfelessig abschmecken und heiß servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "glutenfrei",
+      "laktosefrei",
+      "kalorienarm",
+      "ballaststoffreich",
+      "volumenreich"
+    ],
+    "allergens": [
+      "sellerie",
+      "sulfite"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_8438",
+    "title": "Garnelen-Fenchel-Tomaten-Suppe mit Oliven und Basilikum",
+    "calories": 220,
+    "protein": 24,
+    "carbs": 10,
+    "fiber": 5,
+    "fat": 8,
+    "servingSizeGrams": 570,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8438_p003_garnelen_fenchel_tomaten_suppe_oliven.jpg",
+    "ingredients": [
+      {
+        "name": "Gemüsebrühe",
+        "amount": "240 ml"
+      },
+      {
+        "name": "Passierte Tomaten",
+        "amount": "110 g"
+      },
+      {
+        "name": "Garnelen (geschält)",
+        "amount": "115 g"
+      },
+      {
+        "name": "Fenchel",
+        "amount": "90 g"
+      },
+      {
+        "name": "Oliven (schwarz)",
+        "amount": "18 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "4 g"
+      },
+      {
+        "name": "Basilikum",
+        "amount": "einige Blätter"
+      },
+      {
+        "name": "Oregano, Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Fenchel in sehr feine Streifen und Oliven in Ringe schneiden, Basilikum in Streifen schneiden.",
+      "Fenchel, Oliven, passierte Tomaten, Gemüsebrühe, Olivenöl, Oregano, Salz und Pfeffer in einer mikrowellengeeigneten Schüssel mischen und abgedeckt 5 Minuten bei 800 Watt in der Mikrowelle garen.",
+      "Garnelen einlegen und abgedeckt weitere 2 Minuten bei 800 Watt in der Mikrowelle garen, bis sie rosa sind.",
+      "Mit frischem Basilikum bestreut heiß servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "kalorienarm",
+      "low-carb",
+      "mediterran",
+      "pescetarisch",
+      "volumenreich",
+      "quick-win"
+    ],
+    "allergens": [
+      "krebstiere",
+      "sulfite"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_8439",
+    "title": "Hirse-Wirsing-Suppe mit Karotte, Majoran und Hefeflocken",
+    "calories": 265,
+    "protein": 13,
+    "carbs": 35,
+    "fiber": 9,
+    "fat": 8,
+    "servingSizeGrams": 505,
+    "prepTimeMinutes": 13,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8439_p003_hirse_wirsing_suppe_karotte_hefeflocken.jpg",
+    "ingredients": [
+      {
+        "name": "Gemüsebrühe",
+        "amount": "300 ml"
+      },
+      {
+        "name": "Hirse",
+        "amount": "35 g"
+      },
+      {
+        "name": "Wirsing",
+        "amount": "110 g"
+      },
+      {
+        "name": "Karotte",
+        "amount": "70 g"
+      },
+      {
+        "name": "Rapsöl",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Hefeflocken",
+        "amount": "8 g"
+      },
+      {
+        "name": "Schnittlauch",
+        "amount": "½ Bund"
+      },
+      {
+        "name": "Majoran, Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Hirse heiß abspülen, Wirsing in feine Streifen und Karotte in sehr kleine Würfel schneiden, Schnittlauch fein schneiden.",
+      "Hirse, Wirsing, Karotte, Gemüsebrühe, Rapsöl, Majoran, Salz und Pfeffer in einer großen mikrowellengeeigneten Schüssel mischen.",
+      "Abgedeckt 8 Minuten bei 800 Watt in der Mikrowelle garen, dabei einmal umrühren, bis die Hirse weich ist.",
+      "Hefeflocken unterrühren und mit Schnittlauchröllchen bestreut servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "glutenfrei",
+      "laktosefrei",
+      "kalorienarm",
+      "volumenreich"
+    ],
+    "allergens": [],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_8440",
+    "title": "Gedämpftes Heilbuttfilet auf Brokkoli und Karotte mit Dill",
+    "calories": 245,
+    "protein": 31,
+    "carbs": 11,
+    "fiber": 6,
+    "fat": 8,
+    "servingSizeGrams": 395,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8440_p003_heilbuttfilet_brokkoli_karotte_dill.jpg",
+    "ingredients": [
+      {
+        "name": "Heilbuttfilet",
+        "amount": "140 g"
+      },
+      {
+        "name": "Brokkoli",
+        "amount": "130 g"
+      },
+      {
+        "name": "Karotte",
+        "amount": "70 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "12 g"
+      },
+      {
+        "name": "Wasser",
+        "amount": "40 ml"
+      },
+      {
+        "name": "Dill",
+        "amount": "einige Zweige"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Brokkoli in sehr kleine Röschen teilen, Karotte in dünne Scheiben schneiden und Heilbuttfilet mit Salz, Pfeffer und Zitronensaft würzen.",
+      "Brokkoli, Karotte, 40 ml Wasser und Olivenöl in einer mikrowellengeeigneten Schale mischen und abgedeckt 4 Minuten bei 800 Watt in der Mikrowelle vorgaren.",
+      "Heilbuttfilet auf das Gemüse legen und abgedeckt 3 Minuten bei 600 Watt in der Mikrowelle sanft gar dämpfen.",
+      "Mit frischem Dill bestreut heiß servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "kalorienarm",
+      "low-carb",
+      "mediterran",
+      "paleo",
+      "pescetarisch",
+      "volumenreich",
+      "quick-win"
+    ],
+    "allergens": [
+      "fisch"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_8441",
+    "title": "Doradenfilet auf Spinat und weißen Bohnen mit Zitrone",
+    "calories": 275,
+    "protein": 34,
+    "carbs": 15,
+    "fiber": 8,
+    "fat": 8,
+    "servingSizeGrams": 375,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8441_p003_doradenfilet_spinat_weisse_bohnen.jpg",
+    "ingredients": [
+      {
+        "name": "Doradenfilet",
+        "amount": "125 g"
+      },
+      {
+        "name": "Weiße Bohnen (Dose)",
+        "amount": "100 g"
+      },
+      {
+        "name": "Spinat",
+        "amount": "100 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "4 g"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "1½ EL"
+      },
+      {
+        "name": "Wasser",
+        "amount": "35 ml"
+      },
+      {
+        "name": "Thymian, Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Weiße Bohnen abspülen, Spinat grob hacken und Doradenfilet mit Salz, Pfeffer und Thymian würzen.",
+      "Weiße Bohnen, Spinat, 35 ml Wasser und Olivenöl in einer mikrowellengeeigneten Schale mischen und abgedeckt 3 Minuten bei 800 Watt in der Mikrowelle erwärmen.",
+      "Doradenfilet auf das Bohnen-Spinat-Bett legen und abgedeckt 3 Minuten bei 600 Watt in der Mikrowelle gar dämpfen.",
+      "Mit Zitronensaft beträufeln und heiß servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "kalorienarm",
+      "low-carb",
+      "mediterran",
+      "pescetarisch",
+      "low-gi",
+      "volumenreich",
+      "quick-win"
+    ],
+    "allergens": [
+      "fisch"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_8442",
+    "title": "Schollenfilet auf Blumenkohl und Kirschtomaten mit Kapern",
+    "calories": 205,
+    "protein": 26,
+    "carbs": 7,
+    "fiber": 5,
+    "fat": 7,
+    "servingSizeGrams": 425,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8442_p003_schollenfilet_blumenkohl_kirschtomaten_kapern.jpg",
+    "ingredients": [
+      {
+        "name": "Schollenfilet",
+        "amount": "140 g"
+      },
+      {
+        "name": "Blumenkohl",
+        "amount": "130 g"
+      },
+      {
+        "name": "Kirschtomaten",
+        "amount": "90 g"
+      },
+      {
+        "name": "Kapern",
+        "amount": "8 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Wasser",
+        "amount": "40 ml"
+      },
+      {
+        "name": "Petersilie",
+        "amount": "einige Zweige"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Blumenkohl in sehr kleine Röschen teilen, Kirschtomaten halbieren und Schollenfilet mit Salz und Pfeffer würzen.",
+      "Blumenkohl, Kirschtomaten, Kapern, 40 ml Wasser und Olivenöl in einer mikrowellengeeigneten Schale mischen und abgedeckt 4 Minuten bei 800 Watt in der Mikrowelle vorgaren.",
+      "Schollenfilet darauflegen und abgedeckt 3 Minuten bei 600 Watt in der Mikrowelle sanft dämpfen.",
+      "Mit Zitronensaft beträufeln und mit gehackter Petersilie bestreut servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "kalorienarm",
+      "low-carb",
+      "mediterran",
+      "paleo",
+      "pescetarisch",
+      "volumenreich",
+      "quick-win"
+    ],
+    "allergens": [
+      "fisch",
+      "sulfite"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_8443",
+    "title": "Lachsfilet auf grünem Spargel und Radieschen mit Senf-Dill-Sud",
+    "calories": 240,
+    "protein": 23,
+    "carbs": 5,
+    "fiber": 4,
+    "fat": 13,
+    "servingSizeGrams": 360,
+    "prepTimeMinutes": 9,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8443_p003_lachsfilet_spargel_radieschen_senf_dill.jpg",
+    "ingredients": [
+      {
+        "name": "Lachsfilet",
+        "amount": "95 g"
+      },
+      {
+        "name": "Spargel (grün)",
+        "amount": "140 g"
+      },
+      {
+        "name": "Radieschen",
+        "amount": "60 g"
+      },
+      {
+        "name": "Gemüsebrühe",
+        "amount": "45 ml"
+      },
+      {
+        "name": "Senf",
+        "amount": "8 g"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Dill",
+        "amount": "einige Zweige"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Grünen Spargel kürzen und in Stücke schneiden, Radieschen in dünne Scheiben schneiden und Lachsfilet mit Salz und Pfeffer würzen.",
+      "Gemüsebrühe mit Senf und Zitronensaft in einer mikrowellengeeigneten Schale verrühren, Spargel einlegen und abgedeckt 3 Minuten bei 800 Watt in der Mikrowelle vorgaren.",
+      "Lachsfilet auf den Spargel legen und abgedeckt 3 Minuten bei 600 Watt in der Mikrowelle sanft gar dämpfen.",
+      "Mit frischen Radieschenscheiben und Dill garniert servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "kalorienarm",
+      "low-carb",
+      "pescetarisch",
+      "volumenreich",
+      "quick-win"
+    ],
+    "allergens": [
+      "fisch",
+      "senf",
+      "sulfite"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_8444",
+    "title": "Thunfisch-Kichererbsen-Schale mit Gurke, Tomate und Zitrone",
+    "calories": 285,
+    "protein": 36,
+    "carbs": 19,
+    "fiber": 6,
+    "fat": 7,
+    "servingSizeGrams": 405,
+    "prepTimeMinutes": 8,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8444_p003_thunfisch_kichererbsen_schale_gurke_tomate.jpg",
+    "ingredients": [
+      {
+        "name": "Thunfisch (im eigenen Saft)",
+        "amount": "115 g"
+      },
+      {
+        "name": "Kichererbsen (Dose)",
+        "amount": "75 g"
+      },
+      {
+        "name": "Kirschtomaten",
+        "amount": "90 g"
+      },
+      {
+        "name": "Gurke",
+        "amount": "80 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "4 g"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "1½ EL"
+      },
+      {
+        "name": "Wasser",
+        "amount": "25 ml"
+      },
+      {
+        "name": "Petersilie",
+        "amount": "einige Zweige"
+      },
+      {
+        "name": "Oregano, Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Kichererbsen abspülen, Kirschtomaten halbieren, Gurke würfeln und Thunfisch abtropfen lassen.",
+      "Kichererbsen, Kirschtomaten, 25 ml Wasser, Olivenöl, Oregano, Salz und Pfeffer in einer mikrowellengeeigneten Schüssel mischen und abgedeckt 3 Minuten bei 800 Watt in der Mikrowelle erwärmen.",
+      "Thunfisch locker untermischen und abgedeckt weitere 1 Minute bei 600 Watt in der Mikrowelle erwärmen.",
+      "Mit frischen Gurkenwürfeln, Zitronensaft und gehackter Petersilie anrichten und servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "kalorienarm",
+      "low-carb",
+      "mediterran",
+      "pescetarisch",
+      "low-gi",
+      "volumenreich",
+      "quick-win"
+    ],
+    "allergens": [
+      "fisch"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_8445",
+    "title": "Hähnchen-Mangold-Schale mit Kirschtomaten und leichtem Feta",
+    "calories": 230,
+    "protein": 36,
+    "carbs": 6,
+    "fiber": 3,
+    "fat": 6,
+    "servingSizeGrams": 410,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8445_p003_haehnchen_mangold_schale_kirschtomaten_feta.jpg",
+    "ingredients": [
+      {
+        "name": "Hähnchenbrust",
+        "amount": "120 g"
+      },
+      {
+        "name": "Mangold",
+        "amount": "130 g"
+      },
+      {
+        "name": "Kirschtomaten",
+        "amount": "90 g"
+      },
+      {
+        "name": "Feta (light)",
+        "amount": "30 g"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Wasser",
+        "amount": "35 ml"
+      },
+      {
+        "name": "Oregano, Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Mangold waschen, Stiele klein würfeln, Blätter in Streifen schneiden, Kirschtomaten halbieren und Hähnchenbrust würfeln.",
+      "Mangoldstiele, Kirschtomaten, 35 ml Wasser, Oregano, Salz und Pfeffer in einer mikrowellengeeigneten Schüssel mischen und abgedeckt 3 Minuten bei 800 Watt in der Mikrowelle vorgaren.",
+      "Hähnchenwürfel und Mangoldblätter unterheben und abgedeckt weitere 3 Minuten bei 800 Watt in der Mikrowelle durchgaren.",
+      "Mit Zitronensaft abschmecken und mit zerbröseltem Feta bestreut servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "high-protein",
+      "kalorienarm",
+      "low-carb",
+      "volumenreich",
+      "quick-win"
+    ],
+    "allergens": [
+      "milch"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_8446",
+    "title": "Puten-Auberginen-Schale mit Tomatensauce, Oliven und Basilikum",
+    "calories": 215,
+    "protein": 32,
+    "carbs": 9,
+    "fiber": 6,
+    "fat": 4,
+    "servingSizeGrams": 410,
+    "prepTimeMinutes": 11,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8446_p003_puten_auberginen_schale_oliven_basilikum.jpg",
+    "ingredients": [
+      {
+        "name": "Putenbrust",
+        "amount": "120 g"
+      },
+      {
+        "name": "Aubergine",
+        "amount": "½ kleine"
+      },
+      {
+        "name": "Passierte Tomaten",
+        "amount": "110 g"
+      },
+      {
+        "name": "Oliven (schwarz)",
+        "amount": "20 g"
+      },
+      {
+        "name": "Wasser",
+        "amount": "35 ml"
+      },
+      {
+        "name": "Basilikum",
+        "amount": "einige Blätter"
+      },
+      {
+        "name": "Oregano, Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Aubergine und Putenbrust in kleine Würfel schneiden, Oliven in Ringe schneiden.",
+      "Auberginenwürfel mit 35 ml Wasser, passierten Tomaten, Oregano, Salz und Pfeffer in einer mikrowellengeeigneten Schüssel mischen und abgedeckt 5 Minuten bei 800 Watt in der Mikrowelle vorgaren.",
+      "Putenwürfel und Oliven unterheben und abgedeckt weitere 3 Minuten bei 800 Watt in der Mikrowelle durchgaren.",
+      "Mit frischen Basilikumblättern bestreut heiß servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "kalorienarm",
+      "low-carb",
+      "paleo",
+      "low-fodmap",
+      "volumenreich"
+    ],
+    "allergens": [],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_8447",
+    "title": "Hähnchen-Fenchel-Schale mit gelber Paprika und Thymian",
+    "calories": 250,
+    "protein": 33,
+    "carbs": 9,
+    "fiber": 6,
+    "fat": 8,
+    "servingSizeGrams": 410,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8447_p003_haehnchen_fenchel_schale_gelbe_paprika.jpg",
+    "ingredients": [
+      {
+        "name": "Hähnchenbrust",
+        "amount": "130 g"
+      },
+      {
+        "name": "Fenchel",
+        "amount": "120 g"
+      },
+      {
+        "name": "Paprika (gelb)",
+        "amount": "100 g"
+      },
+      {
+        "name": "Gemüsebrühe",
+        "amount": "50 ml"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Thymian, Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Fenchel in sehr feine Streifen, gelbe Paprika in schmale Streifen und Hähnchenbrust in mundgerechte Würfel schneiden.",
+      "Fenchel, Paprika, Gemüsebrühe, Olivenöl, Thymian, Salz und Pfeffer in einer mikrowellengeeigneten Schüssel mischen und abgedeckt 4 Minuten bei 800 Watt in der Mikrowelle vorgaren.",
+      "Hähnchenwürfel unterheben und abgedeckt weitere 3 Minuten bei 800 Watt in der Mikrowelle durchgaren.",
+      "Mit Zitronensaft abschmecken und heiß servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "kalorienarm",
+      "low-carb",
+      "mediterran",
+      "volumenreich",
+      "quick-win"
+    ],
+    "allergens": [],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_8448",
+    "title": "Puten-Brokkoli-Schale mit Champignons und Senf-Joghurt",
+    "calories": 235,
+    "protein": 43,
+    "carbs": 9,
+    "fiber": 6,
+    "fat": 2,
+    "servingSizeGrams": 430,
+    "prepTimeMinutes": 11,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8448_p003_puten_brokkoli_schale_champignons_joghurt.jpg",
+    "ingredients": [
+      {
+        "name": "Putenbrust",
+        "amount": "125 g"
+      },
+      {
+        "name": "Brokkoli",
+        "amount": "120 g"
+      },
+      {
+        "name": "Champignons",
+        "amount": "90 g"
+      },
+      {
+        "name": "Joghurt (fettarm)",
+        "amount": "65 g"
+      },
+      {
+        "name": "Senf",
+        "amount": "8 g"
+      },
+      {
+        "name": "Wasser",
+        "amount": "40 ml"
+      },
+      {
+        "name": "Schnittlauch",
+        "amount": "½ Bund"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Brokkoli in kleine Röschen teilen, Champignons in Scheiben schneiden und Putenbrust fein würfeln.",
+      "Brokkoli, Champignons, 40 ml Wasser, Salz und Pfeffer in einer mikrowellengeeigneten Schüssel mischen und abgedeckt 4 Minuten bei 800 Watt in der Mikrowelle vorgaren.",
+      "Putenwürfel unterheben und abgedeckt weitere 3 Minuten bei 800 Watt in der Mikrowelle durchgaren.",
+      "Joghurt mit Senf und geschnittenem Schnittlauch verrühren und als Klecks auf der Schale servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "high-protein",
+      "kalorienarm",
+      "low-carb",
+      "volumenreich"
+    ],
+    "allergens": [
+      "milch",
+      "senf",
+      "sulfite"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_8449",
+    "title": "Rinderstreifen mit grünen Bohnen, Paprika und Sojasauce",
+    "calories": 225,
+    "protein": 31,
+    "carbs": 11,
+    "fiber": 7,
+    "fat": 5,
+    "servingSizeGrams": 420,
+    "prepTimeMinutes": 11,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8449_p003_rinderstreifen_gruene_bohnen_paprika_soja.jpg",
+    "ingredients": [
+      {
+        "name": "Rindersteak (mager)",
+        "amount": "110 g"
+      },
+      {
+        "name": "Grüne Bohnen",
+        "amount": "120 g"
+      },
+      {
+        "name": "Paprika (rot)",
+        "amount": "75 g"
+      },
+      {
+        "name": "Champignons",
+        "amount": "70 g"
+      },
+      {
+        "name": "Sojasauce",
+        "amount": "12 g"
+      },
+      {
+        "name": "Reisessig",
+        "amount": "8 g"
+      },
+      {
+        "name": "Wasser",
+        "amount": "45 ml"
+      },
+      {
+        "name": "Koriander",
+        "amount": "einige Blätter"
+      }
+    ],
+    "instructions": [
+      "Grüne Bohnen putzen und halbieren, rote Paprika in Streifen, Champignons in Scheiben und mageres Rindersteak quer zur Faser in sehr dünne Streifen schneiden.",
+      "Grüne Bohnen, Paprika, Champignons, Sojasauce, Reisessig und 45 ml Wasser in einer mikrowellengeeigneten Schüssel mischen und abgedeckt 5 Minuten bei 800 Watt in der Mikrowelle vorgaren.",
+      "Rinderstreifen untermischen und abgedeckt weitere 2 Minuten bei 800 Watt in der Mikrowelle gar ziehen lassen.",
+      "Mit frischen Korianderblättern bestreut heiß servieren."
+    ],
+    "dietTags": [
+      "laktosefrei",
+      "high-protein",
+      "kalorienarm",
+      "low-carb",
+      "volumenreich"
+    ],
+    "allergens": [
+      "gluten",
+      "soja",
+      "sulfite"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_8450",
+    "title": "Lauch-Karotten-Ei-Schale mit Magerquark und Schnittlauch",
+    "calories": 260,
+    "protein": 25,
+    "carbs": 12,
+    "fiber": 5,
+    "fat": 11,
+    "servingSizeGrams": 380,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8450_p003_lauch_karotten_ei_schale_magerquark.jpg",
+    "ingredients": [
+      {
+        "name": "Ei",
+        "amount": "2 Stück"
+      },
+      {
+        "name": "Lauch",
+        "amount": "100 g"
+      },
+      {
+        "name": "Karotte",
+        "amount": "70 g"
+      },
+      {
+        "name": "Magerquark",
+        "amount": "70 g"
+      },
+      {
+        "name": "Wasser",
+        "amount": "30 ml"
+      },
+      {
+        "name": "Schnittlauch",
+        "amount": "½ Bund"
+      },
+      {
+        "name": "Muskat, Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Lauch in feine Ringe und Karotte in sehr dünne Halbmonde schneiden, Schnittlauch fein schneiden.",
+      "Lauch, Karotte und 30 ml Wasser in einer mikrowellengeeigneten Schale abgedeckt 4 Minuten bei 800 Watt in der Mikrowelle vorgaren.",
+      "Eier mit Magerquark, Muskat, Salz und Pfeffer verquirlen und über das heiße Gemüse gießen.",
+      "Abgedeckt 3 Minuten bei 600 Watt in der Mikrowelle stocken lassen und mit Schnittlauch bestreut servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "glutenfrei",
+      "kalorienarm",
+      "low-carb",
+      "volumenreich",
+      "quick-win"
+    ],
+    "allergens": [
+      "milch",
+      "ei"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_8451",
+    "title": "Blumenkohlreis-Erbsen-Schale mit Ei und Kurkuma",
+    "calories": 285,
+    "protein": 22,
+    "carbs": 11,
+    "fiber": 7,
+    "fat": 15,
+    "servingSizeGrams": 385,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8451_p003_blumenkohlreis_erbsen_schale_ei_kurkuma.jpg",
+    "ingredients": [
+      {
+        "name": "Ei",
+        "amount": "2 Stück"
+      },
+      {
+        "name": "Blumenkohl",
+        "amount": "170 g"
+      },
+      {
+        "name": "Erbsen (TK)",
+        "amount": "55 g"
+      },
+      {
+        "name": "Sojasauce",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Rapsöl",
+        "amount": "4 g"
+      },
+      {
+        "name": "Wasser",
+        "amount": "25 ml"
+      },
+      {
+        "name": "Frühlingszwiebel",
+        "amount": "1 Stängel"
+      },
+      {
+        "name": "Kurkuma, Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Blumenkohl sehr fein reiskorngroß hacken und Frühlingszwiebel in feine Ringe schneiden.",
+      "Blumenkohlreis, Erbsen, 25 ml Wasser, Rapsöl, Kurkuma, Salz und Pfeffer in einer mikrowellengeeigneten Schüssel mischen und abgedeckt 4 Minuten bei 800 Watt in der Mikrowelle garen.",
+      "Eier mit Sojasauce verquirlen, unter den heißen Blumenkohlreis rühren und abgedeckt weitere 2 Minuten bei 600 Watt in der Mikrowelle stocken lassen, dabei einmal auflockern.",
+      "Mit Frühlingszwiebelringen bestreut heiß servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "laktosefrei",
+      "kalorienarm",
+      "low-carb",
+      "volumenreich",
+      "quick-win"
+    ],
+    "allergens": [
+      "gluten",
+      "ei",
+      "soja"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_8452",
+    "title": "Süßkartoffel-Spinat-Schale mit leichtem Feta und Zitrone",
+    "calories": 280,
+    "protein": 15,
+    "carbs": 30,
+    "fiber": 6,
+    "fat": 11,
+    "servingSizeGrams": 340,
+    "prepTimeMinutes": 11,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8452_p003_suesskartoffel_spinat_schale_feta_zitrone.jpg",
+    "ingredients": [
+      {
+        "name": "Süßkartoffel",
+        "amount": "140 g"
+      },
+      {
+        "name": "Spinat",
+        "amount": "100 g"
+      },
+      {
+        "name": "Feta (light)",
+        "amount": "55 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "4 g"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "12 g"
+      },
+      {
+        "name": "Wasser",
+        "amount": "40 ml"
+      },
+      {
+        "name": "Kreuzkümmel, Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Süßkartoffel schälen und sehr klein würfeln, Spinat grob hacken und Feta zerbröseln.",
+      "Süßkartoffelwürfel mit 40 ml Wasser, Olivenöl, Kreuzkümmel, Salz und Pfeffer in einer mikrowellengeeigneten Schüssel mischen und abgedeckt 6 Minuten bei 800 Watt in der Mikrowelle weich garen.",
+      "Spinat unter die heiße Süßkartoffel heben und 1 Minute ruhen lassen, bis der Spinat weich ist.",
+      "Mit Zitronensaft abschmecken und mit zerbröseltem Feta bestreut servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "glutenfrei",
+      "kalorienarm"
+    ],
+    "allergens": [
+      "milch"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_8453",
+    "title": "Spargel-Kartoffel-Schale mit Hüttenkäse und Dill",
+    "calories": 215,
+    "protein": 20,
+    "carbs": 29,
+    "fiber": 6,
+    "fat": 2,
+    "servingSizeGrams": 450,
+    "prepTimeMinutes": 11,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8453_p003_spargel_kartoffel_schale_huettenkaese_dill.jpg",
+    "ingredients": [
+      {
+        "name": "Kartoffel",
+        "amount": "150 g"
+      },
+      {
+        "name": "Spargel (grün)",
+        "amount": "140 g"
+      },
+      {
+        "name": "Hüttenkäse",
+        "amount": "110 g"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Wasser",
+        "amount": "40 ml"
+      },
+      {
+        "name": "Dill",
+        "amount": "einige Zweige"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Kartoffel schälen und sehr klein würfeln, grünen Spargel kürzen und in Stücke schneiden.",
+      "Kartoffelwürfel mit 40 ml Wasser und einer Prise Salz in einer mikrowellengeeigneten Schüssel abgedeckt 5 Minuten bei 800 Watt in der Mikrowelle vorgaren.",
+      "Spargelstücke unterheben und abgedeckt weitere 3 Minuten bei 800 Watt in der Mikrowelle fertig garen.",
+      "Mit Zitronensaft und Pfeffer abschmecken, Hüttenkäse darauf anrichten und mit frischem Dill bestreut servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "glutenfrei",
+      "kalorienarm",
+      "volumenreich"
+    ],
+    "allergens": [
+      "milch"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_8454",
+    "title": "Wirsing-Ricotta-Schale mit Champignons und Muskat",
+    "calories": 235,
+    "protein": 20,
+    "carbs": 8,
+    "fiber": 7,
+    "fat": 12,
+    "servingSizeGrams": 410,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8454_p003_wirsing_ricotta_schale_champignons.jpg",
+    "ingredients": [
+      {
+        "name": "Wirsing",
+        "amount": "150 g"
+      },
+      {
+        "name": "Champignons",
+        "amount": "110 g"
+      },
+      {
+        "name": "Ricotta",
+        "amount": "110 g"
+      },
+      {
+        "name": "Gemüsebrühe",
+        "amount": "50 ml"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Petersilie",
+        "amount": "einige Zweige"
+      },
+      {
+        "name": "Muskat, Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Wirsing in feine Streifen und Champignons in dünne Scheiben schneiden, Petersilie hacken.",
+      "Wirsing, Champignons, Gemüsebrühe, Muskat, Salz und Pfeffer in einer mikrowellengeeigneten Schüssel mischen und abgedeckt 5 Minuten bei 800 Watt in der Mikrowelle garen.",
+      "Die Hälfte des Ricottas cremig unterheben und mit Zitronensaft abschmecken.",
+      "Restlichen Ricotta als Klecks daraufsetzen und mit gehackter Petersilie bestreut servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "glutenfrei",
+      "kalorienarm",
+      "low-carb",
+      "volumenreich",
+      "quick-win"
+    ],
+    "allergens": [
+      "milch"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_8455",
+    "title": "Kohlrabi-Linsen-Schale mit Joghurt, Minze und Kreuzkümmel",
+    "calories": 260,
+    "protein": 21,
+    "carbs": 27,
+    "fiber": 12,
+    "fat": 5,
+    "servingSizeGrams": 400,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8455_p003_kohlrabi_linsen_schale_joghurt_minze.jpg",
+    "ingredients": [
+      {
+        "name": "Linsen (gegart, Dose)",
+        "amount": "140 g"
+      },
+      {
+        "name": "Kohlrabi",
+        "amount": "130 g"
+      },
+      {
+        "name": "Joghurt (fettarm)",
+        "amount": "80 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "4 g"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Wasser",
+        "amount": "35 ml"
+      },
+      {
+        "name": "Minze",
+        "amount": "einige Blätter"
+      },
+      {
+        "name": "Kreuzkümmel, Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Kohlrabi schälen und sehr klein würfeln, Linsen abspülen und Minze fein hacken.",
+      "Kohlrabiwürfel mit 35 ml Wasser, Olivenöl, Kreuzkümmel, Salz und Pfeffer in einer mikrowellengeeigneten Schüssel mischen und abgedeckt 4 Minuten bei 800 Watt in der Mikrowelle vorgaren.",
+      "Linsen unterheben und abgedeckt weitere 2 Minuten bei 800 Watt in der Mikrowelle erwärmen.",
+      "Joghurt mit Zitronensaft und Minze verrühren und als frischen Klecks auf der Schale servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "glutenfrei",
+      "kalorienarm",
+      "ballaststoffreich",
+      "mediterran",
+      "low-gi",
+      "volumenreich",
+      "quick-win"
+    ],
+    "allergens": [
+      "milch"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_8456",
+    "title": "Zucchini-Tomaten-Mozzarella-Schale mit weißen Bohnen und Basilikum",
+    "calories": 225,
+    "protein": 20,
+    "carbs": 19,
+    "fiber": 8,
+    "fat": 7,
+    "servingSizeGrams": 415,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8456_p003_zucchini_tomaten_mozzarella_weisse_bohnen.jpg",
+    "ingredients": [
+      {
+        "name": "Zucchini",
+        "amount": "½ mittelgroße"
+      },
+      {
+        "name": "Weiße Bohnen (Dose)",
+        "amount": "100 g"
+      },
+      {
+        "name": "Kirschtomaten",
+        "amount": "100 g"
+      },
+      {
+        "name": "Mozzarella (light)",
+        "amount": "55 g"
+      },
+      {
+        "name": "Wasser",
+        "amount": "30 ml"
+      },
+      {
+        "name": "Basilikum",
+        "amount": "einige Blätter"
+      },
+      {
+        "name": "Oregano, Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Zucchini in dünne Halbmonde schneiden, Kirschtomaten halbieren, weiße Bohnen abspülen und Mozzarella klein würfeln.",
+      "Zucchini, Kirschtomaten, weiße Bohnen, 30 ml Wasser, Oregano, Salz und Pfeffer in einer mikrowellengeeigneten Schüssel mischen und abgedeckt 4 Minuten bei 800 Watt in der Mikrowelle garen.",
+      "Mozzarellawürfel darüberstreuen und abgedeckt weitere 1 Minute bei 600 Watt in der Mikrowelle leicht anschmelzen lassen.",
+      "Mit frischem Basilikum bestreut heiß servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "glutenfrei",
+      "kalorienarm",
+      "low-carb",
+      "low-gi",
+      "volumenreich",
+      "quick-win"
+    ],
+    "allergens": [
+      "milch"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_8457",
+    "title": "Sellerie-Karotten-Schale mit weißen Bohnen und Magerquark",
+    "calories": 225,
+    "protein": 21,
+    "carbs": 28,
+    "fiber": 12,
+    "fat": 1,
+    "servingSizeGrams": 460,
+    "prepTimeMinutes": 11,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8457_p003_sellerie_karotten_weisse_bohnen_quark.jpg",
+    "ingredients": [
+      {
+        "name": "Weiße Bohnen (Dose)",
+        "amount": "120 g"
+      },
+      {
+        "name": "Staudensellerie",
+        "amount": "110 g"
+      },
+      {
+        "name": "Karotte",
+        "amount": "90 g"
+      },
+      {
+        "name": "Magerquark",
+        "amount": "85 g"
+      },
+      {
+        "name": "Gemüsebrühe",
+        "amount": "50 ml"
+      },
+      {
+        "name": "Apfelessig",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Petersilie",
+        "amount": "einige Zweige"
+      },
+      {
+        "name": "Thymian, Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Staudensellerie und Karotte in sehr dünne Scheiben schneiden, weiße Bohnen abspülen und Petersilie hacken.",
+      "Sellerie, Karotte, weiße Bohnen, Gemüsebrühe, Thymian, Salz und Pfeffer in einer mikrowellengeeigneten Schüssel mischen und abgedeckt 5 Minuten bei 800 Watt in der Mikrowelle garen.",
+      "Mit Apfelessig abschmecken und kurz durchrühren.",
+      "Magerquark als Klecks daraufgeben und mit gehackter Petersilie bestreut servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "glutenfrei",
+      "kalorienarm",
+      "ballaststoffreich",
+      "low-gi",
+      "volumenreich"
+    ],
+    "allergens": [
+      "milch",
+      "sellerie",
+      "sulfite"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_8458",
+    "title": "Kürbis-Spinat-Omelett-Schale mit Hüttenkäse und Muskat",
+    "calories": 255,
+    "protein": 26,
+    "carbs": 10,
+    "fiber": 4,
+    "fat": 12,
+    "servingSizeGrams": 390,
+    "prepTimeMinutes": 11,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8458_p003_kuerbis_spinat_omelett_schale_huettenkaese.jpg",
+    "ingredients": [
+      {
+        "name": "Ei",
+        "amount": "2 Stück"
+      },
+      {
+        "name": "Kürbis",
+        "amount": "120 g"
+      },
+      {
+        "name": "Spinat",
+        "amount": "70 g"
+      },
+      {
+        "name": "Hüttenkäse",
+        "amount": "70 g"
+      },
+      {
+        "name": "Wasser",
+        "amount": "30 ml"
+      },
+      {
+        "name": "Muskat, Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Kürbis sehr klein würfeln und Spinat grob hacken.",
+      "Kürbiswürfel mit 30 ml Wasser in einer mikrowellengeeigneten Schale abgedeckt 5 Minuten bei 800 Watt in der Mikrowelle weich garen, dann Spinat unterheben.",
+      "Eier mit Hüttenkäse, Muskat, Salz und Pfeffer verquirlen und über das heiße Gemüse gießen.",
+      "Abgedeckt 3 Minuten bei 600 Watt in der Mikrowelle stocken lassen und sofort servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "glutenfrei",
+      "kalorienarm",
+      "low-carb",
+      "volumenreich"
+    ],
+    "allergens": [
+      "milch",
+      "ei"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_8459",
+    "title": "Rote-Bete-Kichererbsen-Schale mit Meerrettich-Joghurt und Dill",
+    "calories": 255,
+    "protein": 19,
+    "carbs": 36,
+    "fiber": 11,
+    "fat": 3,
+    "servingSizeGrams": 375,
+    "prepTimeMinutes": 9,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8459_p003_rote_bete_kichererbsen_meerrettich_joghurt.jpg",
+    "ingredients": [
+      {
+        "name": "Kichererbsen (Dose)",
+        "amount": "120 g"
+      },
+      {
+        "name": "Rote Bete (vorgegart)",
+        "amount": "130 g"
+      },
+      {
+        "name": "Joghurt (fettarm)",
+        "amount": "80 g"
+      },
+      {
+        "name": "Meerrettich",
+        "amount": "8 g"
+      },
+      {
+        "name": "Apfelessig",
+        "amount": "8 g"
+      },
+      {
+        "name": "Wasser",
+        "amount": "30 ml"
+      },
+      {
+        "name": "Dill",
+        "amount": "einige Zweige"
+      },
+      {
+        "name": "Kümmel, Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Kichererbsen abspülen, vorgegarte Rote Bete klein würfeln und Dill fein hacken.",
+      "Kichererbsen, Rote-Bete-Würfel, 30 ml Wasser, Kümmel, Salz und Pfeffer in einer mikrowellengeeigneten Schüssel mischen und abgedeckt 3 Minuten bei 800 Watt in der Mikrowelle erwärmen.",
+      "Mit Apfelessig abschmecken und Joghurt mit Meerrettich glatt rühren.",
+      "Meerrettich-Joghurt auf der warmen Schale anrichten und mit frischem Dill bestreut servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "glutenfrei",
+      "kalorienarm",
+      "ballaststoffreich",
+      "volumenreich",
+      "quick-win"
+    ],
+    "allergens": [
+      "milch",
+      "sulfite"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_8460",
+    "title": "Tofu-Spargel-Schale mit Kirschtomaten und Zitronen-Thymian",
+    "calories": 275,
+    "protein": 24,
+    "carbs": 8,
+    "fiber": 6,
+    "fat": 16,
+    "servingSizeGrams": 440,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8460_p003_tofu_spargel_schale_kirschtomaten_thymian.jpg",
+    "ingredients": [
+      {
+        "name": "Tofu (natur)",
+        "amount": "150 g"
+      },
+      {
+        "name": "Spargel (grün)",
+        "amount": "140 g"
+      },
+      {
+        "name": "Kirschtomaten",
+        "amount": "100 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "12 g"
+      },
+      {
+        "name": "Wasser",
+        "amount": "40 ml"
+      },
+      {
+        "name": "Thymian, Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Tofu in Würfel schneiden, grünen Spargel kürzen und in Stücke teilen, Kirschtomaten halbieren.",
+      "Spargel, Kirschtomaten, 40 ml Wasser, Olivenöl, Thymian, Salz und Pfeffer in einer mikrowellengeeigneten Schüssel mischen und abgedeckt 3 Minuten bei 800 Watt in der Mikrowelle vorgaren.",
+      "Tofuwürfel unterheben und abgedeckt weitere 2 Minuten bei 800 Watt in der Mikrowelle erwärmen.",
+      "Mit Zitronensaft abschmecken und heiß servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "glutenfrei",
+      "laktosefrei",
+      "kalorienarm",
+      "low-carb",
+      "mediterran",
+      "volumenreich",
+      "quick-win"
+    ],
+    "allergens": [
+      "soja"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_8461",
+    "title": "Tempeh-Wirsing-Schale mit Apfel, Senf und Dill",
+    "calories": 280,
+    "protein": 20,
+    "carbs": 19,
+    "fiber": 8,
+    "fat": 15,
+    "servingSizeGrams": 350,
+    "prepTimeMinutes": 11,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8461_p003_tempeh_wirsing_schale_apfel_senf_dill.jpg",
+    "ingredients": [
+      {
+        "name": "Tempeh",
+        "amount": "80 g"
+      },
+      {
+        "name": "Wirsing",
+        "amount": "130 g"
+      },
+      {
+        "name": "Apfel",
+        "amount": "65 g"
+      },
+      {
+        "name": "Gemüsebrühe",
+        "amount": "60 ml"
+      },
+      {
+        "name": "Senf",
+        "amount": "10 g"
+      },
+      {
+        "name": "Rapsöl",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Dill",
+        "amount": "einige Zweige"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Tempeh in flache rechteckige Scheiben, Wirsing in feine Streifen und Apfel in kleine Würfel schneiden.",
+      "Wirsing, Apfel, Gemüsebrühe, Senf, Rapsöl, Salz und Pfeffer in einer mikrowellengeeigneten Schüssel mischen und abgedeckt 4 Minuten bei 800 Watt in der Mikrowelle vorgaren.",
+      "Tempehscheiben unterheben und abgedeckt weitere 3 Minuten bei 800 Watt in der Mikrowelle erwärmen.",
+      "Mit frischem Dill bestreut heiß servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "glutenfrei",
+      "laktosefrei",
+      "kalorienarm",
+      "low-carb",
+      "low-gi",
+      "volumenreich"
+    ],
+    "allergens": [
+      "soja",
+      "senf",
+      "sulfite"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_8462",
+    "title": "Räuchertofu-Grünkohl-Schale mit Kartoffelwürfeln und Senf",
+    "calories": 285,
+    "protein": 24,
+    "carbs": 21,
+    "fiber": 7,
+    "fat": 11,
+    "servingSizeGrams": 370,
+    "prepTimeMinutes": 12,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8462_p003_raeuchertofu_gruenkohl_kartoffel_senf.jpg",
+    "ingredients": [
+      {
+        "name": "Räuchertofu",
+        "amount": "100 g"
+      },
+      {
+        "name": "Kartoffel",
+        "amount": "100 g"
+      },
+      {
+        "name": "Grünkohl",
+        "amount": "100 g"
+      },
+      {
+        "name": "Gemüsebrühe",
+        "amount": "65 ml"
+      },
+      {
+        "name": "Senf",
+        "amount": "10 g"
+      },
+      {
+        "name": "Apfelessig",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Kartoffel schälen und sehr klein würfeln, Grünkohl fein streifig schneiden und Räuchertofu in Würfel teilen.",
+      "Kartoffelwürfel, Grünkohl, Gemüsebrühe, Senf, Salz und Pfeffer in einer mikrowellengeeigneten Schüssel mischen und abgedeckt 6 Minuten bei 800 Watt in der Mikrowelle garen.",
+      "Räuchertofuwürfel unterheben und abgedeckt weitere 2 Minuten bei 800 Watt in der Mikrowelle erwärmen.",
+      "Mit Apfelessig abschmecken und heiß servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "glutenfrei",
+      "laktosefrei",
+      "kalorienarm",
+      "volumenreich"
+    ],
+    "allergens": [
+      "soja",
+      "senf",
+      "sulfite"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_8463",
+    "title": "Edamame-Kürbis-Chinakohl-Schale mit Miso und Reisessig",
+    "calories": 230,
+    "protein": 18,
+    "carbs": 19,
+    "fiber": 11,
+    "fat": 9,
+    "servingSizeGrams": 400,
+    "prepTimeMinutes": 11,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8463_p003_edamame_kuerbis_chinakohl_miso.jpg",
+    "ingredients": [
+      {
+        "name": "Edamame (geschält)",
+        "amount": "110 g"
+      },
+      {
+        "name": "Kürbis",
+        "amount": "130 g"
+      },
+      {
+        "name": "Chinakohl",
+        "amount": "90 g"
+      },
+      {
+        "name": "Misopaste",
+        "amount": "12 g"
+      },
+      {
+        "name": "Reisessig",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Wasser",
+        "amount": "50 ml"
+      },
+      {
+        "name": "Sesam",
+        "amount": "4 g"
+      }
+    ],
+    "instructions": [
+      "Kürbis sehr klein würfeln und Chinakohl in feine Streifen schneiden.",
+      "Misopaste, Reisessig und 50 ml Wasser in einer mikrowellengeeigneten Schüssel glatt rühren, Kürbis und Chinakohl unterheben und abgedeckt 5 Minuten bei 800 Watt in der Mikrowelle vorgaren.",
+      "Edamame unterheben und abgedeckt weitere 2 Minuten bei 800 Watt in der Mikrowelle fertig garen.",
+      "Mit Sesam bestreut heiß servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "glutenfrei",
+      "laktosefrei",
+      "kalorienarm",
+      "ballaststoffreich",
+      "low-carb",
+      "dash",
+      "volumenreich"
+    ],
+    "allergens": [
+      "soja",
+      "sesam",
+      "sulfite"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_8464",
+    "title": "Pintobohnen-Paprika-Schale mit Mais, Tomaten und Koriander",
+    "calories": 280,
+    "protein": 12,
+    "carbs": 35,
+    "fiber": 13,
+    "fat": 10,
+    "servingSizeGrams": 375,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8464_p003_pintobohnen_paprika_schale_mais_koriander.jpg",
+    "ingredients": [
+      {
+        "name": "Pintobohnen (Dose)",
+        "amount": "90 g"
+      },
+      {
+        "name": "Paprika (rot)",
+        "amount": "80 g"
+      },
+      {
+        "name": "Mais (Dose)",
+        "amount": "85 g"
+      },
+      {
+        "name": "Kirschtomaten",
+        "amount": "80 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "8 g"
+      },
+      {
+        "name": "Limettensaft",
+        "amount": "12 g"
+      },
+      {
+        "name": "Wasser",
+        "amount": "35 ml"
+      },
+      {
+        "name": "Koriander",
+        "amount": "einige Blätter"
+      },
+      {
+        "name": "Kreuzkümmel, Paprikapulver, Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Pintobohnen und Mais abspülen, rote Paprika klein würfeln und Kirschtomaten halbieren.",
+      "Pintobohnen, Mais, Paprika, Kirschtomaten, 35 ml Wasser, Olivenöl, Kreuzkümmel, Paprikapulver, Salz und Pfeffer in einer mikrowellengeeigneten Schüssel mischen.",
+      "Abgedeckt 5 Minuten bei 800 Watt in der Mikrowelle garen, dabei einmal umrühren.",
+      "Mit Limettensaft abschmecken und mit frischem Koriander bestreut servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "glutenfrei",
+      "laktosefrei",
+      "kalorienarm",
+      "ballaststoffreich",
+      "low-gi",
+      "volumenreich"
+    ],
+    "allergens": [],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_8465",
+    "title": "Schwarze-Bohnen-Zucchini-Schale mit Limette, Kreuzkümmel und Petersilie",
+    "calories": 225,
+    "protein": 12,
+    "carbs": 27,
+    "fiber": 14,
+    "fat": 6,
+    "servingSizeGrams": 420,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8465_p003_schwarze_bohnen_zucchini_schale_limette.jpg",
+    "ingredients": [
+      {
+        "name": "Schwarze Bohnen (Dose)",
+        "amount": "150 g"
+      },
+      {
+        "name": "Zucchini",
+        "amount": "1 kleine"
+      },
+      {
+        "name": "Paprika (gelb)",
+        "amount": "75 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Limettensaft",
+        "amount": "1½ EL"
+      },
+      {
+        "name": "Wasser",
+        "amount": "35 ml"
+      },
+      {
+        "name": "Petersilie",
+        "amount": "einige Zweige"
+      },
+      {
+        "name": "Kreuzkümmel, Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Schwarze Bohnen abspülen, Zucchini und gelbe Paprika fein würfeln und Petersilie hacken.",
+      "Zucchini, gelbe Paprika, 35 ml Wasser, Olivenöl, Kreuzkümmel, Salz und Pfeffer in einer mikrowellengeeigneten Schüssel mischen und abgedeckt 3 Minuten bei 800 Watt in der Mikrowelle vorgaren.",
+      "Schwarze Bohnen unterheben und abgedeckt weitere 2 Minuten bei 800 Watt in der Mikrowelle erwärmen.",
+      "Mit Limettensaft abschmecken und mit gehackter Petersilie bestreut servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "glutenfrei",
+      "laktosefrei",
+      "kalorienarm",
+      "ballaststoffreich",
+      "mediterran",
+      "low-gi",
+      "volumenreich"
+    ],
+    "allergens": [],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_8466",
+    "title": "Weiße-Bohnen-Fenchel-Schale mit Oliven, Tomatenmark und Oregano",
+    "calories": 245,
+    "protein": 13,
+    "carbs": 26,
+    "fiber": 13,
+    "fat": 8,
+    "servingSizeGrams": 365,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8466_p003_weisse_bohnen_fenchel_schale_oliven.jpg",
+    "ingredients": [
+      {
+        "name": "Weiße Bohnen (Dose)",
+        "amount": "150 g"
+      },
+      {
+        "name": "Fenchel",
+        "amount": "120 g"
+      },
+      {
+        "name": "Oliven (schwarz)",
+        "amount": "20 g"
+      },
+      {
+        "name": "Tomatenmark",
+        "amount": "1½ EL"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "4 g"
+      },
+      {
+        "name": "Gemüsebrühe",
+        "amount": "60 ml"
+      },
+      {
+        "name": "Oregano, Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Weiße Bohnen abspülen, Fenchel in sehr feine Streifen und Oliven in Ringe schneiden.",
+      "Gemüsebrühe, Tomatenmark, Olivenöl, Oregano, Salz und Pfeffer in einer mikrowellengeeigneten Schüssel glatt rühren, Fenchel unterheben und abgedeckt 4 Minuten bei 800 Watt in der Mikrowelle vorgaren.",
+      "Weiße Bohnen und Oliven unterheben und abgedeckt weitere 2 Minuten bei 800 Watt in der Mikrowelle erwärmen.",
+      "Kurz durchrühren und heiß in der Schüssel servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "glutenfrei",
+      "laktosefrei",
+      "kalorienarm",
+      "ballaststoffreich",
+      "mediterran",
+      "low-gi",
+      "volumenreich"
+    ],
+    "allergens": [],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_8467",
+    "title": "Kichererbsen-Spitzkohl-Schale mit Apfel, Senf und Kümmel",
+    "calories": 270,
+    "protein": 11,
+    "carbs": 34,
+    "fiber": 12,
+    "fat": 10,
+    "servingSizeGrams": 375,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8467_p003_kichererbsen_spitzkohl_apfel_senf_kuemmel.jpg",
+    "ingredients": [
+      {
+        "name": "Kichererbsen (Dose)",
+        "amount": "115 g"
+      },
+      {
+        "name": "Spitzkohl",
+        "amount": "130 g"
+      },
+      {
+        "name": "Apfel",
+        "amount": "60 g"
+      },
+      {
+        "name": "Gemüsebrühe",
+        "amount": "65 ml"
+      },
+      {
+        "name": "Senf",
+        "amount": "10 g"
+      },
+      {
+        "name": "Rapsöl",
+        "amount": "6 g"
+      },
+      {
+        "name": "Apfelessig",
+        "amount": "8 g"
+      },
+      {
+        "name": "Petersilie",
+        "amount": "einige Zweige"
+      },
+      {
+        "name": "Kümmel, Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Kichererbsen abspülen, Spitzkohl in feine Streifen und Apfel in kleine Würfel schneiden.",
+      "Gemüsebrühe, Senf, Rapsöl, Kümmel, Salz und Pfeffer in einer mikrowellengeeigneten Schüssel glatt rühren, Spitzkohl, Apfel und Kichererbsen unterheben.",
+      "Abgedeckt 6 Minuten bei 800 Watt in der Mikrowelle garen, dabei einmal umrühren.",
+      "Mit Apfelessig abschmecken und mit gehackter Petersilie bestreut servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "glutenfrei",
+      "laktosefrei",
+      "kalorienarm",
+      "ballaststoffreich",
+      "low-gi",
+      "volumenreich"
+    ],
+    "allergens": [
+      "senf",
+      "sulfite"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_8468",
+    "title": "Linsen-Auberginen-Schale mit Tomaten, Minze und Zitrone",
+    "calories": 295,
+    "protein": 13,
+    "carbs": 37,
+    "fiber": 11,
+    "fat": 8,
+    "servingSizeGrams": 440,
+    "prepTimeMinutes": 11,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8468_p003_linsen_auberginen_schale_tomaten_minze.jpg",
+    "ingredients": [
+      {
+        "name": "Linsen (gegart, Dose)",
+        "amount": "110 g"
+      },
+      {
+        "name": "Couscous",
+        "amount": "20 g"
+      },
+      {
+        "name": "Aubergine",
+        "amount": "½ kleine"
+      },
+      {
+        "name": "Passierte Tomaten",
+        "amount": "100 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "6 g"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "12 g"
+      },
+      {
+        "name": "Wasser",
+        "amount": "75 ml"
+      },
+      {
+        "name": "Minze",
+        "amount": "einige Blätter"
+      },
+      {
+        "name": "Kreuzkümmel, Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Linsen abspülen, Aubergine klein würfeln und Minze fein hacken.",
+      "Auberginenwürfel und Couscous mit 75 ml Wasser, Olivenöl, Kreuzkümmel, Salz und Pfeffer in einer mikrowellengeeigneten Schüssel mischen und abgedeckt 5 Minuten bei 800 Watt in der Mikrowelle weich garen.",
+      "Linsen und passierte Tomaten unterrühren und abgedeckt weitere 2 Minuten bei 800 Watt in der Mikrowelle erwärmen.",
+      "Mit Zitronensaft abschmecken und mit frischer Minze bestreut servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "laktosefrei",
+      "kalorienarm",
+      "ballaststoffreich",
+      "mediterran",
+      "volumenreich"
+    ],
+    "allergens": [
+      "gluten"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_8469",
+    "title": "Cremige Hähnchen-Paprika-Reis-Curry-Schale mit Spinat",
+    "calories": 445,
+    "protein": 40,
+    "carbs": 52,
+    "fiber": 5,
+    "fat": 7,
+    "servingSizeGrams": 535,
+    "prepTimeMinutes": 13,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8469_p003_cremige_haehnchen_paprika_reis_curry.jpg",
+    "ingredients": [
+      {
+        "name": "Hähnchenbrust",
+        "amount": "135 g"
+      },
+      {
+        "name": "Basmatireis",
+        "amount": "55 g"
+      },
+      {
+        "name": "Paprika (rot)",
+        "amount": "75 g"
+      },
+      {
+        "name": "Spinat",
+        "amount": "65 g"
+      },
+      {
+        "name": "Ingwer",
+        "amount": "5 g"
+      },
+      {
+        "name": "Gemüsebrühe",
+        "amount": "130 ml"
+      },
+      {
+        "name": "Kokosmilch",
+        "amount": "55 g"
+      },
+      {
+        "name": "Currypaste",
+        "amount": "12 g"
+      },
+      {
+        "name": "Limettensaft",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Koriander",
+        "amount": "einige Blätter"
+      }
+    ],
+    "instructions": [
+      "Basmatireis gründlich abspülen, rote Paprika klein würfeln, Ingwer fein reiben und Hähnchenbrust in mundgerechte Würfel schneiden.",
+      "Basmatireis mit Gemüsebrühe und Ingwer in einer großen mikrowellengeeigneten Schüssel abgedeckt 7 Minuten bei 800 Watt in der Mikrowelle garen.",
+      "Kokosmilch und Currypaste einrühren, Hähnchenwürfel, Paprika und Spinat unterheben und abgedeckt weitere 4 Minuten bei 800 Watt in der Mikrowelle durchgaren.",
+      "Mit Limettensaft abschmecken und mit frischem Koriander bestreut heiß servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein"
+    ],
+    "allergens": [],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_8470",
+    "title": "Lachs-Kartoffel-Spinat-Schale mit Frischkäse und Dill",
+    "calories": 425,
+    "protein": 35,
+    "carbs": 27,
+    "fiber": 5,
+    "fat": 19,
+    "servingSizeGrams": 465,
+    "prepTimeMinutes": 12,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8470_p003_lachs_kartoffel_spinat_frischkaese_dill.jpg",
+    "ingredients": [
+      {
+        "name": "Lachsfilet",
+        "amount": "125 g"
+      },
+      {
+        "name": "Kartoffel",
+        "amount": "160 g"
+      },
+      {
+        "name": "Spinat",
+        "amount": "80 g"
+      },
+      {
+        "name": "Frischkäse (light)",
+        "amount": "35 g"
+      },
+      {
+        "name": "Gemüsebrühe",
+        "amount": "60 ml"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Dill",
+        "amount": "einige Zweige"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Kartoffeln schälen und sehr klein würfeln, Lachsfilet in Würfel schneiden und Spinat grob hacken.",
+      "Kartoffelwürfel mit Gemüsebrühe, Salz und Pfeffer in einer mikrowellengeeigneten Schüssel abgedeckt 6 Minuten bei 800 Watt in der Mikrowelle weich garen.",
+      "Spinat und Frischkäse cremig unterrühren, Lachswürfel darauflegen und abgedeckt 3 Minuten bei 600 Watt in der Mikrowelle gar dämpfen.",
+      "Mit Zitronensaft beträufeln und mit frischem Dill bestreut servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "high-protein",
+      "pescetarisch"
+    ],
+    "allergens": [
+      "milch",
+      "fisch"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_8471",
+    "title": "Puten-Vollkornnudel-Schale mit Brokkoli und Tomaten-Ricotta-Sauce",
+    "calories": 445,
+    "protein": 46,
+    "carbs": 46,
+    "fiber": 9,
+    "fat": 7,
+    "servingSizeGrams": 580,
+    "prepTimeMinutes": 13,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8471_p003_puten_vollkornnudel_brokkoli_ricotta.jpg",
+    "ingredients": [
+      {
+        "name": "Putenbrust",
+        "amount": "125 g"
+      },
+      {
+        "name": "Vollkornnudeln",
+        "amount": "55 g"
+      },
+      {
+        "name": "Brokkoli",
+        "amount": "100 g"
+      },
+      {
+        "name": "Passierte Tomaten",
+        "amount": "110 g"
+      },
+      {
+        "name": "Ricotta",
+        "amount": "40 g"
+      },
+      {
+        "name": "Wasser",
+        "amount": "160 ml"
+      },
+      {
+        "name": "Basilikum",
+        "amount": "einige Blätter"
+      },
+      {
+        "name": "Oregano, Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Brokkoli in sehr kleine Röschen teilen und Putenbrust fein würfeln.",
+      "Vollkornnudeln mit 160 ml Wasser und einer Prise Salz in einer großen mikrowellengeeigneten Schüssel abgedeckt 8 Minuten bei 800 Watt in der Mikrowelle garen, dabei einmal umrühren.",
+      "Brokkoli, Putenwürfel, passierte Tomaten, Oregano und Pfeffer unterheben und abgedeckt weitere 4 Minuten bei 800 Watt in der Mikrowelle fertig garen.",
+      "Ricotta cremig unterrühren und mit frischem Basilikum bestreut servieren."
+    ],
+    "dietTags": [
+      "high-protein",
+      "low-gi"
+    ],
+    "allergens": [
+      "gluten",
+      "milch"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_8472",
+    "title": "Rinderhack-Reis-Paprika-Schale mit Mais und Kreuzkümmel",
+    "calories": 415,
+    "protein": 32,
+    "carbs": 55,
+    "fiber": 5,
+    "fat": 7,
+    "servingSizeGrams": 500,
+    "prepTimeMinutes": 13,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8472_p003_rinderhack_reis_paprika_schale_mais.jpg",
+    "ingredients": [
+      {
+        "name": "Rinderhack (mager)",
+        "amount": "110 g"
+      },
+      {
+        "name": "Basmatireis",
+        "amount": "50 g"
+      },
+      {
+        "name": "Paprika (rot)",
+        "amount": "80 g"
+      },
+      {
+        "name": "Mais (Dose)",
+        "amount": "55 g"
+      },
+      {
+        "name": "Passierte Tomaten",
+        "amount": "90 g"
+      },
+      {
+        "name": "Gemüsebrühe",
+        "amount": "120 ml"
+      },
+      {
+        "name": "Petersilie",
+        "amount": "einige Zweige"
+      },
+      {
+        "name": "Kreuzkümmel, Paprikapulver, Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Basmatireis abspülen, rote Paprika klein würfeln und Mais abspülen.",
+      "Basmatireis mit Gemüsebrühe in einer großen mikrowellengeeigneten Schüssel abgedeckt 6 Minuten bei 800 Watt in der Mikrowelle vorgaren.",
+      "Rinderhack mit einer Gabel fein zerdrücken, mit Paprika, Mais, passierten Tomaten, Kreuzkümmel, Paprikapulver, Salz und Pfeffer unter den Reis mischen und abgedeckt 4 Minuten bei 800 Watt in der Mikrowelle durchgaren.",
+      "Kurz auflockern und mit gehackter Petersilie bestreut servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein"
+    ],
+    "allergens": [],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_8473",
+    "title": "Garnelen-Glasnudel-Kokos-Schale mit Pak Choi und Erdnuss",
+    "calories": 390,
+    "protein": 30,
+    "carbs": 45,
+    "fiber": 3,
+    "fat": 9,
+    "servingSizeGrams": 495,
+    "prepTimeMinutes": 11,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8473_p003_garnelen_glasnudel_kokos_pak_choi_erdnuss.jpg",
+    "ingredients": [
+      {
+        "name": "Garnelen (geschält)",
+        "amount": "135 g"
+      },
+      {
+        "name": "Glasnudeln",
+        "amount": "45 g"
+      },
+      {
+        "name": "Pak Choi",
+        "amount": "110 g"
+      },
+      {
+        "name": "Kokosmilch",
+        "amount": "45 g"
+      },
+      {
+        "name": "Erdnussbutter",
+        "amount": "10 g"
+      },
+      {
+        "name": "Sojasauce",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Limettensaft",
+        "amount": "12 g"
+      },
+      {
+        "name": "Wasser",
+        "amount": "130 ml"
+      },
+      {
+        "name": "Koriander",
+        "amount": "einige Blätter"
+      }
+    ],
+    "instructions": [
+      "Pak Choi in Streifen schneiden, Kokosmilch, Erdnussbutter, Sojasauce und 130 ml Wasser in einer großen mikrowellengeeigneten Schüssel glatt rühren.",
+      "Glasnudeln und Pak Choi einlegen und abgedeckt 4 Minuten bei 800 Watt in der Mikrowelle garen.",
+      "Garnelen unterheben und abgedeckt weitere 2 Minuten bei 800 Watt in der Mikrowelle garen, bis sie rosa sind.",
+      "Mit Limettensaft abschmecken und mit frischem Koriander bestreut servieren."
+    ],
+    "dietTags": [
+      "laktosefrei",
+      "high-protein",
+      "pescetarisch",
+      "low-fodmap",
+      "volumenreich"
+    ],
+    "allergens": [
+      "gluten",
+      "krebstiere",
+      "soja",
+      "erdnuss",
+      "sulfite"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_8474",
+    "title": "Hähnchen-Quinoa-Schale mit Süßkartoffel, Spinat und Olivenöl",
+    "calories": 450,
+    "protein": 41,
+    "carbs": 45,
+    "fiber": 7,
+    "fat": 10,
+    "servingSizeGrams": 470,
+    "prepTimeMinutes": 14,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8474_p003_haehnchen_quinoa_suesskartoffel_spinat.jpg",
+    "ingredients": [
+      {
+        "name": "Hähnchenbrust",
+        "amount": "135 g"
+      },
+      {
+        "name": "Quinoa",
+        "amount": "40 g"
+      },
+      {
+        "name": "Süßkartoffel",
+        "amount": "100 g"
+      },
+      {
+        "name": "Spinat",
+        "amount": "70 g"
+      },
+      {
+        "name": "Gemüsebrühe",
+        "amount": "120 ml"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Thymian, Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Quinoa heiß abspülen, Süßkartoffel schälen und sehr klein würfeln, Hähnchenbrust klein würfeln.",
+      "Quinoa, Süßkartoffelwürfel, Gemüsebrühe, Olivenöl, Thymian, Salz und Pfeffer in einer großen mikrowellengeeigneten Schüssel mischen und abgedeckt 8 Minuten bei 800 Watt in der Mikrowelle garen.",
+      "Hähnchenwürfel unterheben und abgedeckt weitere 3 Minuten bei 800 Watt in der Mikrowelle durchgaren.",
+      "Spinat unter die heiße Mischung heben, 1 Minute ruhen lassen, bis der Spinat weich ist, und mit Zitronensaft abschmecken."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "mediterran"
+    ],
+    "allergens": [],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_8475",
+    "title": "Gnocchi-Pilz-Schale mit Erbsen, Frischkäse und Thymian",
+    "calories": 400,
+    "protein": 18,
+    "carbs": 57,
+    "fiber": 8,
+    "fat": 9,
+    "servingSizeGrams": 425,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8475_p003_gnocchi_pilz_schale_erbsen_frischkaese.jpg",
+    "ingredients": [
+      {
+        "name": "Gnocchi",
+        "amount": "150 g"
+      },
+      {
+        "name": "Champignons",
+        "amount": "110 g"
+      },
+      {
+        "name": "Erbsen (TK)",
+        "amount": "70 g"
+      },
+      {
+        "name": "Frischkäse (light)",
+        "amount": "45 g"
+      },
+      {
+        "name": "Gemüsebrühe",
+        "amount": "80 ml"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Petersilie",
+        "amount": "einige Zweige"
+      },
+      {
+        "name": "Thymian, Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Champignons in dünne Scheiben schneiden und Petersilie fein hacken.",
+      "Gnocchi, Champignons, Erbsen, Gemüsebrühe, Olivenöl, Thymian, Salz und Pfeffer in einer mikrowellengeeigneten Schüssel mischen.",
+      "Abgedeckt 5 Minuten bei 800 Watt in der Mikrowelle garen, dabei einmal umrühren.",
+      "Frischkäse cremig unterrühren und mit gehackter Petersilie bestreut heiß servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "quick-win"
+    ],
+    "allergens": [
+      "gluten",
+      "milch",
+      "sulfite"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_8476",
+    "title": "Kichererbsen-Couscous-Schale mit Feta, Kirschtomaten und Oliven",
+    "calories": 470,
+    "protein": 23,
+    "carbs": 56,
+    "fiber": 9,
+    "fat": 17,
+    "servingSizeGrams": 425,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8476_p003_kichererbsen_couscous_feta_oliven.jpg",
+    "ingredients": [
+      {
+        "name": "Couscous",
+        "amount": "45 g"
+      },
+      {
+        "name": "Kichererbsen (Dose)",
+        "amount": "100 g"
+      },
+      {
+        "name": "Feta (light)",
+        "amount": "50 g"
+      },
+      {
+        "name": "Kirschtomaten",
+        "amount": "90 g"
+      },
+      {
+        "name": "Oliven (schwarz)",
+        "amount": "20 g"
+      },
+      {
+        "name": "Gemüsebrühe",
+        "amount": "120 ml"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Petersilie",
+        "amount": "einige Zweige"
+      },
+      {
+        "name": "Oregano, Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Kichererbsen abspülen, Kirschtomaten halbieren, Oliven in Ringe schneiden und Feta zerbröseln.",
+      "Couscous, Kichererbsen, Kirschtomaten, Gemüsebrühe, Olivenöl, Oregano, Salz und Pfeffer in einer mikrowellengeeigneten Schüssel mischen.",
+      "Abgedeckt 4 Minuten bei 800 Watt in der Mikrowelle garen, 1 Minute quellen lassen und mit einer Gabel auflockern.",
+      "Mit Zitronensaft abschmecken und mit Oliven, Feta und gehackter Petersilie bestreut servieren."
+    ],
+    "dietTags": [
+      "vegetarisch"
+    ],
+    "allergens": [
+      "gluten",
+      "milch"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_8477",
+    "title": "Polenta-Linsen-Schale mit Spinat, Ei und Olivenöl",
+    "calories": 445,
+    "protein": 22,
+    "carbs": 52,
+    "fiber": 8,
+    "fat": 14,
+    "servingSizeGrams": 495,
+    "prepTimeMinutes": 11,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8477_p003_polenta_linsen_schale_spinat_ei.jpg",
+    "ingredients": [
+      {
+        "name": "Polenta (Instant)",
+        "amount": "50 g"
+      },
+      {
+        "name": "Linsen (gegart, Dose)",
+        "amount": "100 g"
+      },
+      {
+        "name": "Ei",
+        "amount": "1 Stück"
+      },
+      {
+        "name": "Spinat",
+        "amount": "80 g"
+      },
+      {
+        "name": "Gemüsebrühe",
+        "amount": "210 ml"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "7 g"
+      },
+      {
+        "name": "Muskat, Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Linsen abspülen und Spinat grob hacken.",
+      "Instant-Polenta, Gemüsebrühe, Olivenöl, Muskat, Salz und Pfeffer in einer großen mikrowellengeeigneten Schüssel verrühren und abgedeckt 3 Minuten bei 800 Watt in der Mikrowelle quellen lassen.",
+      "Linsen und Spinat kräftig unter die heiße Polenta rühren, in die Mitte eine Mulde drücken, das Ei hineinschlagen und das Eigelb vorsichtig mit einer Gabel anstechen.",
+      "Abgedeckt 2 Minuten bei 600 Watt in der Mikrowelle garen, bis das Eiweiß fest ist, und sofort servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "glutenfrei",
+      "laktosefrei",
+      "mediterran"
+    ],
+    "allergens": [
+      "ei"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_8478",
+    "title": "Tempeh-Jasminreis-Schale mit Pak Choi, Paprika und Sesam-Ingwer",
+    "calories": 460,
+    "protein": 25,
+    "carbs": 51,
+    "fiber": 7,
+    "fat": 18,
+    "servingSizeGrams": 460,
+    "prepTimeMinutes": 13,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8478_p003_tempeh_jasminreis_pak_choi_paprika.jpg",
+    "ingredients": [
+      {
+        "name": "Tempeh",
+        "amount": "95 g"
+      },
+      {
+        "name": "Jasminreis",
+        "amount": "45 g"
+      },
+      {
+        "name": "Pak Choi",
+        "amount": "110 g"
+      },
+      {
+        "name": "Paprika (rot)",
+        "amount": "75 g"
+      },
+      {
+        "name": "Sojasauce",
+        "amount": "12 g"
+      },
+      {
+        "name": "Sesamöl",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Ingwer",
+        "amount": "5 g"
+      },
+      {
+        "name": "Wasser",
+        "amount": "120 ml"
+      },
+      {
+        "name": "Sesam",
+        "amount": "4 g"
+      }
+    ],
+    "instructions": [
+      "Jasminreis abspülen, Tempeh in flache rechteckige Scheiben, Pak Choi in Streifen und rote Paprika in feine Streifen schneiden, Ingwer reiben.",
+      "Jasminreis mit 100 ml Wasser in einer mikrowellengeeigneten Schüssel abgedeckt 6 Minuten bei 800 Watt in der Mikrowelle garen.",
+      "Sojasauce, Sesamöl, Ingwer und 20 ml Wasser verrühren, mit Pak Choi, Paprika und Tempeh auf den Reis geben und abgedeckt 4 Minuten bei 800 Watt in der Mikrowelle fertig garen.",
+      "Mit Sesam bestreut heiß servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "laktosefrei",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "gluten",
+      "soja",
+      "sesam"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_8479",
+    "title": "Tofu-Buchweizen-Schale mit Champignons, Edamame und Sesamöl",
+    "calories": 465,
+    "protein": 33,
+    "carbs": 33,
+    "fiber": 11,
+    "fat": 22,
+    "servingSizeGrams": 440,
+    "prepTimeMinutes": 14,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_8479_p003_tofu_buchweizen_champignons_edamame_sesam.jpg",
+    "ingredients": [
+      {
+        "name": "Tofu (natur)",
+        "amount": "115 g"
+      },
+      {
+        "name": "Buchweizen",
+        "amount": "40 g"
+      },
+      {
+        "name": "Edamame (geschält)",
+        "amount": "70 g"
+      },
+      {
+        "name": "Champignons",
+        "amount": "90 g"
+      },
+      {
+        "name": "Gemüsebrühe",
+        "amount": "130 ml"
+      },
+      {
+        "name": "Sojasauce",
+        "amount": "12 g"
+      },
+      {
+        "name": "Sesamöl",
+        "amount": "6 g"
+      },
+      {
+        "name": "Sesam",
+        "amount": "4 g"
+      }
+    ],
+    "instructions": [
+      "Buchweizen abspülen, Tofu in Würfel und Champignons in dünne Scheiben schneiden.",
+      "Buchweizen, Champignons, Gemüsebrühe, Sojasauce und Sesamöl in einer großen mikrowellengeeigneten Schüssel mischen und abgedeckt 7 Minuten bei 800 Watt in der Mikrowelle garen.",
+      "Tofuwürfel und Edamame unterheben und abgedeckt weitere 3 Minuten bei 800 Watt in der Mikrowelle erwärmen.",
+      "Mit Sesam bestreut heiß direkt aus der Schüssel servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "laktosefrei",
+      "high-protein",
+      "ballaststoffreich",
+      "low-gi"
+    ],
+    "allergens": [
+      "gluten",
+      "soja",
+      "sesam"
+    ],
+    "appliances": [
+      "microwave"
+    ]
   }
 ]
