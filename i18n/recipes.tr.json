@@ -165331,5 +165331,965 @@
       "Armudu doğrayın ve bademleri iri doğrayın.",
       "Lapanın üzerine armut ve badem serpin ve akçaağaç şurubu gezdirin."
     ]
+  },
+  {
+    "id": "rec_8330",
+    "title": "Tofu ve turplu miso cam erişte kupa çorbası",
+    "ingredients": [
+      "Su",
+      "Miso ezmesi",
+      "Cam şehriye",
+      "Sade tofu",
+      "Beyaz turp",
+      "Taze soğan",
+      "Susam"
+    ],
+    "instructions": [
+      "Turpu çok ince dilimleyin, taze soğanı halka halka doğrayın ve tofuyu küçük küp kesin.",
+      "Cam erişte ve turpu 300 ml suyla büyük bir mikrodalgaya uygun kaseye koyun ve üstü kapalı olarak mikrodalgada 800 watt güçte 4 dakika pişirin.",
+      "Miso ezmesini sıcak suya pürüzsüzce karıştırın, tofuyu ekleyin ve üstü kapalı olarak mikrodalgada 600 watt güçte 1 dakika daha pişirin.",
+      "Üzerine taze soğan halkaları ve susam serperek sıcak servis edin."
+    ]
+  },
+  {
+    "id": "rec_8331",
+    "title": "Kırmızı mercimekli ve fesleğenli domatesli kabak çorbası",
+    "ingredients": [
+      "Sebze suyu",
+      "Süzme domates",
+      "Kırmızı mercimek",
+      "Kabak",
+      "Zeytinyağı",
+      "Fesleğen",
+      "Kekik, tuz, karabiber"
+    ],
+    "instructions": [
+      "Kırmızı mercimeği durulayın ve kabağı çok ince küp doğrayın.",
+      "Mercimek, kabak, sebze suyu, domates püresi, zeytinyağı ve kekiği derin bir mikrodalgaya uygun kasede karıştırın.",
+      "Mercimek yumuşayana kadar 5 dakika sonra bir kez karıştırarak üstü kapalı olarak mikrodalgada 800 watt güçte 9 dakika pişirin.",
+      "Tuz ve karabiberle tatlandırıp taze fesleğen serperek servis edin."
+    ]
+  },
+  {
+    "id": "rec_8332",
+    "title": "Havuçlu ve kişnişli zencefilli tavuklu cam erişte çorbası",
+    "ingredients": [
+      "Tavuk suyu",
+      "Tavuk göğüs filetosu",
+      "Cam şehriye",
+      "Havuç",
+      "Zencefil",
+      "Taze soğan",
+      "Soya sosu",
+      "Kişniş"
+    ],
+    "instructions": [
+      "Tavuk göğsünü çok ince şeritler halinde kesin, havucu ince çubuklar halinde doğrayın, zencefili ince rendeleyin ve taze soğanı halka doğrayın.",
+      "Tavuk suyu, soya sosu, zencefil, havuç ve tavuğu büyük bir mikrodalgaya uygun kasede karıştırın ve üstü kapalı olarak mikrodalgada 800 watt güçte 5 dakika pişirin.",
+      "Cam erişteyi karıştırın ve tavuk pişip erişte yumuşayana kadar üstü kapalı olarak mikrodalgada 800 watt güçte 2 dakika daha pişirin.",
+      "Üzerine taze soğan ve taze kişniş serpin."
+    ]
+  },
+  {
+    "id": "rec_8333",
+    "title": "Kereviz saplı ve dereotlu berrak rezene nohut çorbası",
+    "ingredients": [
+      "Sebze suyu",
+      "Nohut (konserve)",
+      "Rezene",
+      "Sap kereviz",
+      "Zeytinyağı",
+      "Limon suyu",
+      "Dereotu",
+      "Tuz, karabiber"
+    ],
+    "instructions": [
+      "Rezene ve kereviz sapını ince dilimleyin, nohutları durulayıp süzün.",
+      "Sebzeleri, nohutları, sebze suyunu ve zeytinyağını mikrodalgaya uygun bir kasede karıştırın ve üstü kapalı olarak mikrodalgada 800 watt güçte 6 dakika pişirin.",
+      "Limon suyu, tuz ve karabiberle tatlandırıp ince doğranmış dereotu serperek servis edin."
+    ]
+  },
+  {
+    "id": "rec_8334",
+    "title": "Çin lahanalı ve misket limonlu baharatlı karides turp çorbası",
+    "ingredients": [
+      "Su",
+      "Az yağlı hindistan cevizi sütü",
+      "Karides",
+      "Çin lahanası",
+      "Beyaz turp",
+      "Zencefil",
+      "Misket limonu suyu",
+      "Balık sosu",
+      "Kişniş"
+    ],
+    "instructions": [
+      "Çin lahanasını şeritler halinde kesin, turpu ince dilimleyin ve zencefili ince rendeleyin.",
+      "Su, hindistan cevizi sütü, zencefil, balık sosu, turp ve Çin lahanasını mikrodalgaya uygun bir kasede karıştırın ve üstü kapalı olarak mikrodalgada 800 watt güçte 5 dakika pişirin.",
+      "Karidesleri karıştırın ve pembeleşene kadar üstü kapalı olarak mikrodalgada 800 watt güçte 2 dakika daha pişirin.",
+      "Misket limonu suyuyla tatlandırıp kişniş serperek servis edin."
+    ]
+  },
+  {
+    "id": "rec_8335",
+    "title": "Havuçlu ve frenk soğanlı berrak yumurtalı bezelye çorbası",
+    "ingredients": [
+      "Sebze suyu",
+      "Yumurta",
+      "Bezelye",
+      "Havuç",
+      "Frenk soğanı",
+      "Muskat, tuz, karabiber"
+    ],
+    "instructions": [
+      "Havucu çok ince küp doğrayın ve bezelye ile sebze suyunu büyük bir mikrodalgaya uygun kasede üstü kapalı olarak mikrodalgada 800 watt güçte 5 dakika pişirin.",
+      "Yumurtaları bir tutam muskat, tuz ve karabiberle çırpın ve karıştırarak sıcak çorbaya yavaşça akıtın.",
+      "Yumurta yumuşakça pişene kadar üstü kapalı olarak mikrodalgada 600 watt güçte 1 dakika daha pişirin ve frenk soğanı serpin."
+    ]
+  },
+  {
+    "id": "rec_8336",
+    "title": "Nohutlu baharatlı karnabahar köri çorbası",
+    "ingredients": [
+      "Sebze suyu",
+      "Karnabahar",
+      "Nohut (konserve)",
+      "Az yağlı hindistan cevizi sütü",
+      "Taze soğan",
+      "Maydanoz",
+      "Köri tozu, tuz"
+    ],
+    "instructions": [
+      "Karnabaharı çok küçük çiçeklere ayırın, taze soğanı halka doğrayın ve nohutları durulayın.",
+      "Karnabahar, nohut, sebze suyu, hindistan cevizi sütü, köri tozu ve tuzu derin bir mikrodalgaya uygun kasede karıştırın.",
+      "Karnabahar yumuşayana kadar ortasında bir kez karıştırarak üstü kapalı olarak mikrodalgada 800 watt güçte 8 dakika pişirin.",
+      "Üzerine taze soğan halkaları ve doğranmış maydanoz serperek servis edin."
+    ]
+  },
+  {
+    "id": "rec_8337",
+    "title": "Beyaz fasulyeli aromatik mantar kekik çorbası",
+    "ingredients": [
+      "Sebze suyu",
+      "Kültür mantarı",
+      "Beyaz fasulye (konserve)",
+      "Pırasa",
+      "Zeytinyağı",
+      "Kekik",
+      "Tuz, karabiber"
+    ],
+    "instructions": [
+      "Mantarları dilimleyin, pırasayı ince halka doğrayın ve beyaz fasulyeleri durulayıp süzün.",
+      "Mantar, pırasa, zeytinyağı ve kekik yapraklarını sebze suyuyla mikrodalgaya uygun bir kasede karıştırın ve üstü kapalı olarak mikrodalgada 800 watt güçte 6 dakika pişirin.",
+      "Beyaz fasulyeleri karıştırın, tuz ve karabiber ekleyin ve üstü kapalı olarak mikrodalgada 800 watt güçte 2 dakika daha pişirin."
+    ]
+  },
+  {
+    "id": "rec_8338",
+    "title": "Kereviz saplı ve kimyonlu renkli fasulye biber çorbası",
+    "ingredients": [
+      "Sebze suyu",
+      "Süzme domates",
+      "Pinto fasulyesi (konserve)",
+      "Sap kereviz",
+      "Sarı biber",
+      "Misket limonu suyu",
+      "Kişniş",
+      "Kimyon, tuz, karabiber"
+    ],
+    "instructions": [
+      "Kereviz sapını ve sarı biberi ince küp doğrayın, pinto fasulyelerini durulayıp süzün.",
+      "Sebzeleri, pinto fasulyelerini, sebze suyunu, domates püresini ve kimyonu derin bir mikrodalgaya uygun kasede karıştırın.",
+      "Ortasında bir kez karıştırarak üstü kapalı olarak mikrodalgada 800 watt güçte 7 dakika pişirin.",
+      "Misket limonu suyu, tuz ve karabiberle tatlandırıp kişniş serpin."
+    ]
+  },
+  {
+    "id": "rec_8339",
+    "title": "Süzme peynirli ve dereotlu pırasalı havuç çorbası",
+    "ingredients": [
+      "Sebze suyu",
+      "Pırasa",
+      "Havuç",
+      "Lor peyniri (cottage)",
+      "Bezelye",
+      "Dereotu",
+      "Muskat, tuz, karabiber"
+    ],
+    "instructions": [
+      "Pırasayı ince halka, havucu çok küçük küp kesin.",
+      "Pırasa, havuç ve sebze suyunu büyük bir mikrodalgaya uygun kasede üstü kapalı olarak mikrodalgada 800 watt güçte 6 dakika pişirin.",
+      "Bezelyeleri karıştırın ve üstü kapalı olarak mikrodalgada 800 watt güçte 2 dakika daha pişirin.",
+      "Muskat, tuz ve karabiberle tatlandırın, üzerine süzme peynir koyup dereotu serpin."
+    ]
+  },
+  {
+    "id": "rec_8340",
+    "title": "Maydanozlu alabaş ve rezene üzerinde buharda morina",
+    "ingredients": [
+      "Morina fileto",
+      "Alabaş",
+      "Rezene",
+      "Zeytinyağı",
+      "Limon suyu",
+      "Maydanoz",
+      "Su",
+      "Tuz, karabiber"
+    ],
+    "instructions": [
+      "Alabaşı soyup ince çubuklar halinde kesin, rezeneyi ince dilimleyin.",
+      "Sebzeleri 40 ml su, zeytinyağı ve bir tutam tuzla mikrodalgaya uygun bir kasede karıştırın ve üstü kapalı olarak mikrodalgada 800 watt güçte 5 dakika pişirin.",
+      "Morina filetosunu tuzlayıp biberleyin, limon suyu gezdirin, sebzelerin üzerine koyun ve üstü kapalı olarak mikrodalgada 600 watt güçte 4 dakika pişirin.",
+      "Üzerine doğranmış maydanoz serperek servis edin."
+    ]
+  },
+  {
+    "id": "rec_8341",
+    "title": "Sivri lahana ve havuçlu yaban turpu suyunda mezgit filetosu",
+    "ingredients": [
+      "Kömür balığı fileto",
+      "Sivri lahana",
+      "Havuç",
+      "Az yağlı yoğurt",
+      "Yaban turpu",
+      "Su",
+      "Maydanoz",
+      "Tuz, karabiber"
+    ],
+    "instructions": [
+      "Sivri lahanayı ince şeritler halinde kesin ve havucu ince dilimleyin.",
+      "Sebzeleri 50 ml su ve tuzla mikrodalgaya uygun bir kasede karıştırın ve üstü kapalı olarak mikrodalgada 800 watt güçte 4 dakika pişirin.",
+      "Mezgit filetosunu tuzlayıp biberleyin, sebzelerin üzerine koyun ve üstü kapalı olarak mikrodalgada 600 watt güçte 4 dakika pişirin.",
+      "Yoğurdu yaban turpuyla pürüzsüzce karıştırın, balık ve sebzelerin üzerine gezdirip maydanoz serpin."
+    ]
+  },
+  {
+    "id": "rec_8342",
+    "title": "Misket limonlu ve susamlı Çin lahanası üzerinde buharda somon",
+    "ingredients": [
+      "Somon fileto",
+      "Çin lahanası",
+      "Kırmızı turp",
+      "Misket limonu suyu",
+      "Soya sosu",
+      "Su",
+      "Susam"
+    ],
+    "instructions": [
+      "Çin lahanasını lokmalık şeritler halinde kesin ve turpları ince dilimleyin.",
+      "Çin lahanasını 30 ml su ve soya sosunun yarısıyla mikrodalgaya uygun bir kasede üstü kapalı olarak mikrodalgada 800 watt güçte 3 dakika pişirin.",
+      "Somon filetosunu lahananın üzerine koyun, kalan soya sosu ve misket limonu suyunu gezdirin ve üstü kapalı olarak mikrodalgada 600 watt güçte 4 dakika pişirin.",
+      "Üzerini turp dilimleri ve susamla süsleyerek servis edin."
+    ]
+  },
+  {
+    "id": "rec_8343",
+    "title": "Zencefil, acı biber ve misket limonlu karidesli sivri lahana kasesi",
+    "ingredients": [
+      "Karides",
+      "Sivri lahana",
+      "Sarı biber",
+      "Zencefil",
+      "Acı biber",
+      "Susam yağı",
+      "Misket limonu suyu",
+      "Su",
+      "Kişniş",
+      "Tuz"
+    ],
+    "instructions": [
+      "Sivri lahanayı ve biberi ince şeritler halinde kesin, zencefili ince rendeleyin ve acı biberi ince doğrayın.",
+      "Sebzeleri zencefil, acı biber, susam yağı, 30 ml su ve tuzla mikrodalgaya uygun bir kasede karıştırın ve üstü kapalı olarak mikrodalgada 800 watt güçte 4 dakika pişirin.",
+      "Karidesleri ekleyin ve pembeleşene kadar üstü kapalı olarak mikrodalgada 600 watt güçte 3 dakika pişirin.",
+      "Misket limonu suyu gezdirip kişniş serperek servis edin."
+    ]
+  },
+  {
+    "id": "rec_8344",
+    "title": "Kereviz sapı ve havuç üzerinde buharda alabalık filetosu",
+    "ingredients": [
+      "Alabalık filetosu",
+      "Sap kereviz",
+      "Havuç",
+      "Zeytinyağı",
+      "Limon suyu",
+      "Su",
+      "Maydanoz",
+      "Tuz, karabiber"
+    ],
+    "instructions": [
+      "Kereviz sapını ve havucu ince dilimleyin.",
+      "Sebzeleri 40 ml su, zeytinyağı ve tuzla mikrodalgaya uygun bir kasede karıştırın ve üstü kapalı olarak mikrodalgada 800 watt güçte 5 dakika pişirin.",
+      "Alabalık filetosunu tuzlayıp biberleyin, limon suyu gezdirin, sebzelerin üzerine koyun ve üstü kapalı olarak mikrodalgada 600 watt güçte 4 dakika pişirin.",
+      "Üzerine doğranmış maydanoz serperek servis edin."
+    ]
+  },
+  {
+    "id": "rec_8345",
+    "title": "Kapari ve limonlu ıspanak yatağında sudak filetosu",
+    "ingredients": [
+      "Sudak fileto",
+      "Bebek ıspanak",
+      "Çeri domates",
+      "Kapari",
+      "Zeytinyağı",
+      "Limon suyu",
+      "Su",
+      "Tuz, karabiber"
+    ],
+    "instructions": [
+      "Çeri domatesleri ikiye bölün ve bebek ıspanak, 30 ml su ve bir tutam tuzla mikrodalgaya uygun bir kaseye koyun.",
+      "Ispanak sönene kadar üstü kapalı olarak mikrodalgada 800 watt güçte 2 dakika pişirin.",
+      "Sudak filetosunu tuzlayıp biberleyin, ıspanağın üzerine koyun, kapari, zeytinyağı ve limon suyunu gezdirin ve üstü kapalı olarak mikrodalgada 600 watt güçte 4 dakika pişirin."
+    ]
+  },
+  {
+    "id": "rec_8346",
+    "title": "Pırasalı ve domates salçalı morina biber kasesi",
+    "ingredients": [
+      "Morina fileto",
+      "Kırmızı biber",
+      "Pırasa",
+      "Domates salçası",
+      "Zeytinyağı",
+      "Su",
+      "Maydanoz",
+      "Toz kırmızı biber, tuz, karabiber"
+    ],
+    "instructions": [
+      "Biberi şeritler halinde kesin, pırasayı halka doğrayın ve morina filetosunu iri küplere bölün.",
+      "Domates salçası, 60 ml su, zeytinyağı, toz biber, tuz ve karabiberi mikrodalgaya uygun bir kasede pürüzsüzce karıştırın, sebzeleri ekleyip üstü kapalı olarak mikrodalgada 800 watt güçte 5 dakika pişirin.",
+      "Morina küplerini nazikçe karıştırın ve üstü kapalı olarak mikrodalgada 600 watt güçte 4 dakika pişirin.",
+      "Üzerine doğranmış maydanoz serperek servis edin."
+    ]
+  },
+  {
+    "id": "rec_8347",
+    "title": "Maş fasulyesi filizli ve misket limonlu karidesli cam erişte kasesi",
+    "ingredients": [
+      "Karides",
+      "Cam şehriye",
+      "Maş fasulyesi filizi",
+      "Havuç",
+      "Soya sosu",
+      "Misket limonu suyu",
+      "Su",
+      "Kişniş"
+    ],
+    "instructions": [
+      "Havucu ince çubuklar halinde kesin ve cam erişte, 80 ml su ve soya sosuyla mikrodalgaya uygun bir kasede üstü kapalı olarak mikrodalgada 800 watt güçte 3 dakika pişirin.",
+      "Karides ve maş fasulyesi filizlerini ekleyin ve karidesler pembeleşene kadar üstü kapalı olarak mikrodalgada 600 watt güçte 3 dakika pişirin.",
+      "Misket limonu suyuyla tatlandırıp kişniş serperek servis edin."
+    ]
+  },
+  {
+    "id": "rec_8348",
+    "title": "Patates küplü buharda pırasa üzerinde mezgit",
+    "ingredients": [
+      "Kömür balığı fileto",
+      "Pırasa",
+      "Patates",
+      "Su",
+      "Zeytinyağı",
+      "Limon suyu",
+      "Frenk soğanı",
+      "Tuz, karabiber"
+    ],
+    "instructions": [
+      "Patatesleri soyup çok küçük küp doğrayın, pırasayı ince halka kesin.",
+      "Patates ve pırasayı 60 ml su, zeytinyağı ve tuzla mikrodalgaya uygun bir kasede üstü kapalı olarak mikrodalgada 800 watt güçte 6 dakika pişirin.",
+      "Mezgit filetosunu tuzlayıp biberleyin, limon suyu gezdirin, sebzelerin üzerine koyun ve üstü kapalı olarak mikrodalgada 600 watt güçte 4 dakika pişirin.",
+      "Üzerine frenk soğanı serperek servis edin."
+    ]
+  },
+  {
+    "id": "rec_8349",
+    "title": "Mısırlı ve maydanozlu ton balıklı kereviz saplı domates kasesi",
+    "ingredients": [
+      "Ton balığı (kendi suyunda)",
+      "Sap kereviz",
+      "Süzme domates",
+      "Konserve mısır",
+      "Zeytinyağı",
+      "Maydanoz",
+      "Kekik, tuz, karabiber"
+    ],
+    "instructions": [
+      "Kereviz sapını ince küp doğrayın, ton balığı ve mısırı süzün.",
+      "Kereviz sapı, domates püresi, zeytinyağı ve kekiği mikrodalgaya uygun bir kasede karıştırın ve üstü kapalı olarak mikrodalgada 800 watt güçte 4 dakika pişirin.",
+      "Ton balığı ve mısırı ekleyin, tuz ve karabiberle tatlandırın ve üstü kapalı olarak mikrodalgada 600 watt güçte 2 dakika daha pişirin.",
+      "Üzerine doğranmış maydanoz serperek servis edin."
+    ]
+  },
+  {
+    "id": "rec_8350",
+    "title": "Bezelyeli ve hafif soya soslu Çin lahanası üzerinde tavuk göğsü",
+    "ingredients": [
+      "Tavuk göğüs filetosu",
+      "Çin lahanası",
+      "Bezelye",
+      "Soya sosu",
+      "Susam yağı",
+      "Su",
+      "Frenk soğanı",
+      "Karabiber"
+    ],
+    "instructions": [
+      "Tavuk göğsünü ince şeritler halinde, Çin lahanasını ince şeritler halinde kesin.",
+      "Çin lahanası, bezelye, tavuk şeritleri, soya sosu, susam yağı, 40 ml su ve karabiberi mikrodalgaya uygun bir kasede iyice karıştırın.",
+      "Tavuk tamamen pişene kadar 3 dakika sonra bir kez karıştırarak üstü kapalı olarak mikrodalgada 800 watt güçte 6 dakika pişirin.",
+      "Üzerine frenk soğanı serperek servis edin."
+    ]
+  },
+  {
+    "id": "rec_8351",
+    "title": "Biber, kabak ve kuskuslu kasede hindi şeritleri",
+    "ingredients": [
+      "Hindi göğüs filetosu",
+      "Sarı biber",
+      "Kabak",
+      "Kuskus",
+      "Sebze suyu",
+      "Maydanoz",
+      "Toz kırmızı biber, tuz, karabiber"
+    ],
+    "instructions": [
+      "Hindi göğsünü ince şeritler halinde kesin, biber ve kabağı küçük küp doğrayın.",
+      "Hindi, sebze, toz biber, tuz, karabiber ve sebze suyunu mikrodalgaya uygun bir kasede karıştırın ve üstü kapalı olarak mikrodalgada 800 watt güçte 5 dakika pişirin.",
+      "Kuskusu karıştırın, üstü kapalı olarak mikrodalgada 800 watt güçte 1 dakika pişirin ve ardından 3 dakika kapalı dinlendirin.",
+      "Karıştırıp kabartın ve doğranmış maydanoz serpin."
+    ]
+  },
+  {
+    "id": "rec_8352",
+    "title": "Karnabaharlı ve ıspanaklı hafif tavuk köri kasesi",
+    "ingredients": [
+      "Tavuk göğüs filetosu",
+      "Karnabahar",
+      "Bebek ıspanak",
+      "Az yağlı hindistan cevizi sütü",
+      "Su",
+      "Zencefil",
+      "Kişniş",
+      "Köri tozu, tuz"
+    ],
+    "instructions": [
+      "Tavuk göğsünü küçük küp doğrayın, karnabaharı çok küçük çiçeklere ayırın ve zencefili ince rendeleyin.",
+      "Tavuk, karnabahar, hindistan cevizi sütü, 50 ml su, zencefil, köri tozu ve tuzu mikrodalgaya uygun bir kasede karıştırın.",
+      "4 dakika sonra karıştırarak üstü kapalı olarak mikrodalgada 800 watt güçte 7 dakika pişirin.",
+      "Bebek ıspanağı ekleyin, sönene kadar mikrodalgada 600 watt güçte 1 dakika pişirin ve kişnişle servis edin."
+    ]
+  },
+  {
+    "id": "rec_8353",
+    "title": "Taze fasulye, domates ve zahterli hindi göğsü",
+    "ingredients": [
+      "Hindi göğüs filetosu",
+      "Yeşil fasulye",
+      "Çeri domates",
+      "Zeytinyağı",
+      "Su",
+      "Maydanoz",
+      "Zahter, tuz, karabiber"
+    ],
+    "instructions": [
+      "Hindi göğsünü ince şeritler halinde kesin, taze fasulyeleri ve çeri domatesleri ikiye bölün.",
+      "Taze fasulyeleri 50 ml su, zahter ve tuzla mikrodalgaya uygun bir kasede üstü kapalı olarak mikrodalgada 800 watt güçte 4 dakika ön pişirin.",
+      "Hindi şeritleri, çeri domates, zeytinyağı ve karabiberi ekleyip üstü kapalı olarak mikrodalgada 800 watt güçte 4 dakika daha pişirin.",
+      "Üzerine doğranmış maydanoz serperek servis edin."
+    ]
+  },
+  {
+    "id": "rec_8354",
+    "title": "Kabak, havuç ve otlu kuarklı buharda tavuk",
+    "ingredients": [
+      "Tavuk göğüs filetosu",
+      "Kabak",
+      "Havuç",
+      "Yağsız kuark peyniri",
+      "Su",
+      "Frenk soğanı",
+      "Dereotu",
+      "Tuz, karabiber"
+    ],
+    "instructions": [
+      "Tavuk göğsünü lokmalık küplere doğrayın, kabak ve havucu ince dilimleyin.",
+      "Tavuk ve sebzeleri 40 ml su, tuz ve karabiberle mikrodalgaya uygun bir kasede karıştırın ve 3 dakika sonra karıştırarak üstü kapalı olarak mikrodalgada 800 watt güçte 6 dakika pişirin.",
+      "Az yağlı kuarkı ince doğranmış frenk soğanı, dereotu, tuz ve karabiberle karıştırıp buharda tavuk ve sebzelerle servis edin."
+    ]
+  },
+  {
+    "id": "rec_8355",
+    "title": "Ispanaklı ve küçük patates küplü limonlu tavuk",
+    "ingredients": [
+      "Tavuk göğüs filetosu",
+      "Patates",
+      "Bebek ıspanak",
+      "Limon suyu",
+      "Zeytinyağı",
+      "Su",
+      "Maydanoz",
+      "Tuz, karabiber"
+    ],
+    "instructions": [
+      "Patatesleri soyup çok küçük küp doğrayın, tavuk göğsünü ince şeritler halinde kesin.",
+      "Patates küplerini 50 ml su ve tuzla mikrodalgaya uygun bir kasede üstü kapalı olarak mikrodalgada 800 watt güçte 5 dakika ön pişirin.",
+      "Tavuk şeritleri, zeytinyağı, limon suyu ve karabiberi ekleyip üstü kapalı olarak mikrodalgada 800 watt güçte 4 dakika pişirin.",
+      "Bebek ıspanağı ekleyin, sönene kadar mikrodalgada 600 watt güçte 1 dakika pişirin ve maydanoz serpin."
+    ]
+  },
+  {
+    "id": "rec_8356",
+    "title": "Kekikli ve süzme peynirli hindili mantar kasesi",
+    "ingredients": [
+      "Hindi göğüs filetosu",
+      "Kültür mantarı",
+      "Pırasa",
+      "Lor peyniri (cottage)",
+      "Su",
+      "Kekik",
+      "Tuz, karabiber"
+    ],
+    "instructions": [
+      "Hindi göğsünü ince şeritler halinde, mantarları dilim, pırasayı ince halka kesin.",
+      "Hindi, mantar, pırasa, kekik yaprakları, 50 ml su, tuz ve karabiberi mikrodalgaya uygun bir kasede karıştırın.",
+      "3 dakika sonra bir kez karıştırarak üstü kapalı olarak mikrodalgada 800 watt güçte 6 dakika pişirin.",
+      "Süzme peyniri karıştırıp kısa süre dinlendirin ve sıcak servis edin."
+    ]
+  },
+  {
+    "id": "rec_8357",
+    "title": "Kekikli yağsız dana kıymalı domatesli kabak kasesi",
+    "ingredients": [
+      "Yağsız dana kıyma",
+      "Kabak",
+      "Süzme domates",
+      "Kırmızı biber",
+      "Sarımsak",
+      "Fesleğen",
+      "Kekik, tuz, karabiber"
+    ],
+    "instructions": [
+      "Kabak ve biberi ince küp doğrayın, sarımsağı ince kıyın.",
+      "Dana kıymayı mikrodalgaya uygun bir kasede çatalla ufalayın ve sarımsakla üstü kapalı olarak mikrodalgada 800 watt güçte 3 dakika ön pişirin.",
+      "Kabak, biber, domates püresi, kekik, tuz ve karabiberi karıştırın ve ortasında karıştırarak üstü kapalı olarak mikrodalgada 800 watt güçte 5 dakika pişirin.",
+      "Üzerini taze fesleğen yapraklarıyla süsleyerek servis edin."
+    ]
+  },
+  {
+    "id": "rec_8358",
+    "title": "Pırasalı ve hardallı yoğurtlu tavuklu bezelye kasesi",
+    "ingredients": [
+      "Tavuk göğüs filetosu",
+      "Bezelye",
+      "Pırasa",
+      "Az yağlı yoğurt",
+      "Hardal",
+      "Su",
+      "Maydanoz",
+      "Tuz, karabiber"
+    ],
+    "instructions": [
+      "Tavuk göğsünü ince şeritler halinde, pırasayı ince halka kesin.",
+      "Tavuk, bezelye, pırasa, 50 ml su, tuz ve karabiberi mikrodalgaya uygun bir kasede karıştırın ve 3 dakika sonra karıştırarak üstü kapalı olarak mikrodalgada 800 watt güçte 6 dakika pişirin.",
+      "Yoğurdu hardalla pürüzsüzce karıştırın, sıcak yemeğe ekleyip doğranmış maydanoz serperek servis edin."
+    ]
+  },
+  {
+    "id": "rec_8359",
+    "title": "Havuç, kimyon ve elma küplü hindili sivri lahana kasesi",
+    "ingredients": [
+      "Hindi göğüs filetosu",
+      "Sivri lahana",
+      "Havuç",
+      "Elma",
+      "Sebze suyu",
+      "Maydanoz",
+      "Frenk kimyonu, tuz, karabiber"
+    ],
+    "instructions": [
+      "Hindi göğsünü ince şeritler, sivri lahanayı ince şeritler, havucu ince dilimler ve elmayı küçük küpler halinde kesin.",
+      "Her şeyi sebze suyu, kimyon, tuz ve karabiberle mikrodalgaya uygun bir kasede karıştırın.",
+      "Hindi ve lahana pişene kadar 4 dakika sonra bir kez karıştırarak üstü kapalı olarak mikrodalgada 800 watt güçte 7 dakika pişirin.",
+      "Üzerine doğranmış maydanoz serperek servis edin."
+    ]
+  },
+  {
+    "id": "rec_8360",
+    "title": "Beyaz peynirli ve kimyonlu baharatlı yumurtalı patlıcan domates kasesi",
+    "ingredients": [
+      "Süzme domates",
+      "Patlıcan",
+      "Yumurta",
+      "Beyaz peynir (light)",
+      "Maydanoz",
+      "Su",
+      "Kimyon, toz biber, tuz, karabiber"
+    ],
+    "instructions": [
+      "Patlıcanı çok küçük küp doğrayın ve domates püresi, 20 ml su, kimyon, toz biber, tuz ve karabiberle sığ bir mikrodalgaya uygun kasede karıştırın.",
+      "Patlıcan yumuşayana kadar üstü kapalı olarak mikrodalgada 800 watt güçte 5 dakika pişirin.",
+      "İki küçük çukur açın, yumurtaları kırın, sarılarını çatalla bir kez delin ve üstü kapalı olarak mikrodalgada 600 watt güçte 2 dakika pişirin.",
+      "Üzerine beyaz peynir ufalayıp doğranmış maydanoz serperek servis edin."
+    ]
+  },
+  {
+    "id": "rec_8361",
+    "title": "Az yağlı kuark, biber ve muskatlı pazılı yumurta kasesi",
+    "ingredients": [
+      "Pazı",
+      "Sarı biber",
+      "Yumurta",
+      "Yağsız kuark peyniri",
+      "Frenk soğanı",
+      "Su",
+      "Muskat, tuz, karabiber"
+    ],
+    "instructions": [
+      "Pazıyı ince şeritler halinde kesin ve sarı biberi küçük küp doğrayın.",
+      "Sebzeleri 20 ml su ve bir tutam tuzla mikrodalgaya uygun bir kasede üstü kapalı olarak mikrodalgada 800 watt güçte 3 dakika pişirin.",
+      "Yumurtaları az yağlı kuark, muskat, tuz ve karabiberle çırpın, sebzelere karıştırın ve 90 saniye sonra bir kez karıştırarak üstü kapalı olarak mikrodalgada 600 watt güçte 3 dakika pişirin.",
+      "Üzerine frenk soğanı serperek servis edin."
+    ]
+  },
+  {
+    "id": "rec_8362",
+    "title": "Pırasalı ve maydanozlu mantarlı omlet kasesi",
+    "ingredients": [
+      "Yumurta",
+      "Kültür mantarı",
+      "Pırasa",
+      "Yağsız kuark peyniri",
+      "Maydanoz",
+      "Su",
+      "Tuz, karabiber"
+    ],
+    "instructions": [
+      "Mantarları ince dilimleyin ve pırasayı ince halka kesin.",
+      "Sebzeleri 20 ml su ve bir tutam tuzla mikrodalgaya uygun bir kasede üstü kapalı olarak mikrodalgada 800 watt güçte 3 dakika ön pişirin.",
+      "Yumurtaları az yağlı kuark, tuz ve karabiberle çırpın, sebzelerin üzerine dökün ve üstü kapalı olarak mikrodalgada 600 watt güçte 3 dakika pişirin.",
+      "Üzerine doğranmış maydanoz serperek servis edin."
+    ]
+  },
+  {
+    "id": "rec_8363",
+    "title": "Kremamsı süzme peynirli ve frenk soğanlı patatesli brokoli kasesi",
+    "ingredients": [
+      "Patates",
+      "Brokoli",
+      "Lor peyniri (cottage)",
+      "Su",
+      "Frenk soğanı",
+      "Muskat, tuz, karabiber"
+    ],
+    "instructions": [
+      "Patatesleri soyup küçük küp doğrayın, brokoliyi küçük çiçeklere ayırın.",
+      "Patates küplerini 50 ml su ve tuzla mikrodalgaya uygun bir kasede üstü kapalı olarak mikrodalgada 800 watt güçte 5 dakika ön pişirin.",
+      "Brokoliyi ekleyin ve ikisi de yumuşayana kadar üstü kapalı olarak mikrodalgada 800 watt güçte 3 dakika daha pişirin.",
+      "Süzme peyniri muskat, tuz ve karabiberle karıştırıp üzerine frenk soğanı serperek servis edin."
+    ]
+  },
+  {
+    "id": "rec_8364",
+    "title": "Domates salçalı, mozzarellalı ve fesleğenli buharda alabaş eriştesi",
+    "ingredients": [
+      "Alabaş",
+      "Domates salçası",
+      "Çeri domates",
+      "Mozzarella (light)",
+      "Su",
+      "Fesleğen",
+      "Tuz, karabiber"
+    ],
+    "instructions": [
+      "Alabaşı soyup çok ince uzun şeritler halinde kesin, çeri domatesleri ikiye bölün ve mozzarellayı küp doğrayın.",
+      "Alabaş şeritlerini 50 ml su, domates salçası, çeri domates, tuz ve karabiberle mikrodalgaya uygun bir kasede karıştırın ve üstü kapalı olarak mikrodalgada 800 watt güçte 5 dakika pişirin.",
+      "Mozzarellayı ekleyin, hafifçe eriyene kadar üstü kapalı olarak mikrodalgada 600 watt güçte 1 dakika pişirin ve fesleğenle servis edin."
+    ]
+  },
+  {
+    "id": "rec_8365",
+    "title": "Otlu kuark, turp ve frenk soğanlı pişmiş tatlı patates",
+    "ingredients": [
+      "Tatlı patates",
+      "Yağsız kuark peyniri",
+      "Kırmızı turp",
+      "Frenk soğanı",
+      "Dereotu",
+      "Su",
+      "Tuz, karabiber"
+    ],
+    "instructions": [
+      "Tatlı patatesi iyice yıkayın, çatalla birkaç yerinden delin ve 20 ml suyla mikrodalgaya uygun bir kasede üstü kapalı olarak mikrodalgada 800 watt güçte 7 dakika yumuşayana kadar pişirin.",
+      "Turpları ince dilimleyin ve az yağlı kuarkı frenk soğanı, dereotu, tuz ve karabiberle pürüzsüzce karıştırın.",
+      "Tatlı patatesi uzunlamasına kesin, hafifçe açın, otlu kuarkla doldurup üzerine turp dilimleri yerleştirin."
+    ]
+  },
+  {
+    "id": "rec_8366",
+    "title": "Beyaz peynir, limon ve kekikli karnabaharlı biber kasesi",
+    "ingredients": [
+      "Karnabahar",
+      "Sarı biber",
+      "Beyaz peynir (light)",
+      "Limon suyu",
+      "Su",
+      "Kekik",
+      "Tuz, karabiber"
+    ],
+    "instructions": [
+      "Karnabaharı küçük çiçeklere ayırın ve sarı biberi lokmalık parçalara kesin.",
+      "Sebzeleri 40 ml su, kekik yaprakları, tuz ve karabiberle mikrodalgaya uygun bir kasede karıştırın ve üstü kapalı olarak mikrodalgada 800 watt güçte 6 dakika pişirin.",
+      "Üzerine beyaz peynir ufalayın, limon suyu gezdirin ve peynir yumuşayana kadar üstü kapalı olarak mikrodalgada 600 watt güçte 1 dakika pişirin."
+    ]
+  },
+  {
+    "id": "rec_8367",
+    "title": "Bebek ıspanaklı, domates soslu ve süzme peynirli tam buğday makarna kasesi",
+    "ingredients": [
+      "Tam buğday makarna",
+      "Süzme domates",
+      "Bebek ıspanak",
+      "Lor peyniri (cottage)",
+      "Su",
+      "Sarımsak",
+      "Fesleğen",
+      "Tuz, karabiber"
+    ],
+    "instructions": [
+      "Sarımsağı ince kıyın ve tam buğday makarnası, 120 ml su ve bir tutam tuzla derin bir mikrodalgaya uygun kaseye koyun.",
+      "4 dakika sonra bir kez karıştırarak üstü kapalı olarak mikrodalgada 800 watt güçte 7 dakika pişirin.",
+      "Domates püresi, bebek ıspanak ve karabiberi karıştırın ve makarna pişene kadar üstü kapalı olarak mikrodalgada 800 watt güçte 2 dakika pişirin.",
+      "Üzerine süzme peynir koyup taze fesleğen serperek servis edin."
+    ]
+  },
+  {
+    "id": "rec_8368",
+    "title": "Kremamsı ricotta ve dereotlu rezene domates kasesi",
+    "ingredients": [
+      "Rezene",
+      "Çeri domates",
+      "Ricotta",
+      "Limon suyu",
+      "Su",
+      "Dereotu",
+      "Tuz, karabiber"
+    ],
+    "instructions": [
+      "Rezeneyi ince dilimleyin ve çeri domatesleri ikiye bölün.",
+      "Rezene, çeri domates, 40 ml su, tuz ve karabiberi mikrodalgaya uygun bir kasede karıştırın ve üstü kapalı olarak mikrodalgada 800 watt güçte 6 dakika pişirin.",
+      "Limon suyu gezdirin, ricottayı kaşık kaşık üzerine koyup ince doğranmış dereotu serpin."
+    ]
+  },
+  {
+    "id": "rec_8369",
+    "title": "Pırasa, yoğurt ve dereotlu taze fasulyeli yumurta kasesi",
+    "ingredients": [
+      "Yeşil fasulye",
+      "Pırasa",
+      "Yumurta",
+      "Az yağlı yoğurt",
+      "Dereotu",
+      "Su",
+      "Tuz, karabiber"
+    ],
+    "instructions": [
+      "Taze fasulyeleri küçük parçalara, pırasayı ince halkalara kesin.",
+      "Sebzeleri 30 ml su ve tuzla mikrodalgaya uygun bir kasede üstü kapalı olarak mikrodalgada 800 watt güçte 4 dakika pişirin.",
+      "Yumurtaları yoğurt, tuz ve karabiberle çırpın, sebzelere karıştırın ve 90 saniye sonra bir kez karıştırarak üstü kapalı olarak mikrodalgada 600 watt güçte 3 dakika pişirin.",
+      "Üzerine doğranmış dereotu serperek servis edin."
+    ]
+  },
+  {
+    "id": "rec_8370",
+    "title": "Turp ve miso sulu Çin lahanası üzerinde buharda tofu",
+    "ingredients": [
+      "Sade tofu",
+      "Çin lahanası",
+      "Beyaz turp",
+      "Miso ezmesi",
+      "Pirinç sirkesi",
+      "Su",
+      "Taze soğan"
+    ],
+    "instructions": [
+      "Tofuyu küp doğrayın, Çin lahanasını şerit, turpu ince dilim ve taze soğanı halka kesin.",
+      "Miso ezmesi, pirinç sirkesi ve 50 ml suyu mikrodalgaya uygun bir kasede pürüzsüzce karıştırın, Çin lahanası, turp ve tofuyu ekleyin.",
+      "3 dakika sonra bir kez karıştırarak üstü kapalı olarak mikrodalgada 800 watt güçte 5 dakika pişirin.",
+      "Üzerine taze soğan halkaları serperek servis edin."
+    ]
+  },
+  {
+    "id": "rec_8371",
+    "title": "Kereviz sapı, zerdeçal ve limonlu nohutlu pazı kasesi",
+    "ingredients": [
+      "Nohut (konserve)",
+      "Pazı",
+      "Sap kereviz",
+      "Domates salçası",
+      "Zeytinyağı",
+      "Limon suyu",
+      "Su",
+      "Maydanoz",
+      "Zerdeçal, tuz, karabiber"
+    ],
+    "instructions": [
+      "Pazıyı şeritler halinde kesin, kereviz sapını ince küp doğrayın ve nohutları durulayın.",
+      "Domates salçası, 70 ml su, zeytinyağı, zerdeçal, tuz ve karabiberi mikrodalgaya uygun bir kasede karıştırın, nohut ve kereviz sapını ekleyip üstü kapalı olarak mikrodalgada 800 watt güçte 5 dakika pişirin.",
+      "Pazıyı ekleyip üstü kapalı olarak mikrodalgada 800 watt güçte 2 dakika daha pişirin.",
+      "Limon suyuyla tatlandırıp maydanoz serpin."
+    ]
+  },
+  {
+    "id": "rec_8372",
+    "title": "Patatesli ve kimyonlu tütsülenmiş tofulu sivri lahana kasesi",
+    "ingredients": [
+      "Füme tofu",
+      "Sivri lahana",
+      "Patates",
+      "Sebze suyu",
+      "Maydanoz",
+      "Frenk kimyonu, tuz, karabiber"
+    ],
+    "instructions": [
+      "Patatesleri soyup çok küçük küp doğrayın, sivri lahanayı ince şerit ve tütsülenmiş tofuyu küçük küp kesin.",
+      "Patatesleri sebze suyu, kimyon ve tuzla mikrodalgaya uygun bir kasede üstü kapalı olarak mikrodalgada 800 watt güçte 5 dakika ön pişirin.",
+      "Sivri lahana, tütsülenmiş tofu ve karabiberi ekleyip üstü kapalı olarak mikrodalgada 800 watt güçte 4 dakika daha pişirin.",
+      "Üzerine doğranmış maydanoz serperek servis edin."
+    ]
+  },
+  {
+    "id": "rec_8373",
+    "title": "Kinoa ve misket limonlu edamame brokoli kasesi",
+    "ingredients": [
+      "Ayıklanmış edamame",
+      "Brokoli",
+      "Kinoa",
+      "Soya sosu",
+      "Misket limonu suyu",
+      "Su",
+      "Taze soğan"
+    ],
+    "instructions": [
+      "Kinoayı sıcak suyla durulayın ve 90 ml suyla derin bir mikrodalgaya uygun kasede üstü kapalı olarak mikrodalgada 800 watt güçte 7 dakika pişirin.",
+      "Brokoliyi küçük çiçeklere ayırın ve taze soğanı halka kesin.",
+      "Brokoli, edamame ve soya sosunu kinoaya karıştırın ve üstü kapalı olarak mikrodalgada 800 watt güçte 3 dakika daha pişirin.",
+      "Misket limonu suyu gezdirip taze soğan halkaları serperek servis edin."
+    ]
+  },
+  {
+    "id": "rec_8374",
+    "title": "Havuçlu ve mercanköşklü baharatlı mercimek kereviz sapı kasesi",
+    "ingredients": [
+      "Kırmızı mercimek",
+      "Sap kereviz",
+      "Havuç",
+      "Domates salçası",
+      "Zeytinyağı",
+      "Sebze suyu",
+      "Maydanoz",
+      "Mercanköşk, tuz, karabiber"
+    ],
+    "instructions": [
+      "Kırmızı mercimeği durulayın, kereviz sapını ve havucu çok ince küp doğrayın.",
+      "Domates salçası, zeytinyağı, sebze suyu, mercanköşk, tuz ve karabiberi derin bir mikrodalgaya uygun kasede karıştırın, mercimek ve sebzeleri ekleyin.",
+      "Mercimek yumuşayana kadar 5 dakika sonra bir kez karıştırarak üstü kapalı olarak mikrodalgada 800 watt güçte 9 dakika pişirin.",
+      "Üzerine doğranmış maydanoz serperek servis edin."
+    ]
+  },
+  {
+    "id": "rec_8375",
+    "title": "Havuçlu ve kekikli beyaz fasulyeli sivri lahana kasesi",
+    "ingredients": [
+      "Beyaz fasulye (konserve)",
+      "Sivri lahana",
+      "Havuç",
+      "Domates salçası",
+      "Sebze suyu",
+      "Kekik",
+      "Tuz, karabiber"
+    ],
+    "instructions": [
+      "Sivri lahanayı ince şerit, havucu ince dilim kesin ve beyaz fasulyeleri durulayın.",
+      "Domates salçası, sebze suyu, kekik yaprakları, tuz ve karabiberi mikrodalgaya uygun bir kasede karıştırın, lahana ve havucu ekleyip üstü kapalı olarak mikrodalgada 800 watt güçte 5 dakika pişirin.",
+      "Beyaz fasulyeleri ekleyip üstü kapalı olarak mikrodalgada 800 watt güçte 2 dakika daha pişirin."
+    ]
+  },
+  {
+    "id": "rec_8376",
+    "title": "Taze fasulye, biber ve soya-misket limonlu buharda tempeh",
+    "ingredients": [
+      "Tempeh",
+      "Yeşil fasulye",
+      "Kırmızı biber",
+      "Soya sosu",
+      "Misket limonu suyu",
+      "Su",
+      "Kişniş"
+    ],
+    "instructions": [
+      "Tempehi lokmalık küplere doğrayın, taze fasulyeleri ikiye bölün ve biberi şerit kesin.",
+      "Taze fasulyeleri 50 ml suyla mikrodalgaya uygun bir kasede üstü kapalı olarak mikrodalgada 800 watt güçte 4 dakika ön pişirin.",
+      "Tempeh, biber ve soya sosunu ekleyip üstü kapalı olarak mikrodalgada 800 watt güçte 4 dakika pişirin.",
+      "Misket limonu suyu gezdirip kişniş serperek servis edin."
+    ]
+  },
+  {
+    "id": "rec_8377",
+    "title": "Bezelyeli, besin mayalı ve kekikli mantarlı tütsülenmiş tofu kasesi",
+    "ingredients": [
+      "Füme tofu",
+      "Kültür mantarı",
+      "Bezelye",
+      "Besin mayası",
+      "Sebze suyu",
+      "Kekik",
+      "Tuz, karabiber"
+    ],
+    "instructions": [
+      "Tütsülenmiş tofuyu küçük küplere, mantarları dilimlere kesin.",
+      "Tofu, mantar, bezelye, kekik yaprakları ve sebze suyunu mikrodalgaya uygun bir kasede karıştırın ve 3 dakika sonra karıştırarak üstü kapalı olarak mikrodalgada 800 watt güçte 6 dakika pişirin.",
+      "Besin mayası, tuz ve karabiberi karıştırıp sıcak servis edin."
+    ]
+  },
+  {
+    "id": "rec_8378",
+    "title": "Mikrodalgada karnabaharlı nohut masala",
+    "ingredients": [
+      "Karnabahar",
+      "Nohut (konserve)",
+      "Süzme domates",
+      "Kanola yağı",
+      "Zencefil",
+      "Su",
+      "Kişniş",
+      "Garam masala, zerdeçal, tuz"
+    ],
+    "instructions": [
+      "Karnabaharı çok küçük çiçeklere ayırın, zencefili ince rendeleyin ve nohutları durulayın.",
+      "Domates püresi, 50 ml su, kanola yağı, zencefil, garam masala, zerdeçal ve tuzu derin bir mikrodalgaya uygun kasede karıştırın, karnabahar ve nohutları ekleyin.",
+      "Karnabahar yumuşayana kadar 4 dakika sonra bir kez karıştırarak üstü kapalı olarak mikrodalgada 800 watt güçte 8 dakika pişirin.",
+      "Üzerine taze kişniş serperek servis edin."
+    ]
+  },
+  {
+    "id": "rec_8379",
+    "title": "Patlıcanlı ve misket limonlu siyah fasulyeli tatlı patates kasesi",
+    "ingredients": [
+      "Siyah fasulye (konserve)",
+      "Tatlı patates",
+      "Patlıcan",
+      "Zeytinyağı",
+      "Misket limonu suyu",
+      "Su",
+      "Kişniş",
+      "Kimyon, tuz, karabiber"
+    ],
+    "instructions": [
+      "Tatlı patatesi soyup çok küçük küp doğrayın, patlıcanı da küçük küp doğrayın ve siyah fasulyeleri durulayın.",
+      "Tatlı patates, patlıcan, 50 ml su, zeytinyağı, kimyon, tuz ve karabiberi mikrodalgaya uygun bir kasede karıştırın ve üstü kapalı olarak mikrodalgada 800 watt güçte 6 dakika pişirin.",
+      "Siyah fasulyeleri ekleyip üstü kapalı olarak mikrodalgada 800 watt güçte 2 dakika daha pişirin.",
+      "Misket limonu suyuyla tatlandırıp doğranmış kişniş serperek servis edin."
+    ]
   }
 ]
