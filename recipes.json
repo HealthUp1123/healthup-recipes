@@ -675903,5 +675903,3634 @@
     "appliances": [
       "microwave"
     ]
+  },
+  {
+    "id": "rec_9230",
+    "title": "Mikrowellen-Doradenfilet mit Grünkohl, Kapern und Zitronen-Ghee",
+    "calories": 555,
+    "protein": 33,
+    "carbs": 4,
+    "fiber": 4,
+    "fat": 45,
+    "servingSizeGrams": 375,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_9230_p018_mikrowellen_dorade_gruenkohl_kapern_ghee.jpg",
+    "ingredients": [
+      {
+        "name": "Doradenfilet",
+        "amount": "150 g"
+      },
+      {
+        "name": "Grünkohl",
+        "amount": "75 g"
+      },
+      {
+        "name": "Zucchini",
+        "amount": "90 g"
+      },
+      {
+        "name": "Kapern",
+        "amount": "12 g"
+      },
+      {
+        "name": "Ghee",
+        "amount": "2 EL"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "2 EL"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "10 g"
+      },
+      {
+        "name": "Thymian, Zitronenschale, Pfeffer, Salz",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Grünkohl und Zucchini in mundgerechte Streifen schneiden und mit Olivenöl, Kapern sowie der Hälfte der Gewürze in einer mikrowellengeeigneten Form mischen.",
+      "Das Gemüse abgedeckt 3 Minuten bei 800 Watt in der Mikrowelle vorgaren.",
+      "Doradenfilet mit Salz, Pfeffer und Zitronensaft würzen, auf das Gemüse legen, Ghee in Flöckchen darauf verteilen und abgedeckt 3 Minuten bei 800 Watt garen.",
+      "Mit Zitronenschale und Thymian bestreuen und warm servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "high-protein",
+      "keto",
+      "low-carb",
+      "pescetarisch",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "milch",
+      "fisch",
+      "sulfite"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_9231",
+    "title": "Mikrowellen-Heilbutt mit Brunnenkresse, Steckrübe und Dill-Rahm",
+    "calories": 575,
+    "protein": 33,
+    "carbs": 8,
+    "fiber": 2,
+    "fat": 45,
+    "servingSizeGrams": 410,
+    "prepTimeMinutes": 11,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_9231_p018_mikrowellen_heilbutt_brunnenkresse_steckruebe.jpg",
+    "ingredients": [
+      {
+        "name": "Heilbuttfilet",
+        "amount": "150 g"
+      },
+      {
+        "name": "Steckrübe",
+        "amount": "70 g"
+      },
+      {
+        "name": "Brunnenkresse",
+        "amount": "65 g"
+      },
+      {
+        "name": "Sahne (laktosefrei)",
+        "amount": "90 ml"
+      },
+      {
+        "name": "Butter",
+        "amount": "2 EL"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1½ EL"
+      },
+      {
+        "name": "Dill, Pfeffer, Salz",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Steckrübe schälen, in sehr dünne Scheiben schneiden und mit Olivenöl, Salz und Pfeffer in einer mikrowellengeeigneten Schale mischen.",
+      "Steckrübe abgedeckt 4 Minuten bei 800 Watt in der Mikrowelle weich garen.",
+      "Heilbuttfilet darauflegen, laktosefreie Sahne, Butter und gehackten Dill zugeben und abgedeckt 3 Minuten bei 800 Watt garen.",
+      "Frische Brunnenkresse locker unterheben, 1 Minute ziehen lassen und servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "high-protein",
+      "keto",
+      "low-carb",
+      "pescetarisch",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "milch",
+      "fisch"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_9232",
+    "title": "Mikrowellen-Makrelenfilet mit Radicchio, Oliven und Walnuss-Knoblauchöl",
+    "calories": 690,
+    "protein": 34,
+    "carbs": 8,
+    "fiber": 4,
+    "fat": 58,
+    "servingSizeGrams": 385,
+    "prepTimeMinutes": 9,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_9232_p018_mikrowellen_makrele_radicchio_oliven_walnuss.jpg",
+    "ingredients": [
+      {
+        "name": "Makrelenfilet",
+        "amount": "150 g"
+      },
+      {
+        "name": "Radicchio",
+        "amount": "70 g"
+      },
+      {
+        "name": "Gurke",
+        "amount": "80 g"
+      },
+      {
+        "name": "Oliven",
+        "amount": "35 g"
+      },
+      {
+        "name": "Walnüsse",
+        "amount": "22 g"
+      },
+      {
+        "name": "Knoblauchöl",
+        "amount": "2 EL"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "10 g"
+      },
+      {
+        "name": "Oregano, Chili, Pfeffer, Salz",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Radicchio in Streifen und Gurke in Halbmonde schneiden, mit Oliven, der Hälfte des Knoblauchöls und Oregano in einer mikrowellengeeigneten Form mischen.",
+      "Makrelenfilet mit Salz, Pfeffer und Zitronensaft würzen und auf das Gemüse legen.",
+      "Alles abgedeckt 3 Minuten bei 800 Watt in der Mikrowelle garen, bis der Fisch gar ist.",
+      "Grob gehackte Walnüsse und restliches Knoblauchöl darübergeben und sofort servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "keto",
+      "low-carb",
+      "pescetarisch",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "fisch",
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_9233",
+    "title": "Mikrowellen-Miesmuscheln in Kokos-Limetten-Sud mit Wakame und Pak Choi",
+    "calories": 490,
+    "protein": 19,
+    "carbs": 10,
+    "fiber": 2,
+    "fat": 43,
+    "servingSizeGrams": 400,
+    "prepTimeMinutes": 9,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_9233_p018_mikrowellen_miesmuscheln_kokos_wakame_pakchoi.jpg",
+    "ingredients": [
+      {
+        "name": "Miesmuscheln (vorgegart, ohne Schale)",
+        "amount": "130 g"
+      },
+      {
+        "name": "Pak Choi",
+        "amount": "100 g"
+      },
+      {
+        "name": "Wakame-Algen (eingeweicht)",
+        "amount": "10 g"
+      },
+      {
+        "name": "Kokosmilch (vollfett)",
+        "amount": "70 ml"
+      },
+      {
+        "name": "Kokosöl",
+        "amount": "28 g"
+      },
+      {
+        "name": "Wasser",
+        "amount": "50 ml"
+      },
+      {
+        "name": "Limettensaft",
+        "amount": "10 g"
+      },
+      {
+        "name": "Koriander, Ingwer, Salz",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Pak Choi in Streifen schneiden und mit eingeweichten Wakame-Algen, Kokosmilch, Wasser, Kokosöl, geriebenem Ingwer und Salz in einer mikrowellengeeigneten Schale verrühren.",
+      "Abgedeckt 3 Minuten bei 800 Watt in der Mikrowelle erhitzen, bis der Pak Choi bissfest ist.",
+      "Vorgegarte Miesmuscheln unterheben und abgedeckt weitere 2 Minuten bei 800 Watt erwärmen.",
+      "Mit Limettensaft und frischem Koriander abschmecken und heiß servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "keto",
+      "low-carb",
+      "pescetarisch",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "weichtiere"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_9234",
+    "title": "Mikrowellen-Rotbarsch mit Bambussprossen, Lauchgrün und Sesam-Ingwer-Öl",
+    "calories": 610,
+    "protein": 33,
+    "carbs": 6,
+    "fiber": 4,
+    "fat": 51,
+    "servingSizeGrams": 340,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_9234_p018_mikrowellen_rotbarsch_bambussprossen_lauchgruen.jpg",
+    "ingredients": [
+      {
+        "name": "Rotbarschfilet",
+        "amount": "150 g"
+      },
+      {
+        "name": "Bambussprossen",
+        "amount": "75 g"
+      },
+      {
+        "name": "Lauch (nur das Grün)",
+        "amount": "65 g"
+      },
+      {
+        "name": "Sesamöl",
+        "amount": "2 EL"
+      },
+      {
+        "name": "Avocadoöl",
+        "amount": "22 g"
+      },
+      {
+        "name": "Sesam",
+        "amount": "12 g"
+      },
+      {
+        "name": "Ingwer, Chili, Salz",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Lauchgrün in feine Ringe schneiden, mit abgetropften Bambussprossen, Avocadoöl, geriebenem Ingwer, Chili und Salz in einer mikrowellengeeigneten Form mischen.",
+      "Rotbarschfilet leicht salzen, auf das Gemüse legen und mit der Hälfte des Sesamöls beträufeln.",
+      "Alles abgedeckt 4 Minuten bei 800 Watt in der Mikrowelle garen, bis der Fisch leicht zerfällt.",
+      "Mit restlichem Sesamöl und Sesam bestreuen und warm servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "keto",
+      "low-carb",
+      "paleo",
+      "pescetarisch",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "fisch",
+      "sesam"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_9235",
+    "title": "Mikrowellen-Saibling mit Endivie, Radieschen und Senf-Estragon-Sahne",
+    "calories": 585,
+    "protein": 35,
+    "carbs": 6,
+    "fiber": 4,
+    "fat": 46,
+    "servingSizeGrams": 415,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_9235_p018_mikrowellen_saibling_endivie_radieschen_senf.jpg",
+    "ingredients": [
+      {
+        "name": "Saiblingsfilet",
+        "amount": "145 g"
+      },
+      {
+        "name": "Endivie",
+        "amount": "70 g"
+      },
+      {
+        "name": "Radieschen",
+        "amount": "70 g"
+      },
+      {
+        "name": "Sahne (laktosefrei)",
+        "amount": "95 ml"
+      },
+      {
+        "name": "Senf",
+        "amount": "10 g"
+      },
+      {
+        "name": "Rapsöl",
+        "amount": "24 g"
+      },
+      {
+        "name": "Estragon, Pfeffer, Salz",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Endivie in Streifen und Radieschen in dünne Scheiben schneiden und mit Rapsöl in einer mikrowellengeeigneten Schale mischen.",
+      "Laktosefreie Sahne mit Senf, Estragon, Salz und Pfeffer glatt rühren.",
+      "Saiblingsfilet auf das Gemüse legen, die Senf-Sahne darübergeben und abgedeckt 4 Minuten bei 800 Watt in der Mikrowelle garen.",
+      "1 Minute ruhen lassen, mit frischem Estragon garnieren und servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "high-protein",
+      "keto",
+      "low-carb",
+      "pescetarisch",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "milch",
+      "fisch",
+      "senf",
+      "sulfite"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_9236",
+    "title": "Mikrowellen-Seelachs mit Shirataki-Nudeln, Spinat und Macadamia-Rahm",
+    "calories": 640,
+    "protein": 34,
+    "carbs": 6,
+    "fiber": 9,
+    "fat": 52,
+    "servingSizeGrams": 535,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_9236_p018_mikrowellen_seelachs_shirataki_spinat_macadamia.jpg",
+    "ingredients": [
+      {
+        "name": "Seelachsfilet",
+        "amount": "150 g"
+      },
+      {
+        "name": "Shirataki-Nudeln",
+        "amount": "140 g"
+      },
+      {
+        "name": "Blattspinat",
+        "amount": "110 g"
+      },
+      {
+        "name": "Sahne (laktosefrei)",
+        "amount": "90 ml"
+      },
+      {
+        "name": "Macadamianüsse",
+        "amount": "25 g"
+      },
+      {
+        "name": "Avocadoöl",
+        "amount": "2 EL"
+      },
+      {
+        "name": "Muskat, Pfeffer, Salz",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Shirataki-Nudeln gründlich abspülen, abtropfen lassen und mit Blattspinat, Avocadoöl, laktosefreier Sahne, Muskat, Salz und Pfeffer in einer mikrowellengeeigneten Schale mischen.",
+      "Seelachsfilet in grobe Stücke teilen, leicht salzen und auf die Nudeln legen.",
+      "Alles abgedeckt 4 Minuten bei 800 Watt in der Mikrowelle garen, nach der Hälfte einmal kurz umrühren.",
+      "Grob gehackte Macadamianüsse darüberstreuen und warm servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "high-protein",
+      "keto",
+      "low-carb",
+      "pescetarisch",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "milch",
+      "fisch",
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_9237",
+    "title": "Mikrowellen-Thunfischsteak mit Gurke, Wakame und Avocadoöl-Limette",
+    "calories": 675,
+    "protein": 39,
+    "carbs": 7,
+    "fiber": 3,
+    "fat": 55,
+    "servingSizeGrams": 340,
+    "prepTimeMinutes": 8,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_9237_p018_mikrowellen_thunfischsteak_gurke_wakame_avocadooel.jpg",
+    "ingredients": [
+      {
+        "name": "Thunfischsteak",
+        "amount": "145 g"
+      },
+      {
+        "name": "Gurke",
+        "amount": "100 g"
+      },
+      {
+        "name": "Wakame-Algen (eingeweicht)",
+        "amount": "25 g"
+      },
+      {
+        "name": "Avocadoöl",
+        "amount": "3 EL"
+      },
+      {
+        "name": "Sesamöl",
+        "amount": "1½ EL"
+      },
+      {
+        "name": "Sesam",
+        "amount": "14 g"
+      },
+      {
+        "name": "Limettensaft",
+        "amount": "12 g"
+      },
+      {
+        "name": "Ingwer, Chili, Salz",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Gurke in dicke Scheiben schneiden und mit eingeweichten Wakame-Algen, der Hälfte des Avocadoöls, Ingwer und Salz in einer mikrowellengeeigneten Form mischen.",
+      "Thunfischsteak mit Salz, Chili und Sesam einreiben und auf das Gemüse legen.",
+      "Abgedeckt 3 Minuten bei 800 Watt in der Mikrowelle garen, bis der Thunfisch durchgegart und saftig ist.",
+      "Mit restlichem Avocadoöl, Sesamöl und Limettensaft beträufeln und sofort servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "keto",
+      "low-carb",
+      "pescetarisch",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "fisch",
+      "sesam"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_9238",
+    "title": "Mikrowellen-Tintenfischringe mit Kirschtomaten, Fenchel und Oliven-Knoblauchöl",
+    "calories": 535,
+    "protein": 27,
+    "carbs": 6,
+    "fiber": 3,
+    "fat": 45,
+    "servingSizeGrams": 360,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_9238_p018_mikrowellen_tintenfisch_kirschtomaten_fenchel.jpg",
+    "ingredients": [
+      {
+        "name": "Tintenfischringe",
+        "amount": "160 g"
+      },
+      {
+        "name": "Kirschtomaten",
+        "amount": "75 g"
+      },
+      {
+        "name": "Fenchel",
+        "amount": "45 g"
+      },
+      {
+        "name": "Oliven",
+        "amount": "40 g"
+      },
+      {
+        "name": "Knoblauchöl",
+        "amount": "2 EL"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "2 EL"
+      },
+      {
+        "name": "Rosmarin, Pfeffer, Salz",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Fenchel sehr fein hobeln, Kirschtomaten halbieren und beides mit Oliven, Olivenöl, Rosmarin, Salz und Pfeffer in einer mikrowellengeeigneten Form mischen.",
+      "Das Gemüse abgedeckt 3 Minuten bei 800 Watt in der Mikrowelle vorgaren.",
+      "Tintenfischringe unterheben, mit Knoblauchöl beträufeln und abgedeckt weitere 3 Minuten bei 800 Watt garen.",
+      "Kurz durchschwenken und heiß servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "keto",
+      "low-carb",
+      "pescetarisch",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "weichtiere"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_9239",
+    "title": "Mikrowellen-Wolfsbarsch mit Rucola, Spinat, Pinienkernen und Butter-Kapern-Sud",
+    "calories": 605,
+    "protein": 34,
+    "carbs": 4,
+    "fiber": 4,
+    "fat": 50,
+    "servingSizeGrams": 385,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_9239_p018_mikrowellen_wolfsbarsch_rucola_pinienkerne.jpg",
+    "ingredients": [
+      {
+        "name": "Wolfsbarschfilet",
+        "amount": "150 g"
+      },
+      {
+        "name": "Rucola",
+        "amount": "65 g"
+      },
+      {
+        "name": "Spinat",
+        "amount": "80 g"
+      },
+      {
+        "name": "Pinienkerne",
+        "amount": "14 g"
+      },
+      {
+        "name": "Kapern",
+        "amount": "10 g"
+      },
+      {
+        "name": "Butter",
+        "amount": "2 EL"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "22 g"
+      },
+      {
+        "name": "Wasser",
+        "amount": "30 ml"
+      },
+      {
+        "name": "Petersilie, Pfeffer, Salz",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Spinat und Rucola grob schneiden und mit Olivenöl, Wasser, Kapern sowie einer Prise Salz in einer mikrowellengeeigneten Form mischen.",
+      "Wolfsbarschfilet mit Salz und Pfeffer würzen, auf das Blattgemüse legen und Butter in kleinen Stücken darauf verteilen.",
+      "Alles abgedeckt 4 Minuten bei 800 Watt in der Mikrowelle garen, bis der Fisch saftig und gar ist.",
+      "Mit Pinienkernen und gehackter Petersilie bestreuen und sofort servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "high-protein",
+      "keto",
+      "low-carb",
+      "pescetarisch",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "milch",
+      "fisch",
+      "schalenfruechte",
+      "sulfite"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_9240",
+    "title": "Mikrowellen-Entenbrust mit Spitzkohl, Haselnüssen und Orangen-Ghee",
+    "calories": 725,
+    "protein": 32,
+    "carbs": 5,
+    "fiber": 4,
+    "fat": 63,
+    "servingSizeGrams": 290,
+    "prepTimeMinutes": 11,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_9240_p018_mikrowellen_entenbrust_spitzkohl_haselnuss.jpg",
+    "ingredients": [
+      {
+        "name": "Entenbrustfilet mit Haut",
+        "amount": "145 g"
+      },
+      {
+        "name": "Spitzkohl",
+        "amount": "75 g"
+      },
+      {
+        "name": "Haselnüsse",
+        "amount": "15 g"
+      },
+      {
+        "name": "Ghee",
+        "amount": "2 EL"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1½ EL"
+      },
+      {
+        "name": "Orangensaft (frisch gepresst)",
+        "amount": "20 ml"
+      },
+      {
+        "name": "Thymian, Pfeffer, Salz",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Spitzkohl in feine Streifen schneiden und mit Olivenöl, Orangensaft, Thymian, Salz und Pfeffer in einer mikrowellengeeigneten Form mischen.",
+      "Spitzkohl abgedeckt 3 Minuten bei 800 Watt in der Mikrowelle vorgaren.",
+      "Entenbrust in dünne Streifen schneiden, mit Salz und Pfeffer würzen, mit Ghee auf dem Kohl verteilen und abgedeckt 4 Minuten bei 800 Watt garen.",
+      "Grob gehackte Haselnüsse darüberstreuen und warm servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "high-protein",
+      "keto",
+      "low-carb",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "milch",
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_9241",
+    "title": "Mikrowellen-Wachtelbrust mit Spinat, Kirschtomaten und Kaşar-Käse",
+    "calories": 665,
+    "protein": 45,
+    "carbs": 3,
+    "fiber": 3,
+    "fat": 52,
+    "servingSizeGrams": 370,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_9241_p018_mikrowellen_wachtelbrust_spinat_kasar.jpg",
+    "ingredients": [
+      {
+        "name": "Wachtelbrustfilet",
+        "amount": "145 g"
+      },
+      {
+        "name": "Blattspinat",
+        "amount": "80 g"
+      },
+      {
+        "name": "Kirschtomaten",
+        "amount": "70 g"
+      },
+      {
+        "name": "Kaşar-Käse",
+        "amount": "40 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "22 g"
+      },
+      {
+        "name": "Butter",
+        "amount": "1½ EL"
+      },
+      {
+        "name": "Oregano, Pfeffer, Salz",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Blattspinat grob schneiden, Kirschtomaten halbieren und beides mit Olivenöl, Oregano, Salz und Pfeffer in einer mikrowellengeeigneten Form mischen.",
+      "Wachtelbrustfilets würzen, mit Butterflöckchen auf das Gemüse legen und abgedeckt 4 Minuten bei 800 Watt in der Mikrowelle garen.",
+      "Geriebenen Kaşar-Käse darüberstreuen und offen 1 Minute bei 800 Watt schmelzen lassen.",
+      "Kurz ruhen lassen und heiß servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "high-protein",
+      "keto",
+      "low-carb",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "milch"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_9242",
+    "title": "Mikrowellen-Hähnchenbrust in Mandelmus-Kokos-Sauce mit Bambussprossen und Gurke",
+    "calories": 630,
+    "protein": 42,
+    "carbs": 9,
+    "fiber": 5,
+    "fat": 47,
+    "servingSizeGrams": 460,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_9242_p018_mikrowellen_haehnchen_mandelmus_kokos_bambus.jpg",
+    "ingredients": [
+      {
+        "name": "Hähnchenbrustfilet",
+        "amount": "145 g"
+      },
+      {
+        "name": "Bambussprossen",
+        "amount": "70 g"
+      },
+      {
+        "name": "Gurke",
+        "amount": "85 g"
+      },
+      {
+        "name": "Mandelmus",
+        "amount": "20 g"
+      },
+      {
+        "name": "Kokosmilch (vollfett)",
+        "amount": "85 ml"
+      },
+      {
+        "name": "Kokosöl",
+        "amount": "2 EL"
+      },
+      {
+        "name": "Wasser",
+        "amount": "30 ml"
+      },
+      {
+        "name": "Limettensaft",
+        "amount": "10 g"
+      },
+      {
+        "name": "Koriander, Chili, Salz",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Mandelmus mit Kokosmilch, Kokosöl, Wasser, Limettensaft, Chili und Salz in einer mikrowellengeeigneten Schale cremig verrühren.",
+      "Hähnchenbrust in dünne Streifen schneiden, unter die Sauce heben und abgedeckt 4 Minuten bei 800 Watt in der Mikrowelle garen.",
+      "Abgetropfte Bambussprossen und gewürfelte Gurke unterrühren und abgedeckt weitere 1 Minute bei 800 Watt erwärmen.",
+      "Mit frischem Koriander bestreuen und warm servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "keto",
+      "low-carb",
+      "paleo",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_9243",
+    "title": "Mikrowellen-Putenbrust mit Shirataki-Nudeln, Lauchgrün und Senf-Rahm",
+    "calories": 595,
+    "protein": 39,
+    "carbs": 7,
+    "fiber": 6,
+    "fat": 44,
+    "servingSizeGrams": 490,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_9243_p018_mikrowellen_pute_shirataki_lauchgruen_senf.jpg",
+    "ingredients": [
+      {
+        "name": "Putenbrustfilet",
+        "amount": "145 g"
+      },
+      {
+        "name": "Shirataki-Nudeln",
+        "amount": "140 g"
+      },
+      {
+        "name": "Lauch (nur das Grün)",
+        "amount": "70 g"
+      },
+      {
+        "name": "Sahne (laktosefrei)",
+        "amount": "95 ml"
+      },
+      {
+        "name": "Senf",
+        "amount": "10 g"
+      },
+      {
+        "name": "Rapsöl",
+        "amount": "28 g"
+      },
+      {
+        "name": "Schnittlauch, Pfeffer, Salz",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Shirataki-Nudeln abspülen und abtropfen lassen; Lauchgrün in Ringe und Putenbrust in dünne Streifen schneiden.",
+      "Laktosefreie Sahne mit Senf, Rapsöl, Salz und Pfeffer in einer mikrowellengeeigneten Schale verrühren.",
+      "Putenstreifen, Lauchgrün und Shirataki-Nudeln untermischen und abgedeckt 4 Minuten bei 800 Watt in der Mikrowelle garen, nach 2 Minuten einmal umrühren.",
+      "Mit frischem Schnittlauch bestreuen und heiß servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "high-protein",
+      "keto",
+      "low-carb",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "milch",
+      "senf",
+      "sulfite"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_9244",
+    "title": "Mikrowellen-Hähnchenschenkel mit Brunnenkresse, Radieschen und Bergkäse",
+    "calories": 555,
+    "protein": 43,
+    "carbs": 2,
+    "fiber": 2,
+    "fat": 42,
+    "servingSizeGrams": 350,
+    "prepTimeMinutes": 11,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_9244_p018_mikrowellen_haehnchenschenkel_brunnenkresse_bergkaese.jpg",
+    "ingredients": [
+      {
+        "name": "Hähnchenschenkelfleisch (ohne Knochen)",
+        "amount": "150 g"
+      },
+      {
+        "name": "Brunnenkresse",
+        "amount": "65 g"
+      },
+      {
+        "name": "Radieschen",
+        "amount": "75 g"
+      },
+      {
+        "name": "Bergkäse",
+        "amount": "40 g"
+      },
+      {
+        "name": "Avocadoöl",
+        "amount": "22 g"
+      },
+      {
+        "name": "Majoran, Pfeffer, Salz",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Hähnchenschenkelfleisch in Streifen und Radieschen in Scheiben schneiden, mit Avocadoöl, Majoran, Salz und Pfeffer in einer mikrowellengeeigneten Form mischen.",
+      "Alles abgedeckt 5 Minuten bei 800 Watt in der Mikrowelle garen, bis das Hähnchen vollständig durchgegart ist.",
+      "Geriebenen Bergkäse darüberstreuen und offen 1 Minute bei 800 Watt schmelzen lassen.",
+      "Frische Brunnenkresse darauf anrichten und warm servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "high-protein",
+      "keto",
+      "low-carb",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "milch"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_9245",
+    "title": "Mikrowellen-Putenhack mit Weißkohl, Kümmel und Frischkäse-Rahm",
+    "calories": 520,
+    "protein": 36,
+    "carbs": 4,
+    "fiber": 2,
+    "fat": 40,
+    "servingSizeGrams": 330,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_9245_p018_mikrowellen_putenhack_weisskohl_frischkaese.jpg",
+    "ingredients": [
+      {
+        "name": "Putenhack",
+        "amount": "150 g"
+      },
+      {
+        "name": "Weißkohl",
+        "amount": "75 g"
+      },
+      {
+        "name": "Frischkäse (Vollfett)",
+        "amount": "40 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "26 g"
+      },
+      {
+        "name": "Wasser",
+        "amount": "35 ml"
+      },
+      {
+        "name": "Apfelessig",
+        "amount": "8 g"
+      },
+      {
+        "name": "Kümmel, Pfeffer, Salz",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Weißkohl sehr fein hobeln und mit Olivenöl, Wasser, Apfelessig, Kümmel, Salz und Pfeffer in einer mikrowellengeeigneten Schale mischen.",
+      "Putenhack zerkrümelt darauf verteilen und abgedeckt 5 Minuten bei 800 Watt in der Mikrowelle garen, nach der Hälfte einmal kräftig umrühren.",
+      "Frischkäse einrühren und abgedeckt 1 Minute bei 800 Watt erhitzen, bis eine cremige Sauce entsteht.",
+      "Nochmals abschmecken und heiß servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "high-protein",
+      "keto",
+      "low-carb",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "milch",
+      "sulfite"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_9246",
+    "title": "Mikrowellen-Entenkeule mit Steckrübe, Rosenkohl und Pekannuss-Thymian-Öl",
+    "calories": 710,
+    "protein": 27,
+    "carbs": 7,
+    "fiber": 5,
+    "fat": 64,
+    "servingSizeGrams": 315,
+    "prepTimeMinutes": 11,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_9246_p018_mikrowellen_entenkeule_steckruebe_rosenkohl.jpg",
+    "ingredients": [
+      {
+        "name": "Entenkeulenfleisch (vorgegart, gezupft)",
+        "amount": "145 g"
+      },
+      {
+        "name": "Steckrübe",
+        "amount": "70 g"
+      },
+      {
+        "name": "Rosenkohl",
+        "amount": "38 g"
+      },
+      {
+        "name": "Pekannüsse",
+        "amount": "20 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "22 g"
+      },
+      {
+        "name": "Wasser",
+        "amount": "25 ml"
+      },
+      {
+        "name": "Thymian, Pfeffer, Salz",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Steckrübe in kleine Würfel schneiden, Rosenkohl vierteln und beides mit Wasser, der Hälfte des Olivenöls, Thymian, Salz und Pfeffer in einer mikrowellengeeigneten Form mischen.",
+      "Das Gemüse abgedeckt 4 Minuten bei 800 Watt in der Mikrowelle vorgaren.",
+      "Gezupftes Entenkeulenfleisch unterheben und abgedeckt weitere 2 Minuten bei 800 Watt heiß werden lassen.",
+      "Mit grob gehackten Pekannüssen und restlichem Olivenöl anrichten und servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "keto",
+      "low-carb",
+      "paleo",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_9247",
+    "title": "Mikrowellen-Hähnchenbrust mit Radicchio, Walnüssen und Camembert-Schmelz",
+    "calories": 690,
+    "protein": 47,
+    "carbs": 6,
+    "fiber": 3,
+    "fat": 53,
+    "servingSizeGrams": 400,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_9247_p018_mikrowellen_haehnchen_radicchio_camembert.jpg",
+    "ingredients": [
+      {
+        "name": "Hähnchenbrustfilet",
+        "amount": "145 g"
+      },
+      {
+        "name": "Radicchio",
+        "amount": "75 g"
+      },
+      {
+        "name": "Zucchini",
+        "amount": "90 g"
+      },
+      {
+        "name": "Camembert",
+        "amount": "40 g"
+      },
+      {
+        "name": "Walnüsse",
+        "amount": "25 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "26 g"
+      },
+      {
+        "name": "Rosmarin, Pfeffer, Salz",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Hähnchenbrust in Würfel, Zucchini in Scheiben und Radicchio in Streifen schneiden und mit Olivenöl, Rosmarin, Salz und Pfeffer in einer mikrowellengeeigneten Form mischen.",
+      "Alles abgedeckt 4 Minuten bei 800 Watt in der Mikrowelle garen, nach der Hälfte einmal umrühren.",
+      "Camembert in dünne Scheiben schneiden, darauflegen und offen 1 Minute bei 800 Watt cremig schmelzen lassen.",
+      "Mit grob gehackten Walnüssen bestreuen und warm servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "high-protein",
+      "keto",
+      "low-carb",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "milch",
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_9248",
+    "title": "Mikrowellen-Putenbrust mit Wirsing, Oliven und Zitronen-Tahini-Öl",
+    "calories": 610,
+    "protein": 42,
+    "carbs": 6,
+    "fiber": 6,
+    "fat": 46,
+    "servingSizeGrams": 390,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_9248_p018_mikrowellen_pute_wirsing_oliven_tahini.jpg",
+    "ingredients": [
+      {
+        "name": "Putenbrustfilet",
+        "amount": "145 g"
+      },
+      {
+        "name": "Wirsing",
+        "amount": "40 g"
+      },
+      {
+        "name": "Spinat",
+        "amount": "75 g"
+      },
+      {
+        "name": "Oliven",
+        "amount": "40 g"
+      },
+      {
+        "name": "Tahini",
+        "amount": "20 g"
+      },
+      {
+        "name": "Avocadoöl",
+        "amount": "28 g"
+      },
+      {
+        "name": "Wasser",
+        "amount": "30 ml"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "12 g"
+      },
+      {
+        "name": "Petersilie, Zitronenschale, Pfeffer, Salz",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Putenbrust in dünne Streifen sowie Wirsing und Spinat fein schneiden, mit der Hälfte des Avocadoöls, Oliven, Salz und Pfeffer in einer mikrowellengeeigneten Form mischen.",
+      "Abgedeckt 4 Minuten bei 800 Watt in der Mikrowelle garen, bis das Putenfleisch durchgegart ist.",
+      "Tahini mit Wasser, Zitronensaft und restlichem Avocadoöl zu einer glatten Sauce verrühren.",
+      "Die Tahini-Sauce über Pute und Gemüse träufeln, mit Petersilie und Zitronenschale bestreuen und servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "keto",
+      "low-carb",
+      "paleo",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "sesam"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_9249",
+    "title": "Mikrowellen-Hähnchenhack mit Chinakohl, Wakame und Sesam-Knoblauchöl",
+    "calories": 615,
+    "protein": 38,
+    "carbs": 5,
+    "fiber": 3,
+    "fat": 49,
+    "servingSizeGrams": 300,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_9249_p018_mikrowellen_haehnchenhack_chinakohl_wakame.jpg",
+    "ingredients": [
+      {
+        "name": "Hähnchenbrustfilet (fein gehackt)",
+        "amount": "145 g"
+      },
+      {
+        "name": "Chinakohl",
+        "amount": "75 g"
+      },
+      {
+        "name": "Wakame-Algen (eingeweicht)",
+        "amount": "25 g"
+      },
+      {
+        "name": "Sesam",
+        "amount": "14 g"
+      },
+      {
+        "name": "Knoblauchöl",
+        "amount": "22 g"
+      },
+      {
+        "name": "Sesamöl",
+        "amount": "2 EL"
+      },
+      {
+        "name": "Ingwer, Chili, Salz",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Chinakohl in feine Streifen schneiden und mit eingeweichten Wakame-Algen, Knoblauchöl, geriebenem Ingwer, Chili und Salz in einer mikrowellengeeigneten Schale mischen.",
+      "Fein gehacktes Hähnchenbrustfilet locker untermischen.",
+      "Alles abgedeckt 5 Minuten bei 800 Watt in der Mikrowelle garen, nach der Hälfte einmal gründlich auflockern und umrühren.",
+      "Mit Sesamöl beträufeln, mit Sesam bestreuen und heiß servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "keto",
+      "low-carb",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "sesam"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_9250",
+    "title": "Mikrowellen-Hirschwürfel mit Steckrübe, Wirsing und Wacholder-Ghee",
+    "calories": 655,
+    "protein": 38,
+    "carbs": 6,
+    "fiber": 4,
+    "fat": 53,
+    "servingSizeGrams": 335,
+    "prepTimeMinutes": 12,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_9250_p018_mikrowellen_hirsch_steckruebe_wirsing_ghee.jpg",
+    "ingredients": [
+      {
+        "name": "Hirschfleisch (klein gewürfelt)",
+        "amount": "145 g"
+      },
+      {
+        "name": "Steckrübe",
+        "amount": "70 g"
+      },
+      {
+        "name": "Wirsing",
+        "amount": "40 g"
+      },
+      {
+        "name": "Haselnüsse",
+        "amount": "15 g"
+      },
+      {
+        "name": "Ghee",
+        "amount": "2 EL"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "2 EL"
+      },
+      {
+        "name": "Wasser",
+        "amount": "30 ml"
+      },
+      {
+        "name": "Wacholderbeeren, Rosmarin, Pfeffer, Salz",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Steckrübe sehr klein würfeln, Wirsing in feine Streifen schneiden und mit Olivenöl, Wasser, zerdrückten Wacholderbeeren, Rosmarin, Salz und Pfeffer in einer mikrowellengeeigneten Form mischen.",
+      "Das Gemüse abgedeckt 4 Minuten bei 800 Watt in der Mikrowelle vorgaren.",
+      "Klein gewürfeltes Hirschfleisch mit Ghee untermischen und abgedeckt 4 Minuten bei 800 Watt garen, bis das Fleisch zart und gar ist.",
+      "Mit grob gehackten Haselnüssen bestreuen und warm servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "high-protein",
+      "keto",
+      "low-carb",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "milch",
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_9251",
+    "title": "Mikrowellen-Rehstreifen mit Rosenkohl, Haselnüssen und Thymian-Rahm",
+    "calories": 710,
+    "protein": 41,
+    "carbs": 7,
+    "fiber": 5,
+    "fat": 56,
+    "servingSizeGrams": 405,
+    "prepTimeMinutes": 11,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_9251_p018_mikrowellen_reh_rosenkohl_haselnuss_rahm.jpg",
+    "ingredients": [
+      {
+        "name": "Rehfleisch",
+        "amount": "145 g"
+      },
+      {
+        "name": "Rosenkohl",
+        "amount": "38 g"
+      },
+      {
+        "name": "Spinat",
+        "amount": "80 g"
+      },
+      {
+        "name": "Haselnüsse",
+        "amount": "15 g"
+      },
+      {
+        "name": "Sahne (laktosefrei)",
+        "amount": "95 ml"
+      },
+      {
+        "name": "Butter",
+        "amount": "2 EL"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1½ EL"
+      },
+      {
+        "name": "Thymian, Pfeffer, Salz",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Rosenkohl fein in Scheiben schneiden und mit Butter, Olivenöl, Thymian, Salz und Pfeffer in einer mikrowellengeeigneten Form abgedeckt 3 Minuten bei 800 Watt vorgaren.",
+      "Rehfleisch in dünne Streifen schneiden, mit Spinat und laktosefreier Sahne unterheben.",
+      "Alles abgedeckt 3 Minuten bei 800 Watt in der Mikrowelle garen, nach der Hälfte einmal umrühren.",
+      "Mit gehackten Haselnüssen bestreuen und heiß servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "high-protein",
+      "keto",
+      "low-carb",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "milch",
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_9252",
+    "title": "Mikrowellen-Kalbsstreifen mit Grünkohl, Kapern und Zitronen-Sahnesauce",
+    "calories": 540,
+    "protein": 37,
+    "carbs": 6,
+    "fiber": 3,
+    "fat": 42,
+    "servingSizeGrams": 360,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_9252_p018_mikrowellen_kalb_gruenkohl_kapern_sahne.jpg",
+    "ingredients": [
+      {
+        "name": "Kalbsfleisch (in Streifen)",
+        "amount": "145 g"
+      },
+      {
+        "name": "Grünkohl",
+        "amount": "75 g"
+      },
+      {
+        "name": "Kapern",
+        "amount": "12 g"
+      },
+      {
+        "name": "Sahne (laktosefrei)",
+        "amount": "95 ml"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "24 g"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "10 g"
+      },
+      {
+        "name": "Petersilie, Zitronenschale, Pfeffer, Salz",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Grünkohl fein schneiden und mit Olivenöl, Kapern, Salz und Pfeffer in einer mikrowellengeeigneten Schale mischen.",
+      "Kalbsstreifen untermischen, laktosefreie Sahne angießen und alles abgedeckt 4 Minuten bei 800 Watt in der Mikrowelle garen.",
+      "Einmal umrühren, Zitronensaft zugeben und abgedeckt 1 Minute bei 800 Watt nachziehen lassen.",
+      "Mit Petersilie und Zitronenschale bestreuen und sofort servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "high-protein",
+      "keto",
+      "low-carb",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "milch",
+      "sulfite"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_9253",
+    "title": "Mikrowellen-Kaninchenwürfel mit Weißkohl, Kümmel und Senf-Butter-Sud",
+    "calories": 535,
+    "protein": 33,
+    "carbs": 3,
+    "fiber": 2,
+    "fat": 43,
+    "servingSizeGrams": 305,
+    "prepTimeMinutes": 12,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_9253_p018_mikrowellen_kaninchen_weisskohl_senf_butter.jpg",
+    "ingredients": [
+      {
+        "name": "Kaninchenfleisch (ohne Knochen)",
+        "amount": "145 g"
+      },
+      {
+        "name": "Weißkohl",
+        "amount": "75 g"
+      },
+      {
+        "name": "Senf",
+        "amount": "10 g"
+      },
+      {
+        "name": "Butter",
+        "amount": "2 EL"
+      },
+      {
+        "name": "Rapsöl",
+        "amount": "24 g"
+      },
+      {
+        "name": "Wasser",
+        "amount": "40 ml"
+      },
+      {
+        "name": "Kümmel, Majoran, Pfeffer, Salz",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Weißkohl fein hobeln und mit Rapsöl, Wasser, Kümmel, Majoran, Salz und Pfeffer in einer mikrowellengeeigneten Form abgedeckt 4 Minuten bei 800 Watt vorgaren.",
+      "Kaninchenfleisch klein würfeln, mit Senf und Butter unter den Kohl heben.",
+      "Alles abgedeckt 4 Minuten bei 800 Watt in der Mikrowelle garen, bis das Kaninchenfleisch zart ist.",
+      "Kurz durchschwenken und warm servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "high-protein",
+      "keto",
+      "low-carb",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "milch",
+      "senf",
+      "sulfite"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_9254",
+    "title": "Mikrowellen-Lammkeule mit Okra, Kirschtomaten und Kaşar-Käse",
+    "calories": 605,
+    "protein": 43,
+    "carbs": 5,
+    "fiber": 3,
+    "fat": 46,
+    "servingSizeGrams": 365,
+    "prepTimeMinutes": 11,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_9254_p018_mikrowellen_lammkeule_okra_kirschtomaten_kasar.jpg",
+    "ingredients": [
+      {
+        "name": "Lammkeulenfleisch",
+        "amount": "145 g"
+      },
+      {
+        "name": "Okra",
+        "amount": "75 g"
+      },
+      {
+        "name": "Kirschtomaten",
+        "amount": "75 g"
+      },
+      {
+        "name": "Kaşar-Käse",
+        "amount": "40 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "28 g"
+      },
+      {
+        "name": "Kreuzkümmel, Oregano, Pfeffer, Salz",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Lammkeulenfleisch in dünne Streifen schneiden, Okra in Scheiben teilen, Kirschtomaten halbieren und alles mit Olivenöl, Kreuzkümmel, Oregano, Salz und Pfeffer in einer mikrowellengeeigneten Form mischen.",
+      "Abgedeckt 5 Minuten bei 800 Watt in der Mikrowelle garen, nach der Hälfte einmal umrühren.",
+      "Geriebenen Kaşar-Käse darüberstreuen und offen 1 Minute bei 800 Watt schmelzen lassen.",
+      "Kurz ruhen lassen und heiß servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "high-protein",
+      "keto",
+      "low-carb",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "milch"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_9255",
+    "title": "Mikrowellen-Rinderhack mit Shirataki-Nudeln, Lauchgrün und Cheddar-Rahm",
+    "calories": 680,
+    "protein": 45,
+    "carbs": 6,
+    "fiber": 5,
+    "fat": 52,
+    "servingSizeGrams": 490,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_9255_p018_mikrowellen_rinderhack_shirataki_cheddar.jpg",
+    "ingredients": [
+      {
+        "name": "Rinderhackfleisch (mager)",
+        "amount": "145 g"
+      },
+      {
+        "name": "Shirataki-Nudeln",
+        "amount": "140 g"
+      },
+      {
+        "name": "Lauch (nur das Grün)",
+        "amount": "70 g"
+      },
+      {
+        "name": "Cheddar",
+        "amount": "40 g"
+      },
+      {
+        "name": "Sahne (laktosefrei)",
+        "amount": "75 ml"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "2 EL"
+      },
+      {
+        "name": "Paprikapulver, Pfeffer, Salz",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Shirataki-Nudeln gründlich abspülen und abtropfen lassen; Lauchgrün in feine Ringe schneiden.",
+      "Rinderhack mit Olivenöl, Paprikapulver, Salz und Pfeffer in einer mikrowellengeeigneten Schale zerkrümeln und abgedeckt 4 Minuten bei 800 Watt garen, dabei einmal umrühren.",
+      "Shirataki-Nudeln, Lauchgrün, laktosefreie Sahne und geriebenen Cheddar untermischen und abgedeckt 2 Minuten bei 800 Watt erhitzen, bis der Käse cremig geschmolzen ist.",
+      "Kräftig durchrühren und heiß servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "high-protein",
+      "keto",
+      "low-carb",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "milch"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_9256",
+    "title": "Mikrowellen-Rindersteak-Streifen mit Bambussprossen, Macadamia und Limetten-Sesamöl",
+    "calories": 705,
+    "protein": 37,
+    "carbs": 6,
+    "fiber": 5,
+    "fat": 60,
+    "servingSizeGrams": 370,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_9256_p018_mikrowellen_rindersteak_bambus_macadamia.jpg",
+    "ingredients": [
+      {
+        "name": "Rindersteak",
+        "amount": "145 g"
+      },
+      {
+        "name": "Bambussprossen",
+        "amount": "75 g"
+      },
+      {
+        "name": "Gurke",
+        "amount": "80 g"
+      },
+      {
+        "name": "Macadamianüsse",
+        "amount": "28 g"
+      },
+      {
+        "name": "Sesamöl",
+        "amount": "1½ EL"
+      },
+      {
+        "name": "Avocadoöl",
+        "amount": "2 EL"
+      },
+      {
+        "name": "Limettensaft",
+        "amount": "10 g"
+      },
+      {
+        "name": "Koriander, Chili, Salz",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Rindersteak gegen die Faser in sehr dünne Streifen schneiden und mit Avocadoöl, Chili und Salz in einer mikrowellengeeigneten Form mischen.",
+      "Abgetropfte Bambussprossen und in Stifte geschnittene Gurke untermischen und alles abgedeckt 4 Minuten bei 800 Watt in der Mikrowelle garen.",
+      "Sesamöl und Limettensaft unterrühren und 1 Minute ruhen lassen.",
+      "Mit grob gehackten Macadamianüssen und frischem Koriander bestreuen und warm servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "keto",
+      "low-carb",
+      "paleo",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "schalenfruechte",
+      "sesam"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_9257",
+    "title": "Mikrowellen-Lammhack-Schale mit Spinat, Minze und Kokosjoghurt-Knoblauchöl",
+    "calories": 675,
+    "protein": 33,
+    "carbs": 4,
+    "fiber": 3,
+    "fat": 59,
+    "servingSizeGrams": 340,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_9257_p018_mikrowellen_lammhack_spinat_kokosjoghurt.jpg",
+    "ingredients": [
+      {
+        "name": "Lammhackfleisch",
+        "amount": "145 g"
+      },
+      {
+        "name": "Blattspinat",
+        "amount": "95 g"
+      },
+      {
+        "name": "Kokosjoghurt (ungesüßt)",
+        "amount": "55 g"
+      },
+      {
+        "name": "Pinienkerne",
+        "amount": "14 g"
+      },
+      {
+        "name": "Knoblauchöl",
+        "amount": "2 EL"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "12 g"
+      },
+      {
+        "name": "Minze, Kreuzkümmel, Pfeffer, Salz",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Lammhack mit Olivenöl, Kreuzkümmel, Salz und Pfeffer in einer mikrowellengeeigneten Schale zerkrümeln und abgedeckt 4 Minuten bei 800 Watt garen, dabei einmal auflockern.",
+      "Grob geschnittenen Blattspinat untermischen und abgedeckt weitere 1 Minute bei 800 Watt zusammenfallen lassen.",
+      "Kokosjoghurt mit Knoblauchöl und gehackter Minze verrühren und als Klecks auf die Schale geben.",
+      "Mit Pinienkernen bestreuen und warm servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "keto",
+      "low-carb",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_9258",
+    "title": "Mikrowellen-Rindergulasch mit Steckrübe, Brunnenkresse und Senf-Rahm",
+    "calories": 630,
+    "protein": 36,
+    "carbs": 9,
+    "fiber": 2,
+    "fat": 50,
+    "servingSizeGrams": 450,
+    "prepTimeMinutes": 12,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_9258_p018_mikrowellen_rindergulasch_steckruebe_senf.jpg",
+    "ingredients": [
+      {
+        "name": "Rindergulasch (klein gewürfelt)",
+        "amount": "145 g"
+      },
+      {
+        "name": "Steckrübe",
+        "amount": "70 g"
+      },
+      {
+        "name": "Brunnenkresse",
+        "amount": "65 g"
+      },
+      {
+        "name": "Sahne (laktosefrei)",
+        "amount": "95 ml"
+      },
+      {
+        "name": "Senf",
+        "amount": "10 g"
+      },
+      {
+        "name": "Butter",
+        "amount": "2 EL"
+      },
+      {
+        "name": "Rapsöl",
+        "amount": "1½ EL"
+      },
+      {
+        "name": "Wasser",
+        "amount": "35 ml"
+      },
+      {
+        "name": "Schnittlauch, Pfeffer, Salz",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Steckrübe sehr fein würfeln und mit Wasser, Butter, Rapsöl, Salz und Pfeffer in einer mikrowellengeeigneten Schale abgedeckt 4 Minuten bei 800 Watt vorgaren.",
+      "Klein gewürfeltes Rindergulasch, laktosefreie Sahne und Senf gründlich untermischen.",
+      "Alles abgedeckt 4 Minuten bei 800 Watt in der Mikrowelle garen, nach der Hälfte einmal umrühren.",
+      "Frische Brunnenkresse und Schnittlauch unterheben und heiß servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "high-protein",
+      "keto",
+      "low-carb",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "milch",
+      "senf",
+      "sulfite"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_9259",
+    "title": "Mikrowellen-Lammfilet mit Endivie, Walnüssen und Gruyère-Schmelz",
+    "calories": 720,
+    "protein": 47,
+    "carbs": 2,
+    "fiber": 4,
+    "fat": 58,
+    "servingSizeGrams": 305,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_9259_p018_mikrowellen_lammfilet_endivie_gruyere.jpg",
+    "ingredients": [
+      {
+        "name": "Lammfilet",
+        "amount": "145 g"
+      },
+      {
+        "name": "Endivie",
+        "amount": "75 g"
+      },
+      {
+        "name": "Gruyère",
+        "amount": "40 g"
+      },
+      {
+        "name": "Walnüsse",
+        "amount": "22 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "22 g"
+      },
+      {
+        "name": "Rosmarin, Pfeffer, Salz",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Lammfilet in dünne Medaillons und Endivie in Streifen schneiden, mit Olivenöl, Rosmarin, Salz und Pfeffer in einer mikrowellengeeigneten Form mischen.",
+      "Alles abgedeckt 4 Minuten bei 800 Watt in der Mikrowelle garen, bis das Lamm zart durchgegart ist.",
+      "Geriebenen Gruyère darüberstreuen und offen 1 Minute bei 800 Watt schmelzen lassen.",
+      "Mit grob gehackten Walnüssen bestreuen und sofort servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "high-protein",
+      "keto",
+      "low-carb",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "milch",
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_9260",
+    "title": "Mikrowellen-Kaşar-Grünkohl-Eier-Pfännchen mit Pinienkernen und Minze",
+    "calories": 670,
+    "protein": 36,
+    "carbs": 5,
+    "fiber": 4,
+    "fat": 56,
+    "servingSizeGrams": 315,
+    "prepTimeMinutes": 9,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_9260_p018_mikrowellen_kasar_gruenkohl_ei_pinienkerne.jpg",
+    "ingredients": [
+      {
+        "name": "Eier",
+        "amount": "3 Stück (Größe M)"
+      },
+      {
+        "name": "Kaşar-Käse",
+        "amount": "40 g"
+      },
+      {
+        "name": "Grünkohl",
+        "amount": "75 g"
+      },
+      {
+        "name": "Pinienkerne",
+        "amount": "14 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "2 EL"
+      },
+      {
+        "name": "Minze, Pfeffer, Salz",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Grünkohl fein schneiden und mit Olivenöl, Salz und Pfeffer in einer mikrowellengeeigneten Form abgedeckt 2 Minuten bei 800 Watt zusammenfallen lassen.",
+      "Eier mit geriebenem Kaşar-Käse, gehackter Minze, Salz und Pfeffer verquirlen und über den Grünkohl gießen.",
+      "Abgedeckt 3 Minuten bei 800 Watt in der Mikrowelle stocken lassen, bis die Eier fest sind.",
+      "Mit Pinienkernen bestreuen und warm servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "glutenfrei",
+      "high-protein",
+      "keto",
+      "low-carb",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "milch",
+      "ei",
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_9261",
+    "title": "Mikrowellen-Shirataki-Gruyère-Ei-Schale mit Lauchgrün und Muskat-Rahm",
+    "calories": 660,
+    "protein": 36,
+    "carbs": 6,
+    "fiber": 5,
+    "fat": 52,
+    "servingSizeGrams": 490,
+    "prepTimeMinutes": 9,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_9261_p018_mikrowellen_shirataki_gruyere_ei_lauchgruen.jpg",
+    "ingredients": [
+      {
+        "name": "Eier",
+        "amount": "3 Stück (Größe M)"
+      },
+      {
+        "name": "Shirataki-Nudeln",
+        "amount": "130 g"
+      },
+      {
+        "name": "Gruyère",
+        "amount": "40 g"
+      },
+      {
+        "name": "Lauch (nur das Grün)",
+        "amount": "70 g"
+      },
+      {
+        "name": "Sahne (laktosefrei)",
+        "amount": "70 ml"
+      },
+      {
+        "name": "Butter",
+        "amount": "1½ EL"
+      },
+      {
+        "name": "Muskat, Pfeffer, Salz",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Shirataki-Nudeln gründlich abspülen, abtropfen lassen und mit fein geschnittenem Lauchgrün und Butter in einer mikrowellengeeigneten Schale 2 Minuten bei 800 Watt vorgaren.",
+      "Eier mit laktosefreier Sahne, geriebenem Gruyère, Muskat, Salz und Pfeffer verquirlen und untermischen.",
+      "Abgedeckt 3 Minuten bei 800 Watt in der Mikrowelle stocken lassen, bis eine cremige Ei-Käse-Masse entsteht.",
+      "1 Minute ruhen lassen und warm servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "glutenfrei",
+      "high-protein",
+      "keto",
+      "low-carb",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "milch",
+      "ei"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_9262",
+    "title": "Mikrowellen-Camembert-Radicchio-Schale mit Ei, Haselnüssen und Rosmarin-Öl",
+    "calories": 570,
+    "protein": 25,
+    "carbs": 5,
+    "fiber": 2,
+    "fat": 50,
+    "servingSizeGrams": 260,
+    "prepTimeMinutes": 9,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_9262_p018_mikrowellen_camembert_radicchio_ei_haselnuss.jpg",
+    "ingredients": [
+      {
+        "name": "Eier",
+        "amount": "2 Stück (Größe M)"
+      },
+      {
+        "name": "Camembert",
+        "amount": "40 g"
+      },
+      {
+        "name": "Radicchio",
+        "amount": "75 g"
+      },
+      {
+        "name": "Haselnüsse",
+        "amount": "15 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "22 g"
+      },
+      {
+        "name": "Rosmarin, Pfeffer, Salz",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Radicchio in Streifen schneiden und mit Olivenöl, Rosmarin, Salz und Pfeffer in einer mikrowellengeeigneten Schale mischen.",
+      "Eier verquirlen, mit in Stücke gezupftem Camembert untermischen und glatt streichen.",
+      "Abgedeckt 3 Minuten bei 800 Watt in der Mikrowelle garen, bis die Eier gestockt sind und der Camembert cremig zerläuft.",
+      "Mit grob gehackten Haselnüssen bestreuen und sofort servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "glutenfrei",
+      "keto",
+      "low-carb",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "milch",
+      "ei",
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_9263",
+    "title": "Mikrowellen-Chawanmushi-Eierstich mit Wakame, Bambussprossen und Sesamöl",
+    "calories": 575,
+    "protein": 23,
+    "carbs": 6,
+    "fiber": 2,
+    "fat": 51,
+    "servingSizeGrams": 380,
+    "prepTimeMinutes": 9,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_9263_p018_mikrowellen_chawanmushi_wakame_bambus.jpg",
+    "ingredients": [
+      {
+        "name": "Eier",
+        "amount": "3 Stück (Größe M)"
+      },
+      {
+        "name": "Wakame-Algen (eingeweicht)",
+        "amount": "25 g"
+      },
+      {
+        "name": "Bambussprossen",
+        "amount": "75 g"
+      },
+      {
+        "name": "Sesamöl",
+        "amount": "1½ EL"
+      },
+      {
+        "name": "Avocadoöl",
+        "amount": "2 EL"
+      },
+      {
+        "name": "Wasser",
+        "amount": "90 ml"
+      },
+      {
+        "name": "Ingwer, Salz",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Eier mit Wasser, Avocadoöl, geriebenem Ingwer und Salz glatt verquirlen.",
+      "Eingeweichte Wakame-Algen und abgetropfte Bambussprossen in eine mikrowellengeeignete Schale geben und die Eiermischung darübergießen.",
+      "Abgedeckt 4 Minuten bei 600 Watt in der Mikrowelle sanft stocken lassen, bis der Eierstich seidig fest ist.",
+      "Mit Sesamöl beträufeln und warm servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "glutenfrei",
+      "laktosefrei",
+      "keto",
+      "low-carb",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "ei",
+      "sesam"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_9264",
+    "title": "Mikrowellen-Halloumi-Brunnenkresse-Schale mit Kirschtomaten und Walnüssen",
+    "calories": 690,
+    "protein": 33,
+    "carbs": 6,
+    "fiber": 3,
+    "fat": 60,
+    "servingSizeGrams": 360,
+    "prepTimeMinutes": 8,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_9264_p018_mikrowellen_halloumi_brunnenkresse_walnuss.jpg",
+    "ingredients": [
+      {
+        "name": "Halloumi",
+        "amount": "60 g"
+      },
+      {
+        "name": "Eier",
+        "amount": "2 Stück (Größe M)"
+      },
+      {
+        "name": "Brunnenkresse",
+        "amount": "65 g"
+      },
+      {
+        "name": "Kirschtomaten",
+        "amount": "75 g"
+      },
+      {
+        "name": "Walnüsse",
+        "amount": "22 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "2 EL"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "8 g"
+      },
+      {
+        "name": "Oregano, Pfeffer, Salz",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Halloumi würfeln, Kirschtomaten halbieren und beides mit der Hälfte des Olivenöls und Oregano in einer mikrowellengeeigneten Schale 2 Minuten bei 800 Watt erwärmen.",
+      "Eier mit Salz und Pfeffer verquirlen, über Halloumi und Tomaten gießen und abgedeckt 2 Minuten bei 800 Watt stocken lassen.",
+      "Frische Brunnenkresse darauf verteilen und mit restlichem Olivenöl und Zitronensaft beträufeln.",
+      "Grob gehackte Walnüsse darüberstreuen und sofort servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "glutenfrei",
+      "high-protein",
+      "keto",
+      "low-carb",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "milch",
+      "ei",
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_9265",
+    "title": "Mikrowellen-Burrata-Rucola-Schale mit Ei, Oliven und Knoblauchöl",
+    "calories": 615,
+    "protein": 20,
+    "carbs": 4,
+    "fiber": 2,
+    "fat": 57,
+    "servingSizeGrams": 295,
+    "prepTimeMinutes": 9,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_9265_p018_mikrowellen_burrata_rucola_oliven_knoblauchoel.jpg",
+    "ingredients": [
+      {
+        "name": "Eier",
+        "amount": "2 Stück (Größe M)"
+      },
+      {
+        "name": "Burrata",
+        "amount": "40 g"
+      },
+      {
+        "name": "Rucola",
+        "amount": "70 g"
+      },
+      {
+        "name": "Oliven",
+        "amount": "40 g"
+      },
+      {
+        "name": "Knoblauchöl",
+        "amount": "2 EL"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1½ EL"
+      },
+      {
+        "name": "Basilikum, Pfeffer, Salz",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Rucola grob schneiden und mit Olivenöl, Oliven, Salz und Pfeffer in einer mikrowellengeeigneten Schale abgedeckt 2 Minuten bei 800 Watt vorgaren.",
+      "Eier verquirlen, darübergeben und abgedeckt 2 Minuten bei 800 Watt stocken lassen.",
+      "Burrata zerzupfen, auf die heiße Ei-Rucola-Schale legen und offen 30 Sekunden bei 800 Watt leicht anschmelzen lassen.",
+      "Mit Knoblauchöl beträufeln, mit Basilikum garnieren und servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "glutenfrei",
+      "keto",
+      "low-carb",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "milch",
+      "ei"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_9266",
+    "title": "Mikrowellen-Manchego-Weißkohl-Frittata mit Kümmel und Kürbiskernen",
+    "calories": 770,
+    "protein": 38,
+    "carbs": 5,
+    "fiber": 3,
+    "fat": 66,
+    "servingSizeGrams": 330,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_9266_p018_mikrowellen_manchego_weisskohl_frittata.jpg",
+    "ingredients": [
+      {
+        "name": "Eier",
+        "amount": "3 Stück (Größe M)"
+      },
+      {
+        "name": "Manchego",
+        "amount": "40 g"
+      },
+      {
+        "name": "Weißkohl",
+        "amount": "75 g"
+      },
+      {
+        "name": "Kürbiskerne",
+        "amount": "20 g"
+      },
+      {
+        "name": "Rapsöl",
+        "amount": "1½ EL"
+      },
+      {
+        "name": "Butter",
+        "amount": "1½ EL"
+      },
+      {
+        "name": "Kümmel, Pfeffer, Salz",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Weißkohl sehr fein hobeln und mit Butter, Rapsöl, Kümmel, Salz und Pfeffer in einer mikrowellengeeigneten Form abgedeckt 3 Minuten bei 800 Watt weich garen.",
+      "Eier mit geriebenem Manchego, Salz und Pfeffer verquirlen und gleichmäßig über den Kohl gießen.",
+      "Abgedeckt 3 Minuten bei 800 Watt in der Mikrowelle zu einer lockeren Frittata stocken lassen.",
+      "Mit Kürbiskernen bestreuen und warm servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "glutenfrei",
+      "high-protein",
+      "keto",
+      "low-carb",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "milch",
+      "ei"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_9267",
+    "title": "Mikrowellen-Bergkäse-Steckrüben-Ei-Auflauf mit Schnittlauch und Macadamia",
+    "calories": 760,
+    "protein": 36,
+    "carbs": 9,
+    "fiber": 4,
+    "fat": 64,
+    "servingSizeGrams": 370,
+    "prepTimeMinutes": 11,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_9267_p018_mikrowellen_bergkaese_steckruebe_ei_macadamia.jpg",
+    "ingredients": [
+      {
+        "name": "Eier",
+        "amount": "3 Stück (Größe M)"
+      },
+      {
+        "name": "Bergkäse",
+        "amount": "40 g"
+      },
+      {
+        "name": "Steckrübe",
+        "amount": "70 g"
+      },
+      {
+        "name": "Macadamianüsse",
+        "amount": "22 g"
+      },
+      {
+        "name": "Sahne (laktosefrei)",
+        "amount": "60 ml"
+      },
+      {
+        "name": "Butter",
+        "amount": "12 g"
+      },
+      {
+        "name": "Schnittlauch, Muskat, Pfeffer, Salz",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Steckrübe in sehr kleine Würfel schneiden und mit Butter, Salz und Pfeffer in einer mikrowellengeeigneten Form abgedeckt 4 Minuten bei 800 Watt weich garen.",
+      "Eier mit laktosefreier Sahne, geriebenem Bergkäse, Muskat und Schnittlauch verquirlen und über die Steckrübenwürfel gießen.",
+      "Abgedeckt 3 Minuten bei 800 Watt in der Mikrowelle stocken lassen.",
+      "Mit grob gehackten Macadamianüssen und Schnittlauch bestreuen und warm servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "glutenfrei",
+      "high-protein",
+      "keto",
+      "low-carb",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "milch",
+      "ei",
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_9268",
+    "title": "Mikrowellen-Emmentaler-Endivien-Rührei mit Pekannüssen und Ghee",
+    "calories": 790,
+    "protein": 35,
+    "carbs": 2,
+    "fiber": 4,
+    "fat": 70,
+    "servingSizeGrams": 330,
+    "prepTimeMinutes": 8,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_9268_p018_mikrowellen_emmentaler_endivie_ruehrei.jpg",
+    "ingredients": [
+      {
+        "name": "Eier",
+        "amount": "3 Stück (Größe M)"
+      },
+      {
+        "name": "Emmentaler",
+        "amount": "40 g"
+      },
+      {
+        "name": "Endivie",
+        "amount": "75 g"
+      },
+      {
+        "name": "Pekannüsse",
+        "amount": "20 g"
+      },
+      {
+        "name": "Ghee",
+        "amount": "2 EL"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Thymian, Pfeffer, Salz",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Endivie in feine Streifen schneiden und mit Olivenöl, Thymian, Salz und Pfeffer in einer mikrowellengeeigneten Schale 2 Minuten bei 800 Watt zusammenfallen lassen.",
+      "Eier mit geschmolzenem Ghee und gewürfeltem Emmentaler verquirlen und zur Endivie geben.",
+      "Abgedeckt 2 Minuten bei 800 Watt in der Mikrowelle garen, dabei nach 1 Minute kräftig zu lockerem Rührei durchrühren.",
+      "Mit grob gehackten Pekannüssen bestreuen und sofort servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "glutenfrei",
+      "high-protein",
+      "keto",
+      "low-carb",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "milch",
+      "ei",
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_9269",
+    "title": "Mikrowellen-Feta-Bambussprossen-Ei-Schale mit Hanfsamen und Limetten-Chili-Öl",
+    "calories": 670,
+    "protein": 35,
+    "carbs": 6,
+    "fiber": 3,
+    "fat": 56,
+    "servingSizeGrams": 330,
+    "prepTimeMinutes": 9,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_9269_p018_mikrowellen_feta_bambus_ei_hanf.jpg",
+    "ingredients": [
+      {
+        "name": "Eier",
+        "amount": "3 Stück (Größe M)"
+      },
+      {
+        "name": "Feta",
+        "amount": "40 g"
+      },
+      {
+        "name": "Bambussprossen",
+        "amount": "75 g"
+      },
+      {
+        "name": "Hanfsamen",
+        "amount": "20 g"
+      },
+      {
+        "name": "Avocadoöl",
+        "amount": "22 g"
+      },
+      {
+        "name": "Limettensaft",
+        "amount": "10 g"
+      },
+      {
+        "name": "Koriander, Chili, Salz",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Abgetropfte Bambussprossen mit der Hälfte des Avocadoöls, Chili und einer Prise Salz in einer mikrowellengeeigneten Schale mischen.",
+      "Eier verquirlen, mit zerbröckeltem Feta untermischen und abgedeckt 3 Minuten bei 800 Watt in der Mikrowelle stocken lassen.",
+      "Restliches Avocadoöl mit Limettensaft verrühren und über die heiße Schale träufeln.",
+      "Mit Hanfsamen und frischem Koriander bestreuen und servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "glutenfrei",
+      "high-protein",
+      "keto",
+      "low-carb",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "milch",
+      "ei"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_9270",
+    "title": "Mikrowellen-Tofu mit Gurke, Bambussprossen und Mandelmus-Limetten-Sauce",
+    "calories": 555,
+    "protein": 29,
+    "carbs": 8,
+    "fiber": 6,
+    "fat": 46,
+    "servingSizeGrams": 395,
+    "prepTimeMinutes": 9,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_9270_p018_mikrowellen_tofu_bambus_mandelmus.jpg",
+    "ingredients": [
+      {
+        "name": "Naturtofu",
+        "amount": "175 g"
+      },
+      {
+        "name": "Bambussprossen",
+        "amount": "60 g"
+      },
+      {
+        "name": "Gurke",
+        "amount": "75 g"
+      },
+      {
+        "name": "Mandelmus",
+        "amount": "20 g"
+      },
+      {
+        "name": "Sesamöl",
+        "amount": "22 g"
+      },
+      {
+        "name": "Wasser",
+        "amount": "35 ml"
+      },
+      {
+        "name": "Limettensaft",
+        "amount": "10 g"
+      },
+      {
+        "name": "Koriander, Chili, Salz",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Mandelmus mit Wasser, Sesamöl, Limettensaft, Chili und Salz in einer mikrowellengeeigneten Schale cremig verrühren.",
+      "Naturtofu in Würfel schneiden, in der Sauce wenden und abgedeckt 3 Minuten bei 800 Watt in der Mikrowelle erhitzen.",
+      "Abgetropfte Bambussprossen und gewürfelte Gurke unterheben und abgedeckt 1 Minute bei 800 Watt mitwärmen.",
+      "Mit frischem Koriander bestreuen und warm servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "glutenfrei",
+      "laktosefrei",
+      "keto",
+      "low-carb",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "schalenfruechte",
+      "soja",
+      "sesam"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_9271",
+    "title": "Mikrowellen-Tofu-Pfännchen mit Rucola, Kirschtomaten und Oliven-Knoblauchöl",
+    "calories": 645,
+    "protein": 26,
+    "carbs": 7,
+    "fiber": 5,
+    "fat": 58,
+    "servingSizeGrams": 385,
+    "prepTimeMinutes": 9,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_9271_p018_mikrowellen_tofu_rucola_oliven.jpg",
+    "ingredients": [
+      {
+        "name": "Naturtofu",
+        "amount": "175 g"
+      },
+      {
+        "name": "Rucola",
+        "amount": "70 g"
+      },
+      {
+        "name": "Kirschtomaten",
+        "amount": "60 g"
+      },
+      {
+        "name": "Oliven",
+        "amount": "40 g"
+      },
+      {
+        "name": "Knoblauchöl",
+        "amount": "2 EL"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "2 EL"
+      },
+      {
+        "name": "Oregano, Basilikum, Pfeffer, Salz",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Naturtofu würfeln, Rucola grob schneiden und Kirschtomaten halbieren.",
+      "Alles mit Oliven, Olivenöl, Oregano, Salz und Pfeffer in einer mikrowellengeeigneten Form mischen.",
+      "Abgedeckt 4 Minuten bei 800 Watt in der Mikrowelle garen, nach der Hälfte einmal umrühren.",
+      "Mit Knoblauchöl beträufeln, mit frischem Basilikum bestreuen und servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "glutenfrei",
+      "laktosefrei",
+      "keto",
+      "low-carb",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "soja"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_9272",
+    "title": "Mikrowellen-Tofu-Shirataki-Schale mit Wakame und Kokos-Ingwer-Sud",
+    "calories": 600,
+    "protein": 25,
+    "carbs": 8,
+    "fiber": 7,
+    "fat": 52,
+    "servingSizeGrams": 500,
+    "prepTimeMinutes": 9,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_9272_p018_mikrowellen_tofu_shirataki_wakame_kokos.jpg",
+    "ingredients": [
+      {
+        "name": "Naturtofu",
+        "amount": "175 g"
+      },
+      {
+        "name": "Shirataki-Nudeln",
+        "amount": "140 g"
+      },
+      {
+        "name": "Wakame-Algen (eingeweicht)",
+        "amount": "25 g"
+      },
+      {
+        "name": "Kokosmilch (vollfett)",
+        "amount": "95 ml"
+      },
+      {
+        "name": "Kokosöl",
+        "amount": "22 g"
+      },
+      {
+        "name": "Wasser",
+        "amount": "45 ml"
+      },
+      {
+        "name": "Ingwer, Chili, Salz",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Shirataki-Nudeln gründlich abspülen und abtropfen lassen; Naturtofu in Würfel schneiden.",
+      "Kokosmilch mit Wasser, Kokosöl, geriebenem Ingwer, Chili und Salz in einer mikrowellengeeigneten Schale verrühren.",
+      "Tofu, Shirataki-Nudeln und eingeweichte Wakame-Algen untermischen und abgedeckt 4 Minuten bei 800 Watt in der Mikrowelle erhitzen.",
+      "Kurz durchrühren und heiß servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "glutenfrei",
+      "laktosefrei",
+      "keto",
+      "low-carb",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "soja"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_9273",
+    "title": "Mikrowellen-Tofu mit Weißkohl, Kümmel und Kürbiskern-Rapsöl",
+    "calories": 690,
+    "protein": 30,
+    "carbs": 6,
+    "fiber": 5,
+    "fat": 61,
+    "servingSizeGrams": 345,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_9273_p018_mikrowellen_tofu_weisskohl_kuerbiskerne.jpg",
+    "ingredients": [
+      {
+        "name": "Naturtofu",
+        "amount": "175 g"
+      },
+      {
+        "name": "Weißkohl",
+        "amount": "75 g"
+      },
+      {
+        "name": "Kürbiskerne",
+        "amount": "22 g"
+      },
+      {
+        "name": "Rapsöl",
+        "amount": "2 EL"
+      },
+      {
+        "name": "Avocadoöl",
+        "amount": "2 EL"
+      },
+      {
+        "name": "Apfelessig",
+        "amount": "8 g"
+      },
+      {
+        "name": "Wasser",
+        "amount": "30 ml"
+      },
+      {
+        "name": "Kümmel, Pfeffer, Salz",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Weißkohl sehr fein hobeln und mit Rapsöl, Wasser, Apfelessig, Kümmel, Salz und Pfeffer in einer mikrowellengeeigneten Schale abgedeckt 3 Minuten bei 800 Watt vorgaren.",
+      "Naturtofu würfeln, mit Avocadoöl untermischen und abgedeckt weitere 2 Minuten bei 800 Watt erhitzen.",
+      "Mit Kürbiskernen bestreuen und warm servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "keto",
+      "low-carb",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "soja",
+      "sulfite"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_9274",
+    "title": "Mikrowellen-Tofu mit Radicchio, Haselnüssen und Rosmarin-Avocadoöl",
+    "calories": 675,
+    "protein": 26,
+    "carbs": 6,
+    "fiber": 4,
+    "fat": 62,
+    "servingSizeGrams": 305,
+    "prepTimeMinutes": 9,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_9274_p018_mikrowellen_tofu_radicchio_haselnuss.jpg",
+    "ingredients": [
+      {
+        "name": "Naturtofu",
+        "amount": "175 g"
+      },
+      {
+        "name": "Radicchio",
+        "amount": "75 g"
+      },
+      {
+        "name": "Haselnüsse",
+        "amount": "15 g"
+      },
+      {
+        "name": "Avocadoöl",
+        "amount": "22 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "2 EL"
+      },
+      {
+        "name": "Rosmarin, Thymian, Pfeffer, Salz",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Naturtofu in Würfel und Radicchio in Streifen schneiden und mit Avocadoöl, Olivenöl, Rosmarin, Thymian, Salz und Pfeffer in einer mikrowellengeeigneten Form mischen.",
+      "Abgedeckt 4 Minuten bei 800 Watt in der Mikrowelle garen, nach der Hälfte einmal wenden.",
+      "Mit grob gehackten Haselnüssen bestreuen und warm servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "glutenfrei",
+      "laktosefrei",
+      "keto",
+      "low-carb",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "schalenfruechte",
+      "soja"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_9275",
+    "title": "Mikrowellen-Tofu mit Steckrübe, Lauchgrün und Tahini-Senf-Sauce",
+    "calories": 580,
+    "protein": 28,
+    "carbs": 10,
+    "fiber": 6,
+    "fat": 48,
+    "servingSizeGrams": 360,
+    "prepTimeMinutes": 11,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_9275_p018_mikrowellen_tofu_steckruebe_tahini_senf.jpg",
+    "ingredients": [
+      {
+        "name": "Naturtofu",
+        "amount": "175 g"
+      },
+      {
+        "name": "Steckrübe",
+        "amount": "50 g"
+      },
+      {
+        "name": "Lauch (nur das Grün)",
+        "amount": "45 g"
+      },
+      {
+        "name": "Tahini",
+        "amount": "20 g"
+      },
+      {
+        "name": "Senf",
+        "amount": "10 g"
+      },
+      {
+        "name": "Rapsöl",
+        "amount": "24 g"
+      },
+      {
+        "name": "Wasser",
+        "amount": "35 ml"
+      },
+      {
+        "name": "Petersilie, Pfeffer, Salz",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Steckrübe sehr fein würfeln, Lauchgrün in Ringe schneiden und beides mit Rapsöl, Salz und Pfeffer in einer mikrowellengeeigneten Schale abgedeckt 4 Minuten bei 800 Watt vorgaren.",
+      "Tahini mit Senf und Wasser zu einer cremigen Sauce verrühren.",
+      "Naturtofu würfeln, mit der Sauce unter das Gemüse heben und abgedeckt 2 Minuten bei 800 Watt erhitzen.",
+      "Mit gehackter Petersilie bestreuen und servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "glutenfrei",
+      "laktosefrei",
+      "keto",
+      "low-carb",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "soja",
+      "sesam",
+      "senf",
+      "sulfite"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_9276",
+    "title": "Mikrowellen-Tofu-Shirataki-Schale mit Wakame, Gurke und Macadamia-Sesamöl",
+    "calories": 750,
+    "protein": 26,
+    "carbs": 9,
+    "fiber": 9,
+    "fat": 68,
+    "servingSizeGrams": 500,
+    "prepTimeMinutes": 9,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_9276_p018_mikrowellen_tofu_shirataki_wakame_macadamia.jpg",
+    "ingredients": [
+      {
+        "name": "Naturtofu",
+        "amount": "170 g"
+      },
+      {
+        "name": "Shirataki-Nudeln",
+        "amount": "150 g"
+      },
+      {
+        "name": "Wakame-Algen (eingeweicht)",
+        "amount": "25 g"
+      },
+      {
+        "name": "Gurke",
+        "amount": "80 g"
+      },
+      {
+        "name": "Macadamianüsse",
+        "amount": "30 g"
+      },
+      {
+        "name": "Sesamöl",
+        "amount": "1½ EL"
+      },
+      {
+        "name": "Avocadoöl",
+        "amount": "2 EL"
+      },
+      {
+        "name": "Reisessig",
+        "amount": "10 g"
+      },
+      {
+        "name": "Ingwer, Chili, Salz",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Shirataki-Nudeln gründlich abspülen und abtropfen lassen; Naturtofu würfeln und Gurke in dünne Scheiben schneiden.",
+      "Tofu, Shirataki-Nudeln, eingeweichte Wakame-Algen, Avocadoöl, geriebenen Ingwer, Chili und Salz in einer mikrowellengeeigneten Schale mischen.",
+      "Abgedeckt 3 Minuten bei 800 Watt in der Mikrowelle erhitzen, nach der Hälfte einmal umrühren.",
+      "Gurke, Sesamöl, Reisessig und grob gehackte Macadamianüsse unterheben und warm servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "glutenfrei",
+      "laktosefrei",
+      "keto",
+      "low-carb",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "schalenfruechte",
+      "soja",
+      "sesam",
+      "sulfite"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_9277",
+    "title": "Mikrowellen-Tofu mit Brunnenkresse, Radieschen und Kokosjoghurt-Dill-Öl",
+    "calories": 590,
+    "protein": 26,
+    "carbs": 7,
+    "fiber": 4,
+    "fat": 52,
+    "servingSizeGrams": 425,
+    "prepTimeMinutes": 9,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_9277_p018_mikrowellen_tofu_brunnenkresse_kokosjoghurt.jpg",
+    "ingredients": [
+      {
+        "name": "Naturtofu",
+        "amount": "175 g"
+      },
+      {
+        "name": "Brunnenkresse",
+        "amount": "65 g"
+      },
+      {
+        "name": "Radieschen",
+        "amount": "75 g"
+      },
+      {
+        "name": "Kokosjoghurt (ungesüßt)",
+        "amount": "65 g"
+      },
+      {
+        "name": "Rapsöl",
+        "amount": "2 EL"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1½ EL"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "10 g"
+      },
+      {
+        "name": "Dill, Zitronenschale, Pfeffer, Salz",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Naturtofu in Würfel und Radieschen in Scheiben schneiden und mit Rapsöl, Salz und Pfeffer in einer mikrowellengeeigneten Schale abgedeckt 4 Minuten bei 800 Watt garen.",
+      "Kokosjoghurt mit Olivenöl, Zitronensaft, Zitronenschale und gehacktem Dill verrühren.",
+      "Frische Brunnenkresse unter Tofu und Radieschen heben, das Kokosjoghurt-Dill-Dressing darübergeben und sofort servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "glutenfrei",
+      "laktosefrei",
+      "keto",
+      "low-carb",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "soja"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_9278",
+    "title": "Mikrowellen-Tofu mit Grünkohl, Pekannüssen und Kokos-Kurkuma-Sauce",
+    "calories": 705,
+    "protein": 30,
+    "carbs": 9,
+    "fiber": 7,
+    "fat": 62,
+    "servingSizeGrams": 415,
+    "prepTimeMinutes": 9,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_9278_p018_mikrowellen_tofu_gruenkohl_pekan_kokos.jpg",
+    "ingredients": [
+      {
+        "name": "Naturtofu",
+        "amount": "175 g"
+      },
+      {
+        "name": "Grünkohl",
+        "amount": "75 g"
+      },
+      {
+        "name": "Pekannüsse",
+        "amount": "20 g"
+      },
+      {
+        "name": "Kokosmilch (vollfett)",
+        "amount": "95 ml"
+      },
+      {
+        "name": "Kokosöl",
+        "amount": "2 EL"
+      },
+      {
+        "name": "Wasser",
+        "amount": "25 ml"
+      },
+      {
+        "name": "Limettensaft",
+        "amount": "10 g"
+      },
+      {
+        "name": "Koriander, Kurkuma, Salz",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Naturtofu würfeln und Grünkohl fein schneiden.",
+      "Kokosmilch mit Wasser, Kokosöl, Kurkuma, Salz und Tofu in einer mikrowellengeeigneten Schale mischen und abgedeckt 3 Minuten bei 800 Watt erhitzen.",
+      "Grünkohl unterheben und abgedeckt weitere 2 Minuten bei 800 Watt zusammenfallen lassen.",
+      "Mit Limettensaft, grob gehackten Pekannüssen und Koriander toppen und heiß servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "keto",
+      "low-carb",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "schalenfruechte",
+      "soja"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_9279",
+    "title": "Mikrowellen-Tofu mit Endivie, Leinsamen, Walnüssen und Zitronen-Knoblauchöl",
+    "calories": 755,
+    "protein": 30,
+    "carbs": 6,
+    "fiber": 10,
+    "fat": 67,
+    "servingSizeGrams": 335,
+    "prepTimeMinutes": 9,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_9279_p018_mikrowellen_tofu_endivie_leinsamen_walnuss.jpg",
+    "ingredients": [
+      {
+        "name": "Naturtofu",
+        "amount": "175 g"
+      },
+      {
+        "name": "Endivie",
+        "amount": "75 g"
+      },
+      {
+        "name": "Leinsamen",
+        "amount": "15 g"
+      },
+      {
+        "name": "Walnüsse",
+        "amount": "25 g"
+      },
+      {
+        "name": "Knoblauchöl",
+        "amount": "2 EL"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1½ EL"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "10 g"
+      },
+      {
+        "name": "Thymian, Zitronenschale, Pfeffer, Salz",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Naturtofu in Würfel und Endivie in Streifen schneiden und mit Olivenöl, Thymian, Salz und Pfeffer in einer mikrowellengeeigneten Form mischen.",
+      "Abgedeckt 4 Minuten bei 800 Watt in der Mikrowelle garen, nach der Hälfte einmal umrühren.",
+      "Knoblauchöl mit Zitronensaft und Zitronenschale verrühren und über die heiße Schale träufeln.",
+      "Mit Leinsamen und grob gehackten Walnüssen bestreuen und warm servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "ballaststoffreich",
+      "keto",
+      "low-carb",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "schalenfruechte",
+      "soja"
+    ],
+    "appliances": [
+      "microwave"
+    ]
   }
 ]
