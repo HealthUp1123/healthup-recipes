@@ -705196,5 +705196,3795 @@
     "appliances": [
       "airfryer"
     ]
+  },
+  {
+    "id": "rec_9630",
+    "title": "Airfryer-Entenbrust mit Süßkartoffel, Rotkohl und Orange",
+    "calories": 630,
+    "protein": 38,
+    "carbs": 55,
+    "fiber": 12,
+    "fat": 29,
+    "servingSizeGrams": 625,
+    "prepTimeMinutes": 22,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_9630_p026_airfryer_ente_suesskartoffel_rotkohl.jpg",
+    "ingredients": [
+      {
+        "name": "Entenbrustfilet (ohne Haut)",
+        "amount": "160 g"
+      },
+      {
+        "name": "Süßkartoffel",
+        "amount": "200 g"
+      },
+      {
+        "name": "Rotkohl",
+        "amount": "150 g"
+      },
+      {
+        "name": "Orange",
+        "amount": "90 g"
+      },
+      {
+        "name": "Walnüsse",
+        "amount": "14 g"
+      },
+      {
+        "name": "Rapsöl",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Thymian, Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Süßkartoffel schälen und in Spalten schneiden, Rotkohl in Spalten teilen und das Entenbrustfilet trocken tupfen.",
+      "Süßkartoffel und Rotkohl mit 6 g Rapsöl, Thymian, Salz und Pfeffer mischen und im Airfryer bei 195 °C 10 Minuten vorgaren.",
+      "Entenbrust mit restlichem Rapsöl, Salz und Pfeffer einreiben, dazulegen und 9 Minuten bei 190 °C im Airfryer garen; Walnüsse in den letzten 2 Minuten mitrösten.",
+      "Orange filetieren, Entenbrust in Scheiben schneiden und alles zusammen mit den gerösteten Walnüssen heiß servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "ballaststoffreich"
+    ],
+    "allergens": [
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "airfryer"
+    ]
+  },
+  {
+    "id": "rec_9631",
+    "title": "Airfryer-Putenbrust mit Kartoffelspalten, Rosenkohl und Senf-Skyr",
+    "calories": 565,
+    "protein": 60,
+    "carbs": 44,
+    "fiber": 12,
+    "fat": 15,
+    "servingSizeGrams": 650,
+    "prepTimeMinutes": 22,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_9631_p026_airfryer_pute_kartoffeln_rosenkohl_skyr.jpg",
+    "ingredients": [
+      {
+        "name": "Putenbrustfilet",
+        "amount": "170 g"
+      },
+      {
+        "name": "Kartoffeln",
+        "amount": "230 g"
+      },
+      {
+        "name": "Rosenkohl",
+        "amount": "150 g"
+      },
+      {
+        "name": "Skyr",
+        "amount": "65 g"
+      },
+      {
+        "name": "Senf",
+        "amount": "12 g"
+      },
+      {
+        "name": "Rapsöl",
+        "amount": "12 g"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "10 ml"
+      },
+      {
+        "name": "Majoran, Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Kartoffeln waschen und in Spalten schneiden, Rosenkohl putzen und halbieren, Putenbrust in Streifen schneiden.",
+      "Kartoffeln und Rosenkohl mit 8 g Rapsöl, Majoran, Salz und Pfeffer mischen und im Airfryer bei 195 °C 12 Minuten vorgaren.",
+      "Putenbruststreifen mit restlichem Öl, Salz und Pfeffer wenden, dazugeben und weitere 7 Minuten bei 190 °C im Airfryer garen.",
+      "Skyr mit Senf, Zitronensaft, Salz und Pfeffer verrühren und als Dip zum heißen Teller servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "high-protein",
+      "ballaststoffreich"
+    ],
+    "allergens": [
+      "milch",
+      "senf",
+      "sulfite"
+    ],
+    "appliances": [
+      "airfryer"
+    ]
+  },
+  {
+    "id": "rec_9632",
+    "title": "Airfryer-Kalbsschnitzel mit Kürbis, Salbei und Pinienkernen",
+    "calories": 510,
+    "protein": 41,
+    "carbs": 22,
+    "fiber": 9,
+    "fat": 29,
+    "servingSizeGrams": 555,
+    "prepTimeMinutes": 20,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_9632_p026_airfryer_kalb_kuerbis_salbei_pinienkerne.jpg",
+    "ingredients": [
+      {
+        "name": "Kalbsschnitzel",
+        "amount": "170 g"
+      },
+      {
+        "name": "Hokkaido-Kürbis",
+        "amount": "240 g"
+      },
+      {
+        "name": "Karotte",
+        "amount": "100 g"
+      },
+      {
+        "name": "Pinienkerne",
+        "amount": "16 g"
+      },
+      {
+        "name": "Salbei",
+        "amount": "4 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "14 g"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "12 ml"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Hokkaido-Kürbis entkernen und in Spalten schneiden, Karotte schräg in Scheiben schneiden und Kalbsschnitzel trocken tupfen.",
+      "Kürbis und Karotte mit 9 g Olivenöl, Salz und Pfeffer mischen und im Airfryer bei 195 °C 11 Minuten vorgaren.",
+      "Kalbsschnitzel mit restlichem Olivenöl, Salz und Pfeffer würzen, mit Salbeiblättern auf das Gemüse legen und 6 Minuten bei 190 °C im Airfryer garen; Pinienkerne in der letzten Minute mitrösten.",
+      "Alles auf einem Teller anrichten, mit Zitronensaft beträufeln und heiß servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "paleo"
+    ],
+    "allergens": [
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "airfryer"
+    ]
+  },
+  {
+    "id": "rec_9633",
+    "title": "Airfryer-Lammkoteletts mit Aubergine, Kichererbsen und Minz-Joghurt",
+    "calories": 625,
+    "protein": 44,
+    "carbs": 32,
+    "fiber": 13,
+    "fat": 34,
+    "servingSizeGrams": 560,
+    "prepTimeMinutes": 22,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_9633_p026_airfryer_lammkoteletts_aubergine_kichererbsen.jpg",
+    "ingredients": [
+      {
+        "name": "Lammkoteletts",
+        "amount": "160 g"
+      },
+      {
+        "name": "Aubergine",
+        "amount": "180 g"
+      },
+      {
+        "name": "Kichererbsen (gegart)",
+        "amount": "120 g"
+      },
+      {
+        "name": "Naturjoghurt (fettarm)",
+        "amount": "70 g"
+      },
+      {
+        "name": "Minze",
+        "amount": "5 g"
+      },
+      {
+        "name": "Knoblauch",
+        "amount": "4 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "12 ml"
+      },
+      {
+        "name": "Kreuzkümmel, Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Aubergine in Würfel schneiden, Kichererbsen abtropfen lassen, Knoblauch fein hacken und Minze in Streifen schneiden.",
+      "Aubergine und Kichererbsen mit 6 g Olivenöl, Kreuzkümmel, Salz und Pfeffer mischen und im Airfryer bei 195 °C 10 Minuten vorgaren.",
+      "Lammkoteletts mit restlichem Öl, Knoblauch, Salz und Pfeffer einreiben, dazulegen und 8 Minuten bei 195 °C im Airfryer garen.",
+      "Naturjoghurt mit Minze, Zitronensaft und einer Prise Salz verrühren und zu Koteletts, Aubergine und Kichererbsen servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "high-protein",
+      "ballaststoffreich",
+      "low-gi"
+    ],
+    "allergens": [
+      "milch"
+    ],
+    "appliances": [
+      "airfryer"
+    ]
+  },
+  {
+    "id": "rec_9634",
+    "title": "Airfryer-Hähnchenspieße mit Paprika, Halloumi und Vollkorn-Pita",
+    "calories": 640,
+    "protein": 55,
+    "carbs": 43,
+    "fiber": 8,
+    "fat": 26,
+    "servingSizeGrams": 430,
+    "prepTimeMinutes": 20,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_9634_p026_airfryer_haehnchenspiesse_halloumi_pita.jpg",
+    "ingredients": [
+      {
+        "name": "Hähnchenbrustfilet",
+        "amount": "150 g"
+      },
+      {
+        "name": "Halloumi",
+        "amount": "55 g"
+      },
+      {
+        "name": "Rote Paprika",
+        "amount": "130 g"
+      },
+      {
+        "name": "Vollkorn-Pita",
+        "amount": "75 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "8 g"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "12 ml"
+      },
+      {
+        "name": "Oregano, Paprikapulver, Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Hähnchenbrustfilet, Halloumi und rote Paprika in gleichmäßige Würfel schneiden und abwechselnd auf Holzspieße stecken.",
+      "Spieße mit Olivenöl, Oregano, Paprikapulver, Salz und Pfeffer bestreichen und im Airfryer bei 195 °C 11 Minuten garen, nach der Hälfte wenden.",
+      "Vollkorn-Pita in Dreiecke schneiden und die letzten 2 Minuten im Airfryer mitrösten.",
+      "Spieße und warme Pita-Dreiecke mit Zitronensaft beträufelt auf einem Teller servieren."
+    ],
+    "dietTags": [
+      "high-protein",
+      "low-gi"
+    ],
+    "allergens": [
+      "gluten",
+      "milch"
+    ],
+    "appliances": [
+      "airfryer"
+    ]
+  },
+  {
+    "id": "rec_9635",
+    "title": "Airfryer-Rinderhackbällchen mit Gnocchi, Kirschtomaten und Basilikum",
+    "calories": 585,
+    "protein": 41,
+    "carbs": 63,
+    "fiber": 5,
+    "fat": 19,
+    "servingSizeGrams": 490,
+    "prepTimeMinutes": 20,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_9635_p026_airfryer_rinderhack_gnocchi_tomaten.jpg",
+    "ingredients": [
+      {
+        "name": "Rinderhackfleisch (mager)",
+        "amount": "150 g"
+      },
+      {
+        "name": "Gnocchi",
+        "amount": "180 g"
+      },
+      {
+        "name": "Kirschtomaten",
+        "amount": "140 g"
+      },
+      {
+        "name": "Knoblauch",
+        "amount": "4 g"
+      },
+      {
+        "name": "Basilikum",
+        "amount": "6 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Oregano, Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Rinderhackfleisch mit fein gehacktem Knoblauch, Oregano, Salz und Pfeffer verkneten und zu 6 gleichmäßigen Bällchen formen.",
+      "Gnocchi und halbierte Kirschtomaten mit Olivenöl, Salz und Pfeffer mischen.",
+      "Hackbällchen und Gnocchi im Airfryer bei 195 °C 10 Minuten garen, nach 5 Minuten schütteln und die Kirschtomaten für die letzten 4 Minuten dazugeben.",
+      "Alles auf einem Teller anrichten, mit frischem Basilikum bestreuen und heiß servieren."
+    ],
+    "dietTags": [
+      "laktosefrei",
+      "high-protein"
+    ],
+    "allergens": [
+      "gluten",
+      "sulfite"
+    ],
+    "appliances": [
+      "airfryer"
+    ]
+  },
+  {
+    "id": "rec_9636",
+    "title": "Airfryer-Hirschmedaillons mit Pastinake, Roter Bete und Walnüssen",
+    "calories": 620,
+    "protein": 46,
+    "carbs": 37,
+    "fiber": 14,
+    "fat": 31,
+    "servingSizeGrams": 540,
+    "prepTimeMinutes": 22,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_9636_p026_airfryer_hirsch_pastinake_rote_bete.jpg",
+    "ingredients": [
+      {
+        "name": "Hirschmedaillons",
+        "amount": "165 g"
+      },
+      {
+        "name": "Pastinake",
+        "amount": "180 g"
+      },
+      {
+        "name": "Rote Bete (vorgegart)",
+        "amount": "150 g"
+      },
+      {
+        "name": "Walnüsse",
+        "amount": "22 g"
+      },
+      {
+        "name": "Rapsöl",
+        "amount": "12 g"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "10 ml"
+      },
+      {
+        "name": "Rosmarin, Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Pastinake schälen und in Stifte schneiden, vorgegarte Rote Bete in Spalten schneiden und Hirschmedaillons trocken tupfen.",
+      "Pastinake und Rote Bete mit 8 g Rapsöl, Rosmarin, Salz und Pfeffer mischen und im Airfryer bei 195 °C 11 Minuten vorgaren.",
+      "Hirschmedaillons mit restlichem Öl, Salz und Pfeffer einreiben, dazulegen und 6 Minuten bei 195 °C im Airfryer garen; Walnüsse in den letzten 2 Minuten mitrösten.",
+      "Medaillons kurz ruhen lassen, mit dem Ofengemüse, Walnüssen und Zitronensaft anrichten und servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "ballaststoffreich"
+    ],
+    "allergens": [
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "airfryer"
+    ]
+  },
+  {
+    "id": "rec_9637",
+    "title": "Airfryer-Putenröllchen mit Feta, Spinat und Kartoffelspalten",
+    "calories": 570,
+    "protein": 53,
+    "carbs": 36,
+    "fiber": 6,
+    "fat": 23,
+    "servingSizeGrams": 545,
+    "prepTimeMinutes": 22,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_9637_p026_airfryer_putenroellchen_feta_spinat.jpg",
+    "ingredients": [
+      {
+        "name": "Putenbrustfilet",
+        "amount": "160 g"
+      },
+      {
+        "name": "Feta",
+        "amount": "50 g"
+      },
+      {
+        "name": "Spinat",
+        "amount": "90 g"
+      },
+      {
+        "name": "Kartoffeln",
+        "amount": "220 g"
+      },
+      {
+        "name": "Knoblauch",
+        "amount": "4 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "10 ml"
+      },
+      {
+        "name": "Oregano, Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Kartoffeln waschen und in Spalten schneiden, mit 6 g Olivenöl, Oregano, Salz und Pfeffer mischen und im Airfryer bei 195 °C 12 Minuten vorgaren.",
+      "Putenbrustfilet flach klopfen, mit Spinatblättern, zerbröckeltem Feta und gehacktem Knoblauch belegen, aufrollen und mit Holzspießchen fixieren.",
+      "Putenröllchen mit restlichem Olivenöl, Salz und Pfeffer einreiben, zu den Kartoffeln legen und 9 Minuten bei 190 °C im Airfryer garen.",
+      "Spießchen entfernen, Röllchen schräg halbieren und mit Kartoffelspalten und Zitronensaft heiß servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "high-protein"
+    ],
+    "allergens": [
+      "milch"
+    ],
+    "appliances": [
+      "airfryer"
+    ]
+  },
+  {
+    "id": "rec_9638",
+    "title": "Airfryer-Hähnchenbrust mit Mais, Avocado und Limetten-Quark",
+    "calories": 560,
+    "protein": 55,
+    "carbs": 31,
+    "fiber": 10,
+    "fat": 23,
+    "servingSizeGrams": 590,
+    "prepTimeMinutes": 20,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_9638_p026_airfryer_haehnchen_mais_avocado_quark.jpg",
+    "ingredients": [
+      {
+        "name": "Hähnchenbrustfilet",
+        "amount": "170 g"
+      },
+      {
+        "name": "Mais",
+        "amount": "130 g"
+      },
+      {
+        "name": "Rote Paprika",
+        "amount": "120 g"
+      },
+      {
+        "name": "Avocado",
+        "amount": "65 g"
+      },
+      {
+        "name": "Magerquark",
+        "amount": "80 g"
+      },
+      {
+        "name": "Rapsöl",
+        "amount": "8 g"
+      },
+      {
+        "name": "Limettensaft",
+        "amount": "15 ml"
+      },
+      {
+        "name": "Kreuzkümmel, Paprikapulver, Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Hähnchenbrustfilet mit 5 g Rapsöl, Kreuzkümmel, Paprikapulver, Salz und Pfeffer einreiben; rote Paprika in Streifen schneiden und Mais abtropfen lassen.",
+      "Hähnchenbrust im Airfryer bei 195 °C 12 Minuten garen; Paprika und Mais mit restlichem Öl mischen und die letzten 5 Minuten mitrösten.",
+      "Magerquark mit Limettensaft, Salz und Pfeffer glatt rühren und Avocado in Scheiben schneiden.",
+      "Hähnchenbrust aufschneiden und mit geröstetem Mais, Paprika, Avocadoscheiben und Limetten-Quark servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "high-protein",
+      "ballaststoffreich",
+      "low-gi"
+    ],
+    "allergens": [
+      "milch"
+    ],
+    "appliances": [
+      "airfryer"
+    ]
+  },
+  {
+    "id": "rec_9639",
+    "title": "Airfryer-Rindfleischstreifen mit Brokkoli, Cashews und Sesam",
+    "calories": 590,
+    "protein": 50,
+    "carbs": 25,
+    "fiber": 11,
+    "fat": 32,
+    "servingSizeGrams": 515,
+    "prepTimeMinutes": 18,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_9639_p026_airfryer_rind_brokkoli_cashews_sesam.jpg",
+    "ingredients": [
+      {
+        "name": "Rindersteak (mager)",
+        "amount": "165 g"
+      },
+      {
+        "name": "Brokkoli",
+        "amount": "180 g"
+      },
+      {
+        "name": "Karotte",
+        "amount": "100 g"
+      },
+      {
+        "name": "Cashewkerne",
+        "amount": "28 g"
+      },
+      {
+        "name": "Sesam",
+        "amount": "8 g"
+      },
+      {
+        "name": "Tamari (glutenfrei)",
+        "amount": "14 ml"
+      },
+      {
+        "name": "Sesamöl",
+        "amount": "8 g"
+      },
+      {
+        "name": "Limettensaft",
+        "amount": "10 ml"
+      },
+      {
+        "name": "Ingwer, Knoblauch, Chili",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Rindersteak in dünne Streifen schneiden, Brokkoli in Röschen teilen und Karotte in dünne Scheiben schneiden.",
+      "Brokkoli und Karotte mit 4 g Sesamöl und der Hälfte des glutenfreien Tamaris mischen und im Airfryer bei 195 °C 6 Minuten vorgaren.",
+      "Rindfleischstreifen mit restlichem Sesamöl, Tamari, Ingwer, Knoblauch und Chili wenden, mit Cashewkernen dazugeben und 5 Minuten bei 200 °C im Airfryer garen.",
+      "Alles auf einem Teller anrichten, mit Sesam bestreuen, mit Limettensaft beträufeln und heiß servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "ballaststoffreich"
+    ],
+    "allergens": [
+      "schalenfruechte",
+      "sesam",
+      "soja"
+    ],
+    "appliances": [
+      "airfryer"
+    ]
+  },
+  {
+    "id": "rec_9640",
+    "title": "Airfryer-Makrelenfilet mit Kartoffeln, Fenchel und Dill-Quark",
+    "calories": 630,
+    "protein": 44,
+    "carbs": 41,
+    "fiber": 9,
+    "fat": 30,
+    "servingSizeGrams": 610,
+    "prepTimeMinutes": 22,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_9640_p026_airfryer_makrele_kartoffeln_fenchel.jpg",
+    "ingredients": [
+      {
+        "name": "Makrelenfilet",
+        "amount": "155 g"
+      },
+      {
+        "name": "Kartoffeln",
+        "amount": "220 g"
+      },
+      {
+        "name": "Fenchel",
+        "amount": "140 g"
+      },
+      {
+        "name": "Magerquark",
+        "amount": "70 g"
+      },
+      {
+        "name": "Dill",
+        "amount": "5 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "8 g"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "14 ml"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Kartoffeln waschen und in Spalten schneiden, Fenchel in Spalten schneiden und das Makrelenfilet trocken tupfen.",
+      "Kartoffeln und Fenchel mit 6 g Olivenöl, Salz und Pfeffer mischen und im Airfryer bei 195 °C 12 Minuten vorgaren.",
+      "Makrelenfilet mit restlichem Olivenöl, Salz und Pfeffer würzen, auf das Gemüse legen und 7 Minuten bei 190 °C im Airfryer garen.",
+      "Magerquark mit gehacktem Dill, Zitronensaft, Salz und Pfeffer verrühren und zum heißen Fisch-Kartoffel-Teller servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "high-protein",
+      "mediterran",
+      "pescetarisch"
+    ],
+    "allergens": [
+      "milch",
+      "fisch"
+    ],
+    "appliances": [
+      "airfryer"
+    ]
+  },
+  {
+    "id": "rec_9641",
+    "title": "Airfryer-Forellenfilet mit Mandeln, grünen Bohnen und Kartoffeln",
+    "calories": 635,
+    "protein": 46,
+    "carbs": 42,
+    "fiber": 11,
+    "fat": 31,
+    "servingSizeGrams": 580,
+    "prepTimeMinutes": 22,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_9641_p026_airfryer_forelle_mandeln_bohnen_kartoffeln.jpg",
+    "ingredients": [
+      {
+        "name": "Forellenfilet",
+        "amount": "165 g"
+      },
+      {
+        "name": "Kartoffeln",
+        "amount": "220 g"
+      },
+      {
+        "name": "Grüne Bohnen",
+        "amount": "140 g"
+      },
+      {
+        "name": "Mandeln (gehobelt)",
+        "amount": "22 g"
+      },
+      {
+        "name": "Petersilie",
+        "amount": "5 g"
+      },
+      {
+        "name": "Rapsöl",
+        "amount": "12 g"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "14 ml"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Kartoffeln in Spalten schneiden, grüne Bohnen putzen und halbieren, Forellenfilet trocken tupfen.",
+      "Kartoffeln und grüne Bohnen mit 8 g Rapsöl, Salz und Pfeffer mischen und im Airfryer bei 195 °C 12 Minuten vorgaren.",
+      "Forellenfilet mit restlichem Öl, Salz und Pfeffer einreiben, mit gehobelten Mandeln bestreuen, auf das Gemüse legen und 7 Minuten bei 185 °C im Airfryer garen.",
+      "Alles mit gehackter Petersilie und Zitronensaft anrichten und heiß servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "ballaststoffreich",
+      "pescetarisch"
+    ],
+    "allergens": [
+      "fisch",
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "airfryer"
+    ]
+  },
+  {
+    "id": "rec_9642",
+    "title": "Airfryer-Wolfsbarschfilet mit Gnocchi, Oliven, Lauch und Zitrone",
+    "calories": 615,
+    "protein": 40,
+    "carbs": 64,
+    "fiber": 6,
+    "fat": 20,
+    "servingSizeGrams": 520,
+    "prepTimeMinutes": 20,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_9642_p026_airfryer_wolfsbarsch_gnocchi_oliven_lauch.jpg",
+    "ingredients": [
+      {
+        "name": "Wolfsbarschfilet",
+        "amount": "165 g"
+      },
+      {
+        "name": "Gnocchi",
+        "amount": "185 g"
+      },
+      {
+        "name": "Lauch",
+        "amount": "120 g"
+      },
+      {
+        "name": "Schwarze Oliven",
+        "amount": "25 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "12 g"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "14 ml"
+      },
+      {
+        "name": "Thymian, Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Lauch gründlich waschen und in Ringe schneiden, Gnocchi mit Lauch, 8 g Olivenöl, Thymian, Salz und Pfeffer mischen.",
+      "Gnocchi und Lauch im Airfryer bei 195 °C 9 Minuten vorgaren, nach 5 Minuten einmal durchschütteln.",
+      "Wolfsbarschfilet mit restlichem Olivenöl, Salz und Pfeffer würzen, mit schwarzen Oliven darauflegen und 7 Minuten bei 185 °C im Airfryer garen.",
+      "Mit Zitronensaft beträufeln und sofort servieren."
+    ],
+    "dietTags": [
+      "laktosefrei",
+      "high-protein",
+      "pescetarisch"
+    ],
+    "allergens": [
+      "gluten",
+      "fisch",
+      "sulfite"
+    ],
+    "appliances": [
+      "airfryer"
+    ]
+  },
+  {
+    "id": "rec_9643",
+    "title": "Airfryer-Thunfischsteak mit Sesam, Süßkartoffel, Edamame und Avocado",
+    "calories": 680,
+    "protein": 60,
+    "carbs": 44,
+    "fiber": 18,
+    "fat": 29,
+    "servingSizeGrams": 625,
+    "prepTimeMinutes": 20,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_9643_p026_airfryer_thunfisch_sesam_suesskartoffel.jpg",
+    "ingredients": [
+      {
+        "name": "Thunfischsteak",
+        "amount": "165 g"
+      },
+      {
+        "name": "Süßkartoffel",
+        "amount": "150 g"
+      },
+      {
+        "name": "Brokkoli",
+        "amount": "95 g"
+      },
+      {
+        "name": "Frühlingszwiebel",
+        "amount": "35 g"
+      },
+      {
+        "name": "Edamame (geschält)",
+        "amount": "70 g"
+      },
+      {
+        "name": "Avocado",
+        "amount": "65 g"
+      },
+      {
+        "name": "Sesam",
+        "amount": "10 g"
+      },
+      {
+        "name": "Tamari (glutenfrei)",
+        "amount": "12 ml"
+      },
+      {
+        "name": "Sesamöl",
+        "amount": "8 g"
+      },
+      {
+        "name": "Limettensaft",
+        "amount": "14 ml"
+      },
+      {
+        "name": "Ingwer, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Süßkartoffel schälen und würfeln, mit 5 g Sesamöl und der Hälfte des glutenfreien Tamaris mischen und im Airfryer bei 195 °C 11 Minuten vorgaren.",
+      "Thunfischsteak mit restlichem Sesamöl, Tamari, Ingwer und Pfeffer bestreichen und rundum in Sesam wenden.",
+      "Brokkoliröschen, Thunfischsteak und geschälte Edamame zur Süßkartoffel geben und 5 Minuten bei 195 °C im Airfryer garen.",
+      "Thunfisch in Scheiben schneiden und mit Süßkartoffel, Brokkoli, Edamame, Frühlingszwiebelringen, frischen Avocadoscheiben und Limettensaft anrichten."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "ballaststoffreich",
+      "pescetarisch"
+    ],
+    "allergens": [
+      "fisch",
+      "soja",
+      "sesam"
+    ],
+    "appliances": [
+      "airfryer"
+    ]
+  },
+  {
+    "id": "rec_9644",
+    "title": "Airfryer-Garnelen mit Kartoffelwürfeln, Paprika, Mais und Knoblauch-Joghurt",
+    "calories": 575,
+    "protein": 43,
+    "carbs": 63,
+    "fiber": 9,
+    "fat": 17,
+    "servingSizeGrams": 730,
+    "prepTimeMinutes": 20,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_9644_p026_airfryer_garnelen_kartoffeln_mais_joghurt.jpg",
+    "ingredients": [
+      {
+        "name": "Garnelen (geschält)",
+        "amount": "170 g"
+      },
+      {
+        "name": "Kartoffeln",
+        "amount": "230 g"
+      },
+      {
+        "name": "Rote Paprika",
+        "amount": "120 g"
+      },
+      {
+        "name": "Mais",
+        "amount": "100 g"
+      },
+      {
+        "name": "Naturjoghurt (fettarm)",
+        "amount": "75 g"
+      },
+      {
+        "name": "Knoblauch",
+        "amount": "5 g"
+      },
+      {
+        "name": "Petersilie",
+        "amount": "5 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "12 g"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "14 ml"
+      },
+      {
+        "name": "Paprikapulver, Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Kartoffeln in kleine Würfel schneiden, rote Paprika würfeln und Mais abtropfen lassen.",
+      "Kartoffelwürfel mit 8 g Olivenöl, Paprikapulver, Salz und Pfeffer mischen und im Airfryer bei 195 °C 12 Minuten vorgaren.",
+      "Geschälte Garnelen, Paprika und Mais mit restlichem Olivenöl und der Hälfte des gehackten Knoblauchs mischen, dazugeben und 5 Minuten bei 190 °C im Airfryer garen.",
+      "Naturjoghurt mit übrigem Knoblauch, Zitronensaft und Salz verrühren und mit Petersilie zum heißen Teller servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "high-protein",
+      "pescetarisch"
+    ],
+    "allergens": [
+      "milch",
+      "krebstiere",
+      "sulfite"
+    ],
+    "appliances": [
+      "airfryer"
+    ]
+  },
+  {
+    "id": "rec_9645",
+    "title": "Airfryer-Heilbuttfilet mit Kürbis, Spinat, Walnüssen und Zitrone",
+    "calories": 535,
+    "protein": 41,
+    "carbs": 15,
+    "fiber": 9,
+    "fat": 33,
+    "servingSizeGrams": 575,
+    "prepTimeMinutes": 20,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_9645_p026_airfryer_heilbutt_kuerbis_spinat_walnuesse.jpg",
+    "ingredients": [
+      {
+        "name": "Heilbuttfilet",
+        "amount": "170 g"
+      },
+      {
+        "name": "Hokkaido-Kürbis",
+        "amount": "240 g"
+      },
+      {
+        "name": "Spinat",
+        "amount": "110 g"
+      },
+      {
+        "name": "Walnüsse",
+        "amount": "25 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "14 g"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "14 ml"
+      },
+      {
+        "name": "Thymian, Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Hokkaido-Kürbis entkernen und in Spalten schneiden, mit 8 g Olivenöl, Thymian, Salz und Pfeffer mischen und im Airfryer bei 195 °C 11 Minuten vorgaren.",
+      "Heilbuttfilet trocken tupfen, mit restlichem Olivenöl, Salz und Pfeffer würzen, auf den Kürbis legen und 7 Minuten bei 185 °C im Airfryer garen.",
+      "Spinat und grob gehackte Walnüsse in den letzten 2 Minuten kurz mitgaren, bis der Spinat zusammenfällt.",
+      "Alles auf einem Teller anrichten, mit Zitronensaft beträufeln und heiß servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "low-carb",
+      "mediterran",
+      "paleo",
+      "pescetarisch"
+    ],
+    "allergens": [
+      "fisch",
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "airfryer"
+    ]
+  },
+  {
+    "id": "rec_9646",
+    "title": "Airfryer-Lachsforelle mit Blumenkohl, Kichererbsen und Tahini-Zitrone",
+    "calories": 580,
+    "protein": 47,
+    "carbs": 28,
+    "fiber": 13,
+    "fat": 31,
+    "servingSizeGrams": 520,
+    "prepTimeMinutes": 22,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_9646_p026_airfryer_lachsforelle_blumenkohl_tahini.jpg",
+    "ingredients": [
+      {
+        "name": "Lachsforellenfilet",
+        "amount": "160 g"
+      },
+      {
+        "name": "Blumenkohl",
+        "amount": "180 g"
+      },
+      {
+        "name": "Kichererbsen (gegart)",
+        "amount": "115 g"
+      },
+      {
+        "name": "Tahini",
+        "amount": "16 g"
+      },
+      {
+        "name": "Wasser",
+        "amount": "20 ml"
+      },
+      {
+        "name": "Petersilie",
+        "amount": "5 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "8 g"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "16 ml"
+      },
+      {
+        "name": "Kreuzkümmel, Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Blumenkohl in Röschen teilen, Kichererbsen abtropfen lassen und mit 5 g Olivenöl, Kreuzkümmel, Salz und Pfeffer mischen.",
+      "Blumenkohl und Kichererbsen im Airfryer bei 195 °C 11 Minuten vorgaren, einmal durchschütteln.",
+      "Lachsforellenfilet mit restlichem Olivenöl, Salz und Pfeffer würzen, darauflegen und 7 Minuten bei 185 °C im Airfryer garen.",
+      "Tahini mit Wasser, Zitronensaft und Salz glatt rühren, über Fisch und Gemüse träufeln und mit Petersilie servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "ballaststoffreich",
+      "mediterran",
+      "pescetarisch",
+      "low-gi"
+    ],
+    "allergens": [
+      "fisch",
+      "sesam"
+    ],
+    "appliances": [
+      "airfryer"
+    ]
+  },
+  {
+    "id": "rec_9647",
+    "title": "Airfryer-Kabeljau mit Kartoffelwürfeln, Erbsen und Kapern-Quark",
+    "calories": 560,
+    "protein": 52,
+    "carbs": 49,
+    "fiber": 10,
+    "fat": 16,
+    "servingSizeGrams": 635,
+    "prepTimeMinutes": 22,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_9647_p026_airfryer_kabeljau_kartoffeln_erbsen_kapern.jpg",
+    "ingredients": [
+      {
+        "name": "Kabeljaufilet",
+        "amount": "175 g"
+      },
+      {
+        "name": "Kartoffeln",
+        "amount": "240 g"
+      },
+      {
+        "name": "Erbsen (TK)",
+        "amount": "100 g"
+      },
+      {
+        "name": "Magerquark",
+        "amount": "75 g"
+      },
+      {
+        "name": "Kapern",
+        "amount": "12 g"
+      },
+      {
+        "name": "Dill",
+        "amount": "5 g"
+      },
+      {
+        "name": "Rapsöl",
+        "amount": "14 g"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "14 ml"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Kartoffeln in Würfel schneiden, mit 10 g Rapsöl, Salz und Pfeffer mischen und im Airfryer bei 195 °C 13 Minuten vorgaren.",
+      "Kabeljaufilet trocken tupfen, mit restlichem Rapsöl, Salz und Pfeffer würzen, mit den TK-Erbsen zu den Kartoffeln geben und 7 Minuten bei 185 °C im Airfryer garen.",
+      "Magerquark mit abgetropften Kapern, gehacktem Dill, Zitronensaft, Salz und Pfeffer verrühren.",
+      "Kabeljau, Kartoffelwürfel und Erbsen auf einem Teller anrichten und mit dem Kapern-Quark servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "high-protein",
+      "ballaststoffreich",
+      "pescetarisch"
+    ],
+    "allergens": [
+      "milch",
+      "fisch",
+      "sulfite"
+    ],
+    "appliances": [
+      "airfryer"
+    ]
+  },
+  {
+    "id": "rec_9648",
+    "title": "Airfryer-Oktopus mit Kartoffeln, Roter Zwiebel, Oliven und Petersilie",
+    "calories": 525,
+    "protein": 33,
+    "carbs": 49,
+    "fiber": 7,
+    "fat": 21,
+    "servingSizeGrams": 565,
+    "prepTimeMinutes": 20,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_9648_p026_airfryer_oktopus_kartoffeln_zwiebel_oliven.jpg",
+    "ingredients": [
+      {
+        "name": "Oktopus (vorgegart)",
+        "amount": "175 g"
+      },
+      {
+        "name": "Kartoffeln",
+        "amount": "240 g"
+      },
+      {
+        "name": "Rote Zwiebel",
+        "amount": "80 g"
+      },
+      {
+        "name": "Schwarze Oliven",
+        "amount": "30 g"
+      },
+      {
+        "name": "Knoblauch",
+        "amount": "5 g"
+      },
+      {
+        "name": "Petersilie",
+        "amount": "6 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1½ EL"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "14 ml"
+      },
+      {
+        "name": "Oregano, Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Kartoffeln in Spalten und rote Zwiebel in Spalten schneiden, mit 10 g Olivenöl, Oregano, Salz und Pfeffer mischen.",
+      "Kartoffeln und Zwiebel im Airfryer bei 195 °C 12 Minuten vorgaren.",
+      "Vorgegarten Oktopus in Stücke schneiden, mit restlichem Olivenöl, gehacktem Knoblauch und schwarzen Oliven wenden, dazugeben und 6 Minuten bei 200 °C im Airfryer knusprig rösten.",
+      "Mit gehackter Petersilie und Zitronensaft anrichten und heiß servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "mediterran",
+      "pescetarisch"
+    ],
+    "allergens": [
+      "weichtiere"
+    ],
+    "appliances": [
+      "airfryer"
+    ]
+  },
+  {
+    "id": "rec_9649",
+    "title": "Airfryer-Saiblingsfilet mit Pastinake, Rosenkohl, Haselnüssen und Apfel",
+    "calories": 660,
+    "protein": 46,
+    "carbs": 40,
+    "fiber": 17,
+    "fat": 34,
+    "servingSizeGrams": 600,
+    "prepTimeMinutes": 22,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_9649_p026_airfryer_saibling_pastinake_haselnuesse.jpg",
+    "ingredients": [
+      {
+        "name": "Saiblingsfilet",
+        "amount": "165 g"
+      },
+      {
+        "name": "Pastinake",
+        "amount": "170 g"
+      },
+      {
+        "name": "Rosenkohl",
+        "amount": "130 g"
+      },
+      {
+        "name": "Apfel",
+        "amount": "90 g"
+      },
+      {
+        "name": "Haselnüsse",
+        "amount": "20 g"
+      },
+      {
+        "name": "Rapsöl",
+        "amount": "12 g"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "12 ml"
+      },
+      {
+        "name": "Thymian, Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Pastinake schälen und in Stifte schneiden, Rosenkohl halbieren, Apfel entkernen und in Spalten schneiden.",
+      "Pastinake und Rosenkohl mit 8 g Rapsöl, Thymian, Salz und Pfeffer mischen und im Airfryer bei 195 °C 10 Minuten vorgaren.",
+      "Saiblingsfilet mit restlichem Öl, Salz und Pfeffer würzen, mit Apfelspalten und grob gehackten Haselnüssen dazugeben und 7 Minuten bei 185 °C im Airfryer garen.",
+      "Alles mit Zitronensaft beträufeln und heiß servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "ballaststoffreich",
+      "pescetarisch"
+    ],
+    "allergens": [
+      "fisch",
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "airfryer"
+    ]
+  },
+  {
+    "id": "rec_9650",
+    "title": "Airfryer-Camembert mit Kartoffeln, Roter Bete, Walnüssen und Rucola",
+    "calories": 630,
+    "protein": 26,
+    "carbs": 47,
+    "fiber": 10,
+    "fat": 37,
+    "servingSizeGrams": 520,
+    "prepTimeMinutes": 20,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_9650_p026_airfryer_camembert_kartoffeln_rote_bete.jpg",
+    "ingredients": [
+      {
+        "name": "Camembert",
+        "amount": "85 g"
+      },
+      {
+        "name": "Kartoffeln",
+        "amount": "220 g"
+      },
+      {
+        "name": "Rote Bete (vorgegart)",
+        "amount": "140 g"
+      },
+      {
+        "name": "Walnüsse",
+        "amount": "16 g"
+      },
+      {
+        "name": "Rucola",
+        "amount": "40 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "8 g"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "10 ml"
+      },
+      {
+        "name": "Thymian, Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Kartoffeln in Spalten und vorgegarte Rote Bete in Spalten schneiden, mit Olivenöl, Thymian, Salz und Pfeffer mischen.",
+      "Kartoffeln und Rote Bete im Airfryer bei 195 °C 12 Minuten vorgaren.",
+      "Camembert oben leicht einschneiden, auf Backpapier mit dem Gemüse 6 Minuten bei 185 °C im Airfryer backen; Walnüsse in den letzten 2 Minuten mitrösten.",
+      "Alles mit frischem Rucola und Zitronensaft anrichten und warm servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "glutenfrei",
+      "ballaststoffreich"
+    ],
+    "allergens": [
+      "milch",
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "airfryer"
+    ]
+  },
+  {
+    "id": "rec_9651",
+    "title": "Airfryer-Feta mit Kichererbsen, Zucchini, Oliven und Pinienkernen",
+    "calories": 695,
+    "protein": 29,
+    "carbs": 34,
+    "fiber": 12,
+    "fat": 49,
+    "servingSizeGrams": 475,
+    "prepTimeMinutes": 18,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_9651_p026_airfryer_feta_kichererbsen_zucchini_oliven.jpg",
+    "ingredients": [
+      {
+        "name": "Feta",
+        "amount": "100 g"
+      },
+      {
+        "name": "Kichererbsen (gegart)",
+        "amount": "140 g"
+      },
+      {
+        "name": "Zucchini",
+        "amount": "170 g"
+      },
+      {
+        "name": "Schwarze Oliven",
+        "amount": "25 g"
+      },
+      {
+        "name": "Pinienkerne",
+        "amount": "16 g"
+      },
+      {
+        "name": "Knoblauch",
+        "amount": "4 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "12 ml"
+      },
+      {
+        "name": "Oregano, Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Zucchini in Halbmonde schneiden, Kichererbsen abtropfen lassen und mit 7 g Olivenöl, gehacktem Knoblauch, Oregano, Salz und Pfeffer mischen.",
+      "Zucchini und Kichererbsen im Airfryer bei 195 °C 9 Minuten vorgaren.",
+      "Feta im Stück mit restlichem Olivenöl und Oregano bestreichen, mit schwarzen Oliven auf das Gemüse legen und 6 Minuten bei 190 °C im Airfryer überbacken; Pinienkerne in der letzten Minute mitrösten.",
+      "Mit Zitronensaft beträufeln und heiß servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "glutenfrei",
+      "ballaststoffreich",
+      "low-gi"
+    ],
+    "allergens": [
+      "milch",
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "airfryer"
+    ]
+  },
+  {
+    "id": "rec_9652",
+    "title": "Airfryer-Gnocchi mit Mozzarella, Aubergine, Kirschtomaten und Basilikum",
+    "calories": 655,
+    "protein": 27,
+    "carbs": 64,
+    "fiber": 11,
+    "fat": 30,
+    "servingSizeGrams": 630,
+    "prepTimeMinutes": 20,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_9652_p026_airfryer_gnocchi_mozzarella_aubergine.jpg",
+    "ingredients": [
+      {
+        "name": "Gnocchi",
+        "amount": "160 g"
+      },
+      {
+        "name": "Mozzarella",
+        "amount": "80 g"
+      },
+      {
+        "name": "Aubergine",
+        "amount": "150 g"
+      },
+      {
+        "name": "Kirschtomaten",
+        "amount": "110 g"
+      },
+      {
+        "name": "Spinat",
+        "amount": "70 g"
+      },
+      {
+        "name": "Schwarze Oliven",
+        "amount": "20 g"
+      },
+      {
+        "name": "Kapern",
+        "amount": "10 g"
+      },
+      {
+        "name": "Pinienkerne",
+        "amount": "12 g"
+      },
+      {
+        "name": "Basilikum",
+        "amount": "6 g"
+      },
+      {
+        "name": "Knoblauch",
+        "amount": "4 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Oregano, Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Aubergine würfeln, Kirschtomaten halbieren und Mozzarella in Stücke zupfen.",
+      "Gnocchi und Aubergine mit Olivenöl, gehacktem Knoblauch, Oregano, Salz und Pfeffer mischen und im Airfryer bei 195 °C 10 Minuten vorgaren.",
+      "Kirschtomaten, Spinat, schwarze Oliven, Kapern, Pinienkerne und Mozzarella in einer hitzefesten Form mit Gnocchi und Aubergine verteilen und 4 Minuten bei 190 °C im Airfryer schmelzen lassen.",
+      "Mit frischem Basilikum bestreuen und heiß servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "ballaststoffreich"
+    ],
+    "allergens": [
+      "gluten",
+      "milch",
+      "schalenfruechte",
+      "sulfite"
+    ],
+    "appliances": [
+      "airfryer"
+    ]
+  },
+  {
+    "id": "rec_9653",
+    "title": "Airfryer-Blumenkohl und Kichererbsen mit Hummus, Gurke und Pinienkernen",
+    "calories": 670,
+    "protein": 25,
+    "carbs": 53,
+    "fiber": 21,
+    "fat": 40,
+    "servingSizeGrams": 680,
+    "prepTimeMinutes": 18,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_9653_p026_airfryer_blumenkohl_kichererbsen_hummus.jpg",
+    "ingredients": [
+      {
+        "name": "Blumenkohl",
+        "amount": "185 g"
+      },
+      {
+        "name": "Kichererbsen (gegart)",
+        "amount": "150 g"
+      },
+      {
+        "name": "Rote Zwiebel",
+        "amount": "55 g"
+      },
+      {
+        "name": "Radieschen",
+        "amount": "70 g"
+      },
+      {
+        "name": "Hummus",
+        "amount": "85 g"
+      },
+      {
+        "name": "Gurke",
+        "amount": "90 g"
+      },
+      {
+        "name": "Pinienkerne",
+        "amount": "16 g"
+      },
+      {
+        "name": "Petersilie",
+        "amount": "5 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "14 ml"
+      },
+      {
+        "name": "Kreuzkümmel, Paprikapulver, Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Blumenkohl in Röschen teilen, rote Zwiebel in Spalten schneiden, Kichererbsen abtropfen lassen und alles mit Olivenöl, Kreuzkümmel, Paprikapulver, Salz und Pfeffer mischen.",
+      "Blumenkohl und Kichererbsen im Airfryer bei 195 °C 13 Minuten knusprig rösten, nach der Hälfte schütteln; Pinienkerne in der letzten Minute mitrösten.",
+      "Gurke in Halbmonde und Radieschen in Scheiben schneiden und Hummus auf einem Teller verstreichen.",
+      "Gerösteten Blumenkohl, rote Zwiebel, Kichererbsen, Pinienkerne, Gurke und Radieschen auf dem Hummus anrichten und mit Petersilie und Zitronensaft servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "glutenfrei",
+      "laktosefrei",
+      "ballaststoffreich",
+      "mediterran"
+    ],
+    "allergens": [
+      "schalenfruechte",
+      "sesam"
+    ],
+    "appliances": [
+      "airfryer"
+    ]
+  },
+  {
+    "id": "rec_9654",
+    "title": "Airfryer-Süßkartoffel mit Hüttenkäse, schwarzen Bohnen und Avocado",
+    "calories": 575,
+    "protein": 29,
+    "carbs": 73,
+    "fiber": 21,
+    "fat": 19,
+    "servingSizeGrams": 655,
+    "prepTimeMinutes": 22,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_9654_p026_airfryer_suesskartoffel_huettenkaese_bohnen.jpg",
+    "ingredients": [
+      {
+        "name": "Süßkartoffel",
+        "amount": "250 g"
+      },
+      {
+        "name": "Hüttenkäse",
+        "amount": "130 g"
+      },
+      {
+        "name": "Schwarze Bohnen (gegart)",
+        "amount": "110 g"
+      },
+      {
+        "name": "Avocado",
+        "amount": "65 g"
+      },
+      {
+        "name": "Kirschtomaten",
+        "amount": "80 g"
+      },
+      {
+        "name": "Rapsöl",
+        "amount": "6 g"
+      },
+      {
+        "name": "Limettensaft",
+        "amount": "14 ml"
+      },
+      {
+        "name": "Kreuzkümmel, Chili, Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Süßkartoffel waschen, längs halbieren, Schnittflächen kreuzweise einritzen und mit Rapsöl, Kreuzkümmel, Salz und Pfeffer einreiben.",
+      "Süßkartoffelhälften im Airfryer bei 195 °C 18 Minuten weich garen; schwarze Bohnen in den letzten 3 Minuten in einem kleinen Förmchen im Airfryer mitrösten.",
+      "Avocado in Scheiben schneiden und Kirschtomaten halbieren.",
+      "Gegarte Süßkartoffelhälften mit Hüttenkäse, schwarzen Bohnen, Avocado, Kirschtomaten, Chili und Limettensaft anrichten."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "glutenfrei",
+      "ballaststoffreich"
+    ],
+    "allergens": [
+      "milch"
+    ],
+    "appliances": [
+      "airfryer"
+    ]
+  },
+  {
+    "id": "rec_9655",
+    "title": "Airfryer-Ricotta-Champignons mit Kartoffelspalten, Spinat und Kürbiskernen",
+    "calories": 585,
+    "protein": 30,
+    "carbs": 42,
+    "fiber": 11,
+    "fat": 30,
+    "servingSizeGrams": 615,
+    "prepTimeMinutes": 22,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_9655_p026_airfryer_ricotta_champignons_kartoffeln.jpg",
+    "ingredients": [
+      {
+        "name": "Braune Champignons",
+        "amount": "180 g"
+      },
+      {
+        "name": "Ricotta",
+        "amount": "110 g"
+      },
+      {
+        "name": "Kartoffeln",
+        "amount": "230 g"
+      },
+      {
+        "name": "Spinat",
+        "amount": "90 g"
+      },
+      {
+        "name": "Kürbiskerne",
+        "amount": "18 g"
+      },
+      {
+        "name": "Knoblauch",
+        "amount": "4 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "10 ml"
+      },
+      {
+        "name": "Thymian, Muskat, Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Kartoffeln in Spalten schneiden, mit 7 g Olivenöl, Thymian, Salz und Pfeffer mischen und im Airfryer bei 195 °C 12 Minuten vorgaren.",
+      "Stiele der braunen Champignons entfernen, fein hacken und mit Ricotta, gehacktem Knoblauch, Muskat, Salz und Pfeffer verrühren.",
+      "Champignonköpfe mit restlichem Öl bestreichen, mit der Ricottamasse füllen und 7 Minuten bei 190 °C im Airfryer mit den Kartoffeln garen; Spinat und Kürbiskerne in den letzten 2 Minuten zugeben.",
+      "Alles mit Zitronensaft beträufeln und heiß servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "glutenfrei",
+      "high-protein",
+      "ballaststoffreich"
+    ],
+    "allergens": [
+      "milch"
+    ],
+    "appliances": [
+      "airfryer"
+    ]
+  },
+  {
+    "id": "rec_9656",
+    "title": "Airfryer-Halloumi mit Kürbis, Rotkohl und Senf-Joghurt",
+    "calories": 615,
+    "protein": 34,
+    "carbs": 24,
+    "fiber": 9,
+    "fat": 41,
+    "servingSizeGrams": 575,
+    "prepTimeMinutes": 20,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_9656_p026_airfryer_halloumi_kuerbis_rotkohl.jpg",
+    "ingredients": [
+      {
+        "name": "Halloumi",
+        "amount": "100 g"
+      },
+      {
+        "name": "Hokkaido-Kürbis",
+        "amount": "220 g"
+      },
+      {
+        "name": "Rotkohl",
+        "amount": "140 g"
+      },
+      {
+        "name": "Naturjoghurt (fettarm)",
+        "amount": "75 g"
+      },
+      {
+        "name": "Senf",
+        "amount": "10 g"
+      },
+      {
+        "name": "Kürbiskerne",
+        "amount": "14 g"
+      },
+      {
+        "name": "Rapsöl",
+        "amount": "8 g"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "10 ml"
+      },
+      {
+        "name": "Thymian, Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Hokkaido-Kürbis und Rotkohl in Spalten schneiden, mit 6 g Rapsöl, Thymian, Salz und Pfeffer mischen und im Airfryer bei 195 °C 11 Minuten vorgaren.",
+      "Halloumi in Scheiben schneiden, mit restlichem Rapsöl bestreichen, auf das Gemüse legen und 6 Minuten bei 195 °C im Airfryer goldbraun rösten; Kürbiskerne in der letzten Minute mitrösten.",
+      "Naturjoghurt mit Senf, Zitronensaft, Salz und Pfeffer glatt rühren.",
+      "Halloumi, Kürbis, Rotkohl und Kürbiskerne mit dem Senf-Joghurt heiß servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "glutenfrei",
+      "high-protein"
+    ],
+    "allergens": [
+      "milch",
+      "senf",
+      "sulfite"
+    ],
+    "appliances": [
+      "airfryer"
+    ]
+  },
+  {
+    "id": "rec_9657",
+    "title": "Airfryer-Ziegenkäse mit Kartoffeln, Fenchel, Birne und Honig-Walnüssen",
+    "calories": 675,
+    "protein": 24,
+    "carbs": 57,
+    "fiber": 12,
+    "fat": 38,
+    "servingSizeGrams": 560,
+    "prepTimeMinutes": 20,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_9657_p026_airfryer_ziegenkaese_fenchel_birne_walnuesse.jpg",
+    "ingredients": [
+      {
+        "name": "Ziegenkäse",
+        "amount": "85 g"
+      },
+      {
+        "name": "Kartoffeln",
+        "amount": "200 g"
+      },
+      {
+        "name": "Fenchel",
+        "amount": "140 g"
+      },
+      {
+        "name": "Birne",
+        "amount": "100 g"
+      },
+      {
+        "name": "Walnüsse",
+        "amount": "18 g"
+      },
+      {
+        "name": "Honig",
+        "amount": "10 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "8 g"
+      },
+      {
+        "name": "Rosmarin, Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Kartoffeln und Fenchel in Spalten schneiden, mit Olivenöl, Rosmarin, Salz und Pfeffer mischen und im Airfryer bei 195 °C 12 Minuten vorgaren.",
+      "Birne entkernen und in Spalten schneiden; Ziegenkäse in dicke Taler schneiden und mit Walnüssen und Honig auf Backpapier bereitstellen.",
+      "Birnenspalten und Ziegenkäse samt Honig und Walnüssen in den Airfryer geben und 5 Minuten bei 190 °C goldbraun überbacken.",
+      "Alles auf einem Teller anrichten und warm servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "glutenfrei",
+      "ballaststoffreich"
+    ],
+    "allergens": [
+      "milch",
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "airfryer"
+    ]
+  },
+  {
+    "id": "rec_9658",
+    "title": "Airfryer-Kartoffel-Frittata mit Ei, Lauch, Erbsen und Feta",
+    "calories": 645,
+    "protein": 36,
+    "carbs": 42,
+    "fiber": 12,
+    "fat": 34,
+    "servingSizeGrams": 685,
+    "prepTimeMinutes": 22,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_9658_p026_airfryer_kartoffel_frittata_lauch_feta.jpg",
+    "ingredients": [
+      {
+        "name": "Ei",
+        "amount": "145 g"
+      },
+      {
+        "name": "Kartoffeln",
+        "amount": "165 g"
+      },
+      {
+        "name": "Lauch",
+        "amount": "90 g"
+      },
+      {
+        "name": "Rote Paprika",
+        "amount": "70 g"
+      },
+      {
+        "name": "Kirschtomaten",
+        "amount": "80 g"
+      },
+      {
+        "name": "Erbsen (TK)",
+        "amount": "75 g"
+      },
+      {
+        "name": "Feta",
+        "amount": "45 g"
+      },
+      {
+        "name": "Schnittlauch",
+        "amount": "6 g"
+      },
+      {
+        "name": "Rapsöl",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Muskat, Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Kartoffeln schälen und in dünne Scheiben schneiden, Lauch in Ringe, rote Paprika in Würfel und Kirschtomaten in Hälften schneiden, alles mit Rapsöl, Salz und Pfeffer mischen.",
+      "Kartoffeln und Lauch in einer kleinen hitzefesten Form im Airfryer bei 190 °C 10 Minuten vorgaren.",
+      "Eier mit Muskat, Salz und Pfeffer verquirlen, mit TK-Erbsen und zerbröckeltem Feta über Kartoffeln und Lauch gießen und 10 Minuten bei 175 °C im Airfryer stocken lassen.",
+      "Frittata kurz ruhen lassen, mit gehacktem Schnittlauch bestreuen und warm servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "glutenfrei",
+      "high-protein",
+      "ballaststoffreich"
+    ],
+    "allergens": [
+      "milch",
+      "ei"
+    ],
+    "appliances": [
+      "airfryer"
+    ]
+  },
+  {
+    "id": "rec_9659",
+    "title": "Airfryer-Kräuterseitlinge mit Gnocchi, Bergkäse, Birne und Walnüssen",
+    "calories": 660,
+    "protein": 25,
+    "carbs": 62,
+    "fiber": 9,
+    "fat": 34,
+    "servingSizeGrams": 445,
+    "prepTimeMinutes": 20,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_9659_p026_airfryer_kraeuterseitlinge_gnocchi_bergkaese.jpg",
+    "ingredients": [
+      {
+        "name": "Kräuterseitlinge",
+        "amount": "170 g"
+      },
+      {
+        "name": "Gnocchi",
+        "amount": "150 g"
+      },
+      {
+        "name": "Bergkäse",
+        "amount": "45 g"
+      },
+      {
+        "name": "Birne",
+        "amount": "90 g"
+      },
+      {
+        "name": "Walnüsse",
+        "amount": "16 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "8 g"
+      },
+      {
+        "name": "Thymian, Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Kräuterseitlinge längs in dicke Scheiben schneiden und rautenförmig einritzen, Birne entkernen und in Spalten schneiden.",
+      "Gnocchi und Kräuterseitlinge mit Olivenöl, Thymian, Salz und Pfeffer mischen und im Airfryer bei 195 °C 10 Minuten vorgaren.",
+      "Birnenspalten, Walnüsse und geriebenen Bergkäse darübergeben und 3 Minuten bei 190 °C im Airfryer überbacken, bis der Käse schmilzt.",
+      "Alles heiß auf einem Teller anrichten und sofort servieren."
+    ],
+    "dietTags": [
+      "vegetarisch"
+    ],
+    "allergens": [
+      "gluten",
+      "milch",
+      "schalenfruechte",
+      "sulfite"
+    ],
+    "appliances": [
+      "airfryer"
+    ]
+  },
+  {
+    "id": "rec_9660",
+    "title": "Airfryer-Tempeh mit Kartoffeln, Brokkoli, Cashews und Tamari",
+    "calories": 645,
+    "protein": 37,
+    "carbs": 56,
+    "fiber": 13,
+    "fat": 33,
+    "servingSizeGrams": 530,
+    "prepTimeMinutes": 22,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_9660_p026_airfryer_tempeh_kartoffeln_brokkoli_cashews.jpg",
+    "ingredients": [
+      {
+        "name": "Tempeh",
+        "amount": "120 g"
+      },
+      {
+        "name": "Kartoffeln",
+        "amount": "200 g"
+      },
+      {
+        "name": "Brokkoli",
+        "amount": "150 g"
+      },
+      {
+        "name": "Cashewkerne",
+        "amount": "24 g"
+      },
+      {
+        "name": "Tamari (glutenfrei)",
+        "amount": "14 ml"
+      },
+      {
+        "name": "Sesamöl",
+        "amount": "8 g"
+      },
+      {
+        "name": "Limettensaft",
+        "amount": "12 ml"
+      },
+      {
+        "name": "Ingwer, Knoblauch, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Kartoffeln in Spalten schneiden, mit 4 g Sesamöl und Pfeffer mischen und im Airfryer bei 195 °C 11 Minuten vorgaren.",
+      "Tempeh in Scheiben schneiden, Brokkoli in Röschen teilen und mit restlichem Sesamöl, glutenfreiem Tamari, Ingwer und Knoblauch mischen.",
+      "Tempeh, Brokkoli und Cashewkerne zu den Kartoffeln geben und 7 Minuten bei 190 °C im Airfryer knusprig garen.",
+      "Alles mit Limettensaft beträufeln und heiß servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "ballaststoffreich"
+    ],
+    "allergens": [
+      "schalenfruechte",
+      "soja",
+      "sesam"
+    ],
+    "appliances": [
+      "airfryer"
+    ]
+  },
+  {
+    "id": "rec_9661",
+    "title": "Airfryer-Räuchertofu mit Kürbis, Rosenkohl, Walnüssen und Ahornsirup",
+    "calories": 645,
+    "protein": 36,
+    "carbs": 30,
+    "fiber": 14,
+    "fat": 40,
+    "servingSizeGrams": 565,
+    "prepTimeMinutes": 20,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_9661_p026_airfryer_raeuchertofu_kuerbis_rosenkohl.jpg",
+    "ingredients": [
+      {
+        "name": "Räuchertofu",
+        "amount": "140 g"
+      },
+      {
+        "name": "Hokkaido-Kürbis",
+        "amount": "220 g"
+      },
+      {
+        "name": "Rosenkohl",
+        "amount": "150 g"
+      },
+      {
+        "name": "Walnüsse",
+        "amount": "24 g"
+      },
+      {
+        "name": "Ahornsirup",
+        "amount": "12 g"
+      },
+      {
+        "name": "Rapsöl",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "10 ml"
+      },
+      {
+        "name": "Rosmarin, Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Hokkaido-Kürbis in Spalten schneiden, Rosenkohl halbieren und Räuchertofu in Würfel schneiden.",
+      "Kürbis und Rosenkohl mit 7 g Rapsöl, Rosmarin, Salz und Pfeffer mischen und im Airfryer bei 195 °C 10 Minuten vorgaren.",
+      "Räuchertofu mit restlichem Öl, Ahornsirup und Walnüssen mischen, dazugeben und 6 Minuten bei 190 °C im Airfryer karamellisieren.",
+      "Mit Zitronensaft abrunden und heiß servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "ballaststoffreich"
+    ],
+    "allergens": [
+      "schalenfruechte",
+      "soja"
+    ],
+    "appliances": [
+      "airfryer"
+    ]
+  },
+  {
+    "id": "rec_9662",
+    "title": "Airfryer-Kichererbsen mit Süßkartoffel, Aubergine, Tahini und Granatapfel",
+    "calories": 620,
+    "protein": 20,
+    "carbs": 78,
+    "fiber": 23,
+    "fat": 25,
+    "servingSizeGrams": 595,
+    "prepTimeMinutes": 22,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_9662_p026_airfryer_kichererbsen_suesskartoffel_tahini.jpg",
+    "ingredients": [
+      {
+        "name": "Kichererbsen (gegart)",
+        "amount": "160 g"
+      },
+      {
+        "name": "Süßkartoffel",
+        "amount": "180 g"
+      },
+      {
+        "name": "Aubergine",
+        "amount": "150 g"
+      },
+      {
+        "name": "Tahini",
+        "amount": "22 g"
+      },
+      {
+        "name": "Wasser",
+        "amount": "25 ml"
+      },
+      {
+        "name": "Granatapfelkerne",
+        "amount": "30 g"
+      },
+      {
+        "name": "Petersilie",
+        "amount": "5 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "8 g"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "14 ml"
+      },
+      {
+        "name": "Kreuzkümmel, Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Süßkartoffel schälen und würfeln, Aubergine würfeln, Kichererbsen abtropfen lassen und alles mit Olivenöl, Kreuzkümmel, Salz und Pfeffer mischen.",
+      "Gemüse und Kichererbsen im Airfryer bei 195 °C 15 Minuten rösten, zweimal gut durchschütteln.",
+      "Tahini mit Wasser, Zitronensaft und einer Prise Salz zu einer cremigen Sauce verrühren.",
+      "Geröstete Mischung auf einem Teller anrichten, mit Tahinisauce beträufeln und mit Granatapfelkernen und Petersilie servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "glutenfrei",
+      "laktosefrei",
+      "ballaststoffreich",
+      "mediterran"
+    ],
+    "allergens": [
+      "sesam"
+    ],
+    "appliances": [
+      "airfryer"
+    ]
+  },
+  {
+    "id": "rec_9663",
+    "title": "Airfryer-Seitan mit Gnocchi, Champignons, Spinat und Pinienkernen",
+    "calories": 690,
+    "protein": 44,
+    "carbs": 69,
+    "fiber": 9,
+    "fat": 26,
+    "servingSizeGrams": 545,
+    "prepTimeMinutes": 20,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_9663_p026_airfryer_seitan_gnocchi_champignons.jpg",
+    "ingredients": [
+      {
+        "name": "Seitan",
+        "amount": "115 g"
+      },
+      {
+        "name": "Gnocchi",
+        "amount": "185 g"
+      },
+      {
+        "name": "Braune Champignons",
+        "amount": "140 g"
+      },
+      {
+        "name": "Spinat",
+        "amount": "90 g"
+      },
+      {
+        "name": "Pinienkerne",
+        "amount": "18 g"
+      },
+      {
+        "name": "Knoblauch",
+        "amount": "4 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "10 ml"
+      },
+      {
+        "name": "Thymian, Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Seitan in Würfel schneiden, braune Champignons halbieren und mit Gnocchi, Olivenöl, gehacktem Knoblauch, Thymian, Salz und Pfeffer mischen.",
+      "Alles im Airfryer bei 195 °C 11 Minuten rösten, nach der Hälfte einmal schütteln.",
+      "Spinat und Pinienkerne dazugeben und weitere 2 Minuten bei 185 °C im Airfryer garen, bis der Spinat zusammenfällt.",
+      "Mit Zitronensaft beträufeln und heiß servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "laktosefrei",
+      "high-protein"
+    ],
+    "allergens": [
+      "gluten",
+      "schalenfruechte",
+      "sulfite"
+    ],
+    "appliances": [
+      "airfryer"
+    ]
+  },
+  {
+    "id": "rec_9664",
+    "title": "Airfryer-Schwarze-Bohnen mit Süßkartoffel, Mais, Avocado und Koriander",
+    "calories": 625,
+    "protein": 18,
+    "carbs": 81,
+    "fiber": 27,
+    "fat": 24,
+    "servingSizeGrams": 675,
+    "prepTimeMinutes": 20,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_9664_p026_airfryer_schwarze_bohnen_suesskartoffel_mais.jpg",
+    "ingredients": [
+      {
+        "name": "Schwarze Bohnen (gegart)",
+        "amount": "160 g"
+      },
+      {
+        "name": "Süßkartoffel",
+        "amount": "170 g"
+      },
+      {
+        "name": "Gelbe Paprika",
+        "amount": "85 g"
+      },
+      {
+        "name": "Rote Zwiebel",
+        "amount": "55 g"
+      },
+      {
+        "name": "Mais",
+        "amount": "100 g"
+      },
+      {
+        "name": "Avocado",
+        "amount": "75 g"
+      },
+      {
+        "name": "Koriander",
+        "amount": "5 g"
+      },
+      {
+        "name": "Rapsöl",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Limettensaft",
+        "amount": "15 ml"
+      },
+      {
+        "name": "Kreuzkümmel, Paprikapulver, Chili, Salz",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Süßkartoffel schälen und würfeln, gelbe Paprika würfeln und rote Zwiebel in Spalten schneiden, alles mit 7 g Rapsöl, Kreuzkümmel, Paprikapulver und Salz mischen und im Airfryer bei 195 °C 11 Minuten vorgaren.",
+      "Abgetropfte schwarze Bohnen und Mais mit restlichem Öl und Chili mischen, dazugeben und 5 Minuten bei 190 °C im Airfryer mitrösten.",
+      "Avocado in Scheiben schneiden und Koriander grob hacken.",
+      "Alles auf einem Teller anrichten, mit Limettensaft beträufeln und mit Koriander servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "glutenfrei",
+      "laktosefrei",
+      "ballaststoffreich"
+    ],
+    "allergens": [],
+    "appliances": [
+      "airfryer"
+    ]
+  },
+  {
+    "id": "rec_9665",
+    "title": "Airfryer-Erdnuss-Tofu mit Chinakohl, Kohlrabi, Edamame und Sesam",
+    "calories": 600,
+    "protein": 41,
+    "carbs": 24,
+    "fiber": 16,
+    "fat": 37,
+    "servingSizeGrams": 665,
+    "prepTimeMinutes": 18,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_9665_p026_airfryer_tofu_edamame_chinakohl_erdnuss.jpg",
+    "ingredients": [
+      {
+        "name": "Naturtofu",
+        "amount": "145 g"
+      },
+      {
+        "name": "Edamame (geschält)",
+        "amount": "85 g"
+      },
+      {
+        "name": "Chinakohl",
+        "amount": "150 g"
+      },
+      {
+        "name": "Kohlrabi",
+        "amount": "120 g"
+      },
+      {
+        "name": "Radieschen",
+        "amount": "75 g"
+      },
+      {
+        "name": "Erdnussmus",
+        "amount": "22 g"
+      },
+      {
+        "name": "Wasser",
+        "amount": "25 ml"
+      },
+      {
+        "name": "Sesam",
+        "amount": "10 g"
+      },
+      {
+        "name": "Kokosaminos",
+        "amount": "14 ml"
+      },
+      {
+        "name": "Rapsöl",
+        "amount": "6 g"
+      },
+      {
+        "name": "Limettensaft",
+        "amount": "14 ml"
+      },
+      {
+        "name": "Ingwer, Chili",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Naturtofu würfeln, Kohlrabi schälen und in Stifte schneiden, Chinakohl in grobe Spalten teilen und Radieschen halbieren.",
+      "Tofu und Kohlrabi mit Rapsöl und der Hälfte der Kokosaminos mischen und im Airfryer bei 195 °C 8 Minuten vorgaren.",
+      "Chinakohl, Radieschen und geschälte Edamame dazugeben und weitere 5 Minuten bei 190 °C im Airfryer garen.",
+      "Erdnussmus mit Wasser, restlichen Kokosaminos, Limettensaft, Ingwer und Chili verrühren, über das Gericht träufeln und mit Sesam bestreuen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "ballaststoffreich",
+      "low-gi"
+    ],
+    "allergens": [
+      "soja",
+      "sesam",
+      "erdnuss"
+    ],
+    "appliances": [
+      "airfryer"
+    ]
+  },
+  {
+    "id": "rec_9666",
+    "title": "Airfryer-Weiße-Bohnen mit Kartoffeln, Fenchel, Oliven und Kürbiskernen",
+    "calories": 595,
+    "protein": 25,
+    "carbs": 59,
+    "fiber": 21,
+    "fat": 26,
+    "servingSizeGrams": 675,
+    "prepTimeMinutes": 22,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_9666_p026_airfryer_weisse_bohnen_fenchel_oliven.jpg",
+    "ingredients": [
+      {
+        "name": "Weiße Bohnen (gegart)",
+        "amount": "175 g"
+      },
+      {
+        "name": "Kartoffeln",
+        "amount": "180 g"
+      },
+      {
+        "name": "Fenchel",
+        "amount": "140 g"
+      },
+      {
+        "name": "Kirschtomaten",
+        "amount": "110 g"
+      },
+      {
+        "name": "Schwarze Oliven",
+        "amount": "25 g"
+      },
+      {
+        "name": "Kürbiskerne",
+        "amount": "20 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "12 g"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "12 ml"
+      },
+      {
+        "name": "Rosmarin, Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Kartoffeln und Fenchel in Spalten schneiden, mit 8 g Olivenöl, Rosmarin, Salz und Pfeffer mischen und im Airfryer bei 195 °C 12 Minuten vorgaren.",
+      "Abgetropfte weiße Bohnen, halbierte Kirschtomaten und schwarze Oliven mit restlichem Olivenöl mischen, dazugeben und 6 Minuten bei 190 °C im Airfryer mitrösten.",
+      "Kürbiskerne in der letzten Minute im Airfryer mitrösten.",
+      "Alles auf einem Teller anrichten, mit Zitronensaft beträufeln und heiß servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "glutenfrei",
+      "laktosefrei",
+      "ballaststoffreich",
+      "mediterran"
+    ],
+    "allergens": [],
+    "appliances": [
+      "airfryer"
+    ]
+  },
+  {
+    "id": "rec_9667",
+    "title": "Airfryer-Belugalinsen mit Kürbis, Rotkohl, Apfel und Walnüssen",
+    "calories": 595,
+    "protein": 22,
+    "carbs": 54,
+    "fiber": 21,
+    "fat": 29,
+    "servingSizeGrams": 675,
+    "prepTimeMinutes": 22,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_9667_p026_airfryer_belugalinsen_kuerbis_rotkohl.jpg",
+    "ingredients": [
+      {
+        "name": "Belugalinsen (gegart)",
+        "amount": "190 g"
+      },
+      {
+        "name": "Hokkaido-Kürbis",
+        "amount": "200 g"
+      },
+      {
+        "name": "Rotkohl",
+        "amount": "140 g"
+      },
+      {
+        "name": "Apfel",
+        "amount": "95 g"
+      },
+      {
+        "name": "Walnüsse",
+        "amount": "24 g"
+      },
+      {
+        "name": "Rapsöl",
+        "amount": "12 g"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "14 ml"
+      },
+      {
+        "name": "Thymian, Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Hokkaido-Kürbis und Rotkohl in Spalten schneiden, mit 9 g Rapsöl, Thymian, Salz und Pfeffer mischen und im Airfryer bei 195 °C 12 Minuten vorgaren.",
+      "Apfel entkernen und in Spalten schneiden, mit gegarten Belugalinsen, Walnüssen und restlichem Rapsöl mischen.",
+      "Linsen, Apfel und Walnüsse zum Gemüse geben und 5 Minuten bei 190 °C im Airfryer mitrösten.",
+      "Alles mit Zitronensaft beträufeln und warm servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "glutenfrei",
+      "laktosefrei",
+      "ballaststoffreich"
+    ],
+    "allergens": [
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "airfryer"
+    ]
+  },
+  {
+    "id": "rec_9668",
+    "title": "Airfryer-Kidneybohnen mit Kartoffeln, Paprika, Zucchini und Avocado",
+    "calories": 580,
+    "protein": 20,
+    "carbs": 67,
+    "fiber": 24,
+    "fat": 23,
+    "servingSizeGrams": 725,
+    "prepTimeMinutes": 22,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_9668_p026_airfryer_kidneybohnen_kartoffeln_avocado.jpg",
+    "ingredients": [
+      {
+        "name": "Kidneybohnen (gegart)",
+        "amount": "170 g"
+      },
+      {
+        "name": "Kartoffeln",
+        "amount": "200 g"
+      },
+      {
+        "name": "Rote Paprika",
+        "amount": "120 g"
+      },
+      {
+        "name": "Zucchini",
+        "amount": "130 g"
+      },
+      {
+        "name": "Avocado",
+        "amount": "75 g"
+      },
+      {
+        "name": "Koriander",
+        "amount": "5 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Limettensaft",
+        "amount": "14 ml"
+      },
+      {
+        "name": "Kreuzkümmel, Paprikapulver, Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Kartoffeln würfeln, mit 6 g Olivenöl, Paprikapulver, Salz und Pfeffer mischen und im Airfryer bei 195 °C 12 Minuten vorgaren.",
+      "Rote Paprika und Zucchini würfeln, mit abgetropften Kidneybohnen, restlichem Olivenöl und Kreuzkümmel mischen, dazugeben und 6 Minuten bei 190 °C im Airfryer garen.",
+      "Avocado in Scheiben schneiden und Koriander hacken.",
+      "Alles auf einem Teller anrichten, mit Limettensaft beträufeln und mit Koriander servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "glutenfrei",
+      "laktosefrei",
+      "ballaststoffreich",
+      "mediterran"
+    ],
+    "allergens": [],
+    "appliances": [
+      "airfryer"
+    ]
+  },
+  {
+    "id": "rec_9669",
+    "title": "Airfryer-Miso-Tofu mit Aubergine, Zuckerschoten, Cashews und Limette",
+    "calories": 660,
+    "protein": 33,
+    "carbs": 56,
+    "fiber": 16,
+    "fat": 33,
+    "servingSizeGrams": 670,
+    "prepTimeMinutes": 20,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_9669_p026_airfryer_miso_tofu_aubergine_cashews.jpg",
+    "ingredients": [
+      {
+        "name": "Naturtofu",
+        "amount": "150 g"
+      },
+      {
+        "name": "Aubergine",
+        "amount": "170 g"
+      },
+      {
+        "name": "Zuckerschoten",
+        "amount": "120 g"
+      },
+      {
+        "name": "Süßkartoffel",
+        "amount": "150 g"
+      },
+      {
+        "name": "Cashewkerne",
+        "amount": "24 g"
+      },
+      {
+        "name": "Miso (glutenfrei)",
+        "amount": "16 g"
+      },
+      {
+        "name": "Wasser",
+        "amount": "20 ml"
+      },
+      {
+        "name": "Sesamöl",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Limettensaft",
+        "amount": "14 ml"
+      },
+      {
+        "name": "Ingwer, Knoblauch",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Süßkartoffel schälen und würfeln, Aubergine und Naturtofu würfeln; glutenfreies Miso mit Wasser, Sesamöl, Ingwer und Knoblauch glatt rühren.",
+      "Süßkartoffel, Aubergine und Tofu mit der Miso-Marinade mischen und im Airfryer bei 195 °C 12 Minuten vorgaren, einmal wenden.",
+      "Zuckerschoten und Cashewkerne dazugeben und weitere 4 Minuten bei 190 °C im Airfryer rösten.",
+      "Mit Limettensaft beträufeln und heiß servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "ballaststoffreich"
+    ],
+    "allergens": [
+      "schalenfruechte",
+      "soja",
+      "sesam"
+    ],
+    "appliances": [
+      "airfryer"
+    ]
+  },
+  {
+    "id": "rec_9670",
+    "title": "Airfryer-Hähnchenschenkel mit Süßkartoffel, grünen Bohnen und Erdnuss-Limette",
+    "calories": 575,
+    "protein": 45,
+    "carbs": 46,
+    "fiber": 11,
+    "fat": 24,
+    "servingSizeGrams": 555,
+    "prepTimeMinutes": 22,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_9670_p026_airfryer_haehnchenschenkel_suesskartoffel_erdnuss.jpg",
+    "ingredients": [
+      {
+        "name": "Hähnchenschenkel (ohne Haut)",
+        "amount": "165 g"
+      },
+      {
+        "name": "Süßkartoffel",
+        "amount": "180 g"
+      },
+      {
+        "name": "Grüne Bohnen",
+        "amount": "140 g"
+      },
+      {
+        "name": "Erdnussmus",
+        "amount": "18 g"
+      },
+      {
+        "name": "Wasser",
+        "amount": "20 ml"
+      },
+      {
+        "name": "Tamari (glutenfrei)",
+        "amount": "10 ml"
+      },
+      {
+        "name": "Rapsöl",
+        "amount": "6 g"
+      },
+      {
+        "name": "Limettensaft",
+        "amount": "14 ml"
+      },
+      {
+        "name": "Ingwer, Chili, Salz",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Süßkartoffel schälen und würfeln, grüne Bohnen putzen und halbieren.",
+      "Hähnchenschenkel und Süßkartoffel mit Rapsöl und Salz einreiben und im Airfryer bei 195 °C 13 Minuten vorgaren.",
+      "Grüne Bohnen dazugeben und weitere 6 Minuten bei 190 °C im Airfryer garen.",
+      "Erdnussmus mit Wasser, glutenfreiem Tamari, Limettensaft, Ingwer und Chili verrühren und über Fleisch und Gemüse servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "ballaststoffreich"
+    ],
+    "allergens": [
+      "erdnuss",
+      "soja"
+    ],
+    "appliances": [
+      "airfryer"
+    ]
+  },
+  {
+    "id": "rec_9671",
+    "title": "Airfryer-Lachsfilet mit Gnocchi, grünem Spargel und Zitronen-Quark",
+    "calories": 670,
+    "protein": 46,
+    "carbs": 55,
+    "fiber": 6,
+    "fat": 28,
+    "servingSizeGrams": 610,
+    "prepTimeMinutes": 20,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_9671_p026_airfryer_lachs_gnocchi_spargel_quark.jpg",
+    "ingredients": [
+      {
+        "name": "Lachsfilet",
+        "amount": "145 g"
+      },
+      {
+        "name": "Gnocchi",
+        "amount": "145 g"
+      },
+      {
+        "name": "Grüner Spargel",
+        "amount": "135 g"
+      },
+      {
+        "name": "Kirschtomaten",
+        "amount": "85 g"
+      },
+      {
+        "name": "Kapern",
+        "amount": "10 g"
+      },
+      {
+        "name": "Magerquark",
+        "amount": "65 g"
+      },
+      {
+        "name": "Dill",
+        "amount": "5 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "8 g"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "14 ml"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Grünen Spargel an den Enden kürzen und mit Gnocchi, 6 g Olivenöl, Salz und Pfeffer mischen.",
+      "Gnocchi und Spargel im Airfryer bei 195 °C 8 Minuten vorgaren.",
+      "Lachsfilet mit restlichem Olivenöl, Salz und Pfeffer würzen, mit halbierten Kirschtomaten und Kapern darauflegen und 7 Minuten bei 185 °C im Airfryer garen.",
+      "Magerquark mit Dill, Zitronensaft, Salz und Pfeffer verrühren und zum heißen Lachs-Gnocchi-Teller servieren."
+    ],
+    "dietTags": [
+      "high-protein",
+      "pescetarisch"
+    ],
+    "allergens": [
+      "gluten",
+      "milch",
+      "fisch",
+      "sulfite"
+    ],
+    "appliances": [
+      "airfryer"
+    ]
+  },
+  {
+    "id": "rec_9672",
+    "title": "Airfryer-Putenhack-Spieße mit Kartoffeln, Paprika, Ajvar und Feta",
+    "calories": 605,
+    "protein": 47,
+    "carbs": 45,
+    "fiber": 8,
+    "fat": 25,
+    "servingSizeGrams": 595,
+    "prepTimeMinutes": 22,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_9672_p026_airfryer_putenhack_kartoffeln_ajvar_feta.jpg",
+    "ingredients": [
+      {
+        "name": "Putenhackfleisch",
+        "amount": "160 g"
+      },
+      {
+        "name": "Kartoffeln",
+        "amount": "220 g"
+      },
+      {
+        "name": "Rote Paprika",
+        "amount": "120 g"
+      },
+      {
+        "name": "Ajvar",
+        "amount": "45 g"
+      },
+      {
+        "name": "Feta",
+        "amount": "40 g"
+      },
+      {
+        "name": "Knoblauch",
+        "amount": "4 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "8 g"
+      },
+      {
+        "name": "Paprikapulver, Oregano, Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Kartoffeln in Spalten schneiden, mit 5 g Olivenöl, Oregano, Salz und Pfeffer mischen und im Airfryer bei 195 °C 12 Minuten vorgaren.",
+      "Putenhackfleisch mit gehacktem Knoblauch, Paprikapulver, Salz und Pfeffer verkneten und um 2 Holzspieße formen.",
+      "Rote Paprika in Streifen schneiden, mit restlichem Öl mischen und samt den Spießen 9 Minuten bei 195 °C im Airfryer garen, nach der Hälfte wenden.",
+      "Alles auf einem Teller anrichten, mit zerbröckeltem Feta bestreuen und mit Ajvar servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "high-protein"
+    ],
+    "allergens": [
+      "milch",
+      "sulfite"
+    ],
+    "appliances": [
+      "airfryer"
+    ]
+  },
+  {
+    "id": "rec_9673",
+    "title": "Airfryer-Rindersteak-Würfel mit Kürbis, Zuckerschoten, Sesam und Avocado",
+    "calories": 545,
+    "protein": 46,
+    "carbs": 19,
+    "fiber": 13,
+    "fat": 30,
+    "servingSizeGrams": 580,
+    "prepTimeMinutes": 20,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_9673_p026_airfryer_rind_kuerbis_zuckerschoten_avocado.jpg",
+    "ingredients": [
+      {
+        "name": "Rindersteak (mager)",
+        "amount": "165 g"
+      },
+      {
+        "name": "Hokkaido-Kürbis",
+        "amount": "200 g"
+      },
+      {
+        "name": "Zuckerschoten",
+        "amount": "110 g"
+      },
+      {
+        "name": "Avocado",
+        "amount": "65 g"
+      },
+      {
+        "name": "Sesam",
+        "amount": "10 g"
+      },
+      {
+        "name": "Tamari (glutenfrei)",
+        "amount": "12 ml"
+      },
+      {
+        "name": "Sesamöl",
+        "amount": "8 g"
+      },
+      {
+        "name": "Limettensaft",
+        "amount": "12 ml"
+      },
+      {
+        "name": "Ingwer, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Hokkaido-Kürbis würfeln, mit 4 g Sesamöl und Pfeffer mischen und im Airfryer bei 195 °C 10 Minuten vorgaren.",
+      "Rindersteak würfeln und mit restlichem Sesamöl, glutenfreiem Tamari und Ingwer wenden.",
+      "Steakwürfel und Zuckerschoten zum Kürbis geben und 5 Minuten bei 200 °C im Airfryer garen.",
+      "Alles mit frischen Avocadoscheiben, Sesam und Limettensaft auf einem Teller servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "ballaststoffreich",
+      "low-carb"
+    ],
+    "allergens": [
+      "sesam",
+      "soja"
+    ],
+    "appliances": [
+      "airfryer"
+    ]
+  },
+  {
+    "id": "rec_9674",
+    "title": "Airfryer-Garnelen mit Süßkartoffel, Brokkoli, Cashews und Limette",
+    "calories": 630,
+    "protein": 44,
+    "carbs": 58,
+    "fiber": 12,
+    "fat": 25,
+    "servingSizeGrams": 585,
+    "prepTimeMinutes": 20,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_9674_p026_airfryer_garnelen_suesskartoffel_cashews.jpg",
+    "ingredients": [
+      {
+        "name": "Garnelen (geschält)",
+        "amount": "170 g"
+      },
+      {
+        "name": "Süßkartoffel",
+        "amount": "200 g"
+      },
+      {
+        "name": "Brokkoli",
+        "amount": "150 g"
+      },
+      {
+        "name": "Cashewkerne",
+        "amount": "28 g"
+      },
+      {
+        "name": "Tamari (glutenfrei)",
+        "amount": "12 ml"
+      },
+      {
+        "name": "Sesamöl",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Limettensaft",
+        "amount": "14 ml"
+      },
+      {
+        "name": "Knoblauch, Ingwer, Chili",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Süßkartoffel schälen und würfeln, mit 6 g Sesamöl mischen und im Airfryer bei 195 °C 11 Minuten vorgaren.",
+      "Brokkoli in Röschen teilen, mit geschälten Garnelen, Cashewkernen, restlichem Sesamöl, glutenfreiem Tamari, Knoblauch, Ingwer und Chili mischen.",
+      "Mischung zur Süßkartoffel geben und 5 Minuten bei 190 °C im Airfryer garen.",
+      "Mit Limettensaft beträufeln und heiß servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "ballaststoffreich",
+      "pescetarisch"
+    ],
+    "allergens": [
+      "krebstiere",
+      "schalenfruechte",
+      "sesam",
+      "soja",
+      "sulfite"
+    ],
+    "appliances": [
+      "airfryer"
+    ]
+  },
+  {
+    "id": "rec_9675",
+    "title": "Airfryer-Lammhackbällchen mit Kartoffeln, Okra, Kirschtomaten und Minz-Skyr",
+    "calories": 540,
+    "protein": 43,
+    "carbs": 42,
+    "fiber": 9,
+    "fat": 21,
+    "servingSizeGrams": 675,
+    "prepTimeMinutes": 22,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_9675_p026_airfryer_lammhack_kartoffeln_okra_skyr.jpg",
+    "ingredients": [
+      {
+        "name": "Lammhackfleisch",
+        "amount": "150 g"
+      },
+      {
+        "name": "Kartoffeln",
+        "amount": "200 g"
+      },
+      {
+        "name": "Okra",
+        "amount": "120 g"
+      },
+      {
+        "name": "Kirschtomaten",
+        "amount": "110 g"
+      },
+      {
+        "name": "Skyr",
+        "amount": "65 g"
+      },
+      {
+        "name": "Minze",
+        "amount": "5 g"
+      },
+      {
+        "name": "Knoblauch",
+        "amount": "4 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "8 g"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "12 ml"
+      },
+      {
+        "name": "Kreuzkümmel, Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Kartoffeln würfeln, mit 5 g Olivenöl, Salz und Pfeffer mischen und im Airfryer bei 195 °C 11 Minuten vorgaren.",
+      "Lammhackfleisch mit gehacktem Knoblauch, Kreuzkümmel, Salz und Pfeffer verkneten und zu 6 Bällchen formen.",
+      "Okraschoten putzen, mit halbierten Kirschtomaten und restlichem Öl mischen; samt Lammhackbällchen zu den Kartoffeln geben und 8 Minuten bei 195 °C im Airfryer garen.",
+      "Skyr mit gehackter Minze, Zitronensaft und Salz verrühren und zum heißen Teller servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "high-protein"
+    ],
+    "allergens": [
+      "milch"
+    ],
+    "appliances": [
+      "airfryer"
+    ]
+  },
+  {
+    "id": "rec_9676",
+    "title": "Airfryer-Halloumi mit Süßkartoffel, Roter Bete, Walnüssen und Rucola",
+    "calories": 630,
+    "protein": 26,
+    "carbs": 48,
+    "fiber": 10,
+    "fat": 38,
+    "servingSizeGrams": 460,
+    "prepTimeMinutes": 20,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_9676_p026_airfryer_halloumi_suesskartoffel_rote_bete.jpg",
+    "ingredients": [
+      {
+        "name": "Halloumi",
+        "amount": "80 g"
+      },
+      {
+        "name": "Süßkartoffel",
+        "amount": "165 g"
+      },
+      {
+        "name": "Rote Bete (vorgegart)",
+        "amount": "140 g"
+      },
+      {
+        "name": "Walnüsse",
+        "amount": "14 g"
+      },
+      {
+        "name": "Rucola",
+        "amount": "40 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "8 g"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "12 ml"
+      },
+      {
+        "name": "Oregano, Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Süßkartoffel schälen und würfeln, vorgegarte Rote Bete in Spalten schneiden und mit 6 g Olivenöl, Oregano, Salz und Pfeffer mischen.",
+      "Süßkartoffel und Rote Bete im Airfryer bei 195 °C 11 Minuten vorgaren.",
+      "Halloumi in Scheiben schneiden, mit restlichem Öl bestreichen, auf das Gemüse legen und 6 Minuten bei 195 °C im Airfryer goldbraun rösten; Walnüsse in den letzten 2 Minuten mitrösten.",
+      "Alles mit frischem Rucola und Zitronensaft anrichten und warm servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "glutenfrei",
+      "ballaststoffreich"
+    ],
+    "allergens": [
+      "milch",
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "airfryer"
+    ]
+  },
+  {
+    "id": "rec_9677",
+    "title": "Airfryer-Entenbrust mit Pastinake, Apfel, Rosenkohl und Preiselbeeren",
+    "calories": 555,
+    "protein": 38,
+    "carbs": 42,
+    "fiber": 17,
+    "fat": 25,
+    "servingSizeGrams": 615,
+    "prepTimeMinutes": 22,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_9677_p026_airfryer_ente_pastinake_apfel_preiselbeeren.jpg",
+    "ingredients": [
+      {
+        "name": "Entenbrustfilet (ohne Haut)",
+        "amount": "160 g"
+      },
+      {
+        "name": "Pastinake",
+        "amount": "170 g"
+      },
+      {
+        "name": "Rosenkohl",
+        "amount": "140 g"
+      },
+      {
+        "name": "Apfel",
+        "amount": "95 g"
+      },
+      {
+        "name": "Preiselbeeren (ungesüßt)",
+        "amount": "35 g"
+      },
+      {
+        "name": "Rapsöl",
+        "amount": "14 g"
+      },
+      {
+        "name": "Thymian, Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Pastinake schälen und in Stifte schneiden, Rosenkohl halbieren, Apfel entkernen und in Spalten schneiden.",
+      "Pastinake und Rosenkohl mit 10 g Rapsöl, Thymian, Salz und Pfeffer mischen und im Airfryer bei 195 °C 10 Minuten vorgaren.",
+      "Entenbrustfilet mit restlichem Öl, Salz und Pfeffer einreiben, mit Apfelspalten dazulegen und 9 Minuten bei 190 °C im Airfryer garen.",
+      "Entenbrust in Scheiben schneiden und mit dem Gemüse, Apfelspalten und ungesüßten Preiselbeeren servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "ballaststoffreich"
+    ],
+    "allergens": [],
+    "appliances": [
+      "airfryer"
+    ]
+  },
+  {
+    "id": "rec_9678",
+    "title": "Airfryer-Seelachsfilet mit Kartoffelspalten, Blumenkohl, Mandeln und Dill-Skyr",
+    "calories": 630,
+    "protein": 50,
+    "carbs": 41,
+    "fiber": 11,
+    "fat": 27,
+    "servingSizeGrams": 665,
+    "prepTimeMinutes": 22,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_9678_p026_airfryer_seelachs_kartoffeln_blumenkohl.jpg",
+    "ingredients": [
+      {
+        "name": "Seelachsfilet",
+        "amount": "175 g"
+      },
+      {
+        "name": "Kartoffeln",
+        "amount": "220 g"
+      },
+      {
+        "name": "Blumenkohl",
+        "amount": "150 g"
+      },
+      {
+        "name": "Mandeln (gehobelt)",
+        "amount": "22 g"
+      },
+      {
+        "name": "Skyr",
+        "amount": "65 g"
+      },
+      {
+        "name": "Dill",
+        "amount": "5 g"
+      },
+      {
+        "name": "Rapsöl",
+        "amount": "14 g"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "14 ml"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Kartoffeln in Spalten schneiden, Blumenkohl in Röschen teilen und beides mit 10 g Rapsöl, Salz und Pfeffer mischen.",
+      "Kartoffeln und Blumenkohl im Airfryer bei 195 °C 12 Minuten vorgaren.",
+      "Seelachsfilet mit restlichem Öl, Salz und Pfeffer einreiben, mit gehobelten Mandeln bestreuen, auf das Gemüse legen und 7 Minuten bei 185 °C im Airfryer garen.",
+      "Skyr mit gehacktem Dill, Zitronensaft, Salz und Pfeffer verrühren und zum heißen Fisch-Gemüse-Teller servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "high-protein",
+      "ballaststoffreich",
+      "pescetarisch"
+    ],
+    "allergens": [
+      "milch",
+      "fisch",
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "airfryer"
+    ]
+  },
+  {
+    "id": "rec_9679",
+    "title": "Airfryer-Räuchertofu mit Kartoffeln, Wirsing, Karotte und Kürbiskernen",
+    "calories": 655,
+    "protein": 37,
+    "carbs": 44,
+    "fiber": 14,
+    "fat": 35,
+    "servingSizeGrams": 620,
+    "prepTimeMinutes": 22,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_9679_p026_airfryer_raeuchertofu_kartoffeln_wirsing.jpg",
+    "ingredients": [
+      {
+        "name": "Räuchertofu",
+        "amount": "125 g"
+      },
+      {
+        "name": "Kartoffeln",
+        "amount": "200 g"
+      },
+      {
+        "name": "Wirsing",
+        "amount": "150 g"
+      },
+      {
+        "name": "Karotte",
+        "amount": "100 g"
+      },
+      {
+        "name": "Kürbiskerne",
+        "amount": "22 g"
+      },
+      {
+        "name": "Rapsöl",
+        "amount": "12 g"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "12 ml"
+      },
+      {
+        "name": "Kümmel, Majoran, Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Kartoffeln in Spalten und Karotte in Scheiben schneiden, mit 8 g Rapsöl, Kümmel, Majoran, Salz und Pfeffer mischen und im Airfryer bei 195 °C 11 Minuten vorgaren.",
+      "Wirsing in grobe Stücke schneiden, Räuchertofu würfeln und beides mit restlichem Rapsöl und einer Prise Salz mischen.",
+      "Wirsing, Räuchertofu und Kürbiskerne zu Kartoffeln und Karotte geben und 6 Minuten bei 190 °C im Airfryer rösten.",
+      "Mit Zitronensaft beträufeln und heiß servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "ballaststoffreich"
+    ],
+    "allergens": [
+      "soja"
+    ],
+    "appliances": [
+      "airfryer"
+    ]
   }
 ]
