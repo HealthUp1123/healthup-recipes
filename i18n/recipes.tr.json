@@ -195371,5 +195371,990 @@
       "Hamurdan 4 ekmek yapın, armut dilimlerini ve bademleri üzerine yerleştirin ve kızarana kadar airfryerda 165 °C'de yaklaşık 16 dakika pişirin.",
       "Ekmekleri kısa süre soğumaya bırakın ve üzerlerine bal gezdirin."
     ]
+  },
+  {
+    "id": "rec_9830",
+    "title": "Airfryerda skyr ve tarçınlı elmalı cevizli fırın yulaf",
+    "ingredients": [
+      "Yulaf ezmesi",
+      "Elma",
+      "Süt (%1,5)",
+      "Yumurta",
+      "Skyr",
+      "Ceviz",
+      "Bal",
+      "Tarçın, kabartma tozu"
+    ],
+    "instructions": [
+      "Elmayı yıkayın, çekirdeklerini çıkarın ve küçük küpler halinde doğrayın; cevizleri iri kıyın.",
+      "Yulaf ezmesi, süt, yumurta, bal, tarçın ve bir tutam kabartma tozunu bir kapta karıştırın ve elma küplerinin üçte ikisini ekleyin.",
+      "Karışımı küçük, fırına dayanıklı bir kaba dökün, kalan elma küplerini ve cevizleri üzerine serpin ve airfryerda 170 °C'de 18 dakika pişirin.",
+      "Fırın yulafı kısa süre dinlendirin ve skyr ile servis edin."
+    ]
+  },
+  {
+    "id": "rec_9831",
+    "title": "Airfryerda soya yoğurtlu ve kakao parçacıklı ahududulu kakaolu fırın yulaf",
+    "ingredients": [
+      "Yulaf ezmesi",
+      "Ahududu",
+      "Yulaf içeceği",
+      "Muz",
+      "Kakao tozu",
+      "Soya yoğurdu",
+      "Kakao parçacıkları",
+      "Akçaağaç şurubu",
+      "Kabartma tozu"
+    ],
+    "instructions": [
+      "Muzu çatalla ezin ve yulaf ezmesi, yulaf içeceği, kakao tozu, akçaağaç şurubu ve bir tutam kabartma tozu ile pürüzsüz olana kadar karıştırın.",
+      "Ahududuların yarısını karışıma ekleyin ve küçük, fırına dayanıklı bir kaba dökün.",
+      "Kalan ahududuları üzerine dağıtın ve airfryerda 170 °C'de 18 dakika pişirin.",
+      "Kısa süre soğutun ve üzerine soya yoğurdu ile kakao parçacıkları ekleyerek servis edin."
+    ]
+  },
+  {
+    "id": "rec_9832",
+    "title": "Airfryerda yağsız kuark ve antep fıstıklı kayısılı darı ezmesi fırın yemeği",
+    "ingredients": [
+      "Darı ezmesi",
+      "Kayısı",
+      "Süt (%1,5)",
+      "Yumurta",
+      "Yağsız kuark",
+      "Antep fıstığı",
+      "Bal",
+      "Vanilya"
+    ],
+    "instructions": [
+      "Kayısıları yıkayın, çekirdeklerini çıkarın ve dilimleyin; antep fıstıklarını iri doğrayın.",
+      "Darı ezmesi, süt, yumurta, bal ve vanilyayı karıştırıp küçük, fırına dayanıklı bir kaba dökün.",
+      "Kayısı dilimlerini yelpaze şeklinde üzerine dizin ve airfryerda 170 °C'de 17 dakika altın rengini alana kadar pişirin.",
+      "Fırın yemeğini kısa süre soğutun ve yağsız kuark ile doğranmış antep fıstığıyla servis edin."
+    ]
+  },
+  {
+    "id": "rec_9833",
+    "title": "Airfryerda badem ezmeli ve hindistan cevizi yoğurtlu yaban mersinli karabuğday fırın yemeği",
+    "ingredients": [
+      "Karabuğday unu",
+      "Yulaf ezmesi (glütensiz)",
+      "Yaban mersini",
+      "badem içeceği",
+      "Badem ezmesi",
+      "Hindistan cevizi yoğurdu",
+      "Keten tohumu",
+      "Akçaağaç şurubu",
+      "Kabartma tozu, tarçın"
+    ],
+    "instructions": [
+      "Karabuğday unu, glütensiz yulaf ezmesi, keten tohumu, badem içeceği, badem ezmesi, akçaağaç şurubu, tarçın ve bir tutam kabartma tozunu pürüzsüz olana kadar karıştırın.",
+      "Yaban mersinlerini nazikçe karışıma ekleyin ve küçük, fırına dayanıklı bir kaba dökün.",
+      "Üstü hafifçe kızarana kadar airfryerda 170 °C'de 18 dakika pişirin.",
+      "Kısa süre soğutun ve hindistan cevizi yoğurdu ile servis edin."
+    ]
+  },
+  {
+    "id": "rec_9834",
+    "title": "Airfryerda yoğurt ve fındıklı mürdüm erikli dinkel ezmesi fırın yemeği",
+    "ingredients": [
+      "Dinkel ezmesi",
+      "Mürdüm eriği",
+      "Süt (%1,5)",
+      "Yumurta",
+      "Yoğurt (%3,5)",
+      "Fındık",
+      "Bal",
+      "Tarçın"
+    ],
+    "instructions": [
+      "Mürdüm eriklerini yıkayın, çekirdeklerini çıkarın ve dörde bölün; fındıkları iri doğrayın.",
+      "Dinkel ezmesi, süt, yumurta, bal ve tarçını çırpıp küçük, fırına dayanıklı bir kaba doldurun.",
+      "Mürdüm eriklerini ve fındıkları üzerine dağıtın ve airfryerda 170 °C'de 18 dakika pişirin.",
+      "Sıcak olarak kaptan çıkarın ve yoğurt ile servis edin."
+    ]
+  },
+  {
+    "id": "rec_9835",
+    "title": "Airfryerda chia tohumlu ve kajulu mangolu hindistan cevizli pirinç gevreği fırın yemeği",
+    "ingredients": [
+      "Pirinç gevreği",
+      "Mango",
+      "Light hindistan cevizi sütü",
+      "Chia tohumu",
+      "Kaju",
+      "Hindistan cevizi rendesi",
+      "Akçaağaç şurubu",
+      "Vanilya"
+    ],
+    "instructions": [
+      "Mangoyu soyun, çekirdeğinden ayırıp küp doğrayın; kajuları iri kıyın.",
+      "Pirinç gevreği, hindistan cevizi sütü, chia tohumu, akçaağaç şurubu ve vanilyayı karıştırıp 5 dakika bekletin.",
+      "Karışımı küçük, fırına dayanıklı bir kaba alın, mango küplerini, hindistan cevizi rendesini ve kajuları üzerine serpin ve airfryerda 165 °C'de 16 dakika pişirin.",
+      "Kısa süre soğutun ve doğrudan kaptan servis edin."
+    ]
+  },
+  {
+    "id": "rec_9836",
+    "title": "Airfryerda ricotta ve ballı kirazlı haşhaşlı fırın yulaf",
+    "ingredients": [
+      "Yulaf ezmesi",
+      "Kiraz",
+      "Süt (%1,5)",
+      "Yumurta",
+      "Ricotta",
+      "Haşhaş tohumu",
+      "Bal",
+      "Kabartma tozu"
+    ],
+    "instructions": [
+      "Kirazları yıkayın, çekirdeklerini çıkarın ve ikiye bölün.",
+      "Yulaf ezmesi, süt, yumurta, haşhaş tohumu, bal ve bir tutam kabartma tozunu karıştırın ve kirazları ekleyin.",
+      "Karışımı küçük, fırına dayanıklı bir kaba doldurun ve airfryerda 170 °C'de 18 dakika pişirin.",
+      "Üzerine ricotta ekleyip sıcak servis edin."
+    ]
+  },
+  {
+    "id": "rec_9837",
+    "title": "Airfryerda soya skyr ve pekan cevizli incirli kinoa ezmesi fırın yemeği",
+    "ingredients": [
+      "Kinoa ezmesi",
+      "İncir",
+      "Soya sütü",
+      "Soya skyr",
+      "Pekan cevizi",
+      "Chia tohumu",
+      "Akçaağaç şurubu",
+      "Tarçın"
+    ],
+    "instructions": [
+      "İncirleri yıkayıp dörde bölün; pekan cevizlerini iri kıyın.",
+      "Kinoa ezmesi, soya sütü, chia tohumu, akçaağaç şurubu ve tarçını karıştırıp küçük, fırına dayanıklı bir kaba dökün.",
+      "İncir çeyreklerini ve pekan cevizlerini üzerine yerleştirin ve airfryerda 170 °C'de 17 dakika pişirin.",
+      "Kısa süre soğutun ve soya skyr ile servis edin."
+    ]
+  },
+  {
+    "id": "rec_9838",
+    "title": "Airfryerda süzme peynir ve kabak çekirdekli çilekli arpa ezmesi fırın yemeği",
+    "ingredients": [
+      "Arpa ezmesi",
+      "Çilek",
+      "Süt (%1,5)",
+      "Yumurta",
+      "Süzme peynir",
+      "Kabak çekirdeği",
+      "Bal",
+      "Vanilya"
+    ],
+    "instructions": [
+      "Çilekleri yıkayın, saplarını ayıklayın ve dilimleyin.",
+      "Arpa ezmesi, süt, yumurta, bal ve vanilyayı çırpın, çileklerin yarısını ekleyin ve küçük, fırına dayanıklı bir kaba dökün.",
+      "Kalan çilekleri ve kabak çekirdeklerini üzerine dizin ve airfryerda 170 °C'de 18 dakika pişirin.",
+      "Sıcak olarak süzme peynir ile servis edin."
+    ]
+  },
+  {
+    "id": "rec_9839",
+    "title": "Airfryerda kefir ve ay çekirdekli böğürtlenli çavdar ezmesi fırın yemeği",
+    "ingredients": [
+      "Çavdar ezmesi",
+      "Böğürtlen",
+      "Kefir",
+      "Yumurta",
+      "Ay çekirdeği içi",
+      "Bal",
+      "Keten tohumu",
+      "Tarçın"
+    ],
+    "instructions": [
+      "Çavdar ezmesi, kefirin yarısı, yumurta, keten tohumu, bal ve tarçını bir kapta iyice karıştırın.",
+      "Böğürtlenleri karışıma ekleyin, hepsini küçük, fırına dayanıklı bir kaba dökün ve üzerine ay çekirdeği serpin.",
+      "Fırın yemeği katılaşıp altın kahverengi olana kadar airfryerda 170 °C'de 18 dakika pişirin.",
+      "Kısa süre soğutun ve kalan kefiri üzerine gezdirerek servis edin."
+    ]
+  },
+  {
+    "id": "rec_9840",
+    "title": "Airfryerda kabaklı, çeri domatesli, beyaz peynirli ve frenk soğanlı frittata",
+    "ingredients": [
+      "Yumurta",
+      "Kabak",
+      "Çeri domates",
+      "Beyaz peynir",
+      "Soğan",
+      "Zeytin",
+      "Süt (%1,5)",
+      "Zeytinyağı",
+      "Frenk soğanı",
+      "Tuz, karabiber"
+    ],
+    "instructions": [
+      "Kabağı ince yarım ay şeklinde dilimleyin, soğanı ince doğrayın, zeytinleri ve çeri domatesleri ikiye bölün, frenk soğanını doğrayın ve beyaz peyniri ufalayın.",
+      "Küçük, fırına dayanıklı bir kabı zeytinyağı ile yağlayın ve kabak ile soğanı airfryerda 180 °C'de 5 dakika ön pişirme yapın.",
+      "Yumurtaları süt, tuz ve karabiberle çırpıp sebzelerin üzerine dökün, çeri domatesleri, zeytinleri ve beyaz peyniri serpin ve airfryerda 160 °C'de 11 dakika pişirin.",
+      "Frittatanın üzerine frenk soğanı serpin ve sıcak servis edin."
+    ]
+  },
+  {
+    "id": "rec_9841",
+    "title": "Airfryerda brokolili, çedar peynirli ve tam buğday tost ekmekli fırın yumurta kapları",
+    "ingredients": [
+      "Yumurta",
+      "Brokoli",
+      "Çedar peyniri",
+      "Tam buğday tost ekmeği",
+      "Süt (%1,5)",
+      "Kanola yağı",
+      "Tuz, karabiber, muskat"
+    ],
+    "instructions": [
+      "Brokoliyi çok küçük çiçeklere ayırın ve kanola yağı ile karıştırın; çedar peynirini rendeleyin.",
+      "Brokoli çiçeklerini yağlanmış iki küçük kaba koyun ve airfryerda 180 °C'de 4 dakika pişirin.",
+      "Yumurtaları süt, tuz, karabiber, muskat ve çedarın yarısıyla çırpıp kaplara dökün, kalan çedarı serpin ve airfryerda 165 °C'de 10 dakika pişirin; son 3 dakikada tam buğday tost ekmeğini de sepette kızartın.",
+      "Sıcak yumurta kaplarını çıtır tam buğday tost ekmeği ile birlikte servis edin."
+    ]
+  },
+  {
+    "id": "rec_9842",
+    "title": "Airfryerda biberli, domatesli, yumurtalı ve tam buğday pideli şakşuka",
+    "ingredients": [
+      "Yumurta",
+      "Domates püresi",
+      "Dolmalık biber",
+      "Soğan",
+      "Sarımsak",
+      "Tam buğday pidesi",
+      "Zeytinyağı",
+      "Maydanoz",
+      "Kimyon, kırmızı toz biber, tuz"
+    ],
+    "instructions": [
+      "Biberi, soğanı ve sarımsağı ince doğrayın ve fırına dayanıklı bir kapta zeytinyağı, kimyon, kırmızı toz biber ve tuzla karıştırın.",
+      "Sebzeleri airfryerda 185 °C'de 6 dakika közleyin, ardından domates püresini ekleyin.",
+      "Sosta iki çukur açın, yumurtaları kırın ve yumurta akları katılaşana kadar airfryerda 165 °C'de 9 dakika pişirin; son 2 dakikada tam buğday pidesini sepette ısıtın.",
+      "Üzerine kıyılmış maydanoz serpin ve sıcak tam buğday pidesi ile servis edin."
+    ]
+  },
+  {
+    "id": "rec_9843",
+    "title": "Airfryerda keçi peynirli ve çavdar ekmekli mantarlı pırasalı omlet",
+    "ingredients": [
+      "Yumurta",
+      "Kültür mantarı",
+      "Pırasa",
+      "Keçi peyniri",
+      "Çavdar ekmeği",
+      "Kanola yağı",
+      "Kekik",
+      "Tuz, karabiber"
+    ],
+    "instructions": [
+      "Mantarları dilimleyin, pırasayı ince halkalar halinde doğrayın ve küçük, fırına dayanıklı bir kapta kanola yağı ve kekikle karıştırın.",
+      "Sebzeleri airfryerda 180 °C'de 6 dakika ön pişirme yapın.",
+      "Yumurtaları tuz ve karabiberle çırpıp mantar ve pırasanın üzerine dökün, keçi peynirini ufalayın ve airfryerda 160 °C'de 9 dakika pişirin; son 2 dakikada çavdar ekmeğini de kızartın.",
+      "Omleti kızarmış çavdar ekmeği ile birlikte servis edin."
+    ]
+  },
+  {
+    "id": "rec_9844",
+    "title": "Airfryerda yumurta, süzme peynir ve maydanoz dolgulu yarım biberler",
+    "ingredients": [
+      "Dolmalık biber",
+      "Yumurta",
+      "Süzme peynir",
+      "Mısır",
+      "Taze soğan",
+      "Tam buğday ekmeği",
+      "Zeytinyağı",
+      "Maydanoz",
+      "Tuz, karabiber, toz biber"
+    ],
+    "instructions": [
+      "Biberi uzunlamasına ikiye bölün, çekirdeklerini çıkarın, içini zeytinyağı ile yağlayın ve airfryerda 180 °C'de 5 dakika ön pişirme yapın.",
+      "Taze soğanı ince halkalar halinde doğrayın, süzülmüş mısır, süzme peynir, kıyılmış maydanoz, tuz, karabiber ve toz biberle karıştırıp biber yarımlarının içine doldurun.",
+      "Her yarımın üzerine dikkatlice birer yumurta kırın ve yumurta akları katılaşana kadar airfryerda 165 °C'de 10 dakika pişirin.",
+      "Dolgulu biber yarımlarını tam buğday ekmeği ile servis edin."
+    ]
+  },
+  {
+    "id": "rec_9845",
+    "title": "Airfryerda çeri domatesli ve çam fıstıklı ıspanaklı ricottalı yumurta muffinleri",
+    "ingredients": [
+      "Yumurta",
+      "Ispanak",
+      "Ricotta",
+      "Çeri domates",
+      "Çam fıstığı",
+      "Zeytinyağı",
+      "Tuz, karabiber, muskat"
+    ],
+    "instructions": [
+      "Ispanağı iri doğrayın ve çeri domatesleri ikiye bölün.",
+      "Yumurtaları ricotta, tuz, karabiber ve muskat ile pürüzsüz olana kadar çırpın ve ıspanağı ekleyin.",
+      "Fırına dayanıklı üç küçük muffin kabını zeytinyağı ile yağlayın, karışımı doldurun, üzerine çeri domates ve çam fıstığı koyun ve airfryerda 165 °C'de 13 dakika pişirin.",
+      "Yumurta muffinlerini kısa süre dinlendirin, kaplardan çıkarın ve sıcak servis edin."
+    ]
+  },
+  {
+    "id": "rec_9846",
+    "title": "Airfryerda yumurta, domates ve frenk soğanlı dolgulu avokado yarımları",
+    "ingredients": [
+      "Avokado",
+      "Yumurta",
+      "Domates",
+      "Tam buğday tost ekmeği",
+      "Frenk soğanı",
+      "Tuz, karabiber, pul biber"
+    ],
+    "instructions": [
+      "Avokadoyu ikiye bölün, çekirdeğini çıkarın ve çukuru kaşıkla biraz genişletin; domatesi küçük küpler halinde doğrayın.",
+      "Avokado yarımlarını küçük bir kaba yerleştirin, her birine birer yumurta kırın ve tuz, karabiber ve pul biberle tatlandırın.",
+      "Yumurta akları katılaşana kadar airfryerda 165 °C'de 11 dakika pişirin; son 2 dakikada tam buğday tost ekmeğini sepette kızartın.",
+      "Üzerine doğranmış domates ve frenk soğanı serpin ve tost ekmeği ile servis edin."
+    ]
+  },
+  {
+    "id": "rec_9847",
+    "title": "Airfryerda emmental peynirli ve ekşi mayalı ekmekli kuşkonmazlı yumurta fırın yemeği",
+    "ingredients": [
+      "Yumurta",
+      "Yeşil kuşkonmaz",
+      "Emmental peyniri",
+      "Ekşi mayalı ekmek",
+      "Süt (%1,5)",
+      "Zeytinyağı",
+      "Tuz, karabiber"
+    ],
+    "instructions": [
+      "Yeşil kuşkonmazın sert uçlarını kesin, sapları parçalara doğrayın ve küçük, fırına dayanıklı bir kapta zeytinyağı ile karıştırın.",
+      "Kuşkonmazı airfryerda 185 °C'de 5 dakika ön pişirme yapın.",
+      "Yumurtaları süt, tuz ve karabiberle çırpıp kuşkonmazın üzerine dökün, rendelenmiş emmental peynirini serpin ve airfryerda 165 °C'de 10 dakika pişirin; son 2 dakikada ekşi mayalı ekmeği de kızartın.",
+      "Kızarmış ekşi mayalı ekmek ile sıcak servis edin."
+    ]
+  },
+  {
+    "id": "rec_9848",
+    "title": "Airfryerda kabak çekirdekli ve rokalı balkabaklı beyaz peynirli frittata",
+    "ingredients": [
+      "Yumurta",
+      "Bal kabağı",
+      "Beyaz peynir",
+      "Kabak çekirdeği",
+      "Roka",
+      "Zeytinyağı",
+      "Tuz, karabiber, biberiye"
+    ],
+    "instructions": [
+      "Balkabağının çekirdeklerini çıkarıp küçük küpler halinde doğrayın ve küçük, fırına dayanıklı bir kapta zeytinyağı, biberiye, tuz ve karabiberle karıştırın.",
+      "Balkabağı küplerini airfryerda 185 °C'de 8 dakika yumuşayana kadar közleyin.",
+      "Yumurtaları çırpıp balkabağının üzerine dökün, ufalanmış beyaz peynir ve kabak çekirdeklerini serpin ve airfryerda 160 °C'de 10 dakika pişirin.",
+      "Frittatayı taze roka ile servis edin."
+    ]
+  },
+  {
+    "id": "rec_9849",
+    "title": "Airfryerda fesleğenli ve ciabatta ekmekli domatesli mozzarellalı fırın yumurta",
+    "ingredients": [
+      "Yumurta",
+      "Çeri domates",
+      "Mozzarella",
+      "Zeytin",
+      "Taze soğan",
+      "Ciabatta ekmeği",
+      "Zeytinyağı",
+      "Fesleğen",
+      "Tuz, karabiber, kekik"
+    ],
+    "instructions": [
+      "Çeri domatesleri ve zeytinleri ikiye bölün, taze soğanı halka doğrayın ve hepsini küçük, fırına dayanıklı bir kapta zeytinyağı, kekik, tuz ve karabiberle karıştırın.",
+      "Domatesleri airfryerda 180 °C'de 5 dakika közleyin.",
+      "Yumurtaları içine kırın, didiklenmiş mozzarellayı üzerine dağıtın ve airfryerda 165 °C'de 9 dakika pişirin; son 2 dakikada ciabatta dilimlerini sepette kızartın.",
+      "Taze fesleğen ile süsleyin ve kızarmış ciabatta ile servis edin."
+    ]
+  },
+  {
+    "id": "rec_9850",
+    "title": "Airfryerda skyr ve bademli çilekli vanilyalı yumurtalı ekmek",
+    "ingredients": [
+      "Tam buğday tost ekmeği",
+      "Yumurta",
+      "Süt (%1,5)",
+      "Çilek",
+      "Skyr",
+      "Badem",
+      "Akçaağaç şurubu",
+      "Vanilya, tarçın"
+    ],
+    "instructions": [
+      "Yumurtaları, sütü, vanilyayı ve tarçını yayvan bir tabakta çırpın ve tam buğday tost dilimlerini her iki yüzüyle kısa süre batırın.",
+      "Islatılmış tost dilimlerini yağlı kağıt üzerine yerleştirin ve airfryerda 180 °C'de 8 dakika altın kahverengi olana kadar pişirin, sürenin yarısında çevirin.",
+      "Çilekleri yıkayıp dilimleyin ve bademleri iri doğrayın.",
+      "Sıcak yumurtalı ekmeği skyr, çilek dilimleri, badem ve akçaağaç şurubu ile servis edin."
+    ]
+  },
+  {
+    "id": "rec_9851",
+    "title": "Airfryerda krem peynirli, domatesli ve rokalı fırınlanmış tam buğday bagel",
+    "ingredients": [
+      "Tam buğday bagel",
+      "Krem peynir (light)",
+      "Domates",
+      "Mozzarella",
+      "Roka",
+      "Kabak çekirdeği",
+      "Tuz, karabiber, kekik"
+    ],
+    "instructions": [
+      "Bageli yatay olarak ikiye bölün ve her iki yarısına krem peyniri eşit şekilde sürün.",
+      "Domatesi dilimleyin, bagel yarımlarının üzerine dizin, kekik, tuz ve karabiber serpin ve mozzarella koyun.",
+      "Bagel yarımlarını airfryerda 180 °C'de 7 dakika çıtırlaşana kadar pişirin.",
+      "Üzerine taze roka ve kabak çekirdeği ekleyip hemen servis edin."
+    ]
+  },
+  {
+    "id": "rec_9852",
+    "title": "Airfryerda skyr, yaban mersini ve bademli tarçınlı elmalı brioche tost",
+    "ingredients": [
+      "Brioche",
+      "Elma",
+      "Yaban mersini",
+      "Skyr",
+      "Badem",
+      "Akçaağaç şurubu",
+      "Tarçın"
+    ],
+    "instructions": [
+      "Elmayı yıkayın, çekirdeklerini çıkarın ve ince dilimleyin; bademleri iri kıyın.",
+      "Brioche dilimlerine skyrın üçte ikisini sürün, elma dilimleri ile yaban mersinlerini üzerine dizin ve tarçın serpin.",
+      "Airfryerda 175 °C'de 8 dakika altın kahverengi olana kadar pişirin, son 2 dakikada bademleri üzerine serpin.",
+      "Kalan skyr ve akçaağaç şurubu gezdirerek servis edin."
+    ]
+  },
+  {
+    "id": "rec_9853",
+    "title": "Airfryerda avokadolu, göz yumurtalı ve turplu ekşi mayalı ekmek",
+    "ingredients": [
+      "Ekşi mayalı ekmek",
+      "Avokado",
+      "Yumurta",
+      "Turp",
+      "Zeytinyağı",
+      "Frenk soğanı",
+      "Tuz, karabiber, pul biber"
+    ],
+    "instructions": [
+      "Küçük, fırına dayanıklı bir kabı zeytinyağı ile yağlayın, yumurtaları dikkatlice içine kırın ve tuz ile karabiber serpin.",
+      "Yumurtaları airfryerda 165 °C'de 7 dakika pişirin; son 3 dakikada ekşi mayalı ekmeği sepette yanında çıtırlaştırın.",
+      "Avokado etini çatalla ezip tuzla tatlandırın; turpları ince dilimleyin.",
+      "Kızarmış ekşi mayalı ekmeğe avokado sürün, yumurtaları üzerine yerleştirin ve turp dilimleri, frenk soğanı ve pul biber serpin."
+    ]
+  },
+  {
+    "id": "rec_9854",
+    "title": "Airfryerda yumurtalı, ıspanaklı ve mozzarellalı çıtır İngiliz muffini",
+    "ingredients": [
+      "İngiliz muffini",
+      "Yumurta",
+      "Ispanak",
+      "Mozzarella",
+      "Çeri domates",
+      "Kanola yağı",
+      "Tuz, karabiber"
+    ],
+    "instructions": [
+      "Ispanağı iri doğrayın, yumurta, tuz ve karabiberle çırpıp kanola yağı ile yağlanmış küçük, fırına dayanıklı bir kaba dökün.",
+      "Airfryerda 165 °C'de 8 dakika katılaşana kadar pişirin; İngiliz muffinini yatay olarak ikiye bölün.",
+      "Pişen ıspanaklı yumurtayı muffin yarısının üzerine koyun, mozzarella ekleyin ve her iki yarıyı airfryerda 180 °C'de 3 dakika çıtırlaşana kadar pişirin.",
+      "İngiliz muffinini kapatın ve ikiye bölünmüş çeri domateslerle servis edin."
+    ]
+  },
+  {
+    "id": "rec_9855",
+    "title": "Airfryerda armutlu, keçi peynirli, kuzu marullu ve pekan cevizli fırınlanmış çavdar ekmeği",
+    "ingredients": [
+      "Çavdar ekmeği",
+      "Armut",
+      "Keçi peyniri",
+      "Pekan cevizi",
+      "Kuzu marulu",
+      "Akçaağaç şurubu",
+      "Karabiber"
+    ],
+    "instructions": [
+      "Armudu yıkayın, çekirdeklerini çıkarın ve ince dilimleyin; pekan cevizlerini iri kıyın.",
+      "Çavdar ekmeği dilimlerinin üzerine armut dilimleri ve keçi peyniri yerleştirin, karabiber serpin.",
+      "Keçi peyniri yumuşayıp hafifçe kızarana kadar airfryerda 180 °C'de 7 dakika pişirin; son 2 dakikada pekan cevizlerini ekleyin.",
+      "Üzerine taze kuzu marulu koyun, akçaağaç şurubu gezdirip sıcak servis edin."
+    ]
+  },
+  {
+    "id": "rec_9856",
+    "title": "Airfryerda nohutlu ve maydanozlu vegan humuslu biberli tost",
+    "ingredients": [
+      "Tam buğday ekmeği",
+      "Humus",
+      "Haşlanmış nohut",
+      "Dolmalık biber",
+      "Zeytinyağı",
+      "Maydanoz",
+      "Kimyon, kırmızı toz biber, tuz"
+    ],
+    "instructions": [
+      "Biberi ince şeritler halinde doğrayın ve süzülmüş nohut, zeytinyağı, kimyon, kırmızı toz biber ve tuzla karıştırın.",
+      "Nohut ve biberi airfryerda 190 °C'de 8 dakika çıtırlaşana kadar közleyin; son 3 dakikada tam buğday ekmeğini sepette kızartın.",
+      "Kızarmış tam buğday ekmeğine bolca humus sürün.",
+      "Çıtır nohutları ve biber şeritlerini üzerine dağıtın ve kıyılmış maydanoz serpin."
+    ]
+  },
+  {
+    "id": "rec_9857",
+    "title": "Airfryerda yoğurtlu yaban mersinli dinkelli kuark çörekleri",
+    "ingredients": [
+      "Dinkel unu",
+      "Yağsız kuark",
+      "Yaban mersini",
+      "Yoğurt (%3,5)",
+      "Ay çekirdeği içi",
+      "Limon suyu",
+      "Kanola yağı",
+      "Akçaağaç şurubu",
+      "Kabartma tozu, vanilya"
+    ],
+    "instructions": [
+      "Dinkel unu, yağsız kuark, kanola yağı, limon suyu, akçaağaç şurubu, ay çekirdeği, vanilya ve yarım çay kaşığı kabartma tozunu pürüzsüz bir hamur olana kadar yoğurun.",
+      "Yaban mersinlerinin yarısını nazikçe hamura katın ve hamurdan iki yuvarlak çörek şekillendirin.",
+      "Çörekleri yağlı kağıt üzerinde airfryerda 170 °C'de 13 dakika altın kahverengi olana kadar pişirin.",
+      "Sıcak olarak yoğurt ve kalan yaban mersinleri ile servis edin."
+    ]
+  },
+  {
+    "id": "rec_9858",
+    "title": "Airfryerda hellim, domates ve salatalık dolgulu tam buğday pidesi",
+    "ingredients": [
+      "Tam buğday pidesi",
+      "Hellim peyniri",
+      "Domates",
+      "Salatalık",
+      "Yoğurt (%3,5)",
+      "Nane",
+      "Tuz, karabiber, kekik"
+    ],
+    "instructions": [
+      "Hellim peynirini dilimleyin, kekik serpin ve airfryerda 190 °C'de 7 dakika altın kahverengi olana kadar kızartın, sürenin yarısında çevirin.",
+      "Son 2 dakikada tam buğday pidesini ısınıp hafifçe çıtırlaşması için airfryera koyun.",
+      "Domates ve salatalığı dilimleyin, yoğurdu kıyılmış nane, tuz ve karabiberle karıştırın.",
+      "Sıcak pideyi açın, naneli yoğurdu sürün ve hellim, domates ve salatalıkla doldurun."
+    ]
+  },
+  {
+    "id": "rec_9859",
+    "title": "Airfryerda süzme peynirli, incirli ve antep fıstıklı kızarmış pumpernickel ekmeği",
+    "ingredients": [
+      "Pumpernickel ekmeği",
+      "Süzme peynir",
+      "İncir",
+      "Antep fıstığı",
+      "Bal",
+      "Tarçın"
+    ],
+    "instructions": [
+      "Pumpernickel ekmek dilimlerini airfryerda 180 °C'de 4 dakika çıtırlaşana kadar kızartın.",
+      "İncirleri yıkayıp dilimleyin; antep fıstıklarını iri doğrayın.",
+      "Kızarmış pumpernickel ekmeğine bolca süzme peynir sürün ve incir dilimlerini yerleştirin.",
+      "Doğranmış antep fıstığı, tarçın ve bal ile tamamlayıp hemen servis edin."
+    ]
+  },
+  {
+    "id": "rec_9860",
+    "title": "Airfryerda badem ve ballı fırınlanmış orman meyveli kuark tatlısı",
+    "ingredients": [
+      "Yağsız kuark",
+      "Yumurta",
+      "Karışık orman meyveleri",
+      "Yulaf kepeği",
+      "Limon suyu",
+      "Badem",
+      "Bal",
+      "Vanilya, kabartma tozu"
+    ],
+    "instructions": [
+      "Yağsız kuark, yumurta, yulaf kepeği, limon suyu, bal, vanilya ve bir tutam kabartma tozunu bir kapta pürüzsüz olana kadar karıştırın.",
+      "Orman meyvelerinin yarısını karışıma ekleyin ve küçük, fırına dayanıklı bir kaba dökün.",
+      "Kalan meyveleri ve bademleri üzerine serpin ve airfryerda 165 °C'de 18 dakika altın rengini alana kadar pişirin.",
+      "Kuark tatlısını kısa süre soğutun ve sıcak servis edin."
+    ]
+  },
+  {
+    "id": "rec_9861",
+    "title": "Airfryerda skyr ve akçaağaç şuruplu elmalı tarçınlı pankek topları",
+    "ingredients": [
+      "Tam buğday unu",
+      "Yumurta",
+      "Yayık ayranı",
+      "Chia tohumu",
+      "Elma",
+      "Skyr",
+      "Akçaağaç şurubu",
+      "Tarçın, kabartma tozu"
+    ],
+    "instructions": [
+      "Elmayı yıkayın, çekirdeklerini çıkarın ve çok ince küpler halinde doğrayın.",
+      "Tam buğday unu, yumurta, yayık ayranı, chia tohumu, tarçın ve yarım çay kaşığı kabartma tozunu koyu bir hamur olana kadar çırpın ve elma küplerini ekleyin.",
+      "Hamuru küçük silikon muffin kaplarına paylaştırın ve airfryerda 170 °C'de 11 dakika altın kahverengi olana kadar pişirin.",
+      "Pankek toplarını sıcak olarak skyr ve akçaağaç şurubu ile servis edin."
+    ]
+  },
+  {
+    "id": "rec_9862",
+    "title": "Airfryerda ahududu ve antep fıstıklı fırınlanmış limonlu ricotta tatlısı",
+    "ingredients": [
+      "Ricotta",
+      "Yumurta",
+      "Yulaf ezmesi",
+      "Ahududu",
+      "Antep fıstığı",
+      "Limon suyu",
+      "Bal",
+      "Vanilya"
+    ],
+    "instructions": [
+      "Ricotta, yumurta, yulaf ezmesi, limon suyu, bal ve vanilyayı pürüzsüz olana kadar karıştırın.",
+      "Karışımı küçük, fırına dayanıklı bir kaba dökün ve ahududuları hafifçe içine bastırın.",
+      "Kenarları hafifçe kızarıp ortası katılaşana kadar airfryerda 165 °C'de 18 dakika pişirin.",
+      "Üzerine iri kıyılmış antep fıstığı serpin ve ılık servis edin."
+    ]
+  },
+  {
+    "id": "rec_9863",
+    "title": "Airfryerda çilek ve yoğurtlu süzme peynirli yulaf kurabiyeleri",
+    "ingredients": [
+      "Süzme peynir",
+      "Yulaf ezmesi",
+      "Yumurta",
+      "Çilek",
+      "Yoğurt (%3,5)",
+      "Bal",
+      "Tarçın, kabartma tozu"
+    ],
+    "instructions": [
+      "Süzme peynir, yulaf ezmesi, yumurta, bal, tarçın ve bir tutam kabartma tozunu iyice karıştırıp 5 dakika dinlendirin.",
+      "Karışımdan yağlı kağıt üzerinde 5 yassı yuvarlak parça yapın ve airfryerda 175 °C'de 11 dakika pişirin, sürenin yarısında çevirin.",
+      "Çilekleri yıkayın, saplarını ayıklayın ve dörde bölün.",
+      "Sıcak yulaf parçalarını yoğurt ve çileklerle servis edin."
+    ]
+  },
+  {
+    "id": "rec_9864",
+    "title": "Airfryerda soya yoğurtlu ve pekan cevizli vegan balkabaklı yulaf kurabiyeleri",
+    "ingredients": [
+      "Bal kabağı",
+      "Yulaf ezmesi",
+      "Soya yoğurdu",
+      "Pekan cevizi",
+      "Keten tohumu",
+      "Akçaağaç şurubu",
+      "Su",
+      "Tarçın, muskat, kabartma tozu"
+    ],
+    "instructions": [
+      "Balkabağının çekirdeklerini çıkarın, küçük parçalara doğrayın ve airfryerda 185 °C'de 10 dakika yumuşayana kadar közleyin, ardından çatalla ezin.",
+      "Balkabağı püresini yulaf ezmesi, keten tohumu, su, akçaağaç şurubu, tarçın, muskat ve bir tutam kabartma tozu ile karıştırın.",
+      "Hamurdan 5 yuvarlak parça yapın, üzerlerine iri kıyılmış pekan cevizi serpin ve airfryerda 170 °C'de 10 dakika pişirin.",
+      "Sıcak olarak soya yoğurdu ile servis edin."
+    ]
+  },
+  {
+    "id": "rec_9865",
+    "title": "Airfryerda vişneli ve fındıklı fırınlanmış kakaolu irmikli kuark tatlısı",
+    "ingredients": [
+      "Yağsız kuark",
+      "Yumuşak buğday irmiği",
+      "Yumurta",
+      "Süt (%1,5)",
+      "Kakao tozu",
+      "Vişne",
+      "Fındık",
+      "Akçaağaç şurubu",
+      "Vanilya"
+    ],
+    "instructions": [
+      "Yağsız kuark, irmik, yumurta, süt, kakao tozu, akçaağaç şurubu ve vanilyayı pürüzsüz olana kadar karıştırıp 5 dakika bekletin.",
+      "Çekirdeksiz vişneleri karışıma ekleyin ve küçük, fırına dayanıklı bir kaba dökün.",
+      "Üzerine iri kıyılmış fındık serpin ve airfryerda 165 °C'de 18 dakika pişirin.",
+      "Kısa süre dinlendirin ve sıcak servis edin."
+    ]
+  },
+  {
+    "id": "rec_9866",
+    "title": "Airfryerda böğürtlen ve badem ezmeli karabuğdaylı muzlu pankekler",
+    "ingredients": [
+      "Karabuğday unu",
+      "Muz",
+      "badem içeceği",
+      "Böğürtlen",
+      "Badem ezmesi",
+      "Keten tohumu",
+      "Kabartma tozu, tarçın"
+    ],
+    "instructions": [
+      "Muzu çatalla iyice ezin ve karabuğday unu, badem içeceği, keten tohumu, tarçın ve yarım çay kaşığı kabartma tozu ile pürüzsüz bir hamur elde edene kadar karıştırın.",
+      "Yağlı kağıt üzerine dört küçük, hafif kalın pankek dökün ve airfryerda 175 °C'de 10 dakika pişirin, sürenin yarısında çevirin.",
+      "Böğürtlenleri yıkayıp süzün.",
+      "Sıcak karabuğday pankeklerini üst üste dizin, böğürtlen ve badem ezmesi ile servis edin."
+    ]
+  },
+  {
+    "id": "rec_9867",
+    "title": "Airfryerda yulaf ve fındıklı fırınlanmış şeftalili skyr tatlısı",
+    "ingredients": [
+      "Skyr",
+      "Şeftali",
+      "Yulaf ezmesi",
+      "Yumurta",
+      "Fındık",
+      "Bal",
+      "Vanilya, tarçın"
+    ],
+    "instructions": [
+      "Şeftaliyi yıkayın, çekirdeğini çıkarın ve dilimleyin; fındıkları iri doğrayın.",
+      "Skyr, yumurta, yulaf ezmesi, bal, vanilya ve tarçını karıştırıp küçük, fırına dayanıklı bir kaba doldurun.",
+      "Şeftali dilimlerini ve fındıkları üzerine yerleştirin ve airfryerda 165 °C'de 18 dakika pişirin.",
+      "Kısa süre soğutun ve sıcak servis edin."
+    ]
+  },
+  {
+    "id": "rec_9868",
+    "title": "Airfryerda soya skyr ve tarçınlı vegan elmalı nohut unlu kurabiyeler",
+    "ingredients": [
+      "Nohut unu",
+      "Elma",
+      "Yulaf içeceği",
+      "Soya skyr",
+      "Ay çekirdeği içi",
+      "Akçaağaç şurubu",
+      "Tarçın, kabartma tozu"
+    ],
+    "instructions": [
+      "Elmayı yıkayın, çekirdeklerini çıkarın ve iri rendeleyin.",
+      "Nohut unu, yulaf içeceği, akçaağaç şurubu, tarçın ve yarım çay kaşığı kabartma tozunu pürüzsüz olana kadar çırpın, rendelenmiş elma ve ay çekirdeklerini ekleyin.",
+      "Yağlı kağıt üzerine 5 yuvarlak parça dökün ve airfryerda 175 °C'de 11 dakika altın kahverengi olana kadar pişirin, sürenin yarısında çevirin.",
+      "Sıcak olarak soya skyr ve biraz tarçın ile servis edin."
+    ]
+  },
+  {
+    "id": "rec_9869",
+    "title": "Airfryerda pekan cevizli ve yoğurtlu havuçlu portakallı dinkelli muffinler",
+    "ingredients": [
+      "Dinkel unu",
+      "Havuç",
+      "Portakal",
+      "Yumurta",
+      "Yoğurt (%3,5)",
+      "Pekan cevizi",
+      "Kanola yağı",
+      "Bal",
+      "Tarçın, kabartma tozu"
+    ],
+    "instructions": [
+      "Havucu soyup ince rendeleyin, portakalı soyup küçük küpler halinde doğrayın ve pekan cevizlerini iri kıyın.",
+      "Dinkel unu, yumurta, yoğurdun yarısı, kanola yağı, bal, tarçın ve yarım çay kaşığı kabartma tozunu karıştırın, ardından rendelenmiş havuç, portakal küpleri ve pekan cevizlerini ekleyin.",
+      "Karışımı üç silikon muffin kabına paylaştırın ve airfryerda 170 °C'de 14 dakika altın kahverengi olana kadar pişirin.",
+      "Sıcak muffinleri kalan yoğurt ile servis edin."
+    ]
+  },
+  {
+    "id": "rec_9870",
+    "title": "Airfryerda füme somonlu, krem peynirli ve dereotlu çıtır patates mücveri",
+    "ingredients": [
+      "Patates",
+      "Füme somon",
+      "Krem peynir (light)",
+      "Salatalık",
+      "Kanola yağı",
+      "Dereotu",
+      "Tuz, karabiber"
+    ],
+    "instructions": [
+      "Patatesleri soyup iri rendeleyin, fazla suyunu elinizle iyice sıkın ve kanola yağı, tuz ve karabiberle karıştırın.",
+      "Rendelenmiş patateslerden yağlı kağıt üzerinde iki yassı mücver yapın ve airfryerda 190 °C'de 15 dakika altın kahverengi ve çıtır olana kadar pişirin, sürenin yarısında çevirin.",
+      "Salatalığı ince dilimleyin ve dereotunu ince kıyın.",
+      "Çıtır patates mücverlerine krem peynir sürün, füme somon, salatalık dilimleri ve dereotu ekleyip hemen servis edin."
+    ]
+  },
+  {
+    "id": "rec_9871",
+    "title": "Airfryerda çırpılmış yumurtalı, hindi fümeli, biberli ve ıspanaklı kahvaltı dürümü",
+    "ingredients": [
+      "Tam buğday lavaş",
+      "Yumurta",
+      "Hindi füme dilim",
+      "Dolmalık biber",
+      "Ispanak",
+      "Az yağlı peynir",
+      "Kanola yağı",
+      "Tuz, karabiber"
+    ],
+    "instructions": [
+      "Biberi ince doğrayın, ıspanağı iri kıyın ve hindi dilimlerini şeritler halinde kesin.",
+      "Yumurtaları tuz ve karabiberle çırpın, biber ve ıspanakla birlikte kanola yağıyla yağlanmış küçük bir kaba koyun ve airfryerda 165 °C'de 7 dakika, bir kez karıştırarak pişirin.",
+      "Çırpılmış yumurta, hindi şeritleri ve rendelenmiş peyniri tam buğday lavaşına yayın, kenarlarını katlayıp sıkıca sarın.",
+      "Dürümü airfryerda 185 °C'de 4 dakika çıtırlaşana kadar kızartın, ikiye bölün ve sıcak servis edin."
+    ]
+  },
+  {
+    "id": "rec_9872",
+    "title": "Airfryerda tam buğday ekmeği, salatalık ve yaban turplu kuark ile fırınlanmış uskumru",
+    "ingredients": [
+      "Füme uskumru",
+      "Tam buğday ekmeği",
+      "Yağsız kuark",
+      "Salatalık",
+      "Yaban turpu",
+      "Limon suyu",
+      "Frenk soğanı",
+      "Tuz, karabiber"
+    ],
+    "instructions": [
+      "Füme uskumruyu airfryerda 180 °C'de 5 dakika ısınıp hafifçe çıtırlaşana kadar pişirin; son 3 dakikada tam buğday ekmeğini sepette yanında kızartın.",
+      "Yağsız kuarkı yaban turpu, limon suyu, tuz, karabiber ve doğranmış frenk soğanı ile pürüzsüz olana kadar karıştırın.",
+      "Salatalığı ince dilimleyin.",
+      "Kızarmış tam buğday ekmeğine yaban turplu kuark sürün ve sıcak uskumru ile salatalık dilimleri eşliğinde servis edin."
+    ]
+  },
+  {
+    "id": "rec_9873",
+    "title": "Airfryerda domatesli ve avokadolu vegan nohutlu ıspanaklı kahvaltı tavası",
+    "ingredients": [
+      "Haşlanmış nohut",
+      "Ispanak",
+      "Çeri domates",
+      "Avokado",
+      "Tam buğday ekmeği",
+      "Zeytinyağı",
+      "Zerdeçal, kimyon, tuz, karabiber"
+    ],
+    "instructions": [
+      "Süzülmüş nohutları ve ikiye bölünmüş çeri domatesleri küçük, fırına dayanıklı bir kapta zeytinyağı, zerdeçal, kimyon, tuz ve karabiberle karıştırın.",
+      "Airfryerda 185 °C'de 8 dakika közleyin, ardından iri doğranmış ıspanağı karıştırıp 2 dakika daha pişirin; son 2 dakikada tam buğday ekmeğini de kızartın.",
+      "Avokadoyu dilimleyin.",
+      "Sıcak nohutlu ıspanaklı yemeği avokado dilimleri ve kızarmış tam buğday ekmeği ile servis edin."
+    ]
+  },
+  {
+    "id": "rec_9874",
+    "title": "Airfryerda süzme peynirli ve frenk soğanlı fırınlanmış tatlı patates dilimleri üzerinde füme alabalık",
+    "ingredients": [
+      "Tatlı patates",
+      "Füme alabalık",
+      "Süzme peynir",
+      "Kanola yağı",
+      "Frenk soğanı",
+      "Limon suyu",
+      "Tuz, karabiber"
+    ],
+    "instructions": [
+      "Tatlı patatesi soyun, uzunlamasına yaklaşık 1 cm kalınlığında dilimleyin ve kanola yağı, tuz ve karabiber sürün.",
+      "Tatlı patates dilimlerini airfryerda 190 °C'de 12 dakika yumuşayıp hafifçe çıtırlaşana kadar pişirin, sürenin yarısında çevirin.",
+      "Süzme peyniri limon suyu, karabiber ve doğranmış frenk soğanı ile karıştırın.",
+      "Sıcak tatlı patates dilimlerine süzme peyniri sürün, üzerine füme alabalığı didikleyip servis edin."
+    ]
+  },
+  {
+    "id": "rec_9875",
+    "title": "Airfryerda domates ve yoğurtlu tavuklu sebzeli kahvaltı quesadillası",
+    "ingredients": [
+      "Tam buğday lavaş",
+      "Tavuk göğsü füme dilimleri",
+      "Domates",
+      "Taze soğan",
+      "Çedar peyniri",
+      "Yoğurt (%3,5)",
+      "Toz biber, karabiber"
+    ],
+    "instructions": [
+      "Domatesi küçük küpler halinde doğrayın, taze soğanı halka halka kesin ve tavuk dilimlerini şeritler halinde doğrayın.",
+      "Tam buğday lavaşının yarısına tavuk şeritleri, domates, taze soğan, rendelenmiş çedar, kırmızı toz biber ve karabiber yerleştirin.",
+      "Lavaşı ikiye katlayın ve airfryerda 185 °C'de 6 dakika çıtırlaşana kadar pişirin, sürenin yarısında dikkatlice çevirin.",
+      "Quesadillayı üçgen dilimlere kesin ve yanında yoğurt ile servis edin."
+    ]
+  },
+  {
+    "id": "rec_9876",
+    "title": "Airfryerda biberli, pırasalı ve maydanozlu vegan tempehli patates kavurması",
+    "ingredients": [
+      "Patates",
+      "Tempeh",
+      "Dolmalık biber",
+      "Pırasa",
+      "Zeytinyağı",
+      "Maydanoz",
+      "Toz biber, kimyon, tuz, karabiber"
+    ],
+    "instructions": [
+      "Patatesleri ve tempehi küçük küpler halinde doğrayın, biberi küp kesin ve pırasayı ince halkalar halinde dilimleyin.",
+      "Hepsini bir kapta zeytinyağı, toz biber, kimyon, tuz ve karabiberle iyice harmanlayın.",
+      "Karışımı airfryerda 190 °C'de 15 dakika çıtırlaşana kadar kızartın, pişirme sırasında iki kez iyice sallayın.",
+      "Tabağa alın ve üzerine kıyılmış maydanoz serpin."
+    ]
+  },
+  {
+    "id": "rec_9877",
+    "title": "Airfryerda otlu kuark ve yumurtalı çıtır kabaklı havuçlu mücver",
+    "ingredients": [
+      "Kabak",
+      "Havuç",
+      "Yumurta",
+      "Yulaf ezmesi",
+      "Yağsız kuark",
+      "Kanola yağı",
+      "Frenk soğanı",
+      "Tuz, karabiber, muskat"
+    ],
+    "instructions": [
+      "Kabağı ve havucu iri rendeleyin, suyunu iyice sıkın ve bir yumurta, yulaf ezmesi, tuz, karabiber ve muskatla karıştırın.",
+      "Karışımdan yağlı kağıt üzerinde 4 yassı mücver yapın, incecik kanola yağı sürün ve airfryerda 185 °C'de 13 dakika altın kahverengi olana kadar pişirin, sürenin yarısında çevirin.",
+      "İkinci yumurtayı yağlanmış küçük bir kapta son 7 dakikada airfryerda yanında pişirin.",
+      "Yağsız kuarkı doğranmış frenk soğanı, tuz ve karabiberle karıştırıp mücverler ve yumurta ile servis edin."
+    ]
+  },
+  {
+    "id": "rec_9878",
+    "title": "Airfryerda çeri domatesli ve limonlu karidesli avokadolu kahvaltı tostu",
+    "ingredients": [
+      "Karides",
+      "Tam buğday ekmeği",
+      "Avokado",
+      "Çeri domates",
+      "Zeytinyağı",
+      "Limon suyu",
+      "Maydanoz",
+      "Sarımsak tozu, tuz, karabiber"
+    ],
+    "instructions": [
+      "Karidesleri ve ikiye bölünmüş çeri domatesleri zeytinyağı, sarımsak tozu, tuz ve karabiberle karıştırın.",
+      "Karides ve domatesleri airfryerda 185 °C'de 6 dakika pişirin; son 3 dakikada tam buğday ekmeğini sepette kızartın.",
+      "Avokado etini limon suyu, tuz ve karabiberle ezip kızarmış tam buğday ekmeğine sürün.",
+      "Sıcak karidesleri ve çeri domatesleri üzerine yerleştirin, maydanoz serpip servis edin."
+    ]
+  },
+  {
+    "id": "rec_9879",
+    "title": "Airfryerda mantarlı ve ekşi mayalı ekmekli vegan beyaz fasulyeli domatesli kahvaltı",
+    "ingredients": [
+      "Haşlanmış beyaz fasulye",
+      "Kültür mantarı",
+      "Domates püresi",
+      "Ekşi mayalı ekmek",
+      "Zeytinyağı",
+      "Maydanoz",
+      "Kekik, sarımsak tozu, tuz, karabiber"
+    ],
+    "instructions": [
+      "Mantarları dilimleyin ve küçük, fırına dayanıklı bir kapta süzülmüş beyaz fasulye, domates püresi, zeytinyağı, kekik, sarımsak tozu, tuz ve karabiberle karıştırın.",
+      "Fasulye ve mantar karışımını airfryerda 185 °C'de 10 dakika sıcak ve kıvamlı olana kadar pişirin.",
+      "Son 3 dakikada ekşi mayalı ekmeği kabın yanında airfryerda çıtırlaşana kadar kızartın.",
+      "Üzerine kıyılmış maydanoz serpin ve kızarmış ekşi mayalı ekmek ile servis edin."
+    ]
   }
 ]
