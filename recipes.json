@@ -755740,5 +755740,3136 @@
     "appliances": [
       "toaster"
     ]
+  },
+  {
+    "id": "rec_10330",
+    "title": "Vollkorntoast mit Kräuter-Skyr, gelber Paprika und Gartenkresse",
+    "calories": 200,
+    "protein": 14,
+    "carbs": 29,
+    "fiber": 5,
+    "fat": 2,
+    "servingSizeGrams": 200,
+    "prepTimeMinutes": 7,
+    "suitableMealTypes": [
+      "breakfast",
+      "snack"
+    ],
+    "timeOfDay": [
+      "morning",
+      "afternoon"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10330_p038_toaster_lt_vollkorn_skyr_paprika_kresse.jpg",
+    "ingredients": [
+      {
+        "name": "Vollkorntoast",
+        "amount": "55 g"
+      },
+      {
+        "name": "Skyr",
+        "amount": "65 g"
+      },
+      {
+        "name": "Gelbe Paprika",
+        "amount": "65 g"
+      },
+      {
+        "name": "Gartenkresse",
+        "amount": "10 g"
+      },
+      {
+        "name": "Schnittlauch",
+        "amount": "6 g"
+      },
+      {
+        "name": "Salz & Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Den Vollkorntoast im Toaster knusprig und goldbraun rösten.",
+      "Schnittlauch in feine Röllchen schneiden und mit Skyr, Salz und Pfeffer glatt rühren; gelbe Paprika waschen und fein würfeln.",
+      "Den warmen Toast mit dem Kräuter-Skyr bestreichen und mit gelben Paprikawürfeln sowie frischer Gartenkresse bestreuen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "kalorienarm"
+    ],
+    "allergens": [
+      "gluten",
+      "milch"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_10331",
+    "title": "Roggenbrot-Toast mit Hüttenkäse, Gurke, Dill und Frühlingszwiebel",
+    "calories": 180,
+    "protein": 14,
+    "carbs": 27,
+    "fiber": 4,
+    "fat": 2,
+    "servingSizeGrams": 215,
+    "prepTimeMinutes": 7,
+    "suitableMealTypes": [
+      "breakfast",
+      "snack"
+    ],
+    "timeOfDay": [
+      "morning",
+      "afternoon"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10331_p038_toaster_lt_roggen_huettenkaese_gurke_dill.jpg",
+    "ingredients": [
+      {
+        "name": "Roggenbrot",
+        "amount": "55 g"
+      },
+      {
+        "name": "Hüttenkäse",
+        "amount": "75 g"
+      },
+      {
+        "name": "Salatgurke",
+        "amount": "65 g"
+      },
+      {
+        "name": "Frühlingszwiebel",
+        "amount": "15 g"
+      },
+      {
+        "name": "Dill",
+        "amount": "6 g"
+      },
+      {
+        "name": "Salz & Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Das Roggenbrot im Toaster knusprig rösten.",
+      "Salatgurke waschen und in dünne Scheiben hobeln, Frühlingszwiebel in feine Ringe schneiden und Dill fein hacken.",
+      "Das warme Roggenbrot mit Hüttenkäse bestreichen, mit Gurkenscheiben und Frühlingszwiebeln belegen und mit Dill, Salz und Pfeffer abrunden."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "kalorienarm"
+    ],
+    "allergens": [
+      "gluten",
+      "milch"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_10332",
+    "title": "Dinkel-Sauerteigtoast mit Frischkäse, Roter Bete, Walnüssen und Rucola",
+    "calories": 250,
+    "protein": 11,
+    "carbs": 31,
+    "fiber": 5,
+    "fat": 8,
+    "servingSizeGrams": 180,
+    "prepTimeMinutes": 8,
+    "suitableMealTypes": [
+      "breakfast",
+      "snack"
+    ],
+    "timeOfDay": [
+      "morning",
+      "afternoon"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10332_p038_toaster_lt_dinkel_frischkaese_rotebete_walnuss.jpg",
+    "ingredients": [
+      {
+        "name": "Dinkel-Sauerteigbrot",
+        "amount": "55 g"
+      },
+      {
+        "name": "Frischkäse light",
+        "amount": "35 g"
+      },
+      {
+        "name": "Rote Bete (vorgegart)",
+        "amount": "60 g"
+      },
+      {
+        "name": "Walnüsse",
+        "amount": "8 g"
+      },
+      {
+        "name": "Rucola",
+        "amount": "20 g"
+      },
+      {
+        "name": "Salz & Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Das Dinkel-Sauerteigbrot im Toaster goldbraun und knusprig rösten.",
+      "Die vorgegarte Rote Bete in sehr dünne Scheiben schneiden, Walnüsse grob hacken und Rucola waschen sowie trocken schütteln.",
+      "Den warmen Toast mit Frischkäse light bestreichen, mit Rucola und Roter Bete belegen, Walnüsse darüberstreuen und mit Salz und Pfeffer würzen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "kalorienarm"
+    ],
+    "allergens": [
+      "gluten",
+      "milch",
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_10333",
+    "title": "Vollkornbrot-Toast mit Karotten-Quark, Schnittlauch und Sonnenblumenkernen",
+    "calories": 220,
+    "protein": 14,
+    "carbs": 28,
+    "fiber": 6,
+    "fat": 5,
+    "servingSizeGrams": 190,
+    "prepTimeMinutes": 8,
+    "suitableMealTypes": [
+      "breakfast",
+      "snack"
+    ],
+    "timeOfDay": [
+      "morning",
+      "afternoon"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10333_p038_toaster_lt_vollkornbrot_quark_karotte_kerne.jpg",
+    "ingredients": [
+      {
+        "name": "Vollkornbrot",
+        "amount": "55 g"
+      },
+      {
+        "name": "Magerquark",
+        "amount": "65 g"
+      },
+      {
+        "name": "Karotte",
+        "amount": "55 g"
+      },
+      {
+        "name": "Sonnenblumenkerne",
+        "amount": "8 g"
+      },
+      {
+        "name": "Schnittlauch",
+        "amount": "6 g"
+      },
+      {
+        "name": "Salz & Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Das Vollkornbrot im Toaster knusprig rösten.",
+      "Karotte schälen und fein raspeln, Schnittlauch in feine Röllchen schneiden und beides mit Magerquark, Salz und Pfeffer verrühren.",
+      "Den Karotten-Quark auf das warme Vollkornbrot streichen und mit Sonnenblumenkernen bestreut servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "kalorienarm"
+    ],
+    "allergens": [
+      "gluten",
+      "milch"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_10334",
+    "title": "Glutenfreier Toast mit Ziegenfrischkäse, Kirschtomaten, Basilikum und Balsamico",
+    "calories": 245,
+    "protein": 9,
+    "carbs": 26,
+    "fiber": 4,
+    "fat": 11,
+    "servingSizeGrams": 185,
+    "prepTimeMinutes": 7,
+    "suitableMealTypes": [
+      "breakfast",
+      "snack"
+    ],
+    "timeOfDay": [
+      "morning",
+      "afternoon"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10334_p038_toaster_lt_gf_ziegenkaese_tomate_basilikum.jpg",
+    "ingredients": [
+      {
+        "name": "Glutenfreies Toastbrot",
+        "amount": "55 g"
+      },
+      {
+        "name": "Ziegenfrischkäse",
+        "amount": "35 g"
+      },
+      {
+        "name": "Kirschtomaten",
+        "amount": "80 g"
+      },
+      {
+        "name": "Basilikum",
+        "amount": "8 g"
+      },
+      {
+        "name": "Balsamico",
+        "amount": "5 ml"
+      },
+      {
+        "name": "Salz & Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Das glutenfreie Toastbrot im Toaster goldbraun und knusprig rösten.",
+      "Kirschtomaten waschen und halbieren, frische Basilikumblätter abzupfen.",
+      "Den warmen Toast mit Ziegenfrischkäse bestreichen, mit halbierten Kirschtomaten und Basilikum belegen, mit Balsamico beträufeln und mit Salz und Pfeffer würzen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "glutenfrei",
+      "kalorienarm"
+    ],
+    "allergens": [
+      "milch",
+      "sulfite"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_10335",
+    "title": "Vollkorn-Pita-Toast mit Feta-Joghurt-Creme, Gurke und schwarzen Oliven",
+    "calories": 250,
+    "protein": 15,
+    "carbs": 29,
+    "fiber": 4,
+    "fat": 8,
+    "servingSizeGrams": 200,
+    "prepTimeMinutes": 8,
+    "suitableMealTypes": [
+      "breakfast",
+      "snack"
+    ],
+    "timeOfDay": [
+      "morning",
+      "afternoon"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10335_p038_toaster_lt_pita_feta_gurke_oliven.jpg",
+    "ingredients": [
+      {
+        "name": "Vollkorn-Pita",
+        "amount": "55 g"
+      },
+      {
+        "name": "Feta light",
+        "amount": "35 g"
+      },
+      {
+        "name": "Naturjoghurt (1,5 %)",
+        "amount": "35 g"
+      },
+      {
+        "name": "Salatgurke",
+        "amount": "60 g"
+      },
+      {
+        "name": "Schwarze Oliven",
+        "amount": "15 g"
+      },
+      {
+        "name": "Oregano",
+        "amount": "nach Geschmack"
+      },
+      {
+        "name": "Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Die Vollkorn-Pita im Toaster knusprig rösten.",
+      "Feta light mit einer Gabel zerdrücken und mit Naturjoghurt, Oregano und Pfeffer cremig rühren; Gurke würfeln und Oliven in Ringe schneiden.",
+      "Die warme Pita mit der Feta-Joghurt-Creme bestreichen und mit Gurkenwürfeln sowie schwarzen Olivenringen belegen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "kalorienarm"
+    ],
+    "allergens": [
+      "gluten",
+      "milch"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_10336",
+    "title": "Sauerteigtoast mit Ricotta, Fenchel, Orangenfilets und schwarzem Pfeffer",
+    "calories": 245,
+    "protein": 11,
+    "carbs": 35,
+    "fiber": 5,
+    "fat": 6,
+    "servingSizeGrams": 230,
+    "prepTimeMinutes": 9,
+    "suitableMealTypes": [
+      "breakfast",
+      "snack"
+    ],
+    "timeOfDay": [
+      "morning",
+      "afternoon"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10336_p038_toaster_lt_sauerteig_ricotta_fenchel_orange.jpg",
+    "ingredients": [
+      {
+        "name": "Sauerteigbrot",
+        "amount": "55 g"
+      },
+      {
+        "name": "Ricotta",
+        "amount": "50 g"
+      },
+      {
+        "name": "Fenchel",
+        "amount": "55 g"
+      },
+      {
+        "name": "Orange",
+        "amount": "70 g"
+      },
+      {
+        "name": "Salz & Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Das Sauerteigbrot im Toaster goldbraun und knusprig rösten.",
+      "Fenchel waschen, das Fenchelgrün beiseitelegen und die Knolle hauchdünn hobeln; Orange schälen und die Filets aus den Trennhäuten schneiden.",
+      "Den warmen Toast mit Ricotta bestreichen, mit Fenchelscheiben, Orangenfilets und Fenchelgrün belegen und mit Salz und frisch gemahlenem schwarzem Pfeffer würzen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "kalorienarm"
+    ],
+    "allergens": [
+      "gluten",
+      "milch"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_10337",
+    "title": "Pumpernickel-Toast mit Handkäse-Quark, roten Zwiebelringen und Kümmel",
+    "calories": 195,
+    "protein": 20,
+    "carbs": 25,
+    "fiber": 5,
+    "fat": 1,
+    "servingSizeGrams": 170,
+    "prepTimeMinutes": 8,
+    "suitableMealTypes": [
+      "breakfast",
+      "snack"
+    ],
+    "timeOfDay": [
+      "morning",
+      "afternoon"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10337_p038_toaster_lt_pumpernickel_handkaese_zwiebel.jpg",
+    "ingredients": [
+      {
+        "name": "Pumpernickel",
+        "amount": "55 g"
+      },
+      {
+        "name": "Handkäse",
+        "amount": "40 g"
+      },
+      {
+        "name": "Magerquark",
+        "amount": "50 g"
+      },
+      {
+        "name": "Rote Zwiebel",
+        "amount": "25 g"
+      },
+      {
+        "name": "Kümmel",
+        "amount": "nach Geschmack"
+      },
+      {
+        "name": "Salz & Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Die Pumpernickel-Scheiben im Toaster leicht anrösten, bis sie duften und am Rand knusprig werden.",
+      "Handkäse fein würfeln und mit Magerquark, Kümmel, Salz und Pfeffer zu einem cremigen Aufstrich verrühren; rote Zwiebel in sehr feine Ringe schneiden.",
+      "Den warmen Pumpernickel mit dem Handkäse-Quark bestreichen und mit roten Zwiebelringen sowie etwas zusätzlichem Kümmel toppen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "kalorienarm",
+      "low-gi"
+    ],
+    "allergens": [
+      "gluten",
+      "milch"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_10338",
+    "title": "Vollkorntoast mit Mozzarella light, Kirschtomaten, Rucola und Zitronenabrieb",
+    "calories": 235,
+    "protein": 15,
+    "carbs": 26,
+    "fiber": 5,
+    "fat": 7,
+    "servingSizeGrams": 200,
+    "prepTimeMinutes": 7,
+    "suitableMealTypes": [
+      "breakfast",
+      "snack"
+    ],
+    "timeOfDay": [
+      "morning",
+      "afternoon"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10338_p038_toaster_lt_vollkorn_mozzarella_tomate_rucola.jpg",
+    "ingredients": [
+      {
+        "name": "Vollkorntoast",
+        "amount": "55 g"
+      },
+      {
+        "name": "Mozzarella light",
+        "amount": "45 g"
+      },
+      {
+        "name": "Kirschtomaten",
+        "amount": "80 g"
+      },
+      {
+        "name": "Rucola",
+        "amount": "20 g"
+      },
+      {
+        "name": "Zitronenabrieb",
+        "amount": "2 g"
+      },
+      {
+        "name": "Salz & Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Den Vollkorntoast im Toaster goldbraun rösten.",
+      "Mozzarella light abtropfen lassen und in dünne Scheiben schneiden, Kirschtomaten halbieren und Rucola waschen.",
+      "Den warmen Toast mit Rucola, Mozzarellascheiben und Kirschtomaten belegen und mit frischem Zitronenabrieb, Salz und Pfeffer abrunden."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "kalorienarm",
+      "quick-win"
+    ],
+    "allergens": [
+      "gluten",
+      "milch"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_10339",
+    "title": "Dinkel-Sauerteigtoast mit Hüttenkäse, Kohlrabi und Radieschensprossen",
+    "calories": 200,
+    "protein": 15,
+    "carbs": 29,
+    "fiber": 5,
+    "fat": 2,
+    "servingSizeGrams": 210,
+    "prepTimeMinutes": 8,
+    "suitableMealTypes": [
+      "breakfast",
+      "snack"
+    ],
+    "timeOfDay": [
+      "morning",
+      "afternoon"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10339_p038_toaster_lt_dinkel_huettenkaese_kohlrabi_sprossen.jpg",
+    "ingredients": [
+      {
+        "name": "Dinkel-Sauerteigbrot",
+        "amount": "55 g"
+      },
+      {
+        "name": "Hüttenkäse",
+        "amount": "75 g"
+      },
+      {
+        "name": "Kohlrabi",
+        "amount": "60 g"
+      },
+      {
+        "name": "Radieschensprossen",
+        "amount": "15 g"
+      },
+      {
+        "name": "Schnittlauch",
+        "amount": "6 g"
+      },
+      {
+        "name": "Salz & Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Das Dinkel-Sauerteigbrot im Toaster knusprig rösten.",
+      "Kohlrabi schälen und in sehr feine Stifte schneiden, Schnittlauch in feine Röllchen schneiden.",
+      "Den warmen Toast mit Hüttenkäse bestreichen, mit Kohlrabistiften, Radieschensprossen und Schnittlauch belegen und mit Salz und Pfeffer würzen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "kalorienarm"
+    ],
+    "allergens": [
+      "gluten",
+      "milch"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_10340",
+    "title": "Vollkornbrot-Toast mit Skyr, roten Trauben, Pistazien und Minze",
+    "calories": 250,
+    "protein": 13,
+    "carbs": 37,
+    "fiber": 5,
+    "fat": 5,
+    "servingSizeGrams": 210,
+    "prepTimeMinutes": 7,
+    "suitableMealTypes": [
+      "breakfast",
+      "snack"
+    ],
+    "timeOfDay": [
+      "morning",
+      "afternoon"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10340_p038_toaster_lt_vollkornbrot_skyr_trauben_pistazien.jpg",
+    "ingredients": [
+      {
+        "name": "Vollkornbrot",
+        "amount": "55 g"
+      },
+      {
+        "name": "Skyr",
+        "amount": "65 g"
+      },
+      {
+        "name": "Rote Trauben",
+        "amount": "75 g"
+      },
+      {
+        "name": "Pistazien",
+        "amount": "8 g"
+      },
+      {
+        "name": "Zitronenabrieb",
+        "amount": "2 g"
+      },
+      {
+        "name": "Minze",
+        "amount": "4 g"
+      }
+    ],
+    "instructions": [
+      "Das Vollkornbrot im Toaster goldbraun und knusprig rösten.",
+      "Rote Trauben waschen und halbieren; Pistazien grob hacken, Minzblätter abzupfen und Skyr mit Zitronenabrieb verrühren.",
+      "Das warme Vollkornbrot mit Zitronen-Skyr bestreichen, mit halbierten Trauben belegen und mit gehackten Pistazien sowie frischer Minze bestreuen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "kalorienarm"
+    ],
+    "allergens": [
+      "gluten",
+      "milch",
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_10341",
+    "title": "Dinkel-Sauerteigtoast mit Ricotta, frischer Feige, Honig und Rosmarin",
+    "calories": 255,
+    "protein": 10,
+    "carbs": 39,
+    "fiber": 5,
+    "fat": 6,
+    "servingSizeGrams": 170,
+    "prepTimeMinutes": 7,
+    "suitableMealTypes": [
+      "breakfast",
+      "snack"
+    ],
+    "timeOfDay": [
+      "morning",
+      "afternoon"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10341_p038_toaster_lt_dinkel_ricotta_feige_honig.jpg",
+    "ingredients": [
+      {
+        "name": "Dinkel-Sauerteigbrot",
+        "amount": "55 g"
+      },
+      {
+        "name": "Ricotta",
+        "amount": "45 g"
+      },
+      {
+        "name": "Frische Feige",
+        "amount": "65 g"
+      },
+      {
+        "name": "Honig",
+        "amount": "6 g"
+      },
+      {
+        "name": "Rosmarin",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Das Dinkel-Sauerteigbrot im Toaster knusprig rösten.",
+      "Die frische Feige waschen und in feine Spalten schneiden, einige Rosmarinnadeln sehr fein hacken.",
+      "Den warmen Toast mit Ricotta bestreichen, mit Feigenspalten belegen, dünn mit Honig beträufeln und mit etwas Rosmarin bestreuen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "kalorienarm"
+    ],
+    "allergens": [
+      "gluten",
+      "milch"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_10342",
+    "title": "Vollkornbrötchen-Toast mit Zimt-Quark, Pfirsichspalten und Mandeln",
+    "calories": 255,
+    "protein": 15,
+    "carbs": 35,
+    "fiber": 6,
+    "fat": 6,
+    "servingSizeGrams": 210,
+    "prepTimeMinutes": 7,
+    "suitableMealTypes": [
+      "breakfast",
+      "snack"
+    ],
+    "timeOfDay": [
+      "morning",
+      "afternoon"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10342_p038_toaster_lt_broetchen_quark_pfirsich_mandel.jpg",
+    "ingredients": [
+      {
+        "name": "Vollkornbrötchen",
+        "amount": "55 g"
+      },
+      {
+        "name": "Magerquark",
+        "amount": "65 g"
+      },
+      {
+        "name": "Pfirsich",
+        "amount": "80 g"
+      },
+      {
+        "name": "Mandelblättchen",
+        "amount": "8 g"
+      },
+      {
+        "name": "Zimt",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Das Vollkornbrötchen halbieren und die Hälften im Toaster goldbraun rösten.",
+      "Magerquark mit Zimt glatt rühren; Pfirsich waschen, entsteinen und in dünne Spalten schneiden.",
+      "Die warmen Brötchenhälften mit Zimt-Quark bestreichen, mit Pfirsichspalten belegen und mit Mandelblättchen bestreuen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "kalorienarm"
+    ],
+    "allergens": [
+      "gluten",
+      "milch",
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_10343",
+    "title": "Glutenfreier Toast mit Vanille-Skyr, Himbeeren und Kakaonibs",
+    "calories": 235,
+    "protein": 11,
+    "carbs": 30,
+    "fiber": 10,
+    "fat": 7,
+    "servingSizeGrams": 195,
+    "prepTimeMinutes": 6,
+    "suitableMealTypes": [
+      "breakfast",
+      "snack"
+    ],
+    "timeOfDay": [
+      "morning",
+      "afternoon"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10343_p038_toaster_lt_gf_skyr_himbeeren_kakao.jpg",
+    "ingredients": [
+      {
+        "name": "Glutenfreies Toastbrot",
+        "amount": "55 g"
+      },
+      {
+        "name": "Skyr",
+        "amount": "65 g"
+      },
+      {
+        "name": "Himbeeren",
+        "amount": "70 g"
+      },
+      {
+        "name": "Kakaonibs",
+        "amount": "6 g"
+      },
+      {
+        "name": "Vanille (gemahlen)",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Das glutenfreie Toastbrot im Toaster knusprig und goldbraun rösten.",
+      "Skyr mit gemahlener Vanille glatt rühren und die Himbeeren vorsichtig verlesen.",
+      "Den warmen Toast mit Vanille-Skyr bestreichen, mit frischen Himbeeren belegen und mit Kakaonibs bestreuen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "glutenfrei",
+      "kalorienarm",
+      "ballaststoffreich"
+    ],
+    "allergens": [
+      "milch"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_10344",
+    "title": "Roggenbrot-Toast mit Frischkäse, Apfelscheiben, Zimt und Walnüssen",
+    "calories": 240,
+    "protein": 9,
+    "carbs": 33,
+    "fiber": 5,
+    "fat": 8,
+    "servingSizeGrams": 180,
+    "prepTimeMinutes": 7,
+    "suitableMealTypes": [
+      "breakfast",
+      "snack"
+    ],
+    "timeOfDay": [
+      "morning",
+      "afternoon"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10344_p038_toaster_lt_roggen_frischkaese_apfel_zimt.jpg",
+    "ingredients": [
+      {
+        "name": "Roggenbrot",
+        "amount": "55 g"
+      },
+      {
+        "name": "Frischkäse light",
+        "amount": "35 g"
+      },
+      {
+        "name": "Apfel",
+        "amount": "80 g"
+      },
+      {
+        "name": "Walnüsse",
+        "amount": "8 g"
+      },
+      {
+        "name": "Zimt",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Das Roggenbrot im Toaster knusprig rösten.",
+      "Apfel waschen, entkernen und in hauchdünne Scheiben schneiden; Walnüsse grob hacken.",
+      "Das warme Roggenbrot mit Frischkäse light bestreichen, die Apfelscheiben fächerförmig auflegen und mit Zimt sowie gehackten Walnüssen bestreuen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "kalorienarm"
+    ],
+    "allergens": [
+      "gluten",
+      "milch",
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_10345",
+    "title": "Vollkorntoast mit Hüttenkäse, Aprikosen, Ahornsirup und Thymian",
+    "calories": 235,
+    "protein": 15,
+    "carbs": 36,
+    "fiber": 5,
+    "fat": 3,
+    "servingSizeGrams": 210,
+    "prepTimeMinutes": 7,
+    "suitableMealTypes": [
+      "breakfast",
+      "snack"
+    ],
+    "timeOfDay": [
+      "morning",
+      "afternoon"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10345_p038_toaster_lt_vollkorn_huettenkaese_aprikose_thymian.jpg",
+    "ingredients": [
+      {
+        "name": "Vollkorntoast",
+        "amount": "55 g"
+      },
+      {
+        "name": "Hüttenkäse",
+        "amount": "70 g"
+      },
+      {
+        "name": "Aprikosen",
+        "amount": "80 g"
+      },
+      {
+        "name": "Ahornsirup",
+        "amount": "6 g"
+      },
+      {
+        "name": "Thymian",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Den Vollkorntoast im Toaster goldbraun rösten.",
+      "Aprikosen waschen, entsteinen und in Spalten schneiden, frische Thymianblättchen abzupfen.",
+      "Den warmen Toast mit Hüttenkäse bestreichen, mit Aprikosenspalten belegen, dünn mit Ahornsirup beträufeln und mit Thymian bestreuen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "kalorienarm"
+    ],
+    "allergens": [
+      "gluten",
+      "milch"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_10346",
+    "title": "Sauerteigtoast mit Naturjoghurt, Brombeeren, Zitronenabrieb und Chiasamen",
+    "calories": 220,
+    "protein": 12,
+    "carbs": 35,
+    "fiber": 8,
+    "fat": 3,
+    "servingSizeGrams": 200,
+    "prepTimeMinutes": 7,
+    "suitableMealTypes": [
+      "breakfast",
+      "snack"
+    ],
+    "timeOfDay": [
+      "morning",
+      "afternoon"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10346_p038_toaster_lt_sauerteig_joghurt_brombeeren_chia.jpg",
+    "ingredients": [
+      {
+        "name": "Sauerteigbrot",
+        "amount": "55 g"
+      },
+      {
+        "name": "Naturjoghurt (1,5 %)",
+        "amount": "60 g"
+      },
+      {
+        "name": "Brombeeren",
+        "amount": "75 g"
+      },
+      {
+        "name": "Chiasamen",
+        "amount": "6 g"
+      },
+      {
+        "name": "Zitronenabrieb",
+        "amount": "2 g"
+      }
+    ],
+    "instructions": [
+      "Das Sauerteigbrot im Toaster goldbraun und knusprig rösten.",
+      "Brombeeren vorsichtig waschen und abtropfen lassen; Naturjoghurt mit etwas Zitronenabrieb verrühren.",
+      "Den warmen Toast mit dem Zitronen-Joghurt bestreichen, mit Brombeeren belegen und mit Chiasamen sowie übrigem Zitronenabrieb bestreuen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "kalorienarm"
+    ],
+    "allergens": [
+      "gluten",
+      "milch"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_10347",
+    "title": "Vollkorntoast mit Kardamom-Quark, Kaki-Scheiben und Granatapfelkernen",
+    "calories": 250,
+    "protein": 14,
+    "carbs": 41,
+    "fiber": 7,
+    "fat": 3,
+    "servingSizeGrams": 220,
+    "prepTimeMinutes": 7,
+    "suitableMealTypes": [
+      "breakfast",
+      "snack"
+    ],
+    "timeOfDay": [
+      "morning",
+      "afternoon"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10347_p038_toaster_lt_vollkorn_quark_kaki_granatapfel.jpg",
+    "ingredients": [
+      {
+        "name": "Vollkorntoast",
+        "amount": "55 g"
+      },
+      {
+        "name": "Magerquark",
+        "amount": "65 g"
+      },
+      {
+        "name": "Kaki",
+        "amount": "75 g"
+      },
+      {
+        "name": "Granatapfelkerne",
+        "amount": "25 g"
+      },
+      {
+        "name": "Kardamom",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Den Vollkorntoast im Toaster knusprig und goldbraun rösten.",
+      "Magerquark mit einer Prise Kardamom glatt rühren; Kaki waschen und in dünne Scheiben schneiden.",
+      "Den warmen Toast mit Kardamom-Quark bestreichen, mit Kaki-Scheiben belegen und mit frischen Granatapfelkernen bestreuen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "kalorienarm"
+    ],
+    "allergens": [
+      "gluten",
+      "milch"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_10348",
+    "title": "Sauerteigtoast mit Frischkäse, Nektarine, Basilikum und Ahornsirup",
+    "calories": 215,
+    "protein": 9,
+    "carbs": 37,
+    "fiber": 3,
+    "fat": 3,
+    "servingSizeGrams": 175,
+    "prepTimeMinutes": 7,
+    "suitableMealTypes": [
+      "breakfast",
+      "snack"
+    ],
+    "timeOfDay": [
+      "morning",
+      "afternoon"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10348_p038_toaster_lt_sauerteig_frischkaese_nektarine_basilikum.jpg",
+    "ingredients": [
+      {
+        "name": "Sauerteigbrot",
+        "amount": "55 g"
+      },
+      {
+        "name": "Frischkäse light",
+        "amount": "35 g"
+      },
+      {
+        "name": "Nektarine",
+        "amount": "75 g"
+      },
+      {
+        "name": "Ahornsirup",
+        "amount": "6 g"
+      },
+      {
+        "name": "Basilikum",
+        "amount": "6 g"
+      }
+    ],
+    "instructions": [
+      "Das Sauerteigbrot im Toaster knusprig rösten.",
+      "Nektarine waschen, entsteinen und in feine Spalten schneiden; kleine Basilikumblätter abzupfen.",
+      "Den warmen Toast mit Frischkäse light bestreichen, mit Nektarinenspalten und Basilikum belegen und dünn mit Ahornsirup beträufeln."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "kalorienarm"
+    ],
+    "allergens": [
+      "gluten",
+      "milch"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_10349",
+    "title": "Vollkorn-Pita-Toast mit Skyr, Kiwi, Kokosflocken und Limettensaft",
+    "calories": 255,
+    "protein": 13,
+    "carbs": 36,
+    "fiber": 7,
+    "fat": 5,
+    "servingSizeGrams": 205,
+    "prepTimeMinutes": 7,
+    "suitableMealTypes": [
+      "breakfast",
+      "snack"
+    ],
+    "timeOfDay": [
+      "morning",
+      "afternoon"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10349_p038_toaster_lt_pita_skyr_kiwi_kokos.jpg",
+    "ingredients": [
+      {
+        "name": "Vollkorn-Pita",
+        "amount": "55 g"
+      },
+      {
+        "name": "Skyr",
+        "amount": "65 g"
+      },
+      {
+        "name": "Kiwi",
+        "amount": "75 g"
+      },
+      {
+        "name": "Kokosflocken",
+        "amount": "6 g"
+      },
+      {
+        "name": "Limettensaft",
+        "amount": "5 ml"
+      }
+    ],
+    "instructions": [
+      "Die Vollkorn-Pita im Toaster knusprig und goldbraun rösten.",
+      "Kiwi schälen und in dünne Scheiben schneiden; Skyr mit dem Limettensaft glatt rühren.",
+      "Die warme Pita mit Limetten-Skyr bestreichen, mit Kiwischeiben belegen und mit Kokosflocken bestreuen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "kalorienarm",
+      "low-gi"
+    ],
+    "allergens": [
+      "gluten",
+      "milch",
+      "sulfite"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_10350",
+    "title": "Vollkorntoast mit weißer Bohnen-Zitronen-Creme, Radieschen und Petersilie",
+    "calories": 205,
+    "protein": 11,
+    "carbs": 33,
+    "fiber": 8,
+    "fat": 2,
+    "servingSizeGrams": 190,
+    "prepTimeMinutes": 8,
+    "suitableMealTypes": [
+      "breakfast",
+      "snack"
+    ],
+    "timeOfDay": [
+      "morning",
+      "afternoon"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10350_p038_toaster_lt_vollkorn_weissebohnen_radieschen.jpg",
+    "ingredients": [
+      {
+        "name": "Vollkorntoast",
+        "amount": "55 g"
+      },
+      {
+        "name": "Weiße Bohnen (abgetropft)",
+        "amount": "65 g"
+      },
+      {
+        "name": "Radieschen",
+        "amount": "55 g"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "10 ml"
+      },
+      {
+        "name": "Glatte Petersilie",
+        "amount": "6 g"
+      },
+      {
+        "name": "Salz & Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Den Vollkorntoast im Toaster knusprig und goldbraun rösten.",
+      "Weiße Bohnen mit einer Gabel gründlich zerdrücken und mit Zitronensaft, Salz und Pfeffer zu einer Creme verrühren; Radieschen in hauchdünne Scheiben schneiden und Petersilie hacken.",
+      "Die Bohnencreme auf den warmen Toast streichen und mit Radieschenscheiben sowie frischer Petersilie belegen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "laktosefrei",
+      "kalorienarm"
+    ],
+    "allergens": [
+      "gluten"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_10351",
+    "title": "Roggenbrot-Toast mit Avocado, Essiggurke, Dill und Hanfsamen",
+    "calories": 230,
+    "protein": 7,
+    "carbs": 24,
+    "fiber": 7,
+    "fat": 11,
+    "servingSizeGrams": 160,
+    "prepTimeMinutes": 7,
+    "suitableMealTypes": [
+      "breakfast",
+      "snack"
+    ],
+    "timeOfDay": [
+      "morning",
+      "afternoon"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10351_p038_toaster_lt_roggen_avocado_essiggurke_hanf.jpg",
+    "ingredients": [
+      {
+        "name": "Roggenbrot",
+        "amount": "55 g"
+      },
+      {
+        "name": "Avocado",
+        "amount": "50 g"
+      },
+      {
+        "name": "Essiggurke",
+        "amount": "45 g"
+      },
+      {
+        "name": "Hanfsamen",
+        "amount": "6 g"
+      },
+      {
+        "name": "Dill",
+        "amount": "6 g"
+      },
+      {
+        "name": "Salz & Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Das Roggenbrot im Toaster knusprig rösten.",
+      "Avocadofleisch mit einer Gabel zerdrücken und mit Salz und Pfeffer würzen; Essiggurke in feine Scheiben schneiden und Dill hacken.",
+      "Das warme Roggenbrot mit der Avocado bestreichen, mit Essiggurkenscheiben belegen und mit Hanfsamen sowie frischem Dill bestreuen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "laktosefrei",
+      "kalorienarm"
+    ],
+    "allergens": [
+      "gluten",
+      "sulfite"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_10352",
+    "title": "Dinkel-Sauerteigtoast mit Räuchertofu, Senf-Sojajoghurt, Gurke und Kresse",
+    "calories": 245,
+    "protein": 15,
+    "carbs": 28,
+    "fiber": 4,
+    "fat": 7,
+    "servingSizeGrams": 215,
+    "prepTimeMinutes": 8,
+    "suitableMealTypes": [
+      "breakfast",
+      "snack"
+    ],
+    "timeOfDay": [
+      "morning",
+      "afternoon"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10352_p038_toaster_lt_dinkel_raeuchertofu_senf_gurke.jpg",
+    "ingredients": [
+      {
+        "name": "Dinkel-Sauerteigbrot",
+        "amount": "55 g"
+      },
+      {
+        "name": "Räuchertofu",
+        "amount": "50 g"
+      },
+      {
+        "name": "Sojajoghurt",
+        "amount": "40 g"
+      },
+      {
+        "name": "Senf",
+        "amount": "8 g"
+      },
+      {
+        "name": "Salatgurke",
+        "amount": "50 g"
+      },
+      {
+        "name": "Gartenkresse",
+        "amount": "10 g"
+      },
+      {
+        "name": "Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Das Dinkel-Sauerteigbrot im Toaster goldbraun und knusprig rösten.",
+      "Sojajoghurt mit Senf und Pfeffer verrühren; Räuchertofu und Salatgurke jeweils in dünne Scheiben schneiden.",
+      "Den warmen Toast mit dem Senf-Sojajoghurt bestreichen, mit Gurken- und Räuchertofuscheiben belegen und mit frischer Gartenkresse toppen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "laktosefrei",
+      "kalorienarm"
+    ],
+    "allergens": [
+      "gluten",
+      "soja",
+      "senf",
+      "sulfite"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_10353",
+    "title": "Glutenfreier Toast mit Rote-Bete-Hummus, Feldsalat und Kürbiskernen",
+    "calories": 285,
+    "protein": 8,
+    "carbs": 33,
+    "fiber": 7,
+    "fat": 13,
+    "servingSizeGrams": 185,
+    "prepTimeMinutes": 8,
+    "suitableMealTypes": [
+      "breakfast",
+      "snack"
+    ],
+    "timeOfDay": [
+      "morning",
+      "afternoon"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10353_p038_toaster_lt_gf_rotebete_hummus_feldsalat.jpg",
+    "ingredients": [
+      {
+        "name": "Glutenfreies Toastbrot",
+        "amount": "55 g"
+      },
+      {
+        "name": "Hummus",
+        "amount": "35 g"
+      },
+      {
+        "name": "Rote Bete (vorgegart)",
+        "amount": "55 g"
+      },
+      {
+        "name": "Feldsalat",
+        "amount": "25 g"
+      },
+      {
+        "name": "Kürbiskerne",
+        "amount": "8 g"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "5 ml"
+      },
+      {
+        "name": "Salz & Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Das glutenfreie Toastbrot im Toaster knusprig rösten.",
+      "Die vorgegarte Rote Bete fein raspeln oder mit einer Gabel zerdrücken und mit Hummus, Zitronensaft, Salz und Pfeffer zu einer pinken Creme verrühren; Feldsalat waschen.",
+      "Den warmen Toast mit dem Rote-Bete-Hummus bestreichen, mit Feldsalat belegen und mit Kürbiskernen bestreuen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "glutenfrei",
+      "laktosefrei",
+      "kalorienarm"
+    ],
+    "allergens": [
+      "sesam"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_10354",
+    "title": "Vollkorn-Pita-Toast mit Kichererbsen-Curry-Creme, Sellerie und Apfel",
+    "calories": 255,
+    "protein": 11,
+    "carbs": 43,
+    "fiber": 9,
+    "fat": 4,
+    "servingSizeGrams": 225,
+    "prepTimeMinutes": 8,
+    "suitableMealTypes": [
+      "breakfast",
+      "snack"
+    ],
+    "timeOfDay": [
+      "morning",
+      "afternoon"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10354_p038_toaster_lt_pita_kichererbsen_curry_apfel.jpg",
+    "ingredients": [
+      {
+        "name": "Vollkorn-Pita",
+        "amount": "55 g"
+      },
+      {
+        "name": "Kichererbsen (abgetropft)",
+        "amount": "60 g"
+      },
+      {
+        "name": "Sojajoghurt",
+        "amount": "30 g"
+      },
+      {
+        "name": "Stangensellerie",
+        "amount": "35 g"
+      },
+      {
+        "name": "Apfel",
+        "amount": "45 g"
+      },
+      {
+        "name": "Currypulver",
+        "amount": "nach Geschmack"
+      },
+      {
+        "name": "Salz & Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Die Vollkorn-Pita im Toaster knusprig und goldbraun rösten.",
+      "Kichererbsen mit einer Gabel grob zerdrücken und mit Sojajoghurt, Currypulver, Salz und Pfeffer verrühren; Stangensellerie und Apfel sehr fein würfeln und unterheben.",
+      "Die Kichererbsen-Curry-Creme auf der warmen Vollkorn-Pita verteilen und sofort servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "laktosefrei",
+      "kalorienarm",
+      "low-gi"
+    ],
+    "allergens": [
+      "gluten",
+      "soja",
+      "sellerie"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_10355",
+    "title": "Sauerteigtoast mit Avocado, Granatapfelkernen, Rucola und Limette",
+    "calories": 235,
+    "protein": 6,
+    "carbs": 32,
+    "fiber": 7,
+    "fat": 9,
+    "servingSizeGrams": 160,
+    "prepTimeMinutes": 7,
+    "suitableMealTypes": [
+      "breakfast",
+      "snack"
+    ],
+    "timeOfDay": [
+      "morning",
+      "afternoon"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10355_p038_toaster_lt_sauerteig_avocado_granatapfel_rucola.jpg",
+    "ingredients": [
+      {
+        "name": "Sauerteigbrot",
+        "amount": "55 g"
+      },
+      {
+        "name": "Avocado",
+        "amount": "50 g"
+      },
+      {
+        "name": "Granatapfelkerne",
+        "amount": "30 g"
+      },
+      {
+        "name": "Rucola",
+        "amount": "20 g"
+      },
+      {
+        "name": "Limettensaft",
+        "amount": "5 ml"
+      },
+      {
+        "name": "Salz & Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Das Sauerteigbrot im Toaster goldbraun und knusprig rösten.",
+      "Avocadofleisch mit einer Gabel zerdrücken und mit Limettensaft, Salz und Pfeffer abschmecken; Rucola waschen und trocken schütteln.",
+      "Den warmen Toast mit Avocadocreme bestreichen, mit frischem Rucola belegen und mit glänzenden Granatapfelkernen bestreuen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "laktosefrei",
+      "kalorienarm"
+    ],
+    "allergens": [
+      "gluten"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_10356",
+    "title": "Vollkorntoast mit Tomatenmark-Tahini-Creme, Oliven, Gurke und Oregano",
+    "calories": 270,
+    "protein": 10,
+    "carbs": 30,
+    "fiber": 7,
+    "fat": 12,
+    "servingSizeGrams": 170,
+    "prepTimeMinutes": 7,
+    "suitableMealTypes": [
+      "breakfast",
+      "snack"
+    ],
+    "timeOfDay": [
+      "morning",
+      "afternoon"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10356_p038_toaster_lt_vollkorn_tomate_tahini_oliven.jpg",
+    "ingredients": [
+      {
+        "name": "Vollkorntoast",
+        "amount": "55 g"
+      },
+      {
+        "name": "Tomatenmark",
+        "amount": "20 g"
+      },
+      {
+        "name": "Tahini",
+        "amount": "14 g"
+      },
+      {
+        "name": "Salatgurke",
+        "amount": "60 g"
+      },
+      {
+        "name": "Schwarze Oliven",
+        "amount": "15 g"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "5 ml"
+      },
+      {
+        "name": "Oregano",
+        "amount": "nach Geschmack"
+      },
+      {
+        "name": "Salz & Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Den Vollkorntoast im Toaster knusprig rösten.",
+      "Tomatenmark mit Tahini, Zitronensaft, Oregano, Salz und Pfeffer zu einer würzigen Paste verrühren; Gurke in dünne Scheiben und Oliven in Ringe schneiden.",
+      "Den warmen Toast mit der Tomaten-Tahini-Creme bestreichen und mit Gurkenscheiben, Olivenringen und etwas Oregano belegen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "laktosefrei",
+      "kalorienarm"
+    ],
+    "allergens": [
+      "gluten",
+      "sesam"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_10357",
+    "title": "Pumpernickel-Toast mit Linsen-Aufstrich, Paprika, Frühlingszwiebel und Petersilie",
+    "calories": 195,
+    "protein": 9,
+    "carbs": 33,
+    "fiber": 10,
+    "fat": 1,
+    "servingSizeGrams": 205,
+    "prepTimeMinutes": 8,
+    "suitableMealTypes": [
+      "breakfast",
+      "snack"
+    ],
+    "timeOfDay": [
+      "morning",
+      "afternoon"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10357_p038_toaster_lt_pumpernickel_linsen_paprika.jpg",
+    "ingredients": [
+      {
+        "name": "Pumpernickel",
+        "amount": "55 g"
+      },
+      {
+        "name": "Linsen (gegart, abgetropft)",
+        "amount": "65 g"
+      },
+      {
+        "name": "Rote Paprika",
+        "amount": "55 g"
+      },
+      {
+        "name": "Frühlingszwiebel",
+        "amount": "15 g"
+      },
+      {
+        "name": "Senf",
+        "amount": "6 g"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "5 ml"
+      },
+      {
+        "name": "Glatte Petersilie",
+        "amount": "6 g"
+      },
+      {
+        "name": "Salz & Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Die Pumpernickel-Scheiben im Toaster leicht anrösten, bis sie duften und am Rand knusprig werden.",
+      "Abgetropfte Linsen mit einer Gabel zerdrücken und mit Senf, Zitronensaft, Salz und Pfeffer zu einem herzhaften Aufstrich verrühren; Paprika fein würfeln, Frühlingszwiebel in Ringe schneiden und Petersilie hacken.",
+      "Den warmen Pumpernickel mit dem Linsen-Aufstrich bestreichen und mit Paprikawürfeln, Frühlingszwiebel und Petersilie bestreuen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "laktosefrei",
+      "kalorienarm",
+      "ballaststoffreich",
+      "low-gi"
+    ],
+    "allergens": [
+      "gluten",
+      "senf",
+      "sulfite"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_10358",
+    "title": "Glutenfreier Toast mit Edamame-Minz-Creme, Rettich und Sesam",
+    "calories": 250,
+    "protein": 11,
+    "carbs": 30,
+    "fiber": 8,
+    "fat": 10,
+    "servingSizeGrams": 190,
+    "prepTimeMinutes": 8,
+    "suitableMealTypes": [
+      "breakfast",
+      "snack"
+    ],
+    "timeOfDay": [
+      "morning",
+      "afternoon"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10358_p038_toaster_lt_gf_edamame_minze_rettich.jpg",
+    "ingredients": [
+      {
+        "name": "Glutenfreies Toastbrot",
+        "amount": "55 g"
+      },
+      {
+        "name": "Edamame (geschält, gegart)",
+        "amount": "60 g"
+      },
+      {
+        "name": "Rettich",
+        "amount": "55 g"
+      },
+      {
+        "name": "Sesam",
+        "amount": "6 g"
+      },
+      {
+        "name": "Limettensaft",
+        "amount": "8 ml"
+      },
+      {
+        "name": "Minze",
+        "amount": "5 g"
+      },
+      {
+        "name": "Salz & Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Das glutenfreie Toastbrot im Toaster knusprig und goldbraun rösten.",
+      "Die gegarten Edamame mit einer Gabel zerdrücken und mit Limettensaft, fein gehackter Minze, Salz und Pfeffer zu einer grünen Creme verrühren; Rettich schälen und hauchdünn hobeln.",
+      "Den warmen Toast mit der Edamame-Minz-Creme bestreichen, mit Rettichscheiben belegen und mit Sesam bestreuen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "glutenfrei",
+      "laktosefrei",
+      "kalorienarm",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "soja",
+      "sesam"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_10359",
+    "title": "Dinkel-Sauerteigtoast mit schwarzen Bohnen, Tomate, Koriander und Limette",
+    "calories": 195,
+    "protein": 9,
+    "carbs": 36,
+    "fiber": 8,
+    "fat": 1,
+    "servingSizeGrams": 210,
+    "prepTimeMinutes": 8,
+    "suitableMealTypes": [
+      "breakfast",
+      "snack"
+    ],
+    "timeOfDay": [
+      "morning",
+      "afternoon"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10359_p038_toaster_lt_dinkel_schwarzebohnen_tomate.jpg",
+    "ingredients": [
+      {
+        "name": "Dinkel-Sauerteigbrot",
+        "amount": "55 g"
+      },
+      {
+        "name": "Schwarze Bohnen (abgetropft)",
+        "amount": "65 g"
+      },
+      {
+        "name": "Tomate",
+        "amount": "75 g"
+      },
+      {
+        "name": "Limettensaft",
+        "amount": "8 ml"
+      },
+      {
+        "name": "Koriander",
+        "amount": "6 g"
+      },
+      {
+        "name": "Kreuzkümmel",
+        "amount": "nach Geschmack"
+      },
+      {
+        "name": "Salz & Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Das Dinkel-Sauerteigbrot im Toaster knusprig rösten.",
+      "Schwarze Bohnen mit einer Gabel zerdrücken und mit der Hälfte des Limettensafts, Kreuzkümmel, Salz und Pfeffer verrühren; Tomate fein würfeln und mit Koriander sowie dem restlichen Limettensaft mischen.",
+      "Die schwarzen Bohnen auf dem warmen Toast verstreichen und die frischen Tomatenwürfel darübergeben."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "laktosefrei",
+      "kalorienarm"
+    ],
+    "allergens": [
+      "gluten"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_10360",
+    "title": "Vollkorntoast mit Mandelmus, Bananenscheiben, Zimt und Chiasamen",
+    "calories": 275,
+    "protein": 9,
+    "carbs": 35,
+    "fiber": 7,
+    "fat": 10,
+    "servingSizeGrams": 130,
+    "prepTimeMinutes": 6,
+    "suitableMealTypes": [
+      "breakfast",
+      "snack"
+    ],
+    "timeOfDay": [
+      "morning",
+      "afternoon"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10360_p038_toaster_lt_vollkorn_mandelmus_banane_chia.jpg",
+    "ingredients": [
+      {
+        "name": "Vollkorntoast",
+        "amount": "50 g"
+      },
+      {
+        "name": "Mandelmus",
+        "amount": "12 g"
+      },
+      {
+        "name": "Banane",
+        "amount": "65 g"
+      },
+      {
+        "name": "Chiasamen",
+        "amount": "4 g"
+      },
+      {
+        "name": "Zimt",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Den Vollkorntoast im Toaster goldbraun und knusprig rösten.",
+      "Die Banane schälen und in dünne, gleichmäßige Scheiben schneiden.",
+      "Den warmen Toast dünn mit Mandelmus bestreichen, mit Bananenscheiben belegen und mit Zimt sowie Chiasamen bestreuen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "laktosefrei",
+      "kalorienarm"
+    ],
+    "allergens": [
+      "gluten",
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_10361",
+    "title": "Glutenfreier Toast mit Erdnussbutter, Pfirsichspalten, Hanfsamen und Zimt",
+    "calories": 255,
+    "protein": 7,
+    "carbs": 30,
+    "fiber": 6,
+    "fat": 12,
+    "servingSizeGrams": 145,
+    "prepTimeMinutes": 6,
+    "suitableMealTypes": [
+      "breakfast",
+      "snack"
+    ],
+    "timeOfDay": [
+      "morning",
+      "afternoon"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10361_p038_toaster_lt_gf_erdnussbutter_pfirsich_hanf.jpg",
+    "ingredients": [
+      {
+        "name": "Glutenfreies Toastbrot",
+        "amount": "50 g"
+      },
+      {
+        "name": "Erdnussbutter",
+        "amount": "12 g"
+      },
+      {
+        "name": "Pfirsich",
+        "amount": "80 g"
+      },
+      {
+        "name": "Hanfsamen",
+        "amount": "5 g"
+      },
+      {
+        "name": "Zimt",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Das glutenfreie Toastbrot im Toaster knusprig rösten.",
+      "Den Pfirsich waschen, entsteinen und in hauchdünne Spalten schneiden.",
+      "Den warmen Toast dünn mit Erdnussbutter bestreichen, die Pfirsichspalten fächerförmig darauflegen und mit Hanfsamen sowie Zimt bestreuen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "glutenfrei",
+      "laktosefrei",
+      "kalorienarm"
+    ],
+    "allergens": [
+      "erdnuss"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_10362",
+    "title": "Dinkel-Sauerteigtoast mit Tahini, Birnenspalten, Kakaonibs und Kardamom",
+    "calories": 275,
+    "protein": 7,
+    "carbs": 34,
+    "fiber": 8,
+    "fat": 11,
+    "servingSizeGrams": 150,
+    "prepTimeMinutes": 7,
+    "suitableMealTypes": [
+      "breakfast",
+      "snack"
+    ],
+    "timeOfDay": [
+      "morning",
+      "afternoon"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10362_p038_toaster_lt_dinkel_tahini_birne_kakao.jpg",
+    "ingredients": [
+      {
+        "name": "Dinkel-Sauerteigbrot",
+        "amount": "50 g"
+      },
+      {
+        "name": "Tahini",
+        "amount": "14 g"
+      },
+      {
+        "name": "Birne",
+        "amount": "80 g"
+      },
+      {
+        "name": "Kakaonibs",
+        "amount": "5 g"
+      },
+      {
+        "name": "Kardamom",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Das Dinkel-Sauerteigbrot im Toaster knusprig und goldbraun rösten.",
+      "Die Birne waschen, entkernen und in feine Spalten schneiden.",
+      "Den warmen Toast dünn mit Tahini bestreichen, mit Birnenspalten belegen und mit Kakaonibs sowie einer Prise Kardamom bestreuen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "laktosefrei",
+      "kalorienarm"
+    ],
+    "allergens": [
+      "gluten",
+      "sesam"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_10363",
+    "title": "Vollkornbrot-Toast mit Sojaskyr, Johannisbeeren, Leinsamen und Zitronenabrieb",
+    "calories": 220,
+    "protein": 11,
+    "carbs": 30,
+    "fiber": 9,
+    "fat": 5,
+    "servingSizeGrams": 205,
+    "prepTimeMinutes": 6,
+    "suitableMealTypes": [
+      "breakfast",
+      "snack"
+    ],
+    "timeOfDay": [
+      "morning",
+      "afternoon"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10363_p038_toaster_lt_vollkornbrot_sojaskyr_johannisbeeren.jpg",
+    "ingredients": [
+      {
+        "name": "Vollkornbrot",
+        "amount": "55 g"
+      },
+      {
+        "name": "Sojaskyr",
+        "amount": "65 g"
+      },
+      {
+        "name": "Johannisbeeren",
+        "amount": "75 g"
+      },
+      {
+        "name": "Leinsamen (geschrotet)",
+        "amount": "6 g"
+      },
+      {
+        "name": "Zitronenabrieb",
+        "amount": "2 g"
+      }
+    ],
+    "instructions": [
+      "Das Vollkornbrot im Toaster knusprig und goldbraun rösten.",
+      "Johannisbeeren waschen und von den Rispen streifen; Sojaskyr mit der Hälfte des Zitronenabriebs verrühren.",
+      "Das warme Vollkornbrot mit dem Sojaskyr bestreichen, mit Johannisbeeren belegen und mit geschroteten Leinsamen sowie dem restlichen Zitronenabrieb bestreuen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "laktosefrei",
+      "kalorienarm"
+    ],
+    "allergens": [
+      "gluten",
+      "soja"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_10364",
+    "title": "Sauerteigtoast mit Haselnussmus, frischen Himbeeren und Minze",
+    "calories": 235,
+    "protein": 7,
+    "carbs": 28,
+    "fiber": 8,
+    "fat": 9,
+    "servingSizeGrams": 145,
+    "prepTimeMinutes": 6,
+    "suitableMealTypes": [
+      "breakfast",
+      "snack"
+    ],
+    "timeOfDay": [
+      "morning",
+      "afternoon"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10364_p038_toaster_lt_sauerteig_haselnussmus_himbeeren.jpg",
+    "ingredients": [
+      {
+        "name": "Sauerteigbrot",
+        "amount": "50 g"
+      },
+      {
+        "name": "Haselnussmus",
+        "amount": "14 g"
+      },
+      {
+        "name": "Himbeeren",
+        "amount": "75 g"
+      },
+      {
+        "name": "Minze",
+        "amount": "4 g"
+      }
+    ],
+    "instructions": [
+      "Das Sauerteigbrot im Toaster goldbraun und knusprig rösten.",
+      "Himbeeren vorsichtig verlesen und frische Minzblättchen abzupfen.",
+      "Den warmen Toast dünn mit Haselnussmus bestreichen, mit Himbeeren belegen und mit frischer Minze garnieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "laktosefrei",
+      "kalorienarm"
+    ],
+    "allergens": [
+      "gluten",
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_10365",
+    "title": "Vollkorn-Pita-Toast mit Kokosjoghurt, Mango, Limette und Hanfsamen",
+    "calories": 255,
+    "protein": 7,
+    "carbs": 36,
+    "fiber": 5,
+    "fat": 9,
+    "servingSizeGrams": 180,
+    "prepTimeMinutes": 7,
+    "suitableMealTypes": [
+      "breakfast",
+      "snack"
+    ],
+    "timeOfDay": [
+      "morning",
+      "afternoon"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10365_p038_toaster_lt_pita_kokosjoghurt_mango_hanf.jpg",
+    "ingredients": [
+      {
+        "name": "Vollkorn-Pita",
+        "amount": "50 g"
+      },
+      {
+        "name": "Kokosjoghurt",
+        "amount": "45 g"
+      },
+      {
+        "name": "Mango",
+        "amount": "75 g"
+      },
+      {
+        "name": "Hanfsamen",
+        "amount": "6 g"
+      },
+      {
+        "name": "Limettensaft",
+        "amount": "5 ml"
+      }
+    ],
+    "instructions": [
+      "Die Vollkorn-Pita im Toaster knusprig rösten.",
+      "Das Mangofruchtfleisch vom Stein schneiden und in dünne Scheiben schneiden; Kokosjoghurt mit dem Limettensaft verrühren.",
+      "Die warme Pita mit dem Limetten-Kokosjoghurt bestreichen, mit Mangoscheiben belegen und mit Hanfsamen bestreuen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "laktosefrei",
+      "kalorienarm"
+    ],
+    "allergens": [
+      "gluten"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_10366",
+    "title": "Roggenbrot-Toast mit Apfelmus, geschroteten Leinsamen, Zimt und Mandeln",
+    "calories": 225,
+    "protein": 7,
+    "carbs": 32,
+    "fiber": 7,
+    "fat": 7,
+    "servingSizeGrams": 140,
+    "prepTimeMinutes": 6,
+    "suitableMealTypes": [
+      "breakfast",
+      "snack"
+    ],
+    "timeOfDay": [
+      "morning",
+      "afternoon"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10366_p038_toaster_lt_roggen_apfelmus_leinsamen_mandel.jpg",
+    "ingredients": [
+      {
+        "name": "Roggenbrot",
+        "amount": "55 g"
+      },
+      {
+        "name": "Apfelmus (ungesüßt)",
+        "amount": "70 g"
+      },
+      {
+        "name": "Leinsamen (geschrotet)",
+        "amount": "6 g"
+      },
+      {
+        "name": "Mandeln (gehackt)",
+        "amount": "8 g"
+      },
+      {
+        "name": "Zimt",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Das Roggenbrot im Toaster knusprig und goldbraun rösten.",
+      "Ungesüßtes Apfelmus mit einer kräftigen Prise Zimt und den geschroteten Leinsamen verrühren.",
+      "Das warme Roggenbrot großzügig mit dem Zimt-Apfelmus bestreichen und mit gehackten Mandeln bestreut servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "laktosefrei",
+      "kalorienarm"
+    ],
+    "allergens": [
+      "gluten",
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_10367",
+    "title": "Glutenfreier Toast mit Sojajoghurt, Erdbeeren, Basilikum und Ahornsirup",
+    "calories": 205,
+    "protein": 5,
+    "carbs": 34,
+    "fiber": 6,
+    "fat": 5,
+    "servingSizeGrams": 215,
+    "prepTimeMinutes": 7,
+    "suitableMealTypes": [
+      "breakfast",
+      "snack"
+    ],
+    "timeOfDay": [
+      "morning",
+      "afternoon"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10367_p038_toaster_lt_gf_sojajoghurt_erdbeeren_basilikum.jpg",
+    "ingredients": [
+      {
+        "name": "Glutenfreies Toastbrot",
+        "amount": "55 g"
+      },
+      {
+        "name": "Sojajoghurt",
+        "amount": "65 g"
+      },
+      {
+        "name": "Erdbeeren",
+        "amount": "85 g"
+      },
+      {
+        "name": "Ahornsirup",
+        "amount": "6 g"
+      },
+      {
+        "name": "Basilikum",
+        "amount": "5 g"
+      }
+    ],
+    "instructions": [
+      "Das glutenfreie Toastbrot im Toaster knusprig rösten.",
+      "Erdbeeren waschen, entstielen und in feine Scheiben schneiden; kleine Basilikumblätter abzupfen.",
+      "Den warmen Toast mit Sojajoghurt bestreichen, mit Erdbeerscheiben und Basilikum belegen und dünn mit Ahornsirup beträufeln."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "glutenfrei",
+      "laktosefrei",
+      "kalorienarm"
+    ],
+    "allergens": [
+      "soja"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_10368",
+    "title": "Vollkorntoast mit Mandelmus, frischer Feige und Hanfsamen",
+    "calories": 275,
+    "protein": 10,
+    "carbs": 32,
+    "fiber": 7,
+    "fat": 11,
+    "servingSizeGrams": 135,
+    "prepTimeMinutes": 6,
+    "suitableMealTypes": [
+      "breakfast",
+      "snack"
+    ],
+    "timeOfDay": [
+      "morning",
+      "afternoon"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10368_p038_toaster_lt_vollkorn_mandelmus_feige_hanf.jpg",
+    "ingredients": [
+      {
+        "name": "Vollkorntoast",
+        "amount": "50 g"
+      },
+      {
+        "name": "Mandelmus",
+        "amount": "12 g"
+      },
+      {
+        "name": "Frische Feige",
+        "amount": "70 g"
+      },
+      {
+        "name": "Hanfsamen",
+        "amount": "5 g"
+      }
+    ],
+    "instructions": [
+      "Den Vollkorntoast im Toaster goldbraun und knusprig rösten.",
+      "Die frische Feige waschen und in feine Scheiben oder Spalten schneiden.",
+      "Den warmen Toast dünn mit Mandelmus bestreichen, mit Feigenscheiben belegen und mit geschälten Hanfsamen bestreuen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "laktosefrei",
+      "kalorienarm"
+    ],
+    "allergens": [
+      "gluten",
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_10369",
+    "title": "Dinkel-Sauerteigtoast mit Vanille-Sojaskyr, Kirschen und Kakaonibs",
+    "calories": 250,
+    "protein": 11,
+    "carbs": 36,
+    "fiber": 6,
+    "fat": 6,
+    "servingSizeGrams": 200,
+    "prepTimeMinutes": 7,
+    "suitableMealTypes": [
+      "breakfast",
+      "snack"
+    ],
+    "timeOfDay": [
+      "morning",
+      "afternoon"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10369_p038_toaster_lt_dinkel_sojaskyr_kirschen_kakao.jpg",
+    "ingredients": [
+      {
+        "name": "Dinkel-Sauerteigbrot",
+        "amount": "55 g"
+      },
+      {
+        "name": "Sojaskyr",
+        "amount": "65 g"
+      },
+      {
+        "name": "Kirschen",
+        "amount": "75 g"
+      },
+      {
+        "name": "Kakaonibs",
+        "amount": "6 g"
+      },
+      {
+        "name": "Vanille (gemahlen)",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Das Dinkel-Sauerteigbrot im Toaster knusprig rösten.",
+      "Kirschen waschen, entsteinen und halbieren; Sojaskyr mit gemahlener Vanille glatt rühren.",
+      "Den warmen Toast mit Vanille-Sojaskyr bestreichen, mit Kirschhälften belegen und mit Kakaonibs bestreuen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "laktosefrei",
+      "kalorienarm"
+    ],
+    "allergens": [
+      "gluten",
+      "soja"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_10370",
+    "title": "Vollkorntoast mit Putenbrust-Aufschnitt, Frischkäse, Gurke und Kresse",
+    "calories": 225,
+    "protein": 19,
+    "carbs": 26,
+    "fiber": 4,
+    "fat": 5,
+    "servingSizeGrams": 200,
+    "prepTimeMinutes": 6,
+    "suitableMealTypes": [
+      "breakfast",
+      "snack"
+    ],
+    "timeOfDay": [
+      "morning",
+      "afternoon"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10370_p038_toaster_lt_vollkorn_pute_frischkaese_gurke.jpg",
+    "ingredients": [
+      {
+        "name": "Vollkorntoast",
+        "amount": "55 g"
+      },
+      {
+        "name": "Putenbrust-Aufschnitt",
+        "amount": "50 g"
+      },
+      {
+        "name": "Frischkäse light",
+        "amount": "30 g"
+      },
+      {
+        "name": "Salatgurke",
+        "amount": "55 g"
+      },
+      {
+        "name": "Gartenkresse",
+        "amount": "10 g"
+      },
+      {
+        "name": "Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Den Vollkorntoast im Toaster goldbraun und knusprig rösten.",
+      "Salatgurke waschen und in dünne Scheiben schneiden.",
+      "Den warmen Toast mit Frischkäse light bestreichen, mit Putenbrust-Aufschnitt und Gurkenscheiben belegen und mit frischer Gartenkresse sowie Pfeffer abrunden."
+    ],
+    "dietTags": [
+      "kalorienarm"
+    ],
+    "allergens": [
+      "gluten",
+      "milch"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_10371",
+    "title": "Dinkel-Sauerteigtoast mit Hähnchenbrust-Aufschnitt, Avocado und Tomate",
+    "calories": 255,
+    "protein": 16,
+    "carbs": 28,
+    "fiber": 6,
+    "fat": 8,
+    "servingSizeGrams": 220,
+    "prepTimeMinutes": 7,
+    "suitableMealTypes": [
+      "breakfast",
+      "snack"
+    ],
+    "timeOfDay": [
+      "morning",
+      "afternoon"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10371_p038_toaster_lt_dinkel_haehnchen_avocado_tomate.jpg",
+    "ingredients": [
+      {
+        "name": "Dinkel-Sauerteigbrot",
+        "amount": "55 g"
+      },
+      {
+        "name": "Hähnchenbrust-Aufschnitt",
+        "amount": "50 g"
+      },
+      {
+        "name": "Avocado",
+        "amount": "40 g"
+      },
+      {
+        "name": "Tomate",
+        "amount": "70 g"
+      },
+      {
+        "name": "Schnittlauch",
+        "amount": "6 g"
+      },
+      {
+        "name": "Salz & Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Das Dinkel-Sauerteigbrot im Toaster knusprig rösten.",
+      "Avocadofleisch mit einer Gabel zerdrücken und leicht salzen; Tomate in dünne Scheiben schneiden und Schnittlauch in Röllchen schneiden.",
+      "Den warmen Toast mit Avocadocreme bestreichen, mit Hähnchenbrust-Aufschnitt und Tomatenscheiben belegen und mit Schnittlauch sowie Pfeffer bestreuen."
+    ],
+    "dietTags": [
+      "laktosefrei",
+      "kalorienarm"
+    ],
+    "allergens": [
+      "gluten"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_10372",
+    "title": "Roggenbrot-Toast mit geräucherter Makrele, Meerrettich-Joghurt und Gurke",
+    "calories": 230,
+    "protein": 16,
+    "carbs": 24,
+    "fiber": 4,
+    "fat": 7,
+    "servingSizeGrams": 205,
+    "prepTimeMinutes": 7,
+    "suitableMealTypes": [
+      "breakfast",
+      "snack"
+    ],
+    "timeOfDay": [
+      "morning",
+      "afternoon"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10372_p038_toaster_lt_roggen_makrele_meerrettich_gurke.jpg",
+    "ingredients": [
+      {
+        "name": "Roggenbrot",
+        "amount": "50 g"
+      },
+      {
+        "name": "Geräucherte Makrele",
+        "amount": "40 g"
+      },
+      {
+        "name": "Naturjoghurt (1,5 %)",
+        "amount": "45 g"
+      },
+      {
+        "name": "Meerrettich (gerieben)",
+        "amount": "8 g"
+      },
+      {
+        "name": "Salatgurke",
+        "amount": "55 g"
+      },
+      {
+        "name": "Schnittlauch",
+        "amount": "6 g"
+      },
+      {
+        "name": "Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Das Roggenbrot im Toaster knusprig rösten.",
+      "Naturjoghurt mit geriebenem Meerrettich und Pfeffer verrühren; Gurke in dünne Scheiben schneiden, Schnittlauch in Röllchen schneiden und die geräucherte Makrele in Stücke zupfen.",
+      "Das warme Roggenbrot mit dem Meerrettich-Joghurt bestreichen, mit Gurkenscheiben und Makrelenstücken belegen und mit Schnittlauch bestreuen."
+    ],
+    "dietTags": [
+      "kalorienarm",
+      "pescetarisch"
+    ],
+    "allergens": [
+      "gluten",
+      "milch",
+      "fisch",
+      "sulfite"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_10373",
+    "title": "Vollkorn-Pita-Toast mit Bresaola, Ziegenfrischkäse, Rucola und Kirschtomaten",
+    "calories": 275,
+    "protein": 22,
+    "carbs": 26,
+    "fiber": 4,
+    "fat": 9,
+    "servingSizeGrams": 200,
+    "prepTimeMinutes": 7,
+    "suitableMealTypes": [
+      "breakfast",
+      "snack"
+    ],
+    "timeOfDay": [
+      "morning",
+      "afternoon"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10373_p038_toaster_lt_pita_bresaola_ziegenkaese_rucola.jpg",
+    "ingredients": [
+      {
+        "name": "Vollkorn-Pita",
+        "amount": "50 g"
+      },
+      {
+        "name": "Bresaola (luftgetrocknetes Rindfleisch)",
+        "amount": "35 g"
+      },
+      {
+        "name": "Ziegenfrischkäse",
+        "amount": "30 g"
+      },
+      {
+        "name": "Rucola",
+        "amount": "20 g"
+      },
+      {
+        "name": "Kirschtomaten",
+        "amount": "65 g"
+      },
+      {
+        "name": "Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Die Vollkorn-Pita im Toaster knusprig und goldbraun rösten.",
+      "Kirschtomaten waschen und halbieren, Rucola verlesen und trocken schütteln.",
+      "Die warme Pita mit Ziegenfrischkäse bestreichen, mit Rucola, zarten Bresaola-Scheiben und Kirschtomaten belegen und mit frisch gemahlenem Pfeffer würzen."
+    ],
+    "dietTags": [
+      "kalorienarm"
+    ],
+    "allergens": [
+      "gluten",
+      "milch"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_10374",
+    "title": "Glutenfreier Toast mit Räucherlachs, Frischkäse, Kapern und Zitrone",
+    "calories": 240,
+    "protein": 15,
+    "carbs": 23,
+    "fiber": 3,
+    "fat": 9,
+    "servingSizeGrams": 145,
+    "prepTimeMinutes": 6,
+    "suitableMealTypes": [
+      "breakfast",
+      "snack"
+    ],
+    "timeOfDay": [
+      "morning",
+      "afternoon"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10374_p038_toaster_lt_gf_raeucherlachs_kapern_zitrone.jpg",
+    "ingredients": [
+      {
+        "name": "Glutenfreies Toastbrot",
+        "amount": "50 g"
+      },
+      {
+        "name": "Räucherlachs",
+        "amount": "45 g"
+      },
+      {
+        "name": "Frischkäse light",
+        "amount": "30 g"
+      },
+      {
+        "name": "Kapern",
+        "amount": "10 g"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "5 ml"
+      },
+      {
+        "name": "Dill",
+        "amount": "5 g"
+      },
+      {
+        "name": "Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Das glutenfreie Toastbrot im Toaster knusprig und goldbraun rösten.",
+      "Kapern gut abtropfen lassen und Dill fein zupfen.",
+      "Den warmen Toast mit Frischkäse light bestreichen, den Räucherlachs locker darauflegen, mit Kapern und Dill bestreuen und mit Zitronensaft sowie Pfeffer abschmecken."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "kalorienarm",
+      "pescetarisch",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "milch",
+      "fisch",
+      "sulfite"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_10375",
+    "title": "Sauerteigtoast mit Sardinen, Tomatenwürfeln, roter Zwiebel und Petersilie",
+    "calories": 230,
+    "protein": 16,
+    "carbs": 27,
+    "fiber": 3,
+    "fat": 6,
+    "servingSizeGrams": 210,
+    "prepTimeMinutes": 7,
+    "suitableMealTypes": [
+      "breakfast",
+      "snack"
+    ],
+    "timeOfDay": [
+      "morning",
+      "afternoon"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10375_p038_toaster_lt_sauerteig_sardinen_tomate_zwiebel.jpg",
+    "ingredients": [
+      {
+        "name": "Sauerteigbrot",
+        "amount": "50 g"
+      },
+      {
+        "name": "Sardinen (im eigenen Saft, abgetropft)",
+        "amount": "55 g"
+      },
+      {
+        "name": "Tomate",
+        "amount": "75 g"
+      },
+      {
+        "name": "Rote Zwiebel",
+        "amount": "20 g"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "5 ml"
+      },
+      {
+        "name": "Glatte Petersilie",
+        "amount": "6 g"
+      },
+      {
+        "name": "Salz & Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Das Sauerteigbrot im Toaster goldbraun und knusprig rösten.",
+      "Tomate fein würfeln, rote Zwiebel in sehr feine Ringe schneiden, Petersilie hacken und alles mit Zitronensaft, Salz und Pfeffer mischen.",
+      "Die abgetropften Sardinen auf dem warmen Toast verteilen und den frischen Tomaten-Zwiebel-Salat darüber anrichten."
+    ],
+    "dietTags": [
+      "laktosefrei",
+      "kalorienarm",
+      "pescetarisch",
+      "quick-win"
+    ],
+    "allergens": [
+      "gluten",
+      "fisch"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_10376",
+    "title": "Vollkorntoast mit Putenbrust-Aufschnitt, Senf-Quark, Radieschen und Feldsalat",
+    "calories": 230,
+    "protein": 21,
+    "carbs": 27,
+    "fiber": 5,
+    "fat": 3,
+    "servingSizeGrams": 230,
+    "prepTimeMinutes": 7,
+    "suitableMealTypes": [
+      "breakfast",
+      "snack"
+    ],
+    "timeOfDay": [
+      "morning",
+      "afternoon"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10376_p038_toaster_lt_vollkorn_pute_senfquark_radieschen.jpg",
+    "ingredients": [
+      {
+        "name": "Vollkorntoast",
+        "amount": "55 g"
+      },
+      {
+        "name": "Putenbrust-Aufschnitt",
+        "amount": "45 g"
+      },
+      {
+        "name": "Magerquark",
+        "amount": "50 g"
+      },
+      {
+        "name": "Senf",
+        "amount": "8 g"
+      },
+      {
+        "name": "Radieschen",
+        "amount": "50 g"
+      },
+      {
+        "name": "Feldsalat",
+        "amount": "20 g"
+      },
+      {
+        "name": "Salz & Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Den Vollkorntoast im Toaster knusprig rösten.",
+      "Magerquark mit Senf, Salz und Pfeffer glatt rühren; Radieschen in feine Scheiben schneiden und Feldsalat waschen.",
+      "Den warmen Toast mit Senf-Quark bestreichen, mit Feldsalat, Putenbrust-Aufschnitt und Radieschenscheiben belegen."
+    ],
+    "dietTags": [
+      "kalorienarm"
+    ],
+    "allergens": [
+      "gluten",
+      "milch",
+      "senf",
+      "sulfite"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_10377",
+    "title": "Pumpernickel-Toast mit Matjes, Joghurt-Dill-Creme und Gurke",
+    "calories": 220,
+    "protein": 14,
+    "carbs": 22,
+    "fiber": 5,
+    "fat": 7,
+    "servingSizeGrams": 200,
+    "prepTimeMinutes": 7,
+    "suitableMealTypes": [
+      "breakfast",
+      "snack"
+    ],
+    "timeOfDay": [
+      "morning",
+      "afternoon"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10377_p038_toaster_lt_pumpernickel_matjes_joghurt_gurke.jpg",
+    "ingredients": [
+      {
+        "name": "Pumpernickel",
+        "amount": "50 g"
+      },
+      {
+        "name": "Matjes",
+        "amount": "45 g"
+      },
+      {
+        "name": "Naturjoghurt (1,5 %)",
+        "amount": "45 g"
+      },
+      {
+        "name": "Salatgurke",
+        "amount": "55 g"
+      },
+      {
+        "name": "Dill",
+        "amount": "6 g"
+      },
+      {
+        "name": "Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Die Pumpernickel-Scheiben im Toaster leicht anrösten, bis sie duften und am Rand knusprig werden.",
+      "Salatgurke in sehr feine Würfel schneiden, Dill hacken und beides mit Naturjoghurt und Pfeffer verrühren; den Matjes in mundgerechte Stücke schneiden.",
+      "Den warmen Pumpernickel mit der Joghurt-Gurken-Creme bestreichen und mit den Matjesstücken sowie etwas frischem Dill toppen."
+    ],
+    "dietTags": [
+      "kalorienarm",
+      "pescetarisch",
+      "low-gi"
+    ],
+    "allergens": [
+      "gluten",
+      "milch",
+      "fisch"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_10378",
+    "title": "Dinkel-Sauerteigtoast mit Hähnchenbrust-Aufschnitt, Hummus, gelber Paprika und Rucola",
+    "calories": 260,
+    "protein": 17,
+    "carbs": 30,
+    "fiber": 6,
+    "fat": 8,
+    "servingSizeGrams": 205,
+    "prepTimeMinutes": 7,
+    "suitableMealTypes": [
+      "breakfast",
+      "snack"
+    ],
+    "timeOfDay": [
+      "morning",
+      "afternoon"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10378_p038_toaster_lt_dinkel_haehnchen_hummus_paprika.jpg",
+    "ingredients": [
+      {
+        "name": "Dinkel-Sauerteigbrot",
+        "amount": "50 g"
+      },
+      {
+        "name": "Hähnchenbrust-Aufschnitt",
+        "amount": "45 g"
+      },
+      {
+        "name": "Hummus",
+        "amount": "35 g"
+      },
+      {
+        "name": "Gelbe Paprika",
+        "amount": "55 g"
+      },
+      {
+        "name": "Rucola",
+        "amount": "20 g"
+      },
+      {
+        "name": "Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Das Dinkel-Sauerteigbrot im Toaster goldbraun und knusprig rösten.",
+      "Gelbe Paprika waschen und in feine Streifen schneiden, Rucola verlesen und trocken schütteln.",
+      "Den warmen Toast mit Hummus bestreichen, mit Rucola, Hähnchenbrust-Aufschnitt und gelben Paprikastreifen belegen und mit Pfeffer würzen."
+    ],
+    "dietTags": [
+      "laktosefrei",
+      "kalorienarm"
+    ],
+    "allergens": [
+      "gluten",
+      "sesam"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_10379",
+    "title": "Vollkorntoast mit Räucherforelle, Frischkäse, Fenchel und Zitronensaft",
+    "calories": 255,
+    "protein": 20,
+    "carbs": 26,
+    "fiber": 5,
+    "fat": 7,
+    "servingSizeGrams": 190,
+    "prepTimeMinutes": 7,
+    "suitableMealTypes": [
+      "breakfast",
+      "snack"
+    ],
+    "timeOfDay": [
+      "morning",
+      "afternoon"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10379_p038_toaster_lt_vollkorn_forelle_frischkaese_fenchel.jpg",
+    "ingredients": [
+      {
+        "name": "Vollkorntoast",
+        "amount": "55 g"
+      },
+      {
+        "name": "Räucherforelle",
+        "amount": "50 g"
+      },
+      {
+        "name": "Frischkäse light",
+        "amount": "30 g"
+      },
+      {
+        "name": "Fenchel",
+        "amount": "50 g"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "5 ml"
+      },
+      {
+        "name": "Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Den Vollkorntoast im Toaster knusprig und goldbraun rösten.",
+      "Fenchel waschen, das Fenchelgrün beiseitelegen und die Knolle hauchdünn hobeln; die Räucherforelle in mundgerechte Stücke zupfen.",
+      "Den warmen Toast mit Frischkäse light bestreichen, mit Fenchelscheiben, Räucherforelle und Fenchelgrün belegen und mit Zitronensaft sowie Pfeffer abschmecken."
+    ],
+    "dietTags": [
+      "kalorienarm",
+      "pescetarisch"
+    ],
+    "allergens": [
+      "gluten",
+      "milch",
+      "fisch"
+    ],
+    "appliances": [
+      "toaster"
+    ]
   }
 ]
