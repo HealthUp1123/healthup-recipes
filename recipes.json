@@ -772495,5 +772495,3762 @@
     "appliances": [
       "toaster"
     ]
+  },
+  {
+    "id": "rec_10580",
+    "title": "Vollkorn-Bagel-Teller mit Räucherlachs, Kapern-Frischkäse, Gurke, Dill und Walnüssen",
+    "calories": 660,
+    "protein": 36,
+    "carbs": 59,
+    "fiber": 4,
+    "fat": 31,
+    "servingSizeGrams": 365,
+    "prepTimeMinutes": 8,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10580_p043_toaster_p43_bagel_lachs_kapern_walnuss.jpg",
+    "ingredients": [
+      {
+        "name": "Vollkorn-Bagel",
+        "amount": "100 g"
+      },
+      {
+        "name": "Räucherlachs",
+        "amount": "90 g"
+      },
+      {
+        "name": "Frischkäse",
+        "amount": "50 g"
+      },
+      {
+        "name": "Kapern",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Gurke",
+        "amount": "80 g"
+      },
+      {
+        "name": "Walnüsse",
+        "amount": "15 g"
+      },
+      {
+        "name": "Dill",
+        "amount": "8 g"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Den Vollkorn-Bagel halbieren und im Toaster knusprig goldbraun rösten.",
+      "Frischkäse mit gehackten Kapern, Zitronensaft und Pfeffer glatt rühren; Gurke in feine Scheiben schneiden und Walnüsse grob hacken.",
+      "Die gerösteten Bagelhälften mit Kapern-Frischkäse bestreichen, mit Gurkenscheiben und Räucherlachs belegen und mit Walnüssen sowie frischem Dill vollenden."
+    ],
+    "dietTags": [
+      "high-protein",
+      "pescetarisch"
+    ],
+    "allergens": [
+      "gluten",
+      "milch",
+      "fisch",
+      "schalenfruechte",
+      "sulfite"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_10581",
+    "title": "Roggenbrot-Teller mit Räucherforelle, Apfel-Sellerie-Schmand, Schnittlauch und Kürbiskernen",
+    "calories": 615,
+    "protein": 35,
+    "carbs": 55,
+    "fiber": 10,
+    "fat": 27,
+    "servingSizeGrams": 420,
+    "prepTimeMinutes": 9,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10581_p043_toaster_p43_roggen_forelle_apfel_sellerie.jpg",
+    "ingredients": [
+      {
+        "name": "Roggenbrot",
+        "amount": "105 g"
+      },
+      {
+        "name": "Räucherforelle",
+        "amount": "95 g"
+      },
+      {
+        "name": "Schmand",
+        "amount": "55 g"
+      },
+      {
+        "name": "Apfel",
+        "amount": "70 g"
+      },
+      {
+        "name": "Stangensellerie",
+        "amount": "60 g"
+      },
+      {
+        "name": "Kürbiskerne",
+        "amount": "15 g"
+      },
+      {
+        "name": "Schnittlauch",
+        "amount": "10 g"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Salz & Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Die Roggenbrotscheiben im Toaster kräftig und knusprig rösten.",
+      "Apfel und Stangensellerie fein würfeln und mit Schmand, Zitronensaft, Schnittlauch, Salz und Pfeffer zu einem cremigen Salat verrühren.",
+      "Das warme Roggenbrot mit dem Apfel-Sellerie-Schmand bestreichen, zerpflückte Räucherforelle darauf verteilen und mit Kürbiskernen bestreuen."
+    ],
+    "dietTags": [
+      "high-protein",
+      "ballaststoffreich",
+      "pescetarisch"
+    ],
+    "allergens": [
+      "gluten",
+      "milch",
+      "fisch",
+      "sellerie"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_10582",
+    "title": "Ciabatta-Teller mit geräucherter Makrele, Avocado, Kirschtomaten, roten Zwiebeln und Pinienkernen",
+    "calories": 665,
+    "protein": 30,
+    "carbs": 55,
+    "fiber": 9,
+    "fat": 35,
+    "servingSizeGrams": 380,
+    "prepTimeMinutes": 8,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10582_p043_toaster_p43_ciabatta_makrele_avocado_tomate.jpg",
+    "ingredients": [
+      {
+        "name": "Ciabatta",
+        "amount": "90 g"
+      },
+      {
+        "name": "Geräucherte Makrele",
+        "amount": "85 g"
+      },
+      {
+        "name": "Avocado",
+        "amount": "60 g"
+      },
+      {
+        "name": "Kirschtomaten",
+        "amount": "85 g"
+      },
+      {
+        "name": "Rote Zwiebel",
+        "amount": "25 g"
+      },
+      {
+        "name": "Pinienkerne",
+        "amount": "15 g"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Petersilie",
+        "amount": "8 g"
+      },
+      {
+        "name": "Salz & Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Das Ciabatta in zwei Scheiben schneiden und im Toaster goldbraun und knusprig rösten.",
+      "Avocado mit Zitronensaft, Salz und Pfeffer mit einer Gabel zerdrücken; Kirschtomaten halbieren, rote Zwiebel in feine Ringe schneiden und Petersilie hacken.",
+      "Die gerösteten Ciabattascheiben mit Avocadocreme bestreichen, mit geräucherter Makrele, Kirschtomaten und Zwiebelringen belegen und mit Pinienkernen sowie Petersilie bestreuen."
+    ],
+    "dietTags": [
+      "laktosefrei",
+      "high-protein",
+      "pescetarisch"
+    ],
+    "allergens": [
+      "gluten",
+      "fisch",
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_10583",
+    "title": "Dinkel-Sauerteig-Tartine mit Thunfisch, Hummus, eingelegter Paprika, Oliven und Pistazien",
+    "calories": 630,
+    "protein": 41,
+    "carbs": 60,
+    "fiber": 12,
+    "fat": 24,
+    "servingSizeGrams": 395,
+    "prepTimeMinutes": 8,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10583_p043_toaster_p43_dinkel_thunfisch_hummus_paprika.jpg",
+    "ingredients": [
+      {
+        "name": "Dinkel-Sauerteigbrot",
+        "amount": "100 g"
+      },
+      {
+        "name": "Thunfisch (im eigenen Saft, abgetropft)",
+        "amount": "95 g"
+      },
+      {
+        "name": "Hummus",
+        "amount": "65 g"
+      },
+      {
+        "name": "Eingelegte Paprika",
+        "amount": "75 g"
+      },
+      {
+        "name": "Oliven",
+        "amount": "25 g"
+      },
+      {
+        "name": "Pistazien",
+        "amount": "15 g"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Petersilie",
+        "amount": "8 g"
+      },
+      {
+        "name": "Salz, Pfeffer & Kreuzkümmel",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Die Scheiben Dinkel-Sauerteigbrot im Toaster knusprig goldbraun rösten.",
+      "Thunfisch mit Zitronensaft, Salz, Pfeffer und Kreuzkümmel locker auflockern; eingelegte Paprika in Streifen schneiden, Oliven halbieren und Pistazien grob hacken.",
+      "Das warme Brot dick mit Hummus bestreichen, mit Thunfisch, Paprikastreifen und Oliven belegen und mit gehackten Pistazien sowie Petersilie vollenden."
+    ],
+    "dietTags": [
+      "laktosefrei",
+      "high-protein",
+      "ballaststoffreich",
+      "pescetarisch"
+    ],
+    "allergens": [
+      "gluten",
+      "fisch",
+      "schalenfruechte",
+      "sesam",
+      "sulfite"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_10584",
+    "title": "Baguette-Teller mit Sardinen, Ricotta, Fenchel, Orange, Olivenöl und Mandeln",
+    "calories": 680,
+    "protein": 36,
+    "carbs": 61,
+    "fiber": 8,
+    "fat": 31,
+    "servingSizeGrams": 400,
+    "prepTimeMinutes": 9,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10584_p043_toaster_p43_baguette_sardinen_ricotta_fenchel.jpg",
+    "ingredients": [
+      {
+        "name": "Baguette",
+        "amount": "90 g"
+      },
+      {
+        "name": "Sardinen (in Öl, abgetropft)",
+        "amount": "80 g"
+      },
+      {
+        "name": "Ricotta",
+        "amount": "65 g"
+      },
+      {
+        "name": "Fenchel",
+        "amount": "70 g"
+      },
+      {
+        "name": "Orange",
+        "amount": "70 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "8 g"
+      },
+      {
+        "name": "Mandeln",
+        "amount": "15 g"
+      },
+      {
+        "name": "Salz & Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Das Baguette längs halbieren oder in zwei kräftige Scheiben schneiden und im Toaster knusprig rösten.",
+      "Fenchel hauchdünn hobeln, Orange filetieren und Mandeln grob hacken; Ricotta mit Salz und Pfeffer glatt rühren.",
+      "Das geröstete Baguette mit Ricotta bestreichen, mit Sardinen, Fenchel und Orangenfilets belegen und mit Olivenöl sowie gehackten Mandeln vollenden."
+    ],
+    "dietTags": [
+      "high-protein",
+      "pescetarisch"
+    ],
+    "allergens": [
+      "gluten",
+      "milch",
+      "fisch",
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_10585",
+    "title": "Vollkorn-Pita-Teller mit Garnelen, Hüttenkäse, Avocado, Mais, Limette und Koriander",
+    "calories": 630,
+    "protein": 43,
+    "carbs": 61,
+    "fiber": 14,
+    "fat": 23,
+    "servingSizeGrams": 430,
+    "prepTimeMinutes": 8,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10585_p043_toaster_p43_pita_garnelen_avocado_mais.jpg",
+    "ingredients": [
+      {
+        "name": "Vollkorn-Pita",
+        "amount": "100 g"
+      },
+      {
+        "name": "Garnelen (gegart)",
+        "amount": "95 g"
+      },
+      {
+        "name": "Hüttenkäse",
+        "amount": "70 g"
+      },
+      {
+        "name": "Avocado",
+        "amount": "70 g"
+      },
+      {
+        "name": "Mais (abgetropft)",
+        "amount": "60 g"
+      },
+      {
+        "name": "Kürbiskerne",
+        "amount": "15 g"
+      },
+      {
+        "name": "Limettensaft",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Koriander",
+        "amount": "8 g"
+      },
+      {
+        "name": "Chiliflocken, Salz & Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Die Vollkorn-Pita im Toaster knusprig goldbraun rösten und anschließend auf einen Teller legen.",
+      "Avocado würfeln und mit Garnelen, Mais, Limettensaft, gehacktem Koriander, Chiliflocken, Salz und Pfeffer vermengen.",
+      "Die warme Pita mit Hüttenkäse bestreichen, den Garnelen-Avocado-Mais-Salat reichlich darauf verteilen und mit Kürbiskernen bestreuen."
+    ],
+    "dietTags": [
+      "high-protein",
+      "ballaststoffreich",
+      "pescetarisch",
+      "low-gi"
+    ],
+    "allergens": [
+      "gluten",
+      "milch",
+      "krebstiere",
+      "sulfite"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_10586",
+    "title": "Pumpernickel-Teller mit Nordseekrabben, Meerrettich-Joghurt, Gurke, Radieschen und Hanfsamen",
+    "calories": 600,
+    "protein": 34,
+    "carbs": 51,
+    "fiber": 13,
+    "fat": 29,
+    "servingSizeGrams": 455,
+    "prepTimeMinutes": 8,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10586_p043_toaster_p43_pumpernickel_krabben_meerrettich.jpg",
+    "ingredients": [
+      {
+        "name": "Pumpernickel",
+        "amount": "110 g"
+      },
+      {
+        "name": "Nordseekrabben",
+        "amount": "95 g"
+      },
+      {
+        "name": "Griechischer Joghurt (10 % Fett)",
+        "amount": "70 g"
+      },
+      {
+        "name": "Meerrettich",
+        "amount": "1½ EL"
+      },
+      {
+        "name": "Gurke",
+        "amount": "75 g"
+      },
+      {
+        "name": "Radieschen",
+        "amount": "55 g"
+      },
+      {
+        "name": "Hanfsamen",
+        "amount": "18 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Dill",
+        "amount": "8 g"
+      },
+      {
+        "name": "Salz & Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Die Pumpernickelscheiben im Toaster kurz anrösten, bis sie duften und leicht knusprig sind.",
+      "Griechischen Joghurt mit Meerrettich, Olivenöl, Salz und Pfeffer glatt rühren; Gurke und Radieschen in hauchdünne Scheiben schneiden.",
+      "Den warmen Pumpernickel mit Meerrettich-Joghurt bestreichen, mit Gurke, Radieschen und Nordseekrabben belegen und mit Hanfsamen sowie frischem Dill vollenden."
+    ],
+    "dietTags": [
+      "high-protein",
+      "ballaststoffreich",
+      "pescetarisch",
+      "low-gi"
+    ],
+    "allergens": [
+      "gluten",
+      "milch",
+      "krebstiere",
+      "sulfite"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_10587",
+    "title": "Sauerteig-Teller mit Matjes, Rote-Bete-Apfel-Salat, Crème fraîche und Sonnenblumenkernen",
+    "calories": 665,
+    "protein": 26,
+    "carbs": 61,
+    "fiber": 8,
+    "fat": 33,
+    "servingSizeGrams": 395,
+    "prepTimeMinutes": 9,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10587_p043_toaster_p43_sauerteig_matjes_bete_apfel.jpg",
+    "ingredients": [
+      {
+        "name": "Sauerteigbrot",
+        "amount": "95 g"
+      },
+      {
+        "name": "Matjesfilet",
+        "amount": "85 g"
+      },
+      {
+        "name": "Crème fraîche",
+        "amount": "40 g"
+      },
+      {
+        "name": "Rote Bete (vorgegart)",
+        "amount": "75 g"
+      },
+      {
+        "name": "Apfel",
+        "amount": "65 g"
+      },
+      {
+        "name": "Sonnenblumenkerne",
+        "amount": "15 g"
+      },
+      {
+        "name": "Dill",
+        "amount": "8 g"
+      },
+      {
+        "name": "Apfelessig",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Die Sauerteigbrotscheiben im Toaster goldbraun und knusprig rösten.",
+      "Vorgegarte Rote Bete und Apfel fein würfeln und mit Apfelessig, gehacktem Dill und Pfeffer vermengen.",
+      "Das warme Sauerteigbrot mit Crème fraîche bestreichen, mit Matjesfilet und dem Rote-Bete-Apfel-Salat belegen und mit Sonnenblumenkernen bestreuen."
+    ],
+    "dietTags": [
+      "pescetarisch"
+    ],
+    "allergens": [
+      "gluten",
+      "milch",
+      "fisch",
+      "sulfite"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_10588",
+    "title": "Vollkornbrot-Tartine mit Hering, Magerquark, Gewürzgurken, Birne und Walnüssen",
+    "calories": 575,
+    "protein": 36,
+    "carbs": 54,
+    "fiber": 11,
+    "fat": 24,
+    "servingSizeGrams": 420,
+    "prepTimeMinutes": 8,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10588_p043_toaster_p43_vollkorn_hering_birne_walnuss.jpg",
+    "ingredients": [
+      {
+        "name": "Vollkornbrot",
+        "amount": "100 g"
+      },
+      {
+        "name": "Heringsfilet (eingelegt, abgetropft)",
+        "amount": "90 g"
+      },
+      {
+        "name": "Magerquark",
+        "amount": "75 g"
+      },
+      {
+        "name": "Senf",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Gewürzgurken",
+        "amount": "50 g"
+      },
+      {
+        "name": "Birne",
+        "amount": "70 g"
+      },
+      {
+        "name": "Walnüsse",
+        "amount": "18 g"
+      },
+      {
+        "name": "Schnittlauch",
+        "amount": "8 g"
+      },
+      {
+        "name": "Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Die Vollkornbrotscheiben im Toaster kräftig und knusprig rösten.",
+      "Magerquark mit Senf, fein geschnittenem Schnittlauch und Pfeffer glatt rühren; Gewürzgurken und Birne in dünne Scheiben schneiden und Walnüsse grob hacken.",
+      "Das geröstete Vollkornbrot mit dem Senf-Quark bestreichen, mit Birnen- und Gewürzgurkenscheiben sowie Heringsfilet belegen und mit gehackten Walnüssen vollenden."
+    ],
+    "dietTags": [
+      "high-protein",
+      "ballaststoffreich",
+      "pescetarisch"
+    ],
+    "allergens": [
+      "gluten",
+      "milch",
+      "fisch",
+      "schalenfruechte",
+      "senf",
+      "sulfite"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_10589",
+    "title": "Fladenbrot-Teller mit Tomaten-Makrele, weißen Bohnen, Rucola, Oliven und Sesam",
+    "calories": 665,
+    "protein": 26,
+    "carbs": 60,
+    "fiber": 10,
+    "fat": 34,
+    "servingSizeGrams": 350,
+    "prepTimeMinutes": 8,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10589_p043_toaster_p43_fladenbrot_makrele_bohnen_rucola.jpg",
+    "ingredients": [
+      {
+        "name": "Fladenbrot",
+        "amount": "85 g"
+      },
+      {
+        "name": "Makrelenfilet in Tomatensauce",
+        "amount": "90 g"
+      },
+      {
+        "name": "Weiße Bohnen (abgetropft)",
+        "amount": "80 g"
+      },
+      {
+        "name": "Rucola",
+        "amount": "40 g"
+      },
+      {
+        "name": "Oliven",
+        "amount": "25 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Sesam",
+        "amount": "10 g"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Salz, Pfeffer & Oregano",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Das Fladenbrot in zwei Stücke teilen und im Toaster knusprig goldbraun rösten.",
+      "Weiße Bohnen mit Olivenöl, Zitronensaft, Salz, Pfeffer und Oregano in einer Schüssel leicht zerdrücken; Oliven halbieren.",
+      "Das warme Fladenbrot mit dem weißen Bohnenstampf bestreichen, mit Rucola, Makrelenfilet in Tomatensauce und Oliven belegen und mit Sesam bestreuen."
+    ],
+    "dietTags": [
+      "laktosefrei",
+      "ballaststoffreich",
+      "pescetarisch"
+    ],
+    "allergens": [
+      "gluten",
+      "fisch",
+      "sesam"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_10590",
+    "title": "Glutenfreie Brot-Tartine mit Räucherlachs, Edamame, Frischkäse, Frühlingszwiebel und Sesam",
+    "calories": 680,
+    "protein": 36,
+    "carbs": 52,
+    "fiber": 12,
+    "fat": 36,
+    "servingSizeGrams": 360,
+    "prepTimeMinutes": 8,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10590_p043_toaster_p43_gf_lachs_edamame_sesam.jpg",
+    "ingredients": [
+      {
+        "name": "Glutenfreies Brot",
+        "amount": "100 g"
+      },
+      {
+        "name": "Räucherlachs",
+        "amount": "85 g"
+      },
+      {
+        "name": "Frischkäse",
+        "amount": "55 g"
+      },
+      {
+        "name": "Edamame (gegart)",
+        "amount": "65 g"
+      },
+      {
+        "name": "Frühlingszwiebel",
+        "amount": "25 g"
+      },
+      {
+        "name": "Sesam",
+        "amount": "12 g"
+      },
+      {
+        "name": "Sojasauce",
+        "amount": "8 g"
+      },
+      {
+        "name": "Limettensaft",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Die Scheiben glutenfreies Brot im Toaster goldbraun und knusprig rösten.",
+      "Gegarte Edamame mit Limettensaft, Sojasauce und Pfeffer mischen; Frühlingszwiebel in feine Ringe schneiden.",
+      "Das warme Brot mit Frischkäse bestreichen, mit Räucherlachs und marinierten Edamame belegen und mit Frühlingszwiebelringen sowie Sesam bestreuen."
+    ],
+    "dietTags": [
+      "high-protein",
+      "ballaststoffreich",
+      "pescetarisch"
+    ],
+    "allergens": [
+      "gluten",
+      "milch",
+      "fisch",
+      "soja",
+      "sesam"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_10591",
+    "title": "Vollkorntoast-Teller mit Räucherforelle, Avocado, Frischkäse, Radieschen und Kürbiskernen",
+    "calories": 655,
+    "protein": 38,
+    "carbs": 46,
+    "fiber": 13,
+    "fat": 34,
+    "servingSizeGrams": 385,
+    "prepTimeMinutes": 8,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10591_p043_toaster_p43_vollkorntoast_forelle_avocado_radieschen.jpg",
+    "ingredients": [
+      {
+        "name": "Vollkorntoast",
+        "amount": "95 g"
+      },
+      {
+        "name": "Räucherforelle",
+        "amount": "90 g"
+      },
+      {
+        "name": "Avocado",
+        "amount": "65 g"
+      },
+      {
+        "name": "Frischkäse",
+        "amount": "40 g"
+      },
+      {
+        "name": "Radieschen",
+        "amount": "60 g"
+      },
+      {
+        "name": "Kürbiskerne",
+        "amount": "15 g"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Dill",
+        "amount": "8 g"
+      },
+      {
+        "name": "Salz & Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Die Scheiben Vollkorntoast im Toaster knusprig goldbraun rösten.",
+      "Avocado in dünne Scheiben schneiden und mit Zitronensaft, Salz und Pfeffer würzen; Radieschen fein hobeln.",
+      "Den warmen Vollkorntoast mit Frischkäse bestreichen, mit Avocado, zerpflückter Räucherforelle und Radieschen belegen und mit Kürbiskernen sowie frischem Dill vollenden."
+    ],
+    "dietTags": [
+      "high-protein",
+      "ballaststoffreich",
+      "pescetarisch"
+    ],
+    "allergens": [
+      "gluten",
+      "milch",
+      "fisch"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_10592",
+    "title": "Dinkel-Sauerteig-Teller mit Garnelen, Curry-Joghurt, Mango, Gurke und Cashews",
+    "calories": 580,
+    "protein": 34,
+    "carbs": 68,
+    "fiber": 8,
+    "fat": 19,
+    "servingSizeGrams": 460,
+    "prepTimeMinutes": 9,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10592_p043_toaster_p43_dinkel_garnelen_curry_mango_cashew.jpg",
+    "ingredients": [
+      {
+        "name": "Dinkel-Sauerteigbrot",
+        "amount": "100 g"
+      },
+      {
+        "name": "Garnelen (gegart)",
+        "amount": "100 g"
+      },
+      {
+        "name": "Griechischer Joghurt (10 % Fett)",
+        "amount": "70 g"
+      },
+      {
+        "name": "Mango",
+        "amount": "80 g"
+      },
+      {
+        "name": "Gurke",
+        "amount": "70 g"
+      },
+      {
+        "name": "Cashews",
+        "amount": "20 g"
+      },
+      {
+        "name": "Limettensaft",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Koriander",
+        "amount": "8 g"
+      },
+      {
+        "name": "Salz, Pfeffer & Currypulver",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Die Scheiben Dinkel-Sauerteigbrot im Toaster knusprig goldbraun rösten.",
+      "Griechischen Joghurt mit Limettensaft, Salz, Pfeffer und Currypulver verrühren; Mango und Gurke fein würfeln und Cashews grob hacken.",
+      "Das warme Brot mit Curry-Joghurt bestreichen, mit Garnelen, Mango- und Gurkenwürfeln belegen und mit gehackten Cashews sowie Koriander vollenden."
+    ],
+    "dietTags": [
+      "high-protein",
+      "pescetarisch"
+    ],
+    "allergens": [
+      "gluten",
+      "milch",
+      "krebstiere",
+      "schalenfruechte",
+      "sulfite"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_10593",
+    "title": "Sauerteig-Tartine mit Thunfisch, Artischocken, Ricotta, Zitrone und Pinienkernen",
+    "calories": 665,
+    "protein": 44,
+    "carbs": 55,
+    "fiber": 9,
+    "fat": 29,
+    "servingSizeGrams": 405,
+    "prepTimeMinutes": 8,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10593_p043_toaster_p43_sauerteig_thunfisch_artischocke_ricotta.jpg",
+    "ingredients": [
+      {
+        "name": "Sauerteigbrot",
+        "amount": "100 g"
+      },
+      {
+        "name": "Thunfisch (im eigenen Saft, abgetropft)",
+        "amount": "95 g"
+      },
+      {
+        "name": "Ricotta",
+        "amount": "65 g"
+      },
+      {
+        "name": "Artischockenherzen (abgetropft)",
+        "amount": "80 g"
+      },
+      {
+        "name": "Rucola",
+        "amount": "30 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Pinienkerne",
+        "amount": "15 g"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Salz & Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Die Sauerteigbrotscheiben im Toaster goldbraun und knusprig rösten.",
+      "Ricotta mit Zitronensaft, Salz und Pfeffer glatt rühren; Artischockenherzen in Spalten schneiden und Thunfisch mit einer Gabel auflockern.",
+      "Das warme Sauerteigbrot mit Ricotta bestreichen, mit Rucola, Thunfisch und Artischockenherzen belegen und mit Olivenöl sowie Pinienkernen vollenden."
+    ],
+    "dietTags": [
+      "high-protein",
+      "pescetarisch"
+    ],
+    "allergens": [
+      "gluten",
+      "milch",
+      "fisch",
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_10594",
+    "title": "Ciabatta-Teller mit Roastbeef, Meerrettich-Schmand, Gewürzgurken, Rucola und Walnüssen",
+    "calories": 610,
+    "protein": 32,
+    "carbs": 55,
+    "fiber": 5,
+    "fat": 28,
+    "servingSizeGrams": 345,
+    "prepTimeMinutes": 8,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10594_p043_toaster_p43_ciabatta_roastbeef_meerrettich.jpg",
+    "ingredients": [
+      {
+        "name": "Ciabatta",
+        "amount": "95 g"
+      },
+      {
+        "name": "Roastbeef (kalt aufgeschnitten)",
+        "amount": "90 g"
+      },
+      {
+        "name": "Schmand",
+        "amount": "50 g"
+      },
+      {
+        "name": "Meerrettich",
+        "amount": "1½ EL"
+      },
+      {
+        "name": "Gewürzgurken",
+        "amount": "50 g"
+      },
+      {
+        "name": "Rucola",
+        "amount": "30 g"
+      },
+      {
+        "name": "Walnüsse",
+        "amount": "15 g"
+      },
+      {
+        "name": "Salz & Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Das Ciabatta in zwei kräftige Scheiben schneiden und im Toaster knusprig goldbraun rösten.",
+      "Schmand mit Meerrettich, Salz und Pfeffer glatt rühren; Gewürzgurken in schräge Scheiben schneiden und Walnüsse grob hacken.",
+      "Die warmen Ciabattascheiben mit Meerrettich-Schmand bestreichen, mit Rucola, kalt aufgeschnittenem Roastbeef und Gewürzgurken belegen und mit gehackten Walnüssen vollenden."
+    ],
+    "dietTags": [
+      "high-protein"
+    ],
+    "allergens": [
+      "gluten",
+      "milch",
+      "schalenfruechte",
+      "sulfite"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_10595",
+    "title": "Roggenbrot-Tartine mit Hähnchenbrust-Aufschnitt, Avocado, Ajvar, Paprika und Sonnenblumenkernen",
+    "calories": 560,
+    "protein": 32,
+    "carbs": 54,
+    "fiber": 15,
+    "fat": 23,
+    "servingSizeGrams": 405,
+    "prepTimeMinutes": 8,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10595_p043_toaster_p43_roggen_haehnchen_ajvar_avocado.jpg",
+    "ingredients": [
+      {
+        "name": "Roggenbrot",
+        "amount": "105 g"
+      },
+      {
+        "name": "Hähnchenbrust-Aufschnitt",
+        "amount": "90 g"
+      },
+      {
+        "name": "Avocado",
+        "amount": "65 g"
+      },
+      {
+        "name": "Ajvar",
+        "amount": "45 g"
+      },
+      {
+        "name": "Rote Paprika",
+        "amount": "75 g"
+      },
+      {
+        "name": "Sonnenblumenkerne",
+        "amount": "15 g"
+      },
+      {
+        "name": "Petersilie",
+        "amount": "8 g"
+      },
+      {
+        "name": "Salz & Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Die Roggenbrotscheiben im Toaster kräftig und knusprig rösten.",
+      "Avocado in Scheiben und rote Paprika in feine Streifen schneiden; Petersilie grob hacken.",
+      "Das warme Roggenbrot großzügig mit Ajvar bestreichen, mit Hähnchenbrust-Aufschnitt, Avocado und Paprikastreifen belegen, mit Salz und Pfeffer würzen und mit Sonnenblumenkernen sowie Petersilie bestreuen."
+    ],
+    "dietTags": [
+      "laktosefrei",
+      "high-protein",
+      "ballaststoffreich"
+    ],
+    "allergens": [
+      "gluten",
+      "sulfite"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_10596",
+    "title": "Fladenbrot-Tartine mit Putenbrust-Aufschnitt, Tahini-Joghurt, Paprika, Babyspinat und Cashews",
+    "calories": 645,
+    "protein": 36,
+    "carbs": 62,
+    "fiber": 7,
+    "fat": 27,
+    "servingSizeGrams": 405,
+    "prepTimeMinutes": 8,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10596_p043_toaster_p43_fladenbrot_pute_tahini_cashew.jpg",
+    "ingredients": [
+      {
+        "name": "Fladenbrot",
+        "amount": "95 g"
+      },
+      {
+        "name": "Putenbrust-Aufschnitt",
+        "amount": "90 g"
+      },
+      {
+        "name": "Griechischer Joghurt (10 % Fett)",
+        "amount": "65 g"
+      },
+      {
+        "name": "Tahini",
+        "amount": "2 EL"
+      },
+      {
+        "name": "Rote Paprika",
+        "amount": "75 g"
+      },
+      {
+        "name": "Babyspinat",
+        "amount": "35 g"
+      },
+      {
+        "name": "Cashews",
+        "amount": "15 g"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Salz, Pfeffer & Paprikapulver",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Das Fladenbrot in zwei Stücke teilen und im Toaster knusprig goldbraun rösten.",
+      "Griechischen Joghurt mit Tahini, Zitronensaft, Salz, Pfeffer und Paprikapulver glatt rühren; rote Paprika in feine Streifen schneiden und Cashews grob hacken.",
+      "Das warme Fladenbrot mit Tahini-Joghurt bestreichen, mit Babyspinat, Putenbrust-Aufschnitt und Paprikastreifen belegen und mit gehackten Cashews vollenden."
+    ],
+    "dietTags": [
+      "high-protein"
+    ],
+    "allergens": [
+      "gluten",
+      "milch",
+      "schalenfruechte",
+      "sesam"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_10597",
+    "title": "Vollkorn-Bagel-Teller mit Bresaola, grünem Pesto, Mozzarella, Kirschtomaten und Basilikum",
+    "calories": 560,
+    "protein": 43,
+    "carbs": 55,
+    "fiber": 4,
+    "fat": 18,
+    "servingSizeGrams": 335,
+    "prepTimeMinutes": 8,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10597_p043_toaster_p43_bagel_bresaola_pesto_mozzarella.jpg",
+    "ingredients": [
+      {
+        "name": "Vollkorn-Bagel",
+        "amount": "95 g"
+      },
+      {
+        "name": "Bresaola",
+        "amount": "65 g"
+      },
+      {
+        "name": "Mozzarella",
+        "amount": "60 g"
+      },
+      {
+        "name": "Grünes Pesto",
+        "amount": "2 EL"
+      },
+      {
+        "name": "Kirschtomaten",
+        "amount": "85 g"
+      },
+      {
+        "name": "Basilikum",
+        "amount": "8 g"
+      },
+      {
+        "name": "Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Den Vollkorn-Bagel halbieren und im Toaster knusprig goldbraun rösten.",
+      "Mozzarella in Scheiben schneiden, Kirschtomaten halbieren und Basilikumblätter abzupfen.",
+      "Die gerösteten Bagelhälften mit grünem Pesto bestreichen, mit Mozzarella, Bresaola und Kirschtomaten belegen und mit frischem Basilikum sowie Pfeffer vollenden."
+    ],
+    "dietTags": [
+      "high-protein"
+    ],
+    "allergens": [
+      "gluten",
+      "milch",
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_10598",
+    "title": "Pumpernickel-Teller mit Roastbeef, Bergkäse, Senf-Quark, Radieschen und Kürbiskernen",
+    "calories": 600,
+    "protein": 46,
+    "carbs": 46,
+    "fiber": 12,
+    "fat": 25,
+    "servingSizeGrams": 385,
+    "prepTimeMinutes": 8,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10598_p043_toaster_p43_pumpernickel_roastbeef_bergkaese.jpg",
+    "ingredients": [
+      {
+        "name": "Pumpernickel",
+        "amount": "105 g"
+      },
+      {
+        "name": "Roastbeef (kalt aufgeschnitten)",
+        "amount": "75 g"
+      },
+      {
+        "name": "Bergkäse",
+        "amount": "40 g"
+      },
+      {
+        "name": "Magerquark",
+        "amount": "65 g"
+      },
+      {
+        "name": "Senf",
+        "amount": "12 g"
+      },
+      {
+        "name": "Radieschen",
+        "amount": "65 g"
+      },
+      {
+        "name": "Kürbiskerne",
+        "amount": "15 g"
+      },
+      {
+        "name": "Schnittlauch",
+        "amount": "8 g"
+      },
+      {
+        "name": "Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Die Pumpernickelscheiben im Toaster kurz anrösten, bis sie leicht knusprig sind.",
+      "Magerquark mit Senf, Schnittlauch und Pfeffer glatt rühren; Bergkäse in dünne Scheiben und Radieschen in feine Ringe schneiden.",
+      "Den warmen Pumpernickel mit Senf-Quark bestreichen, mit Bergkäse, kalt aufgeschnittenem Roastbeef und Radieschen belegen und mit Kürbiskernen bestreuen."
+    ],
+    "dietTags": [
+      "high-protein",
+      "ballaststoffreich",
+      "low-gi"
+    ],
+    "allergens": [
+      "gluten",
+      "milch",
+      "senf",
+      "sulfite"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_10599",
+    "title": "Baguette-Tartine mit Hähnchenbrust-Aufschnitt, Feigen, Ricotta, Honig und Walnüssen",
+    "calories": 625,
+    "protein": 37,
+    "carbs": 75,
+    "fiber": 7,
+    "fat": 19,
+    "servingSizeGrams": 375,
+    "prepTimeMinutes": 8,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10599_p043_toaster_p43_baguette_haehnchen_feigen_ricotta.jpg",
+    "ingredients": [
+      {
+        "name": "Baguette",
+        "amount": "95 g"
+      },
+      {
+        "name": "Hähnchenbrust-Aufschnitt",
+        "amount": "85 g"
+      },
+      {
+        "name": "Ricotta",
+        "amount": "65 g"
+      },
+      {
+        "name": "Feigen",
+        "amount": "75 g"
+      },
+      {
+        "name": "Rucola",
+        "amount": "30 g"
+      },
+      {
+        "name": "Honig",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Walnüsse",
+        "amount": "15 g"
+      },
+      {
+        "name": "Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Das Baguette in zwei kräftige Scheiben schneiden und im Toaster goldbraun und knusprig rösten.",
+      "Feigen vierteln und Walnüsse grob hacken; Ricotta mit Pfeffer glatt rühren.",
+      "Das warme Baguette mit Ricotta bestreichen, mit Rucola, Hähnchenbrust-Aufschnitt und Feigenvierteln belegen und mit Honig sowie gehackten Walnüssen vollenden."
+    ],
+    "dietTags": [
+      "high-protein"
+    ],
+    "allergens": [
+      "gluten",
+      "milch",
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_10600",
+    "title": "Dinkel-Sauerteig-Teller mit Putenbrust-Aufschnitt, Feta, Roter Bete, Feldsalat und Kürbiskernen",
+    "calories": 645,
+    "protein": 37,
+    "carbs": 53,
+    "fiber": 9,
+    "fat": 29,
+    "servingSizeGrams": 380,
+    "prepTimeMinutes": 8,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10600_p043_toaster_p43_dinkel_pute_feta_bete.jpg",
+    "ingredients": [
+      {
+        "name": "Dinkel-Sauerteigbrot",
+        "amount": "100 g"
+      },
+      {
+        "name": "Putenbrust-Aufschnitt",
+        "amount": "85 g"
+      },
+      {
+        "name": "Feta",
+        "amount": "45 g"
+      },
+      {
+        "name": "Rote Bete (vorgegart)",
+        "amount": "80 g"
+      },
+      {
+        "name": "Feldsalat",
+        "amount": "35 g"
+      },
+      {
+        "name": "Kürbiskernöl",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Kürbiskerne",
+        "amount": "15 g"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Die Scheiben Dinkel-Sauerteigbrot im Toaster knusprig goldbraun rösten.",
+      "Vorgegarte Rote Bete in dünne Scheiben schneiden und Feta grob zerbröckeln; Feldsalat mit Zitronensaft und Pfeffer kurz anmachen.",
+      "Das warme Brot mit Feldsalat, Putenbrust-Aufschnitt, Roter Bete und Feta belegen und mit Kürbiskernöl sowie Kürbiskernen vollenden."
+    ],
+    "dietTags": [
+      "high-protein"
+    ],
+    "allergens": [
+      "gluten",
+      "milch"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_10601",
+    "title": "Vollkornbrot-Tartine mit Bresaola, Ziegenkäse, Birne, Feldsalat und Pekannüssen",
+    "calories": 595,
+    "protein": 38,
+    "carbs": 51,
+    "fiber": 11,
+    "fat": 26,
+    "servingSizeGrams": 345,
+    "prepTimeMinutes": 8,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10601_p043_toaster_p43_vollkorn_bresaola_ziege_birne.jpg",
+    "ingredients": [
+      {
+        "name": "Vollkornbrot",
+        "amount": "100 g"
+      },
+      {
+        "name": "Bresaola",
+        "amount": "65 g"
+      },
+      {
+        "name": "Ziegenkäse",
+        "amount": "45 g"
+      },
+      {
+        "name": "Birne",
+        "amount": "75 g"
+      },
+      {
+        "name": "Feldsalat",
+        "amount": "30 g"
+      },
+      {
+        "name": "Pekannüsse",
+        "amount": "18 g"
+      },
+      {
+        "name": "Balsamico",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Die Vollkornbrotscheiben im Toaster kräftig und knusprig rösten.",
+      "Birne in feine Spalten schneiden, Ziegenkäse in Scheiben zerteilen und Pekannüsse grob hacken.",
+      "Das warme Vollkornbrot mit Ziegenkäse bestreichen, mit Feldsalat, Bresaola und Birnenspalten belegen und mit Balsamico, gehackten Pekannüssen und Pfeffer vollenden."
+    ],
+    "dietTags": [
+      "high-protein",
+      "ballaststoffreich"
+    ],
+    "allergens": [
+      "gluten",
+      "milch",
+      "schalenfruechte",
+      "sulfite"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_10602",
+    "title": "Glutenfreie Brot-Tartine mit Hähnchenbrust-Aufschnitt, Hüttenkäse, Artischocken, Oliven und Mandeln",
+    "calories": 640,
+    "protein": 37,
+    "carbs": 51,
+    "fiber": 13,
+    "fat": 31,
+    "servingSizeGrams": 400,
+    "prepTimeMinutes": 8,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10602_p043_toaster_p43_gf_haehnchen_artischocke_mandeln.jpg",
+    "ingredients": [
+      {
+        "name": "Glutenfreies Brot",
+        "amount": "100 g"
+      },
+      {
+        "name": "Hähnchenbrust-Aufschnitt",
+        "amount": "85 g"
+      },
+      {
+        "name": "Hüttenkäse",
+        "amount": "75 g"
+      },
+      {
+        "name": "Artischockenherzen (abgetropft)",
+        "amount": "80 g"
+      },
+      {
+        "name": "Oliven",
+        "amount": "25 g"
+      },
+      {
+        "name": "Mandeln",
+        "amount": "18 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Petersilie",
+        "amount": "8 g"
+      },
+      {
+        "name": "Salz, Pfeffer & Oregano",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Die Scheiben glutenfreies Brot im Toaster goldbraun und knusprig rösten.",
+      "Artischockenherzen vierteln, Oliven halbieren und Mandeln grob hacken; Hüttenkäse mit Salz, Pfeffer und Oregano verrühren.",
+      "Das warme Brot mit gewürztem Hüttenkäse bestreichen, mit Hähnchenbrust-Aufschnitt, Artischocken und Oliven belegen und mit Olivenöl, gehackten Mandeln und Petersilie vollenden."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "high-protein",
+      "ballaststoffreich"
+    ],
+    "allergens": [
+      "milch",
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_10603",
+    "title": "Fladenbrot-Teller mit Roastbeef, Hummus, eingelegter Paprika, Rucola und Pinienkernen",
+    "calories": 635,
+    "protein": 35,
+    "carbs": 62,
+    "fiber": 9,
+    "fat": 27,
+    "servingSizeGrams": 375,
+    "prepTimeMinutes": 8,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10603_p043_toaster_p43_fladenbrot_roastbeef_hummus_paprika.jpg",
+    "ingredients": [
+      {
+        "name": "Fladenbrot",
+        "amount": "95 g"
+      },
+      {
+        "name": "Roastbeef (kalt aufgeschnitten)",
+        "amount": "85 g"
+      },
+      {
+        "name": "Hummus",
+        "amount": "65 g"
+      },
+      {
+        "name": "Eingelegte Paprika",
+        "amount": "75 g"
+      },
+      {
+        "name": "Rucola",
+        "amount": "30 g"
+      },
+      {
+        "name": "Pinienkerne",
+        "amount": "15 g"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Salz & Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Das Fladenbrot in zwei Stücke teilen und im Toaster knusprig goldbraun rösten.",
+      "Eingelegte Paprika in Streifen schneiden und Rucola mit Zitronensaft, Salz und Pfeffer kurz anmachen.",
+      "Das warme Fladenbrot großzügig mit Hummus bestreichen, mit Rucola, kalt aufgeschnittenem Roastbeef und Paprikastreifen belegen und mit Pinienkernen vollenden."
+    ],
+    "dietTags": [
+      "laktosefrei",
+      "high-protein"
+    ],
+    "allergens": [
+      "gluten",
+      "schalenfruechte",
+      "sesam",
+      "sulfite"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_10604",
+    "title": "Sauerteig-Teller mit Putenbrust-Aufschnitt, Cheddar, Avocado, Mango, Limette und Koriander",
+    "calories": 585,
+    "protein": 33,
+    "carbs": 58,
+    "fiber": 10,
+    "fat": 24,
+    "servingSizeGrams": 365,
+    "prepTimeMinutes": 8,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10604_p043_toaster_p43_sauerteig_pute_cheddar_mango.jpg",
+    "ingredients": [
+      {
+        "name": "Sauerteigbrot",
+        "amount": "95 g"
+      },
+      {
+        "name": "Putenbrust-Aufschnitt",
+        "amount": "75 g"
+      },
+      {
+        "name": "Cheddar",
+        "amount": "35 g"
+      },
+      {
+        "name": "Avocado",
+        "amount": "65 g"
+      },
+      {
+        "name": "Mango",
+        "amount": "75 g"
+      },
+      {
+        "name": "Limettensaft",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Koriander",
+        "amount": "8 g"
+      },
+      {
+        "name": "Salz & Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Die Sauerteigbrotscheiben im Toaster goldbraun und knusprig rösten.",
+      "Avocado und Mango würfeln und mit Limettensaft, gehacktem Koriander, Salz und Pfeffer mischen; Cheddar in dünne Scheiben schneiden.",
+      "Das warme Sauerteigbrot mit Cheddar und Putenbrust-Aufschnitt belegen und die frische Avocado-Mango-Salsa reichlich darauf verteilen."
+    ],
+    "dietTags": [
+      "high-protein",
+      "ballaststoffreich"
+    ],
+    "allergens": [
+      "gluten",
+      "milch"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_10605",
+    "title": "Sauerteig-Tartine mit Burrata, Feigen, Babyspinat, Balsamico und Mandeln",
+    "calories": 670,
+    "protein": 23,
+    "carbs": 59,
+    "fiber": 9,
+    "fat": 37,
+    "servingSizeGrams": 335,
+    "prepTimeMinutes": 7,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10605_p043_toaster_p43_sauerteig_burrata_feigen_mandeln.jpg",
+    "ingredients": [
+      {
+        "name": "Sauerteigbrot",
+        "amount": "95 g"
+      },
+      {
+        "name": "Burrata",
+        "amount": "90 g"
+      },
+      {
+        "name": "Feigen",
+        "amount": "80 g"
+      },
+      {
+        "name": "Babyspinat",
+        "amount": "35 g"
+      },
+      {
+        "name": "Mandeln",
+        "amount": "18 g"
+      },
+      {
+        "name": "Balsamico",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "8 g"
+      },
+      {
+        "name": "Salz & Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Die Sauerteigbrotscheiben im Toaster goldbraun und knusprig rösten.",
+      "Feigen vierteln, Mandeln grob hacken und Burrata vorsichtig in große Stücke zupfen.",
+      "Das warme Sauerteigbrot mit Babyspinat, Burrata und Feigenvierteln belegen und mit Olivenöl, Balsamico, gehackten Mandeln, Salz und Pfeffer vollenden."
+    ],
+    "dietTags": [
+      "vegetarisch"
+    ],
+    "allergens": [
+      "gluten",
+      "milch",
+      "schalenfruechte",
+      "sulfite"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_10606",
+    "title": "Roggenbrot-Teller mit Ziegenkäse, Roter Bete, Apfel, Walnüssen und Feldsalat",
+    "calories": 660,
+    "protein": 23,
+    "carbs": 59,
+    "fiber": 11,
+    "fat": 36,
+    "servingSizeGrams": 390,
+    "prepTimeMinutes": 8,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10606_p043_toaster_p43_roggen_ziege_bete_apfel_walnuss.jpg",
+    "ingredients": [
+      {
+        "name": "Roggenbrot",
+        "amount": "100 g"
+      },
+      {
+        "name": "Ziegenkäse",
+        "amount": "65 g"
+      },
+      {
+        "name": "Rote Bete (vorgegart)",
+        "amount": "80 g"
+      },
+      {
+        "name": "Apfel",
+        "amount": "70 g"
+      },
+      {
+        "name": "Feldsalat",
+        "amount": "35 g"
+      },
+      {
+        "name": "Walnüsse",
+        "amount": "20 g"
+      },
+      {
+        "name": "Balsamico",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "8 g"
+      },
+      {
+        "name": "Salz & Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Die Roggenbrotscheiben im Toaster kräftig und knusprig rösten.",
+      "Vorgegarte Rote Bete und Apfel in dünne Scheiben schneiden und Walnüsse grob hacken; Feldsalat mit Balsamico, Olivenöl, Salz und Pfeffer mischen.",
+      "Das warme Roggenbrot mit Ziegenkäse bestreichen, mit Feldsalat, Roter Bete und Apfelscheiben belegen und mit gehackten Walnüssen bestreuen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "ballaststoffreich"
+    ],
+    "allergens": [
+      "gluten",
+      "milch",
+      "schalenfruechte",
+      "sulfite"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_10607",
+    "title": "Vollkorn-Pita-Teller mit Feta, Hummus, Granatapfel, Gurke, Minze und Pistazien",
+    "calories": 680,
+    "protein": 26,
+    "carbs": 65,
+    "fiber": 14,
+    "fat": 33,
+    "servingSizeGrams": 385,
+    "prepTimeMinutes": 8,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10607_p043_toaster_p43_pita_feta_hummus_granatapfel.jpg",
+    "ingredients": [
+      {
+        "name": "Vollkorn-Pita",
+        "amount": "95 g"
+      },
+      {
+        "name": "Feta",
+        "amount": "60 g"
+      },
+      {
+        "name": "Hummus",
+        "amount": "65 g"
+      },
+      {
+        "name": "Gurke",
+        "amount": "85 g"
+      },
+      {
+        "name": "Granatapfelkerne",
+        "amount": "45 g"
+      },
+      {
+        "name": "Pistazien",
+        "amount": "15 g"
+      },
+      {
+        "name": "Minze",
+        "amount": "8 g"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Die Vollkorn-Pita im Toaster goldbraun und knusprig rösten.",
+      "Gurke würfeln, Feta grob zerbröckeln, Pistazien hacken und Minzeblätter fein schneiden.",
+      "Die warme Pita großzügig mit Hummus bestreichen, mit Gurke, Feta und Granatapfelkernen belegen und mit Zitronensaft, Pfeffer, Pistazien und Minze vollenden."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "ballaststoffreich"
+    ],
+    "allergens": [
+      "gluten",
+      "milch",
+      "schalenfruechte",
+      "sesam"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_10608",
+    "title": "Vollkorn-Bagel-Teller mit Camembert, Birne, Preiselbeeren, Rucola und Pekannüssen",
+    "calories": 640,
+    "protein": 25,
+    "carbs": 70,
+    "fiber": 7,
+    "fat": 28,
+    "servingSizeGrams": 310,
+    "prepTimeMinutes": 7,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10608_p043_toaster_p43_bagel_camembert_birne_pekan.jpg",
+    "ingredients": [
+      {
+        "name": "Vollkorn-Bagel",
+        "amount": "95 g"
+      },
+      {
+        "name": "Camembert",
+        "amount": "65 g"
+      },
+      {
+        "name": "Birne",
+        "amount": "75 g"
+      },
+      {
+        "name": "Preiselbeeren",
+        "amount": "2½ EL"
+      },
+      {
+        "name": "Rucola",
+        "amount": "30 g"
+      },
+      {
+        "name": "Pekannüsse",
+        "amount": "18 g"
+      },
+      {
+        "name": "Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Den Vollkorn-Bagel halbieren und im Toaster knusprig goldbraun rösten.",
+      "Camembert und Birne in dünne Scheiben schneiden und Pekannüsse grob hacken.",
+      "Die noch warmen Bagelhälften mit Rucola, Camembert und Birnenscheiben belegen, Kleckse von Preiselbeeren darauf setzen und mit gehackten Pekannüssen sowie Pfeffer vollenden."
+    ],
+    "dietTags": [
+      "vegetarisch"
+    ],
+    "allergens": [
+      "gluten",
+      "milch",
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_10609",
+    "title": "Pumpernickel-Teller mit Gruyère, Frischkäse, Trauben, Stangensellerie und Walnüssen",
+    "calories": 665,
+    "protein": 26,
+    "carbs": 55,
+    "fiber": 13,
+    "fat": 37,
+    "servingSizeGrams": 355,
+    "prepTimeMinutes": 8,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10609_p043_toaster_p43_pumpernickel_gruyere_trauben_sellerie.jpg",
+    "ingredients": [
+      {
+        "name": "Pumpernickel",
+        "amount": "100 g"
+      },
+      {
+        "name": "Gruyère",
+        "amount": "45 g"
+      },
+      {
+        "name": "Frischkäse",
+        "amount": "45 g"
+      },
+      {
+        "name": "Trauben",
+        "amount": "75 g"
+      },
+      {
+        "name": "Stangensellerie",
+        "amount": "65 g"
+      },
+      {
+        "name": "Walnüsse",
+        "amount": "18 g"
+      },
+      {
+        "name": "Schnittlauch",
+        "amount": "8 g"
+      },
+      {
+        "name": "Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Die Pumpernickelscheiben im Toaster kurz anrösten, bis sie duften und leicht knusprig sind.",
+      "Trauben halbieren, Stangensellerie in feine Scheiben schneiden, Gruyère hobeln und Walnüsse grob hacken.",
+      "Den warmen Pumpernickel mit Frischkäse bestreichen, mit Gruyère, Trauben und Stangensellerie belegen und mit gehackten Walnüssen, Schnittlauch und Pfeffer vollenden."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "ballaststoffreich"
+    ],
+    "allergens": [
+      "gluten",
+      "milch",
+      "schalenfruechte",
+      "sellerie"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_10610",
+    "title": "Dinkel-Sauerteig-Teller mit Manchego, eingelegter Paprika, Oliven, Rucola und Mandeln",
+    "calories": 695,
+    "protein": 26,
+    "carbs": 51,
+    "fiber": 10,
+    "fat": 42,
+    "servingSizeGrams": 320,
+    "prepTimeMinutes": 8,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10610_p043_toaster_p43_dinkel_manchego_paprika_oliven.jpg",
+    "ingredients": [
+      {
+        "name": "Dinkel-Sauerteigbrot",
+        "amount": "100 g"
+      },
+      {
+        "name": "Manchego",
+        "amount": "50 g"
+      },
+      {
+        "name": "Eingelegte Paprika",
+        "amount": "80 g"
+      },
+      {
+        "name": "Oliven",
+        "amount": "30 g"
+      },
+      {
+        "name": "Rucola",
+        "amount": "30 g"
+      },
+      {
+        "name": "Mandeln",
+        "amount": "18 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Die Scheiben Dinkel-Sauerteigbrot im Toaster knusprig goldbraun rösten.",
+      "Manchego in feine Dreiecke schneiden, eingelegte Paprika in Streifen teilen, Oliven halbieren und Mandeln grob hacken.",
+      "Das warme Brot mit Olivenöl beträufeln, mit Rucola, Manchego, Paprikastreifen und Oliven belegen und mit gehackten Mandeln sowie Pfeffer vollenden."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "ballaststoffreich"
+    ],
+    "allergens": [
+      "gluten",
+      "milch",
+      "schalenfruechte",
+      "sulfite"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_10611",
+    "title": "Sauerteig-Tartine mit Ricotta, Feigen, Fenchel, Orange, Honig und Pistazien",
+    "calories": 670,
+    "protein": 24,
+    "carbs": 78,
+    "fiber": 11,
+    "fat": 27,
+    "servingSizeGrams": 435,
+    "prepTimeMinutes": 9,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10611_p043_toaster_p43_sauerteig_ricotta_feigen_fenchel.jpg",
+    "ingredients": [
+      {
+        "name": "Sauerteigbrot",
+        "amount": "100 g"
+      },
+      {
+        "name": "Ricotta",
+        "amount": "95 g"
+      },
+      {
+        "name": "Feigen",
+        "amount": "75 g"
+      },
+      {
+        "name": "Fenchel",
+        "amount": "65 g"
+      },
+      {
+        "name": "Orange",
+        "amount": "65 g"
+      },
+      {
+        "name": "Honig",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Pistazien",
+        "amount": "18 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "8 g"
+      },
+      {
+        "name": "Salz & Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Die Sauerteigbrotscheiben im Toaster goldbraun und knusprig rösten.",
+      "Fenchel hauchdünn hobeln, Orange filetieren, Feigen vierteln und Pistazien grob hacken; Ricotta mit Salz und Pfeffer glatt rühren.",
+      "Das warme Sauerteigbrot dick mit Ricotta bestreichen, mit Fenchel, Orangenfilets und Feigen belegen und mit Olivenöl, Honig und Pistazien vollenden."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "ballaststoffreich"
+    ],
+    "allergens": [
+      "gluten",
+      "milch",
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_10612",
+    "title": "Dinkel-Sauerteig-Tartine mit Mozzarella, Fenchel, Kirschtomaten, Oliven und Walnüssen",
+    "calories": 560,
+    "protein": 28,
+    "carbs": 51,
+    "fiber": 10,
+    "fat": 25,
+    "servingSizeGrams": 390,
+    "prepTimeMinutes": 8,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10612_p043_toaster_p43_dinkel_mozzarella_fenchel_oliven.jpg",
+    "ingredients": [
+      {
+        "name": "Dinkel-Sauerteigbrot",
+        "amount": "95 g"
+      },
+      {
+        "name": "Mozzarella",
+        "amount": "85 g"
+      },
+      {
+        "name": "Fenchel",
+        "amount": "70 g"
+      },
+      {
+        "name": "Kirschtomaten",
+        "amount": "80 g"
+      },
+      {
+        "name": "Oliven",
+        "amount": "25 g"
+      },
+      {
+        "name": "Walnüsse",
+        "amount": "18 g"
+      },
+      {
+        "name": "Balsamico",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Basilikum",
+        "amount": "8 g"
+      },
+      {
+        "name": "Salz & Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Die Scheiben Dinkel-Sauerteigbrot im Toaster knusprig goldbraun rösten.",
+      "Fenchel hauchdünn hobeln, Mozzarella in Scheiben schneiden, Kirschtomaten sowie Oliven halbieren und Walnüsse grob hacken.",
+      "Das warme Brot mit Fenchel, Mozzarella, Kirschtomaten und Oliven belegen und mit Balsamico, gehackten Walnüssen, Basilikum, Salz und Pfeffer vollenden."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "ballaststoffreich"
+    ],
+    "allergens": [
+      "gluten",
+      "milch",
+      "schalenfruechte",
+      "sulfite"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_10613",
+    "title": "Vollkorn-Bagel-Teller mit Cheddar, Kichererbsen, Mango, Stangensellerie und Kürbiskernen",
+    "calories": 640,
+    "protein": 27,
+    "carbs": 71,
+    "fiber": 10,
+    "fat": 27,
+    "servingSizeGrams": 370,
+    "prepTimeMinutes": 9,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10613_p043_toaster_p43_bagel_cheddar_kichererbsen_mango.jpg",
+    "ingredients": [
+      {
+        "name": "Vollkorn-Bagel",
+        "amount": "85 g"
+      },
+      {
+        "name": "Cheddar",
+        "amount": "35 g"
+      },
+      {
+        "name": "Kichererbsen (abgetropft)",
+        "amount": "70 g"
+      },
+      {
+        "name": "Schmand",
+        "amount": "30 g"
+      },
+      {
+        "name": "Mango",
+        "amount": "70 g"
+      },
+      {
+        "name": "Stangensellerie",
+        "amount": "60 g"
+      },
+      {
+        "name": "Kürbiskerne",
+        "amount": "10 g"
+      },
+      {
+        "name": "Limettensaft",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Salz & Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Den Vollkorn-Bagel halbieren und im Toaster knusprig goldbraun rösten.",
+      "Mango und Stangensellerie fein würfeln und mit Kichererbsen, Schmand, Limettensaft, Salz und Pfeffer zu einem cremigen Salat mischen; Cheddar in dünne Scheiben schneiden.",
+      "Die warmen Bagelhälften mit Cheddar belegen, den Kichererbsen-Mango-Salat reichlich darauf verteilen und mit Kürbiskernen bestreuen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "ballaststoffreich"
+    ],
+    "allergens": [
+      "gluten",
+      "milch",
+      "sellerie"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_10614",
+    "title": "Glutenfreie Brot-Tartine mit Hüttenkäse, Kichererbsen, Ajvar, Gurke und Sonnenblumenkernen",
+    "calories": 635,
+    "protein": 26,
+    "carbs": 68,
+    "fiber": 15,
+    "fat": 29,
+    "servingSizeGrams": 430,
+    "prepTimeMinutes": 8,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10614_p043_toaster_p43_gf_huettenkaese_kichererbsen_ajvar.jpg",
+    "ingredients": [
+      {
+        "name": "Glutenfreies Brot",
+        "amount": "100 g"
+      },
+      {
+        "name": "Hüttenkäse",
+        "amount": "95 g"
+      },
+      {
+        "name": "Kichererbsen (abgetropft)",
+        "amount": "80 g"
+      },
+      {
+        "name": "Ajvar",
+        "amount": "45 g"
+      },
+      {
+        "name": "Gurke",
+        "amount": "75 g"
+      },
+      {
+        "name": "Sonnenblumenkerne",
+        "amount": "18 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "8 g"
+      },
+      {
+        "name": "Petersilie",
+        "amount": "8 g"
+      },
+      {
+        "name": "Salz & Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Die Scheiben glutenfreies Brot im Toaster goldbraun und knusprig rösten.",
+      "Kichererbsen mit Ajvar, Olivenöl, Salz und Pfeffer mit einer Gabel grob andrücken; Gurke in dünne Halbmonde schneiden.",
+      "Das warme Brot mit Hüttenkäse bestreichen, die Ajvar-Kichererbsen und Gurkenscheiben darauf verteilen und mit Sonnenblumenkernen sowie Petersilie bestreuen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "glutenfrei",
+      "ballaststoffreich"
+    ],
+    "allergens": [
+      "milch",
+      "sulfite"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_10615",
+    "title": "Vollkorntoast-Teller mit Blauschimmelkäse, Birne, Roter Bete, Feldsalat und Walnüssen",
+    "calories": 685,
+    "protein": 26,
+    "carbs": 58,
+    "fiber": 12,
+    "fat": 38,
+    "servingSizeGrams": 375,
+    "prepTimeMinutes": 8,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10615_p043_toaster_p43_vollkorntoast_blauschimmel_birne_bete.jpg",
+    "ingredients": [
+      {
+        "name": "Vollkorntoast",
+        "amount": "95 g"
+      },
+      {
+        "name": "Blauschimmelkäse",
+        "amount": "50 g"
+      },
+      {
+        "name": "Frischkäse",
+        "amount": "35 g"
+      },
+      {
+        "name": "Birne",
+        "amount": "70 g"
+      },
+      {
+        "name": "Rote Bete (vorgegart)",
+        "amount": "75 g"
+      },
+      {
+        "name": "Feldsalat",
+        "amount": "30 g"
+      },
+      {
+        "name": "Walnüsse",
+        "amount": "18 g"
+      },
+      {
+        "name": "Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Die Scheiben Vollkorntoast im Toaster knusprig goldbraun rösten.",
+      "Vorgegarte Rote Bete und Birne in dünne Scheiben schneiden, Blauschimmelkäse zerbröckeln und Walnüsse grob hacken.",
+      "Den warmen Vollkorntoast mit Frischkäse bestreichen, mit Feldsalat, Roter Bete, Birne und Blauschimmelkäse belegen und mit gehackten Walnüssen sowie Pfeffer vollenden."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "ballaststoffreich"
+    ],
+    "allergens": [
+      "gluten",
+      "milch",
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_10616",
+    "title": "Fladenbrot-Tartine mit Emmentaler, Kräuterquark, Radieschen, Gewürzgurken und Kürbiskernen",
+    "calories": 640,
+    "protein": 41,
+    "carbs": 55,
+    "fiber": 6,
+    "fat": 27,
+    "servingSizeGrams": 385,
+    "prepTimeMinutes": 8,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10616_p043_toaster_p43_fladenbrot_emmentaler_quark_radieschen.jpg",
+    "ingredients": [
+      {
+        "name": "Fladenbrot",
+        "amount": "95 g"
+      },
+      {
+        "name": "Emmentaler",
+        "amount": "55 g"
+      },
+      {
+        "name": "Magerquark",
+        "amount": "85 g"
+      },
+      {
+        "name": "Radieschen",
+        "amount": "65 g"
+      },
+      {
+        "name": "Gewürzgurken",
+        "amount": "50 g"
+      },
+      {
+        "name": "Kürbiskerne",
+        "amount": "18 g"
+      },
+      {
+        "name": "Schnittlauch",
+        "amount": "10 g"
+      },
+      {
+        "name": "Petersilie",
+        "amount": "8 g"
+      },
+      {
+        "name": "Salz, Pfeffer & Paprikapulver",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Das Fladenbrot in zwei Stücke teilen und im Toaster knusprig goldbraun rösten.",
+      "Magerquark mit fein geschnittenem Schnittlauch, gehackter Petersilie, Salz, Pfeffer und Paprikapulver glatt rühren; Radieschen und Gewürzgurken in Scheiben schneiden.",
+      "Das warme Fladenbrot mit Kräuterquark bestreichen, mit Emmentalerscheiben, Radieschen und Gewürzgurken belegen und mit Kürbiskernen bestreuen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "high-protein"
+    ],
+    "allergens": [
+      "gluten",
+      "milch",
+      "sulfite"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_10617",
+    "title": "Roggenbrot-Teller mit Handkäse, Schmand, roter Zwiebel, Apfel, Kümmel und Hanfsamen",
+    "calories": 595,
+    "protein": 38,
+    "carbs": 57,
+    "fiber": 9,
+    "fat": 24,
+    "servingSizeGrams": 380,
+    "prepTimeMinutes": 8,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10617_p043_toaster_p43_roggen_handkaese_apfel_hanf.jpg",
+    "ingredients": [
+      {
+        "name": "Roggenbrot",
+        "amount": "105 g"
+      },
+      {
+        "name": "Handkäse",
+        "amount": "90 g"
+      },
+      {
+        "name": "Schmand",
+        "amount": "50 g"
+      },
+      {
+        "name": "Apfel",
+        "amount": "70 g"
+      },
+      {
+        "name": "Rote Zwiebel",
+        "amount": "30 g"
+      },
+      {
+        "name": "Apfelessig",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Hanfsamen",
+        "amount": "18 g"
+      },
+      {
+        "name": "Schnittlauch",
+        "amount": "8 g"
+      },
+      {
+        "name": "Kümmel, Salz & Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Die Roggenbrotscheiben im Toaster kräftig und knusprig rösten.",
+      "Handkäse, Apfel und rote Zwiebel in feine Scheiben schneiden und mit Apfelessig, Kümmel, Salz und Pfeffer kurz ziehen lassen.",
+      "Das warme Roggenbrot mit Schmand bestreichen, mit mariniertem Handkäse, Apfel und Zwiebelringen belegen und mit Hanfsamen sowie Schnittlauch vollenden."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "high-protein"
+    ],
+    "allergens": [
+      "gluten",
+      "milch",
+      "sulfite"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_10618",
+    "title": "Ciabatta-Tartine mit Räuchertofu, weißer Bohnen-Ajvar-Creme, Oliven, Rucola und Sonnenblumenkernen",
+    "calories": 625,
+    "protein": 30,
+    "carbs": 60,
+    "fiber": 10,
+    "fat": 28,
+    "servingSizeGrams": 360,
+    "prepTimeMinutes": 8,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10618_p043_toaster_p43_vg_ciabatta_tofu_bohnen_ajvar.jpg",
+    "ingredients": [
+      {
+        "name": "Ciabatta",
+        "amount": "80 g"
+      },
+      {
+        "name": "Räuchertofu",
+        "amount": "80 g"
+      },
+      {
+        "name": "Weiße Bohnen (abgetropft)",
+        "amount": "75 g"
+      },
+      {
+        "name": "Ajvar",
+        "amount": "40 g"
+      },
+      {
+        "name": "Oliven",
+        "amount": "25 g"
+      },
+      {
+        "name": "Rucola",
+        "amount": "30 g"
+      },
+      {
+        "name": "Sonnenblumenkerne",
+        "amount": "12 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "6 g"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Salz & Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Das Ciabatta in zwei kräftige Scheiben schneiden und im Toaster knusprig goldbraun rösten.",
+      "Weiße Bohnen mit Ajvar, Olivenöl, Zitronensaft, Salz und Pfeffer mit einer Gabel cremig zerdrücken; Räuchertofu in dünne Scheiben schneiden und Oliven halbieren.",
+      "Die warmen Ciabattascheiben dick mit der Bohnen-Ajvar-Creme bestreichen, mit Rucola, Räuchertofu und Oliven belegen und mit Sonnenblumenkernen bestreuen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "laktosefrei",
+      "high-protein",
+      "ballaststoffreich"
+    ],
+    "allergens": [
+      "gluten",
+      "soja",
+      "sulfite"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_10619",
+    "title": "Vollkorn-Pita-Teller mit Kichererbsen, Roter Bete, Tahini, Gurke, Petersilie und Sesam",
+    "calories": 615,
+    "protein": 24,
+    "carbs": 74,
+    "fiber": 18,
+    "fat": 24,
+    "servingSizeGrams": 400,
+    "prepTimeMinutes": 8,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10619_p043_toaster_p43_vg_pita_kichererbsen_bete_tahini.jpg",
+    "ingredients": [
+      {
+        "name": "Vollkorn-Pita",
+        "amount": "95 g"
+      },
+      {
+        "name": "Kichererbsen (abgetropft)",
+        "amount": "95 g"
+      },
+      {
+        "name": "Rote Bete (vorgegart)",
+        "amount": "80 g"
+      },
+      {
+        "name": "Tahini",
+        "amount": "2½ EL"
+      },
+      {
+        "name": "Gurke",
+        "amount": "75 g"
+      },
+      {
+        "name": "Sesam",
+        "amount": "10 g"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "12 g"
+      },
+      {
+        "name": "Petersilie",
+        "amount": "10 g"
+      },
+      {
+        "name": "Salz, Pfeffer & Kreuzkümmel",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Die Vollkorn-Pita im Toaster knusprig goldbraun rösten.",
+      "Vorgegarte Rote Bete und Kichererbsen mit Tahini, Zitronensaft, Salz, Pfeffer und Kreuzkümmel mit einer Gabel grob zerdrücken; Gurke in dünne Scheiben schneiden.",
+      "Die warme Pita großzügig mit dem Rote-Bete-Kichererbsen-Stampf bestreichen, mit Gurkenscheiben belegen und mit Sesam sowie gehackter Petersilie vollenden."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "laktosefrei",
+      "ballaststoffreich"
+    ],
+    "allergens": [
+      "gluten",
+      "sesam"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_10620",
+    "title": "Dinkel-Sauerteig-Teller mit Linsen-Avocado-Stampf, Granatapfel, Rucola und Pistazien",
+    "calories": 590,
+    "protein": 22,
+    "carbs": 69,
+    "fiber": 19,
+    "fat": 22,
+    "servingSizeGrams": 375,
+    "prepTimeMinutes": 8,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10620_p043_toaster_p43_vg_dinkel_linsen_avocado_granatapfel.jpg",
+    "ingredients": [
+      {
+        "name": "Dinkel-Sauerteigbrot",
+        "amount": "100 g"
+      },
+      {
+        "name": "Linsen (gegart, abgetropft)",
+        "amount": "95 g"
+      },
+      {
+        "name": "Avocado",
+        "amount": "75 g"
+      },
+      {
+        "name": "Granatapfelkerne",
+        "amount": "45 g"
+      },
+      {
+        "name": "Rucola",
+        "amount": "30 g"
+      },
+      {
+        "name": "Pistazien",
+        "amount": "18 g"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Salz, Pfeffer & Kreuzkümmel",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Die Scheiben Dinkel-Sauerteigbrot im Toaster knusprig goldbraun rösten.",
+      "Avocado mit Zitronensaft, Salz, Pfeffer und Kreuzkümmel mit einer Gabel zerdrücken und die gegarten Linsen unterheben; Pistazien grob hacken.",
+      "Das warme Brot mit Rucola und dem Linsen-Avocado-Stampf belegen und mit Granatapfelkernen sowie gehackten Pistazien vollenden."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "laktosefrei",
+      "ballaststoffreich"
+    ],
+    "allergens": [
+      "gluten",
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_10621",
+    "title": "Roggenbrot-Tartine mit Räuchertofu, Senf-Sojaskyr, Apfel, Gewürzgurken und Walnüssen",
+    "calories": 590,
+    "protein": 32,
+    "carbs": 57,
+    "fiber": 12,
+    "fat": 25,
+    "servingSizeGrams": 435,
+    "prepTimeMinutes": 8,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10621_p043_toaster_p43_vg_roggen_tofu_senf_apfel.jpg",
+    "ingredients": [
+      {
+        "name": "Roggenbrot",
+        "amount": "105 g"
+      },
+      {
+        "name": "Räuchertofu",
+        "amount": "90 g"
+      },
+      {
+        "name": "Sojaskyr",
+        "amount": "80 g"
+      },
+      {
+        "name": "Senf",
+        "amount": "12 g"
+      },
+      {
+        "name": "Apfel",
+        "amount": "70 g"
+      },
+      {
+        "name": "Gewürzgurken",
+        "amount": "50 g"
+      },
+      {
+        "name": "Walnüsse",
+        "amount": "18 g"
+      },
+      {
+        "name": "Schnittlauch",
+        "amount": "8 g"
+      },
+      {
+        "name": "Salz & Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Die Roggenbrotscheiben im Toaster kräftig und knusprig rösten.",
+      "Sojaskyr mit Senf, fein geschnittenem Schnittlauch, Salz und Pfeffer glatt rühren; Räuchertofu, Apfel und Gewürzgurken in dünne Scheiben schneiden und Walnüsse grob hacken.",
+      "Das warme Roggenbrot mit Senf-Sojaskyr bestreichen, mit Räuchertofu, Apfel und Gewürzgurken belegen und mit gehackten Walnüssen vollenden."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "laktosefrei",
+      "high-protein",
+      "ballaststoffreich"
+    ],
+    "allergens": [
+      "gluten",
+      "schalenfruechte",
+      "soja",
+      "senf",
+      "sulfite"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_10622",
+    "title": "Vollkorn-Bagel-Teller mit Edamame, Hummus, eingelegter Paprika, Rucola und Hanfsamen",
+    "calories": 645,
+    "protein": 31,
+    "carbs": 70,
+    "fiber": 12,
+    "fat": 26,
+    "servingSizeGrams": 380,
+    "prepTimeMinutes": 8,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10622_p043_toaster_p43_vg_bagel_edamame_hummus_paprika.jpg",
+    "ingredients": [
+      {
+        "name": "Vollkorn-Bagel",
+        "amount": "95 g"
+      },
+      {
+        "name": "Edamame (gegart)",
+        "amount": "85 g"
+      },
+      {
+        "name": "Hummus",
+        "amount": "65 g"
+      },
+      {
+        "name": "Eingelegte Paprika",
+        "amount": "75 g"
+      },
+      {
+        "name": "Rucola",
+        "amount": "30 g"
+      },
+      {
+        "name": "Hanfsamen",
+        "amount": "18 g"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Salz & Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Den Vollkorn-Bagel halbieren und im Toaster knusprig goldbraun rösten.",
+      "Eingelegte Paprika in Streifen schneiden und gegarte Edamame mit Zitronensaft, Salz und Pfeffer mischen.",
+      "Die gerösteten Bagelhälften dick mit Hummus bestreichen, mit Rucola, Paprikastreifen und Edamame belegen und mit Hanfsamen bestreuen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "laktosefrei",
+      "high-protein",
+      "ballaststoffreich"
+    ],
+    "allergens": [
+      "gluten",
+      "soja",
+      "sesam",
+      "sulfite"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_10623",
+    "title": "Pumpernickel-Teller mit weißen Bohnen, Artischocken, Oliven, Olivenöl und Pinienkernen",
+    "calories": 575,
+    "protein": 17,
+    "carbs": 61,
+    "fiber": 21,
+    "fat": 28,
+    "servingSizeGrams": 360,
+    "prepTimeMinutes": 8,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10623_p043_toaster_p43_vg_pumpernickel_bohnen_artischocke.jpg",
+    "ingredients": [
+      {
+        "name": "Pumpernickel",
+        "amount": "105 g"
+      },
+      {
+        "name": "Weiße Bohnen (abgetropft)",
+        "amount": "100 g"
+      },
+      {
+        "name": "Artischockenherzen (abgetropft)",
+        "amount": "80 g"
+      },
+      {
+        "name": "Oliven",
+        "amount": "30 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "12 g"
+      },
+      {
+        "name": "Pinienkerne",
+        "amount": "15 g"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Petersilie",
+        "amount": "8 g"
+      },
+      {
+        "name": "Salz & Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Die Pumpernickelscheiben im Toaster kurz anrösten, bis sie duften und leicht knusprig sind.",
+      "Weiße Bohnen mit Olivenöl, Zitronensaft, Salz und Pfeffer mit einer Gabel cremig zerdrücken; Artischockenherzen vierteln und Oliven halbieren.",
+      "Den warmen Pumpernickel mit der weißen Bohnencreme bestreichen, mit Artischocken und Oliven belegen und mit Pinienkernen sowie Petersilie vollenden."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "laktosefrei",
+      "ballaststoffreich",
+      "mediterran",
+      "low-gi"
+    ],
+    "allergens": [
+      "gluten",
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_10624",
+    "title": "Sauerteig-Teller mit Naturtofu, Curry-Sojaskyr, Mango, Gurke und Cashews",
+    "calories": 565,
+    "protein": 31,
+    "carbs": 67,
+    "fiber": 8,
+    "fat": 20,
+    "servingSizeGrams": 455,
+    "prepTimeMinutes": 9,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10624_p043_toaster_p43_vg_sauerteig_tofu_curry_mango.jpg",
+    "ingredients": [
+      {
+        "name": "Sauerteigbrot",
+        "amount": "95 g"
+      },
+      {
+        "name": "Naturtofu",
+        "amount": "95 g"
+      },
+      {
+        "name": "Sojaskyr",
+        "amount": "75 g"
+      },
+      {
+        "name": "Mango",
+        "amount": "80 g"
+      },
+      {
+        "name": "Gurke",
+        "amount": "70 g"
+      },
+      {
+        "name": "Cashews",
+        "amount": "20 g"
+      },
+      {
+        "name": "Limettensaft",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Koriander",
+        "amount": "8 g"
+      },
+      {
+        "name": "Salz, Pfeffer & Currypulver",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Die Sauerteigbrotscheiben im Toaster goldbraun und knusprig rösten.",
+      "Naturtofu fein zerbröckeln und mit Sojaskyr, Limettensaft, Salz, Pfeffer und Currypulver vermengen; Mango und Gurke würfeln und Cashews grob hacken.",
+      "Das warme Sauerteigbrot mit dem Curry-Tofu-Salat bestreichen, mit Mango- und Gurkenwürfeln belegen und mit gehackten Cashews sowie Koriander vollenden."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "laktosefrei",
+      "high-protein"
+    ],
+    "allergens": [
+      "gluten",
+      "schalenfruechte",
+      "soja"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_10625",
+    "title": "Vollkornbrot-Tartine mit schwarzen Bohnen, Ajvar, Avocado, Mais und Sonnenblumenkernen",
+    "calories": 555,
+    "protein": 19,
+    "carbs": 65,
+    "fiber": 22,
+    "fat": 22,
+    "servingSizeGrams": 390,
+    "prepTimeMinutes": 8,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10625_p043_toaster_p43_vg_vollkorn_schwarze_bohnen_ajvar.jpg",
+    "ingredients": [
+      {
+        "name": "Vollkornbrot",
+        "amount": "95 g"
+      },
+      {
+        "name": "Schwarze Bohnen (abgetropft)",
+        "amount": "95 g"
+      },
+      {
+        "name": "Ajvar",
+        "amount": "45 g"
+      },
+      {
+        "name": "Avocado",
+        "amount": "65 g"
+      },
+      {
+        "name": "Mais (abgetropft)",
+        "amount": "55 g"
+      },
+      {
+        "name": "Sonnenblumenkerne",
+        "amount": "15 g"
+      },
+      {
+        "name": "Limettensaft",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Koriander",
+        "amount": "8 g"
+      },
+      {
+        "name": "Salz & Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Die Vollkornbrotscheiben im Toaster kräftig und knusprig rösten.",
+      "Schwarze Bohnen mit Ajvar, Limettensaft, Salz und Pfeffer mit einer Gabel grob andrücken; Avocado würfeln und mit Mais und gehacktem Koriander mischen.",
+      "Das warme Vollkornbrot mit den Ajvar-Bohnen bestreichen, den Avocado-Mais-Mix darauf verteilen und mit Sonnenblumenkernen vollenden."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "laktosefrei",
+      "ballaststoffreich"
+    ],
+    "allergens": [
+      "gluten",
+      "sulfite"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_10626",
+    "title": "Baguette-Teller mit Seidentofu-Basilikum-Creme, getrockneten Tomaten, Oliven und Mandeln",
+    "calories": 655,
+    "protein": 23,
+    "carbs": 69,
+    "fiber": 11,
+    "fat": 31,
+    "servingSizeGrams": 330,
+    "prepTimeMinutes": 8,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10626_p043_toaster_p43_vg_baguette_seidentofu_basilikum.jpg",
+    "ingredients": [
+      {
+        "name": "Baguette",
+        "amount": "95 g"
+      },
+      {
+        "name": "Seidentofu",
+        "amount": "105 g"
+      },
+      {
+        "name": "Getrocknete Tomaten",
+        "amount": "30 g"
+      },
+      {
+        "name": "Oliven",
+        "amount": "30 g"
+      },
+      {
+        "name": "Rucola",
+        "amount": "30 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "12 g"
+      },
+      {
+        "name": "Mandeln",
+        "amount": "18 g"
+      },
+      {
+        "name": "Basilikum",
+        "amount": "10 g"
+      },
+      {
+        "name": "Salz & Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Das Baguette in zwei kräftige Scheiben schneiden und im Toaster knusprig goldbraun rösten.",
+      "Seidentofu mit Olivenöl, fein gehacktem Basilikum, Salz und Pfeffer mit einer Gabel cremig verrühren; getrocknete Tomaten in Streifen schneiden, Oliven halbieren und Mandeln grob hacken.",
+      "Das warme Baguette dick mit der Seidentofu-Basilikum-Creme bestreichen, mit Rucola, getrockneten Tomaten und Oliven belegen und mit gehackten Mandeln vollenden."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "laktosefrei",
+      "ballaststoffreich"
+    ],
+    "allergens": [
+      "gluten",
+      "schalenfruechte",
+      "soja",
+      "sulfite"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_10627",
+    "title": "Glutenfreie Brot-Tartine mit Kidneybohnen, Tahini, roter Paprika, Gurke und Kürbiskernen",
+    "calories": 610,
+    "protein": 21,
+    "carbs": 66,
+    "fiber": 17,
+    "fat": 27,
+    "servingSizeGrams": 400,
+    "prepTimeMinutes": 8,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10627_p043_toaster_p43_vg_gf_kidney_tahini_paprika.jpg",
+    "ingredients": [
+      {
+        "name": "Glutenfreies Brot",
+        "amount": "100 g"
+      },
+      {
+        "name": "Kidneybohnen (abgetropft)",
+        "amount": "95 g"
+      },
+      {
+        "name": "Tahini",
+        "amount": "2½ EL"
+      },
+      {
+        "name": "Rote Paprika",
+        "amount": "75 g"
+      },
+      {
+        "name": "Gurke",
+        "amount": "70 g"
+      },
+      {
+        "name": "Kürbiskerne",
+        "amount": "15 g"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Petersilie",
+        "amount": "8 g"
+      },
+      {
+        "name": "Salz, Pfeffer & Paprikapulver",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Die Scheiben glutenfreies Brot im Toaster goldbraun und knusprig rösten.",
+      "Kidneybohnen mit Tahini, Zitronensaft, Salz, Pfeffer und Paprikapulver mit einer Gabel cremig zerdrücken; rote Paprika und Gurke fein würfeln.",
+      "Das warme Brot dick mit der Kidneybohnen-Tahini-Creme bestreichen, mit Paprika- und Gurkenwürfeln belegen und mit Kürbiskernen sowie Petersilie bestreuen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "glutenfrei",
+      "laktosefrei",
+      "ballaststoffreich"
+    ],
+    "allergens": [
+      "sesam"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_10628",
+    "title": "Fladenbrot-Teller mit Hummus, gerösteten Sojabohnen, Fenchel, Birne, Feldsalat und Walnüssen",
+    "calories": 675,
+    "protein": 26,
+    "carbs": 73,
+    "fiber": 16,
+    "fat": 29,
+    "servingSizeGrams": 375,
+    "prepTimeMinutes": 8,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10628_p043_toaster_p43_vg_fladenbrot_hummus_sojabohnen_birne.jpg",
+    "ingredients": [
+      {
+        "name": "Fladenbrot",
+        "amount": "95 g"
+      },
+      {
+        "name": "Hummus",
+        "amount": "65 g"
+      },
+      {
+        "name": "Geröstete Sojabohnen",
+        "amount": "25 g"
+      },
+      {
+        "name": "Fenchel",
+        "amount": "65 g"
+      },
+      {
+        "name": "Birne",
+        "amount": "70 g"
+      },
+      {
+        "name": "Feldsalat",
+        "amount": "30 g"
+      },
+      {
+        "name": "Walnüsse",
+        "amount": "15 g"
+      },
+      {
+        "name": "Balsamico",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Salz & Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Das Fladenbrot in zwei Stücke teilen und im Toaster knusprig goldbraun rösten.",
+      "Fenchel hauchdünn hobeln, Birne in feine Spalten schneiden und Walnüsse grob hacken; Feldsalat mit Balsamico, Salz und Pfeffer mischen.",
+      "Das warme Fladenbrot großzügig mit Hummus bestreichen, mit Feldsalat, Fenchel und Birnenspalten belegen und mit gerösteten Sojabohnen sowie gehackten Walnüssen vollenden."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "laktosefrei",
+      "ballaststoffreich"
+    ],
+    "allergens": [
+      "gluten",
+      "schalenfruechte",
+      "sesam",
+      "soja",
+      "sulfite"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_10629",
+    "title": "Vollkorntoast-Teller mit Mandelmus, Räuchertofu, Karotte, Gurke, Frühlingszwiebel und Sesam",
+    "calories": 650,
+    "protein": 34,
+    "carbs": 54,
+    "fiber": 14,
+    "fat": 31,
+    "servingSizeGrams": 400,
+    "prepTimeMinutes": 8,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10629_p043_toaster_p43_vg_vollkorntoast_mandelmus_tofu_karotte.jpg",
+    "ingredients": [
+      {
+        "name": "Vollkorntoast",
+        "amount": "95 g"
+      },
+      {
+        "name": "Mandelmus",
+        "amount": "2½ EL"
+      },
+      {
+        "name": "Räuchertofu",
+        "amount": "90 g"
+      },
+      {
+        "name": "Karotte",
+        "amount": "70 g"
+      },
+      {
+        "name": "Gurke",
+        "amount": "70 g"
+      },
+      {
+        "name": "Frühlingszwiebel",
+        "amount": "20 g"
+      },
+      {
+        "name": "Sesam",
+        "amount": "10 g"
+      },
+      {
+        "name": "Sojasauce",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Limettensaft",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Chiliflocken, Salz & Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Die Scheiben Vollkorntoast im Toaster knusprig goldbraun rösten.",
+      "Mandelmus mit Sojasauce, Limettensaft, Chiliflocken, Salz und Pfeffer glatt rühren; Karotte und Gurke in feine Streifen, Frühlingszwiebel in Ringe und Räuchertofu in Scheiben schneiden.",
+      "Den warmen Vollkorntoast mit der würzigen Mandelmus-Creme bestreichen, mit Räuchertofu, Karotten- und Gurkenstreifen belegen und mit Frühlingszwiebeln sowie Sesam vollenden."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "laktosefrei",
+      "high-protein",
+      "ballaststoffreich"
+    ],
+    "allergens": [
+      "gluten",
+      "schalenfruechte",
+      "soja",
+      "sesam"
+    ],
+    "appliances": [
+      "toaster"
+    ]
   }
 ]
