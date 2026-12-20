@@ -731016,5 +731016,3485 @@
     "appliances": [
       "oven"
     ]
+  },
+  {
+    "id": "rec_9980",
+    "title": "Zwetschgen-Hafer-Crumble aus dem Airfryer mit Vanillequark und Walnüssen",
+    "calories": 535,
+    "protein": 26,
+    "carbs": 56,
+    "fiber": 9,
+    "fat": 22,
+    "servingSizeGrams": 355,
+    "prepTimeMinutes": 22,
+    "suitableMealTypes": [
+      "breakfast"
+    ],
+    "timeOfDay": [
+      "morning"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_9980_p031_airfryer_zwetschgen_hafer_crumble_quark.jpg",
+    "ingredients": [
+      {
+        "name": "Zwetschgen",
+        "amount": "140 g"
+      },
+      {
+        "name": "Haferflocken",
+        "amount": "50 g"
+      },
+      {
+        "name": "Magerquark",
+        "amount": "130 g"
+      },
+      {
+        "name": "Walnüsse",
+        "amount": "20 g"
+      },
+      {
+        "name": "Honig",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Rapsöl",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Zimt, Vanille",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Die Zwetschgen waschen, entsteinen, vierteln und mit der Hälfte des Zimts in eine kleine backfeste Form geben.",
+      "Die Walnüsse grob hacken und mit Haferflocken, Rapsöl, Honig und dem restlichen Zimt zu Streuseln vermengen.",
+      "Die Streusel über die Zwetschgen verteilen und im Airfryer bei 170 °C 16 Minuten goldbraun backen.",
+      "Den Magerquark mit Vanille glatt rühren und neben dem warmen Crumble servieren."
+    ],
+    "dietTags": [
+      "vegetarisch"
+    ],
+    "allergens": [
+      "gluten",
+      "milch",
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "airfryer"
+    ]
+  },
+  {
+    "id": "rec_9981",
+    "title": "Kardamom-Birnen-Dinkel-Auflauf aus dem Airfryer mit Skyr und Haselnüssen",
+    "calories": 590,
+    "protein": 33,
+    "carbs": 71,
+    "fiber": 10,
+    "fat": 18,
+    "servingSizeGrams": 505,
+    "prepTimeMinutes": 24,
+    "suitableMealTypes": [
+      "breakfast"
+    ],
+    "timeOfDay": [
+      "morning"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_9981_p031_airfryer_kardamom_birnen_dinkel_auflauf_skyr.jpg",
+    "ingredients": [
+      {
+        "name": "Dinkelflocken",
+        "amount": "55 g"
+      },
+      {
+        "name": "Birne",
+        "amount": "130 g"
+      },
+      {
+        "name": "Milch (1,5 %)",
+        "amount": "130 ml"
+      },
+      {
+        "name": "Eier",
+        "amount": "1 Stück (Größe M)"
+      },
+      {
+        "name": "Skyr",
+        "amount": "110 g"
+      },
+      {
+        "name": "Haselnüsse",
+        "amount": "15 g"
+      },
+      {
+        "name": "Honig",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Kardamom, Zimt",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Die Birne waschen, entkernen und in schmale Spalten schneiden; die Haselnüsse grob hacken.",
+      "Dinkelflocken, Milch, Ei, Honig, Kardamom und Zimt verrühren und in eine kleine backfeste Form füllen.",
+      "Die Birnenspalten fächerförmig auflegen, die Haselnüsse darüberstreuen und im Airfryer bei 170 °C 18 Minuten goldgelb backen.",
+      "Den Auflauf kurz ruhen lassen und mit einem Klecks Skyr servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "high-protein",
+      "ballaststoffreich"
+    ],
+    "allergens": [
+      "gluten",
+      "milch",
+      "ei",
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "airfryer"
+    ]
+  },
+  {
+    "id": "rec_9982",
+    "title": "Vegane Mango-Kokos-Hirse-Taler aus dem Airfryer mit Sojajoghurt und Limette",
+    "calories": 535,
+    "protein": 17,
+    "carbs": 69,
+    "fiber": 12,
+    "fat": 19,
+    "servingSizeGrams": 450,
+    "prepTimeMinutes": 22,
+    "suitableMealTypes": [
+      "breakfast"
+    ],
+    "timeOfDay": [
+      "morning"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_9982_p031_airfryer_mango_kokos_hirse_taler_sojajoghurt.jpg",
+    "ingredients": [
+      {
+        "name": "Hirseflocken",
+        "amount": "55 g"
+      },
+      {
+        "name": "Mango",
+        "amount": "120 g"
+      },
+      {
+        "name": "Kokosflocken",
+        "amount": "15 g"
+      },
+      {
+        "name": "Chiasamen",
+        "amount": "10 g"
+      },
+      {
+        "name": "Sojamilch",
+        "amount": "90 ml"
+      },
+      {
+        "name": "Sojajoghurt",
+        "amount": "130 g"
+      },
+      {
+        "name": "Limette",
+        "amount": "20 g"
+      },
+      {
+        "name": "Ahornsirup",
+        "amount": "1 EL"
+      }
+    ],
+    "instructions": [
+      "Die Mango schälen, fein würfeln und ein Drittel als Topping beiseitestellen.",
+      "Hirseflocken, Kokosflocken, Chiasamen, Sojamilch, Ahornsirup und die übrigen Mangowürfel verrühren und 5 Minuten quellen lassen.",
+      "Aus der Masse 4 flache Taler formen, auf Backpapier in den Airfryer legen und bei 175 °C 12 Minuten knusprig backen, nach der Hälfte wenden.",
+      "Die Taler mit Sojajoghurt, den restlichen Mangowürfeln und frisch gepresstem Limettensaft anrichten."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "glutenfrei",
+      "laktosefrei",
+      "ballaststoffreich"
+    ],
+    "allergens": [
+      "soja",
+      "sulfite"
+    ],
+    "appliances": [
+      "airfryer"
+    ]
+  },
+  {
+    "id": "rec_9983",
+    "title": "Gebackene Erdbeer-Rhabarber-Haferflocken aus dem Airfryer mit Hüttenkäse und Pistazien",
+    "calories": 565,
+    "protein": 37,
+    "carbs": 58,
+    "fiber": 11,
+    "fat": 19,
+    "servingSizeGrams": 550,
+    "prepTimeMinutes": 24,
+    "suitableMealTypes": [
+      "breakfast"
+    ],
+    "timeOfDay": [
+      "morning"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_9983_p031_airfryer_erdbeer_rhabarber_hafer_huettenkaese.jpg",
+    "ingredients": [
+      {
+        "name": "Haferflocken",
+        "amount": "50 g"
+      },
+      {
+        "name": "Erdbeeren",
+        "amount": "100 g"
+      },
+      {
+        "name": "Rhabarber",
+        "amount": "90 g"
+      },
+      {
+        "name": "Milch (1,5 %)",
+        "amount": "110 ml"
+      },
+      {
+        "name": "Eier",
+        "amount": "1 Stück (Größe M)"
+      },
+      {
+        "name": "Hüttenkäse",
+        "amount": "120 g"
+      },
+      {
+        "name": "Pistazien",
+        "amount": "15 g"
+      },
+      {
+        "name": "Honig",
+        "amount": "12 g"
+      },
+      {
+        "name": "Zimt, Vanille",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Die Erdbeeren waschen und halbieren; den Rhabarber putzen und in kleine Stücke schneiden.",
+      "Haferflocken, Milch, Ei, Honig, Zimt und Vanille verrühren, den Rhabarber unterheben und alles in eine kleine backfeste Form füllen.",
+      "Die Erdbeeren obenauf legen und im Airfryer bei 170 °C 18 Minuten goldbraun backen.",
+      "Mit Hüttenkäse und grob gehackten Pistazien toppen und warm servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "high-protein",
+      "ballaststoffreich"
+    ],
+    "allergens": [
+      "gluten",
+      "milch",
+      "ei",
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "airfryer"
+    ]
+  },
+  {
+    "id": "rec_9984",
+    "title": "Schoko-Kirsch-Buchweizen-Muffins aus dem Airfryer mit griechischem Joghurt",
+    "calories": 635,
+    "protein": 27,
+    "carbs": 66,
+    "fiber": 9,
+    "fat": 28,
+    "servingSizeGrams": 415,
+    "prepTimeMinutes": 24,
+    "suitableMealTypes": [
+      "breakfast"
+    ],
+    "timeOfDay": [
+      "morning"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_9984_p031_airfryer_schoko_kirsch_buchweizen_muffins.jpg",
+    "ingredients": [
+      {
+        "name": "Buchweizenmehl",
+        "amount": "55 g"
+      },
+      {
+        "name": "Sauerkirschen",
+        "amount": "100 g"
+      },
+      {
+        "name": "Kakaopulver",
+        "amount": "8 g"
+      },
+      {
+        "name": "Eier",
+        "amount": "1 Stück (Größe M)"
+      },
+      {
+        "name": "Mandelmus",
+        "amount": "15 g"
+      },
+      {
+        "name": "Milch (1,5 %)",
+        "amount": "70 ml"
+      },
+      {
+        "name": "Griechischer Joghurt (10 %)",
+        "amount": "100 g"
+      },
+      {
+        "name": "Honig",
+        "amount": "12 g"
+      },
+      {
+        "name": "Backpulver, Vanille",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Buchweizenmehl, Kakaopulver, Backpulver und Vanille in einer Schüssel vermischen.",
+      "Ei, Mandelmus, Milch und Honig glatt rühren, mit den trockenen Zutaten zu einem Teig verbinden und die entsteinten Sauerkirschen unterheben.",
+      "Den Teig in 3 kleine Muffinförmchen füllen und im Airfryer bei 165 °C 16 Minuten backen.",
+      "Die Muffins kurz auskühlen lassen und mit griechischem Joghurt servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "glutenfrei"
+    ],
+    "allergens": [
+      "milch",
+      "ei",
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "airfryer"
+    ]
+  },
+  {
+    "id": "rec_9985",
+    "title": "Vegane Bananen-Erdnussbutter-Hafer-Cookies aus dem Airfryer mit Himbeeren und Soja-Skyr",
+    "calories": 565,
+    "protein": 25,
+    "carbs": 61,
+    "fiber": 18,
+    "fat": 21,
+    "servingSizeGrams": 405,
+    "prepTimeMinutes": 18,
+    "suitableMealTypes": [
+      "breakfast"
+    ],
+    "timeOfDay": [
+      "morning"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_9985_p031_airfryer_bananen_erdnuss_hafer_cookies_sojaskyr.jpg",
+    "ingredients": [
+      {
+        "name": "Banane",
+        "amount": "110 g"
+      },
+      {
+        "name": "Haferflocken",
+        "amount": "50 g"
+      },
+      {
+        "name": "Erdnussbutter",
+        "amount": "18 g"
+      },
+      {
+        "name": "Kakaonibs",
+        "amount": "8 g"
+      },
+      {
+        "name": "Himbeeren",
+        "amount": "80 g"
+      },
+      {
+        "name": "Soja-Skyr",
+        "amount": "140 g"
+      },
+      {
+        "name": "Zimt, Vanille",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Die Banane mit einer Gabel fein zerdrücken und mit Erdnussbutter, Zimt und Vanille cremig rühren.",
+      "Haferflocken und Kakaonibs unterheben, bis eine formbare Masse entsteht.",
+      "Aus der Masse 3 flache Cookies formen, auf Backpapier in den Airfryer legen und bei 170 °C 11 Minuten goldbraun backen.",
+      "Die warmen Frühstücks-Cookies mit Soja-Skyr und frischen Himbeeren servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "laktosefrei",
+      "ballaststoffreich"
+    ],
+    "allergens": [
+      "gluten",
+      "erdnuss",
+      "soja"
+    ],
+    "appliances": [
+      "airfryer"
+    ]
+  },
+  {
+    "id": "rec_9986",
+    "title": "Gebackener Feigen-Honig-Ricotta-Auflauf aus dem Airfryer mit Mandeln und Rosmarin",
+    "calories": 665,
+    "protein": 34,
+    "carbs": 51,
+    "fiber": 9,
+    "fat": 33,
+    "servingSizeGrams": 400,
+    "prepTimeMinutes": 22,
+    "suitableMealTypes": [
+      "breakfast"
+    ],
+    "timeOfDay": [
+      "morning"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_9986_p031_airfryer_feigen_honig_ricotta_auflauf_mandeln.jpg",
+    "ingredients": [
+      {
+        "name": "Ricotta",
+        "amount": "160 g"
+      },
+      {
+        "name": "Eier",
+        "amount": "1 Stück (Größe M)"
+      },
+      {
+        "name": "Haferflocken (glutenfrei)",
+        "amount": "35 g"
+      },
+      {
+        "name": "Feigen",
+        "amount": "120 g"
+      },
+      {
+        "name": "Mandeln",
+        "amount": "18 g"
+      },
+      {
+        "name": "Honig",
+        "amount": "12 g"
+      },
+      {
+        "name": "Rosmarin",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Die Feigen waschen und vierteln; die Mandeln grob hacken.",
+      "Ricotta, Ei, glutenfreie Haferflocken und die Hälfte des Honigs glatt rühren und in eine kleine backfeste Form füllen.",
+      "Die Feigenviertel leicht eindrücken, mit Mandeln und fein gehacktem Rosmarin bestreuen und im Airfryer bei 170 °C 16 Minuten goldgelb backen.",
+      "Den übrigen Honig über den warmen Auflauf träufeln und sofort servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "glutenfrei",
+      "high-protein"
+    ],
+    "allergens": [
+      "milch",
+      "ei",
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "airfryer"
+    ]
+  },
+  {
+    "id": "rec_9987",
+    "title": "Orangen-Polenta-Frühstückskuchen aus dem Airfryer mit Magerquark und Brombeeren",
+    "calories": 515,
+    "protein": 32,
+    "carbs": 75,
+    "fiber": 8,
+    "fat": 9,
+    "servingSizeGrams": 740,
+    "prepTimeMinutes": 24,
+    "suitableMealTypes": [
+      "breakfast"
+    ],
+    "timeOfDay": [
+      "morning"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_9987_p031_airfryer_orangen_polenta_kuchen_quark_brombeeren.jpg",
+    "ingredients": [
+      {
+        "name": "Polenta",
+        "amount": "50 g"
+      },
+      {
+        "name": "Orange",
+        "amount": "130 g"
+      },
+      {
+        "name": "Milch (1,5 %)",
+        "amount": "120 ml"
+      },
+      {
+        "name": "Eier",
+        "amount": "1 Stück (Größe M)"
+      },
+      {
+        "name": "Magerquark",
+        "amount": "120 g"
+      },
+      {
+        "name": "Brombeeren",
+        "amount": "80 g"
+      },
+      {
+        "name": "Honig",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Backpulver, Vanille",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Die Orange schälen, die Hälfte in kleine Stücke schneiden und die andere Hälfte auspressen.",
+      "Polenta, Milch, Orangensaft, Ei, Honig, Backpulver und Vanille verrühren und 5 Minuten ruhen lassen.",
+      "Den Teig in eine kleine backfeste Form füllen und im Airfryer bei 170 °C 17 Minuten goldgelb backen.",
+      "Mit Magerquark, frischen Orangenstücken und Brombeeren anrichten."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "glutenfrei",
+      "high-protein"
+    ],
+    "allergens": [
+      "milch",
+      "ei"
+    ],
+    "appliances": [
+      "airfryer"
+    ]
+  },
+  {
+    "id": "rec_9988",
+    "title": "Vegane Zimt-Aprikosen-Dinkel-Scones aus dem Airfryer mit Kokosjoghurt und Pekannüssen",
+    "calories": 615,
+    "protein": 12,
+    "carbs": 69,
+    "fiber": 7,
+    "fat": 34,
+    "servingSizeGrams": 365,
+    "prepTimeMinutes": 22,
+    "suitableMealTypes": [
+      "breakfast"
+    ],
+    "timeOfDay": [
+      "morning"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_9988_p031_airfryer_zimt_aprikosen_dinkel_scones_kokosjoghurt.jpg",
+    "ingredients": [
+      {
+        "name": "Dinkelmehl",
+        "amount": "65 g"
+      },
+      {
+        "name": "Aprikosen",
+        "amount": "100 g"
+      },
+      {
+        "name": "Haferdrink",
+        "amount": "45 ml"
+      },
+      {
+        "name": "Rapsöl",
+        "amount": "8 g"
+      },
+      {
+        "name": "Ahornsirup",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Kokosjoghurt",
+        "amount": "120 g"
+      },
+      {
+        "name": "Pekannüsse",
+        "amount": "15 g"
+      },
+      {
+        "name": "Zimt, Backpulver",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Die Aprikosen waschen, entsteinen und fein würfeln; die Pekannüsse grob hacken.",
+      "Dinkelmehl, Backpulver, Zimt, Haferdrink, Rapsöl und Ahornsirup rasch zu einem weichen Teig verkneten und die Aprikosenwürfel unterheben.",
+      "Aus dem Teig 2 kleine Scones formen, auf Backpapier in den Airfryer legen und bei 175 °C 13 Minuten goldbraun backen.",
+      "Die warmen Scones aufbrechen und mit Kokosjoghurt und gehackten Pekannüssen servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "laktosefrei"
+    ],
+    "allergens": [
+      "gluten",
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "airfryer"
+    ]
+  },
+  {
+    "id": "rec_9989",
+    "title": "Gebackener Apfel-Mohn-Grieß-Auflauf aus dem Airfryer mit Skyr und Kürbiskernen",
+    "calories": 575,
+    "protein": 35,
+    "carbs": 72,
+    "fiber": 6,
+    "fat": 15,
+    "servingSizeGrams": 520,
+    "prepTimeMinutes": 24,
+    "suitableMealTypes": [
+      "breakfast"
+    ],
+    "timeOfDay": [
+      "morning"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_9989_p031_airfryer_apfel_mohn_griess_auflauf_skyr.jpg",
+    "ingredients": [
+      {
+        "name": "Grieß",
+        "amount": "50 g"
+      },
+      {
+        "name": "Apfel",
+        "amount": "130 g"
+      },
+      {
+        "name": "Milch (1,5 %)",
+        "amount": "150 ml"
+      },
+      {
+        "name": "Eier",
+        "amount": "1 Stück (Größe M)"
+      },
+      {
+        "name": "Skyr",
+        "amount": "110 g"
+      },
+      {
+        "name": "Kürbiskerne",
+        "amount": "15 g"
+      },
+      {
+        "name": "Honig",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Mohn, Zimt",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Den Apfel waschen, entkernen und in kleine Würfel schneiden.",
+      "Grieß, Milch, Ei, Honig, Mohn und Zimt verrühren, die Apfelwürfel unterheben und in eine kleine backfeste Form füllen.",
+      "Im Airfryer bei 170 °C 18 Minuten goldgelb backen, bis die Oberfläche leicht gebräunt ist.",
+      "Den Auflauf kurz abkühlen lassen und mit Skyr und gerösteten Kürbiskernen servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "high-protein"
+    ],
+    "allergens": [
+      "gluten",
+      "milch",
+      "ei"
+    ],
+    "appliances": [
+      "airfryer"
+    ]
+  },
+  {
+    "id": "rec_9990",
+    "title": "Shakshuka-Frühstücksschälchen aus dem Airfryer mit Kichererbsen, Spinat, Feta und Vollkornbrot",
+    "calories": 500,
+    "protein": 29,
+    "carbs": 37,
+    "fiber": 10,
+    "fat": 24,
+    "servingSizeGrams": 505,
+    "prepTimeMinutes": 22,
+    "suitableMealTypes": [
+      "breakfast"
+    ],
+    "timeOfDay": [
+      "morning"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_9990_p031_airfryer_shakshuka_feta_paprika_vollkornbrot.jpg",
+    "ingredients": [
+      {
+        "name": "Eier",
+        "amount": "2 Stück (Größe M)"
+      },
+      {
+        "name": "Passierte Tomaten",
+        "amount": "140 g"
+      },
+      {
+        "name": "Paprika",
+        "amount": "80 g"
+      },
+      {
+        "name": "Kichererbsen (gegart)",
+        "amount": "50 g"
+      },
+      {
+        "name": "Spinat",
+        "amount": "45 g"
+      },
+      {
+        "name": "Feta",
+        "amount": "30 g"
+      },
+      {
+        "name": "Vollkornbrot",
+        "amount": "45 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Salz, Pfeffer, Kreuzkümmel",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Die Paprika waschen, entkernen und fein würfeln; den Spinat grob hacken, die Kichererbsen abspülen und das Vollkornbrot in Streifen schneiden.",
+      "Passierte Tomaten, Paprikawürfel, Kichererbsen, Spinat, Olivenöl, Kreuzkümmel, Salz und Pfeffer in einer kleinen backfesten Form mischen und im Airfryer bei 180 °C 7 Minuten vorgaren.",
+      "Zwei Mulden in die Sauce drücken, die Eier hineinschlagen, den Feta darüberbröckeln und im Airfryer bei 175 °C weitere 8 Minuten stocken lassen; die Brotstreifen in den letzten 3 Minuten daneben im Airfryer knusprig mitbacken.",
+      "Die heiße Shakshuka direkt mit dem knusprigen Vollkornbrot servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "ballaststoffreich"
+    ],
+    "allergens": [
+      "gluten",
+      "milch",
+      "ei"
+    ],
+    "appliances": [
+      "airfryer"
+    ]
+  },
+  {
+    "id": "rec_9991",
+    "title": "Brokkoli-Cheddar-Eiermuffins aus dem Airfryer mit Kirschtomaten und Vollkornbrot",
+    "calories": 445,
+    "protein": 29,
+    "carbs": 29,
+    "fiber": 8,
+    "fat": 22,
+    "servingSizeGrams": 395,
+    "prepTimeMinutes": 20,
+    "suitableMealTypes": [
+      "breakfast"
+    ],
+    "timeOfDay": [
+      "morning"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_9991_p031_airfryer_brokkoli_cheddar_eiermuffins_brot.jpg",
+    "ingredients": [
+      {
+        "name": "Eier",
+        "amount": "2 Stück (Größe M)"
+      },
+      {
+        "name": "Brokkoli",
+        "amount": "90 g"
+      },
+      {
+        "name": "Cheddar",
+        "amount": "30 g"
+      },
+      {
+        "name": "Kirschtomaten",
+        "amount": "80 g"
+      },
+      {
+        "name": "Vollkornbrot",
+        "amount": "55 g"
+      },
+      {
+        "name": "Milch (1,5 %)",
+        "amount": "30 ml"
+      },
+      {
+        "name": "Salz, Pfeffer, Schnittlauch",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Den Brokkoli waschen und in sehr feine Röschen schneiden; den Cheddar reiben und die Kirschtomaten halbieren.",
+      "Eier, Milch, Salz, Pfeffer und Schnittlauch verquirlen, Brokkoli und Cheddar unterheben und in 3 kleine Muffinförmchen füllen.",
+      "Die Muffins im Airfryer bei 170 °C 13 Minuten goldbraun backen; in den letzten 4 Minuten die Scheibe Vollkornbrot und die Kirschtomaten im Airfryer mitbacken.",
+      "Die Eiermuffins mit dem gerösteten Brot und den warmen Kirschtomaten anrichten."
+    ],
+    "dietTags": [
+      "vegetarisch"
+    ],
+    "allergens": [
+      "gluten",
+      "milch",
+      "ei"
+    ],
+    "appliances": [
+      "airfryer"
+    ]
+  },
+  {
+    "id": "rec_9992",
+    "title": "Süßkartoffel-Spinat-Frittata aus dem Airfryer mit Ziegenkäse und Walnüssen",
+    "calories": 520,
+    "protein": 27,
+    "carbs": 29,
+    "fiber": 6,
+    "fat": 33,
+    "servingSizeGrams": 365,
+    "prepTimeMinutes": 24,
+    "suitableMealTypes": [
+      "breakfast"
+    ],
+    "timeOfDay": [
+      "morning"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_9992_p031_airfryer_suesskartoffel_spinat_frittata_ziegenkaese.jpg",
+    "ingredients": [
+      {
+        "name": "Eier",
+        "amount": "2 Stück (Größe M)"
+      },
+      {
+        "name": "Süßkartoffel",
+        "amount": "130 g"
+      },
+      {
+        "name": "Spinat",
+        "amount": "70 g"
+      },
+      {
+        "name": "Ziegenkäse",
+        "amount": "35 g"
+      },
+      {
+        "name": "Walnüsse",
+        "amount": "15 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Salz, Pfeffer, Thymian",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Die Süßkartoffel schälen und sehr fein würfeln; den Spinat waschen und grob hacken.",
+      "Die Süßkartoffelwürfel mit Olivenöl, Thymian, Salz und Pfeffer mischen und in einer kleinen backfesten Form im Airfryer bei 185 °C 10 Minuten vorgaren.",
+      "Den Spinat unterheben, die verquirlten Eier darübergießen, Ziegenkäse und gehackte Walnüsse aufstreuen und bei 170 °C weitere 11 Minuten stocken lassen.",
+      "Die Frittata kurz ruhen lassen und warm servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "glutenfrei"
+    ],
+    "allergens": [
+      "milch",
+      "ei",
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "airfryer"
+    ]
+  },
+  {
+    "id": "rec_9993",
+    "title": "Knusprige Kartoffel-Kräuter-Wedges aus dem Airfryer mit Spiegelei, Hüttenkäse und Radieschen",
+    "calories": 445,
+    "protein": 32,
+    "carbs": 32,
+    "fiber": 5,
+    "fat": 20,
+    "servingSizeGrams": 480,
+    "prepTimeMinutes": 22,
+    "suitableMealTypes": [
+      "breakfast"
+    ],
+    "timeOfDay": [
+      "morning"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_9993_p031_airfryer_kartoffel_wedges_spiegelei_huettenkaese.jpg",
+    "ingredients": [
+      {
+        "name": "Kartoffeln",
+        "amount": "180 g"
+      },
+      {
+        "name": "Eier",
+        "amount": "2 Stück (Größe M)"
+      },
+      {
+        "name": "Hüttenkäse",
+        "amount": "110 g"
+      },
+      {
+        "name": "Radieschen",
+        "amount": "70 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "8 g"
+      },
+      {
+        "name": "Salz, Pfeffer, Rosmarin",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Die Kartoffeln gründlich waschen, in schmale Spalten schneiden und mit Olivenöl, Rosmarin, Salz und Pfeffer mischen.",
+      "Die Kartoffelspalten im Airfryer bei 190 °C 16 Minuten knusprig rösten, zwischendurch einmal durchschütteln.",
+      "Die Eier in ein kleines geöltes Förmchen schlagen und in den letzten 6 Minuten im Airfryer bei 175 °C neben den Kartoffeln garen, bis das Eiweiß fest ist.",
+      "Die Radieschen in feine Scheiben schneiden und alles zusammen mit dem Hüttenkäse auf einem Teller anrichten."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "glutenfrei",
+      "high-protein"
+    ],
+    "allergens": [
+      "milch",
+      "ei"
+    ],
+    "appliances": [
+      "airfryer"
+    ]
+  },
+  {
+    "id": "rec_9994",
+    "title": "Gebackene Avocado-Eier-Hälften aus dem Airfryer mit Feta, Kürbiskernen und Sauerteigbrot",
+    "calories": 595,
+    "protein": 28,
+    "carbs": 32,
+    "fiber": 11,
+    "fat": 37,
+    "servingSizeGrams": 400,
+    "prepTimeMinutes": 18,
+    "suitableMealTypes": [
+      "breakfast"
+    ],
+    "timeOfDay": [
+      "morning"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_9994_p031_airfryer_avocado_eier_sauerteigbrot_tomate.jpg",
+    "ingredients": [
+      {
+        "name": "Avocado",
+        "amount": "100 g"
+      },
+      {
+        "name": "Eier",
+        "amount": "2 Stück (Größe M)"
+      },
+      {
+        "name": "Feta",
+        "amount": "25 g"
+      },
+      {
+        "name": "Kürbiskerne",
+        "amount": "12 g"
+      },
+      {
+        "name": "Sauerteigbrot",
+        "amount": "55 g"
+      },
+      {
+        "name": "Tomate",
+        "amount": "100 g"
+      },
+      {
+        "name": "Salz, Pfeffer, Petersilie",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Die Avocado halbieren, entkernen und die Mulde mit einem Löffel etwas vergrößern; die Tomate in Scheiben schneiden.",
+      "Die Avocadohälften stabil in den Airfryer-Korb setzen, je ein Ei in die Mulde schlagen, Feta und Kürbiskerne aufstreuen und mit Salz und Pfeffer würzen.",
+      "Im Airfryer bei 175 °C 12 Minuten backen, bis das Eiweiß gestockt ist; das Sauerteigbrot in den letzten 4 Minuten im Airfryer knusprig mitbacken.",
+      "Die gebackenen Avocadohälften mit gehackter Petersilie bestreuen und mit dem Sauerteigbrot und den Tomatenscheiben servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "ballaststoffreich"
+    ],
+    "allergens": [
+      "gluten",
+      "milch",
+      "ei"
+    ],
+    "appliances": [
+      "airfryer"
+    ]
+  },
+  {
+    "id": "rec_9995",
+    "title": "Lauch-Champignon-Quark-Frittata aus dem Airfryer mit Bergkäse und Feldsalat",
+    "calories": 425,
+    "protein": 38,
+    "carbs": 7,
+    "fiber": 4,
+    "fat": 26,
+    "servingSizeGrams": 420,
+    "prepTimeMinutes": 22,
+    "suitableMealTypes": [
+      "breakfast"
+    ],
+    "timeOfDay": [
+      "morning"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_9995_p031_airfryer_lauch_champignon_quark_frittata.jpg",
+    "ingredients": [
+      {
+        "name": "Eier",
+        "amount": "2 Stück (Größe M)"
+      },
+      {
+        "name": "Magerquark",
+        "amount": "90 g"
+      },
+      {
+        "name": "Lauch",
+        "amount": "70 g"
+      },
+      {
+        "name": "Champignons",
+        "amount": "90 g"
+      },
+      {
+        "name": "Bergkäse",
+        "amount": "30 g"
+      },
+      {
+        "name": "Feldsalat",
+        "amount": "45 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Salz, Pfeffer, Muskat",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Lauch und Champignons putzen, waschen und in feine Scheiben schneiden; den Bergkäse reiben.",
+      "Lauch und Champignons mit Olivenöl, Salz und Pfeffer mischen und in einer kleinen backfesten Form im Airfryer bei 180 °C 7 Minuten vorgaren.",
+      "Eier, Magerquark und Muskat verquirlen, über das Gemüse gießen, mit Bergkäse bestreuen und bei 170 °C weitere 12 Minuten goldbraun backen.",
+      "Die Frittata mit gewaschenem Feldsalat anrichten und warm servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "glutenfrei",
+      "high-protein",
+      "low-carb"
+    ],
+    "allergens": [
+      "milch",
+      "ei"
+    ],
+    "appliances": [
+      "airfryer"
+    ]
+  },
+  {
+    "id": "rec_9996",
+    "title": "Veganes Tofu-Kurkuma-Rührei aus dem Airfryer mit gerösteter Paprika, Spinat und Roggenbrot",
+    "calories": 490,
+    "protein": 33,
+    "carbs": 36,
+    "fiber": 11,
+    "fat": 23,
+    "servingSizeGrams": 435,
+    "prepTimeMinutes": 18,
+    "suitableMealTypes": [
+      "breakfast"
+    ],
+    "timeOfDay": [
+      "morning"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_9996_p031_airfryer_tofu_kurkuma_ruehrei_paprika_roggenbrot.jpg",
+    "ingredients": [
+      {
+        "name": "Naturtofu",
+        "amount": "150 g"
+      },
+      {
+        "name": "Paprika",
+        "amount": "100 g"
+      },
+      {
+        "name": "Spinat",
+        "amount": "70 g"
+      },
+      {
+        "name": "Roggenbrot",
+        "amount": "65 g"
+      },
+      {
+        "name": "Hefeflocken",
+        "amount": "10 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Sojamilch",
+        "amount": "30 ml"
+      },
+      {
+        "name": "Kurkuma, Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Den Tofu mit einer Gabel grob zerbröseln und mit Kurkuma, Hefeflocken, Sojamilch, der Hälfte des Olivenöls, Salz und Pfeffer vermengen.",
+      "Die Paprika waschen, entkernen, würfeln und mit dem übrigen Olivenöl in einer kleinen backfesten Form mit dem Tofu mischen.",
+      "Im Airfryer bei 180 °C 10 Minuten garen, dabei einmal umrühren; in den letzten 3 Minuten den gewaschenen Spinat unterheben und das Roggenbrot daneben im Airfryer mitbacken.",
+      "Das goldgelbe Tofu-Rührei auf oder neben dem knusprigen Roggenbrot servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "laktosefrei",
+      "high-protein",
+      "ballaststoffreich",
+      "mediterran"
+    ],
+    "allergens": [
+      "gluten",
+      "soja"
+    ],
+    "appliances": [
+      "airfryer"
+    ]
+  },
+  {
+    "id": "rec_9997",
+    "title": "Gebackene Tomaten-Mozzarella-Eier aus dem Airfryer mit Basilikum und Ciabatta",
+    "calories": 450,
+    "protein": 28,
+    "carbs": 33,
+    "fiber": 3,
+    "fat": 21,
+    "servingSizeGrams": 335,
+    "prepTimeMinutes": 18,
+    "suitableMealTypes": [
+      "breakfast"
+    ],
+    "timeOfDay": [
+      "morning"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_9997_p031_airfryer_tomaten_mozzarella_eier_ciabatta.jpg",
+    "ingredients": [
+      {
+        "name": "Eier",
+        "amount": "2 Stück (Größe M)"
+      },
+      {
+        "name": "Kirschtomaten",
+        "amount": "120 g"
+      },
+      {
+        "name": "Mozzarella",
+        "amount": "45 g"
+      },
+      {
+        "name": "Ciabatta",
+        "amount": "55 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Salz, Pfeffer, Basilikum",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Die Kirschtomaten waschen, halbieren und mit Olivenöl, Salz und Pfeffer in einer kleinen backfesten Form mischen.",
+      "Die Tomaten im Airfryer bei 185 °C 6 Minuten anrösten, bis sie leicht aufplatzen.",
+      "Die Eier über die Tomaten schlagen, den gezupften Mozzarella verteilen und bei 175 °C weitere 8 Minuten backen; das Ciabatta in den letzten 3 Minuten im Airfryer mitbacken.",
+      "Mit frischem Basilikum bestreuen und mit dem knusprigen Ciabatta servieren."
+    ],
+    "dietTags": [
+      "vegetarisch"
+    ],
+    "allergens": [
+      "gluten",
+      "milch",
+      "ei"
+    ],
+    "appliances": [
+      "airfryer"
+    ]
+  },
+  {
+    "id": "rec_9998",
+    "title": "Kichererbsen-Zucchini-Omelett aus dem Airfryer mit Rucola und Tahini-Joghurt",
+    "calories": 395,
+    "protein": 21,
+    "carbs": 35,
+    "fiber": 11,
+    "fat": 18,
+    "servingSizeGrams": 425,
+    "prepTimeMinutes": 20,
+    "suitableMealTypes": [
+      "breakfast"
+    ],
+    "timeOfDay": [
+      "morning"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_9998_p031_airfryer_kichererbsen_zucchini_omelett_tahini.jpg",
+    "ingredients": [
+      {
+        "name": "Kichererbsenmehl",
+        "amount": "60 g"
+      },
+      {
+        "name": "Wasser",
+        "amount": "100 ml"
+      },
+      {
+        "name": "Zucchini",
+        "amount": "120 g"
+      },
+      {
+        "name": "Rucola",
+        "amount": "40 g"
+      },
+      {
+        "name": "Sojajoghurt",
+        "amount": "90 g"
+      },
+      {
+        "name": "Tahini",
+        "amount": "12 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Kreuzkümmel, Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Kichererbsenmehl, Wasser, Olivenöl, Kreuzkümmel, Salz und Pfeffer glatt rühren und 5 Minuten quellen lassen.",
+      "Die Zucchini waschen, grob raspeln, leicht ausdrücken und unter den Teig heben.",
+      "Die Masse in eine kleine mit Backpapier ausgelegte Form füllen und im Airfryer bei 180 °C 14 Minuten goldbraun backen.",
+      "Sojajoghurt und Tahini verrühren und das Omelett mit frischem Rucola und der Tahini-Creme servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "glutenfrei",
+      "laktosefrei",
+      "ballaststoffreich",
+      "mediterran",
+      "low-gi"
+    ],
+    "allergens": [
+      "soja",
+      "sesam"
+    ],
+    "appliances": [
+      "airfryer"
+    ]
+  },
+  {
+    "id": "rec_9999",
+    "title": "Kürbis-Feta-Frühstücksauflauf aus dem Airfryer mit Ei, Grünkohl und Kürbiskernen",
+    "calories": 465,
+    "protein": 27,
+    "carbs": 10,
+    "fiber": 6,
+    "fat": 33,
+    "servingSizeGrams": 370,
+    "prepTimeMinutes": 24,
+    "suitableMealTypes": [
+      "breakfast"
+    ],
+    "timeOfDay": [
+      "morning"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_9999_p031_airfryer_kuerbis_feta_auflauf_gruenkohl.jpg",
+    "ingredients": [
+      {
+        "name": "Kürbis",
+        "amount": "140 g"
+      },
+      {
+        "name": "Eier",
+        "amount": "2 Stück (Größe M)"
+      },
+      {
+        "name": "Feta",
+        "amount": "35 g"
+      },
+      {
+        "name": "Grünkohl",
+        "amount": "60 g"
+      },
+      {
+        "name": "Kürbiskerne",
+        "amount": "15 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "8 g"
+      },
+      {
+        "name": "Salz, Pfeffer, Paprikapulver",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Den Kürbis entkernen und in kleine Würfel schneiden; den Grünkohl waschen, von harten Stielen befreien und grob hacken.",
+      "Die Kürbiswürfel mit Olivenöl, Paprikapulver, Salz und Pfeffer mischen und in einer kleinen backfesten Form im Airfryer bei 185 °C 10 Minuten vorgaren.",
+      "Den Grünkohl untermischen, die verquirlten Eier darübergießen, Feta und Kürbiskerne aufstreuen und bei 170 °C weitere 11 Minuten backen.",
+      "Den herzhaften Auflauf kurz ruhen lassen und warm servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "glutenfrei",
+      "low-carb",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "milch",
+      "ei"
+    ],
+    "appliances": [
+      "airfryer"
+    ]
+  },
+  {
+    "id": "rec_10000",
+    "title": "Knuspriger Frühstücks-Wrap aus dem Airfryer mit Rührei, schwarzen Bohnen, Paprika und Avocado",
+    "calories": 485,
+    "protein": 29,
+    "carbs": 43,
+    "fiber": 13,
+    "fat": 20,
+    "servingSizeGrams": 390,
+    "prepTimeMinutes": 18,
+    "suitableMealTypes": [
+      "breakfast"
+    ],
+    "timeOfDay": [
+      "morning"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10000_p031_airfryer_fruehstuecks_wrap_bohnen_avocado.jpg",
+    "ingredients": [
+      {
+        "name": "Vollkornwrap",
+        "amount": "65 g"
+      },
+      {
+        "name": "Eier",
+        "amount": "2 Stück (Größe M)"
+      },
+      {
+        "name": "Schwarze Bohnen (gegart)",
+        "amount": "60 g"
+      },
+      {
+        "name": "Paprika",
+        "amount": "70 g"
+      },
+      {
+        "name": "Avocado",
+        "amount": "45 g"
+      },
+      {
+        "name": "Naturjoghurt (1,5 %)",
+        "amount": "40 g"
+      },
+      {
+        "name": "Salz, Pfeffer, Kreuzkümmel",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Die Paprika waschen, entkernen und fein würfeln; die schwarzen Bohnen abspülen und abtropfen lassen.",
+      "Die Eier mit Salz, Pfeffer und Kreuzkümmel verquirlen, mit Paprika und schwarzen Bohnen in einer kleinen backfesten Form mischen und im Airfryer bei 175 °C 7 Minuten stocken lassen, dabei einmal umrühren.",
+      "Den Vollkornwrap mit Naturjoghurt bestreichen, das Bohnen-Rührei und die in Scheiben geschnittene Avocado darauf verteilen und fest aufrollen.",
+      "Den Wrap mit der Naht nach unten im Airfryer bei 185 °C 4 Minuten knusprig rösten, schräg halbieren und warm servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "ballaststoffreich",
+      "low-gi"
+    ],
+    "allergens": [
+      "gluten",
+      "milch",
+      "ei"
+    ],
+    "appliances": [
+      "airfryer"
+    ]
+  },
+  {
+    "id": "rec_10001",
+    "title": "Überbackener Vollkorn-Bagel mit Räucherlachs, Ei, Dill und Frischkäse aus dem Airfryer",
+    "calories": 465,
+    "protein": 34,
+    "carbs": 46,
+    "fiber": 2,
+    "fat": 15,
+    "servingSizeGrams": 320,
+    "prepTimeMinutes": 16,
+    "suitableMealTypes": [
+      "breakfast"
+    ],
+    "timeOfDay": [
+      "morning"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10001_p031_airfryer_bagel_raeucherlachs_ei_dill.jpg",
+    "ingredients": [
+      {
+        "name": "Bagel",
+        "amount": "80 g"
+      },
+      {
+        "name": "Räucherlachs",
+        "amount": "65 g"
+      },
+      {
+        "name": "Eier",
+        "amount": "1 Stück (Größe M)"
+      },
+      {
+        "name": "Frischkäse (light)",
+        "amount": "35 g"
+      },
+      {
+        "name": "Gurke",
+        "amount": "70 g"
+      },
+      {
+        "name": "Zitrone",
+        "amount": "15 g"
+      },
+      {
+        "name": "Salz, Pfeffer, Dill",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Den Bagel halbieren und die Gurke in feine Scheiben schneiden.",
+      "Das Ei in ein kleines Förmchen schlagen, mit Salz und Pfeffer würzen und zusammen mit den Bagelhälften im Airfryer bei 175 °C 6 Minuten garen, bis das Eiweiß fest und der Bagel knusprig ist.",
+      "Die warmen Bagelhälften mit Frischkäse bestreichen, mit Räucherlachs, Gurkenscheiben und dem Ei belegen.",
+      "Mit frischem Dill und etwas Zitronensaft vollenden und sofort servieren."
+    ],
+    "dietTags": [
+      "high-protein",
+      "pescetarisch"
+    ],
+    "allergens": [
+      "gluten",
+      "milch",
+      "ei",
+      "fisch"
+    ],
+    "appliances": [
+      "airfryer"
+    ]
+  },
+  {
+    "id": "rec_10002",
+    "title": "Gefüllte Vollkornpita aus dem Airfryer mit knusprigen Kichererbsen, Tomate und Sojajoghurt",
+    "calories": 485,
+    "protein": 21,
+    "carbs": 62,
+    "fiber": 15,
+    "fat": 17,
+    "servingSizeGrams": 435,
+    "prepTimeMinutes": 18,
+    "suitableMealTypes": [
+      "breakfast"
+    ],
+    "timeOfDay": [
+      "morning"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10002_p031_airfryer_pita_kichererbsen_tomate_sojajoghurt.jpg",
+    "ingredients": [
+      {
+        "name": "Vollkornpita",
+        "amount": "75 g"
+      },
+      {
+        "name": "Kichererbsen (gegart)",
+        "amount": "110 g"
+      },
+      {
+        "name": "Tomate",
+        "amount": "90 g"
+      },
+      {
+        "name": "Gurke",
+        "amount": "70 g"
+      },
+      {
+        "name": "Sojajoghurt",
+        "amount": "75 g"
+      },
+      {
+        "name": "Tahini",
+        "amount": "10 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Kreuzkümmel, Petersilie, Salz",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Die Kichererbsen abspülen, gut trocken tupfen und mit Olivenöl, Kreuzkümmel und Salz mischen.",
+      "Die Kichererbsen im Airfryer bei 190 °C 10 Minuten knusprig rösten; die Vollkornpita in den letzten 3 Minuten daneben aufbacken.",
+      "Tomate und Gurke fein würfeln; Sojajoghurt mit Tahini und gehackter Petersilie verrühren.",
+      "Die warme Pita aufschneiden, mit der Tahini-Creme bestreichen und mit knusprigen Kichererbsen, Tomate und Gurke füllen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "laktosefrei",
+      "ballaststoffreich",
+      "mediterran",
+      "low-gi"
+    ],
+    "allergens": [
+      "gluten",
+      "soja",
+      "sesam"
+    ],
+    "appliances": [
+      "airfryer"
+    ]
+  },
+  {
+    "id": "rec_10003",
+    "title": "Herzhafte Pilz-Spinat-Quesadilla aus dem Airfryer mit Mozzarella und Kirschtomaten",
+    "calories": 345,
+    "protein": 21,
+    "carbs": 32,
+    "fiber": 8,
+    "fat": 13,
+    "servingSizeGrams": 330,
+    "prepTimeMinutes": 16,
+    "suitableMealTypes": [
+      "breakfast"
+    ],
+    "timeOfDay": [
+      "morning"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10003_p031_airfryer_pilz_spinat_quesadilla_mozzarella.jpg",
+    "ingredients": [
+      {
+        "name": "Vollkornwrap",
+        "amount": "65 g"
+      },
+      {
+        "name": "Champignons",
+        "amount": "80 g"
+      },
+      {
+        "name": "Spinat",
+        "amount": "60 g"
+      },
+      {
+        "name": "Mozzarella",
+        "amount": "55 g"
+      },
+      {
+        "name": "Kirschtomaten",
+        "amount": "80 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Salz, Pfeffer, Oregano",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Die Champignons putzen und fein scheibeln; den Spinat waschen, die Kirschtomaten halbieren und den Mozzarella zupfen.",
+      "Champignons mit Olivenöl, Oregano, Salz und Pfeffer mischen und im Airfryer auf Backpapier bei 185 °C 5 Minuten anrösten.",
+      "Eine Hälfte des Vollkornwraps mit den Pilzen, Spinat und Mozzarella belegen, zuklappen und im Airfryer bei 180 °C 6 Minuten knusprig backen.",
+      "Die Quesadilla in Dreiecke schneiden und mit den frischen Kirschtomaten servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "kalorienarm",
+      "low-gi"
+    ],
+    "allergens": [
+      "gluten",
+      "milch"
+    ],
+    "appliances": [
+      "airfryer"
+    ]
+  },
+  {
+    "id": "rec_10004",
+    "title": "Gebackenes Bananen-Erdnuss-French-Toast aus dem Airfryer mit Skyr und Heidelbeeren",
+    "calories": 510,
+    "protein": 30,
+    "carbs": 59,
+    "fiber": 11,
+    "fat": 15,
+    "servingSizeGrams": 450,
+    "prepTimeMinutes": 16,
+    "suitableMealTypes": [
+      "breakfast"
+    ],
+    "timeOfDay": [
+      "morning"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10004_p031_airfryer_bananen_erdnuss_french_toast_skyr.jpg",
+    "ingredients": [
+      {
+        "name": "Vollkornbrot",
+        "amount": "70 g"
+      },
+      {
+        "name": "Eier",
+        "amount": "1 Stück (Größe M)"
+      },
+      {
+        "name": "Milch (1,5 %)",
+        "amount": "45 ml"
+      },
+      {
+        "name": "Banane",
+        "amount": "90 g"
+      },
+      {
+        "name": "Erdnussbutter",
+        "amount": "15 g"
+      },
+      {
+        "name": "Skyr",
+        "amount": "100 g"
+      },
+      {
+        "name": "Heidelbeeren",
+        "amount": "75 g"
+      },
+      {
+        "name": "Zimt, Vanille",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Ei, Milch, Zimt und Vanille in einem flachen Teller verquirlen und die Vollkornbrotscheiben kurz darin wenden.",
+      "Die getränkten Brotscheiben auf Backpapier in den Airfryer legen und bei 180 °C 8 Minuten goldbraun backen, nach 4 Minuten wenden.",
+      "Die Banane in Scheiben schneiden und auf dem heißen French Toast verteilen, dann Erdnussbutter darüberträufeln.",
+      "Mit einem Klecks Skyr und frischen Heidelbeeren anrichten."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "high-protein",
+      "ballaststoffreich"
+    ],
+    "allergens": [
+      "gluten",
+      "milch",
+      "ei",
+      "erdnuss"
+    ],
+    "appliances": [
+      "airfryer"
+    ]
+  },
+  {
+    "id": "rec_10005",
+    "title": "Überbackenes Roggenbrot mit Hüttenkäse, gerösteten Kirschtomaten und Basilikum aus dem Airfryer",
+    "calories": 435,
+    "protein": 28,
+    "carbs": 40,
+    "fiber": 7,
+    "fat": 18,
+    "servingSizeGrams": 365,
+    "prepTimeMinutes": 15,
+    "suitableMealTypes": [
+      "breakfast"
+    ],
+    "timeOfDay": [
+      "morning"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10005_p031_airfryer_roggenbrot_huettenkaese_kirschtomaten.jpg",
+    "ingredients": [
+      {
+        "name": "Roggenbrot",
+        "amount": "80 g"
+      },
+      {
+        "name": "Hüttenkäse",
+        "amount": "140 g"
+      },
+      {
+        "name": "Kirschtomaten",
+        "amount": "120 g"
+      },
+      {
+        "name": "Kürbiskerne",
+        "amount": "15 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "8 g"
+      },
+      {
+        "name": "Salz, Pfeffer, Basilikum",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Die Kirschtomaten waschen, halbieren und mit Olivenöl, Salz und Pfeffer vermengen.",
+      "Die Tomaten in einer kleinen Form im Airfryer bei 185 °C 7 Minuten rösten; die Scheiben Roggenbrot in den letzten 4 Minuten mit den Kürbiskernen im Korb knusprig rösten.",
+      "Das warme Roggenbrot dick mit Hüttenkäse bestreichen und die gerösteten Kirschtomaten daraufsetzen.",
+      "Mit den gerösteten Kürbiskernen und frischem Basilikum bestreuen und servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "mediterran"
+    ],
+    "allergens": [
+      "gluten",
+      "milch"
+    ],
+    "appliances": [
+      "airfryer"
+    ]
+  },
+  {
+    "id": "rec_10006",
+    "title": "Veganes Räuchertofu-Avocado-Toast aus dem Airfryer mit Radieschen und Kresse",
+    "calories": 505,
+    "protein": 25,
+    "carbs": 40,
+    "fiber": 9,
+    "fat": 26,
+    "servingSizeGrams": 320,
+    "prepTimeMinutes": 15,
+    "suitableMealTypes": [
+      "breakfast"
+    ],
+    "timeOfDay": [
+      "morning"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10006_p031_airfryer_raeuchertofu_avocado_toast_radieschen.jpg",
+    "ingredients": [
+      {
+        "name": "Sauerteigbrot",
+        "amount": "75 g"
+      },
+      {
+        "name": "Räuchertofu",
+        "amount": "100 g"
+      },
+      {
+        "name": "Avocado",
+        "amount": "65 g"
+      },
+      {
+        "name": "Radieschen",
+        "amount": "60 g"
+      },
+      {
+        "name": "Zitrone",
+        "amount": "15 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Salz, Pfeffer, Kresse",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Den Räuchertofu in dünne Scheiben schneiden und mit Olivenöl bestreichen; die Radieschen in feine Scheiben hobeln.",
+      "Den Räuchertofu im Airfryer bei 190 °C 8 Minuten knusprig rösten; das Sauerteigbrot in den letzten 4 Minuten im Airfryer knusprig mitbacken.",
+      "Die Avocado mit Zitronensaft, Salz und Pfeffer zerdrücken und auf das knusprige Sauerteigbrot streichen.",
+      "Mit den knusprigen Räuchertofu-Scheiben, Radieschen und frischer Kresse belegen und sofort servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "laktosefrei"
+    ],
+    "allergens": [
+      "gluten",
+      "soja"
+    ],
+    "appliances": [
+      "airfryer"
+    ]
+  },
+  {
+    "id": "rec_10007",
+    "title": "Knusprige Brioche-Toast-Sticks aus dem Airfryer mit Zimt-Quark und Himbeeren",
+    "calories": 580,
+    "protein": 34,
+    "carbs": 53,
+    "fiber": 9,
+    "fat": 24,
+    "servingSizeGrams": 405,
+    "prepTimeMinutes": 15,
+    "suitableMealTypes": [
+      "breakfast"
+    ],
+    "timeOfDay": [
+      "morning"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10007_p031_airfryer_brioche_sticks_zimt_quark_himbeeren.jpg",
+    "ingredients": [
+      {
+        "name": "Brioche",
+        "amount": "65 g"
+      },
+      {
+        "name": "Eier",
+        "amount": "1 Stück (Größe M)"
+      },
+      {
+        "name": "Milch (1,5 %)",
+        "amount": "40 ml"
+      },
+      {
+        "name": "Magerquark",
+        "amount": "130 g"
+      },
+      {
+        "name": "Himbeeren",
+        "amount": "90 g"
+      },
+      {
+        "name": "Mandeln",
+        "amount": "15 g"
+      },
+      {
+        "name": "Honig",
+        "amount": "8 g"
+      },
+      {
+        "name": "Zimt, Vanille",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Das Brioche in dicke Streifen schneiden; Ei, Milch, die Hälfte des Zimts und Vanille verquirlen.",
+      "Die Brioche-Streifen kurz durch die Eiermilch ziehen, auf Backpapier in den Airfryer legen und bei 180 °C 8 Minuten rundum goldbraun backen, einmal wenden.",
+      "Magerquark mit Honig und dem restlichen Zimt glatt rühren; die Mandeln grob hacken.",
+      "Die knusprigen Brioche-Sticks mit dem Zimt-Quark, frischen Himbeeren und gehackten Mandeln anrichten."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "high-protein"
+    ],
+    "allergens": [
+      "gluten",
+      "milch",
+      "ei",
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "airfryer"
+    ]
+  },
+  {
+    "id": "rec_10008",
+    "title": "Überbackenes Pumpernickel mit Ziegenkäse, gegrillter Aprikose und Walnüssen aus dem Airfryer",
+    "calories": 465,
+    "protein": 18,
+    "carbs": 46,
+    "fiber": 10,
+    "fat": 22,
+    "servingSizeGrams": 290,
+    "prepTimeMinutes": 14,
+    "suitableMealTypes": [
+      "breakfast"
+    ],
+    "timeOfDay": [
+      "morning"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10008_p031_airfryer_pumpernickel_ziegenkaese_aprikose_walnuesse.jpg",
+    "ingredients": [
+      {
+        "name": "Pumpernickel",
+        "amount": "75 g"
+      },
+      {
+        "name": "Ziegenkäse",
+        "amount": "55 g"
+      },
+      {
+        "name": "Aprikosen",
+        "amount": "100 g"
+      },
+      {
+        "name": "Walnüsse",
+        "amount": "15 g"
+      },
+      {
+        "name": "Rucola",
+        "amount": "35 g"
+      },
+      {
+        "name": "Honig",
+        "amount": "8 g"
+      },
+      {
+        "name": "Salz, Pfeffer, Thymian",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Die Aprikosen waschen, entsteinen und in Spalten schneiden; die Walnüsse grob hacken.",
+      "Die Pumpernickelscheiben mit Ziegenkäse und Aprikosenspalten belegen, mit Walnüssen, Thymian und etwas Pfeffer bestreuen.",
+      "Im Airfryer bei 180 °C 7 Minuten überbacken, bis der Ziegenkäse weich ist und die Aprikosen leicht karamellisieren.",
+      "Mit Honig beträufeln und zusammen mit frischem Rucola servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "ballaststoffreich"
+    ],
+    "allergens": [
+      "gluten",
+      "milch",
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "airfryer"
+    ]
+  },
+  {
+    "id": "rec_10009",
+    "title": "Herzhaftes Vollkorn-Ciabatta mit Halloumi, gegrillter Zucchini und Rucola aus dem Airfryer",
+    "calories": 500,
+    "protein": 23,
+    "carbs": 41,
+    "fiber": 4,
+    "fat": 26,
+    "servingSizeGrams": 310,
+    "prepTimeMinutes": 16,
+    "suitableMealTypes": [
+      "breakfast"
+    ],
+    "timeOfDay": [
+      "morning"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10009_p031_airfryer_ciabatta_halloumi_zucchini_rucola.jpg",
+    "ingredients": [
+      {
+        "name": "Ciabatta",
+        "amount": "70 g"
+      },
+      {
+        "name": "Halloumi",
+        "amount": "65 g"
+      },
+      {
+        "name": "Zucchini",
+        "amount": "110 g"
+      },
+      {
+        "name": "Rucola",
+        "amount": "40 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "8 g"
+      },
+      {
+        "name": "Zitrone",
+        "amount": "15 g"
+      },
+      {
+        "name": "Salz, Pfeffer, Rosmarin",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Die Zucchini in Scheiben und den Halloumi in 1 cm dicke Scheiben schneiden; das Ciabatta längs halbieren.",
+      "Zucchini und Halloumi mit Olivenöl, Rosmarin und Pfeffer mischen und im Airfryer bei 190 °C 9 Minuten goldbraun rösten, nach der Hälfte wenden.",
+      "Das Ciabatta in den letzten 3 Minuten im Airfryer knusprig mitrösten.",
+      "Das Ciabatta mit Rucola, gegrillter Zucchini und goldenem Halloumi belegen und mit etwas Zitronensaft beträufeln."
+    ],
+    "dietTags": [
+      "vegetarisch"
+    ],
+    "allergens": [
+      "gluten",
+      "milch"
+    ],
+    "appliances": [
+      "airfryer"
+    ]
+  },
+  {
+    "id": "rec_10010",
+    "title": "Putenbrust-Frühstückspfännchen aus dem Airfryer mit Süßkartoffel, Paprika und Spiegelei",
+    "calories": 400,
+    "protein": 36,
+    "carbs": 31,
+    "fiber": 6,
+    "fat": 15,
+    "servingSizeGrams": 390,
+    "prepTimeMinutes": 22,
+    "suitableMealTypes": [
+      "breakfast"
+    ],
+    "timeOfDay": [
+      "morning"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10010_p031_airfryer_putenbrust_suesskartoffel_spiegelei.jpg",
+    "ingredients": [
+      {
+        "name": "Putenbrust",
+        "amount": "110 g"
+      },
+      {
+        "name": "Süßkartoffel",
+        "amount": "130 g"
+      },
+      {
+        "name": "Paprika",
+        "amount": "85 g"
+      },
+      {
+        "name": "Eier",
+        "amount": "1 Stück (Größe M)"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "8 g"
+      },
+      {
+        "name": "Salz, Pfeffer, Schnittlauch",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Die Süßkartoffel schälen und fein würfeln; Paprika entkernen und würfeln, Putenbrust in kleine Stücke schneiden.",
+      "Süßkartoffel, Paprika und Putenbrust mit Olivenöl, Salz und Pfeffer mischen und in einer kleinen backfesten Form im Airfryer bei 185 °C 12 Minuten rösten, einmal umrühren.",
+      "Eine Mulde in die Mitte drücken, das Ei hineinschlagen und bei 175 °C weitere 5 Minuten garen, bis das Eiweiß fest ist.",
+      "Mit frischem Schnittlauch bestreuen und heiß servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "mediterran",
+      "paleo"
+    ],
+    "allergens": [
+      "ei"
+    ],
+    "appliances": [
+      "airfryer"
+    ]
+  },
+  {
+    "id": "rec_10011",
+    "title": "Airfryer-Lachsfilet zum Frühstück mit geröstetem Brokkoli, Ei und Vollkornbrot",
+    "calories": 505,
+    "protein": 37,
+    "carbs": 27,
+    "fiber": 7,
+    "fat": 26,
+    "servingSizeGrams": 360,
+    "prepTimeMinutes": 18,
+    "suitableMealTypes": [
+      "breakfast"
+    ],
+    "timeOfDay": [
+      "morning"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10011_p031_airfryer_lachsfilet_fruehstueck_brokkoli_ei.jpg",
+    "ingredients": [
+      {
+        "name": "Lachsfilet",
+        "amount": "115 g"
+      },
+      {
+        "name": "Brokkoli",
+        "amount": "110 g"
+      },
+      {
+        "name": "Eier",
+        "amount": "1 Stück (Größe M)"
+      },
+      {
+        "name": "Vollkornbrot",
+        "amount": "55 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Zitrone",
+        "amount": "20 g"
+      },
+      {
+        "name": "Salz, Pfeffer, Dill",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Den Brokkoli waschen und in kleine Röschen teilen; mit Olivenöl, Salz und Pfeffer vermengen.",
+      "Lachsfilet mit Zitronensaft, Dill, Salz und Pfeffer würzen und zusammen mit dem Brokkoli im Airfryer bei 185 °C 10 Minuten garen.",
+      "Das Ei in ein kleines geöltes Förmchen schlagen und in den letzten 5 Minuten zusammen mit dem Vollkornbrot im Airfryer mitgaren.",
+      "Alles zusammen auf einem Teller mit frischem Dill und Zitrone servieren."
+    ],
+    "dietTags": [
+      "laktosefrei",
+      "high-protein",
+      "mediterran",
+      "pescetarisch"
+    ],
+    "allergens": [
+      "gluten",
+      "ei",
+      "fisch"
+    ],
+    "appliances": [
+      "airfryer"
+    ]
+  },
+  {
+    "id": "rec_10012",
+    "title": "Hähnchen-Spinat-Frühstücks-Muffins aus dem Airfryer mit Feta und Kirschtomaten",
+    "calories": 495,
+    "protein": 47,
+    "carbs": 22,
+    "fiber": 5,
+    "fat": 22,
+    "servingSizeGrams": 420,
+    "prepTimeMinutes": 22,
+    "suitableMealTypes": [
+      "breakfast"
+    ],
+    "timeOfDay": [
+      "morning"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10012_p031_airfryer_haehnchen_spinat_muffins_feta.jpg",
+    "ingredients": [
+      {
+        "name": "Hähnchenbrust",
+        "amount": "95 g"
+      },
+      {
+        "name": "Eier",
+        "amount": "2 Stück (Größe M)"
+      },
+      {
+        "name": "Spinat",
+        "amount": "65 g"
+      },
+      {
+        "name": "Feta",
+        "amount": "35 g"
+      },
+      {
+        "name": "Kirschtomaten",
+        "amount": "85 g"
+      },
+      {
+        "name": "Haferflocken",
+        "amount": "30 g"
+      },
+      {
+        "name": "Salz, Pfeffer, Oregano",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Die Hähnchenbrust sehr fein würfeln; Spinat waschen und grob hacken, Kirschtomaten halbieren.",
+      "Eier, Haferflocken, Oregano, Salz und Pfeffer verquirlen und Hähnchenwürfel, Spinat und zerbröckelten Feta unterheben.",
+      "Die Masse in 3 kleine Muffinförmchen füllen und im Airfryer bei 170 °C 15 Minuten vollständig durchbacken.",
+      "Die herzhaften Muffins mit den frischen Kirschtomaten anrichten und warm servieren."
+    ],
+    "dietTags": [
+      "high-protein",
+      "low-gi"
+    ],
+    "allergens": [
+      "gluten",
+      "milch",
+      "ei"
+    ],
+    "appliances": [
+      "airfryer"
+    ]
+  },
+  {
+    "id": "rec_10013",
+    "title": "Thunfisch-Mais-Frühstückstoast aus dem Airfryer mit Frischkäse, Gurke und Schnittlauch",
+    "calories": 350,
+    "protein": 34,
+    "carbs": 40,
+    "fiber": 7,
+    "fat": 5,
+    "servingSizeGrams": 350,
+    "prepTimeMinutes": 14,
+    "suitableMealTypes": [
+      "breakfast"
+    ],
+    "timeOfDay": [
+      "morning"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10013_p031_airfryer_thunfisch_mais_toast_frischkaese.jpg",
+    "ingredients": [
+      {
+        "name": "Thunfisch (im eigenen Saft)",
+        "amount": "90 g"
+      },
+      {
+        "name": "Mais",
+        "amount": "50 g"
+      },
+      {
+        "name": "Vollkornbrot",
+        "amount": "75 g"
+      },
+      {
+        "name": "Frischkäse (light)",
+        "amount": "40 g"
+      },
+      {
+        "name": "Gurke",
+        "amount": "80 g"
+      },
+      {
+        "name": "Zitrone",
+        "amount": "15 g"
+      },
+      {
+        "name": "Salz, Pfeffer, Schnittlauch",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Den Thunfisch und den Mais gut abtropfen lassen und mit Frischkäse, Zitronensaft, Schnittlauch, Salz und Pfeffer cremig verrühren.",
+      "Die Vollkornbrotscheiben dick mit der Thunfisch-Mais-Creme bestreichen.",
+      "Im Airfryer bei 185 °C 7 Minuten goldbraun überbacken, bis der Rand knusprig ist.",
+      "Die Gurke in Scheiben schneiden und zusammen mit dem warmen Toast servieren."
+    ],
+    "dietTags": [
+      "high-protein",
+      "kalorienarm",
+      "pescetarisch"
+    ],
+    "allergens": [
+      "gluten",
+      "milch",
+      "fisch"
+    ],
+    "appliances": [
+      "airfryer"
+    ]
+  },
+  {
+    "id": "rec_10014",
+    "title": "Gebackene Forelle aus dem Airfryer mit Kartoffelwürfeln, Meerrettichquark und Feldsalat",
+    "calories": 395,
+    "protein": 39,
+    "carbs": 28,
+    "fiber": 4,
+    "fat": 14,
+    "servingSizeGrams": 440,
+    "prepTimeMinutes": 22,
+    "suitableMealTypes": [
+      "breakfast"
+    ],
+    "timeOfDay": [
+      "morning"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10014_p031_airfryer_forelle_kartoffelwuerfel_meerrettichquark.jpg",
+    "ingredients": [
+      {
+        "name": "Forellenfilet",
+        "amount": "120 g"
+      },
+      {
+        "name": "Kartoffeln",
+        "amount": "150 g"
+      },
+      {
+        "name": "Magerquark",
+        "amount": "95 g"
+      },
+      {
+        "name": "Feldsalat",
+        "amount": "45 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "8 g"
+      },
+      {
+        "name": "Zitrone",
+        "amount": "20 g"
+      },
+      {
+        "name": "Salz, Pfeffer, Meerrettich",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Die Kartoffeln waschen, fein würfeln und mit Olivenöl, Salz und Pfeffer mischen.",
+      "Die Kartoffelwürfel im Airfryer bei 190 °C 10 Minuten vorrösten.",
+      "Das Forellenfilet mit Zitronensaft, Salz und Pfeffer würzen, zu den Kartoffeln in den Korb legen und bei 180 °C weitere 8 Minuten gar backen.",
+      "Magerquark mit geriebenem Meerrettich, etwas Zitronensaft und Salz verrühren und alles zusammen mit dem Feldsalat anrichten."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "high-protein",
+      "mediterran",
+      "pescetarisch"
+    ],
+    "allergens": [
+      "milch",
+      "fisch",
+      "sulfite"
+    ],
+    "appliances": [
+      "airfryer"
+    ]
+  },
+  {
+    "id": "rec_10015",
+    "title": "Vegane Blaubeer-Mandel-Hafer-Muffins aus dem Airfryer mit Sojajoghurt und Chiasamen",
+    "calories": 540,
+    "protein": 19,
+    "carbs": 67,
+    "fiber": 18,
+    "fat": 19,
+    "servingSizeGrams": 435,
+    "prepTimeMinutes": 22,
+    "suitableMealTypes": [
+      "breakfast"
+    ],
+    "timeOfDay": [
+      "morning"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10015_p031_airfryer_blaubeer_mandel_hafer_muffins.jpg",
+    "ingredients": [
+      {
+        "name": "Haferflocken",
+        "amount": "55 g"
+      },
+      {
+        "name": "Heidelbeeren",
+        "amount": "90 g"
+      },
+      {
+        "name": "Banane",
+        "amount": "90 g"
+      },
+      {
+        "name": "Mandelmus",
+        "amount": "15 g"
+      },
+      {
+        "name": "Haferdrink",
+        "amount": "65 ml"
+      },
+      {
+        "name": "Chiasamen",
+        "amount": "8 g"
+      },
+      {
+        "name": "Sojajoghurt",
+        "amount": "110 g"
+      },
+      {
+        "name": "Zimt, Backpulver",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Die Banane mit einer Gabel zerdrücken und mit Mandelmus, Haferdrink, Chiasamen, Zimt und Backpulver glatt rühren.",
+      "Die Haferflocken und die gewaschenen Heidelbeeren unterheben und 5 Minuten ruhen lassen.",
+      "Den Teig in 3 kleine Muffinförmchen füllen und im Airfryer bei 170 °C 14 Minuten goldbraun backen.",
+      "Die warmen Muffins mit Sojajoghurt servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "laktosefrei",
+      "ballaststoffreich"
+    ],
+    "allergens": [
+      "gluten",
+      "schalenfruechte",
+      "soja"
+    ],
+    "appliances": [
+      "airfryer"
+    ]
+  },
+  {
+    "id": "rec_10016",
+    "title": "Karamellisierte Pfirsich-Quark-Taschen aus dem Airfryer mit Dinkelmehl und Pistazien",
+    "calories": 595,
+    "protein": 35,
+    "carbs": 80,
+    "fiber": 8,
+    "fat": 15,
+    "servingSizeGrams": 420,
+    "prepTimeMinutes": 24,
+    "suitableMealTypes": [
+      "breakfast"
+    ],
+    "timeOfDay": [
+      "morning"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10016_p031_airfryer_pfirsich_quark_taschen_dinkel.jpg",
+    "ingredients": [
+      {
+        "name": "Dinkelmehl",
+        "amount": "55 g"
+      },
+      {
+        "name": "Haferflocken",
+        "amount": "20 g"
+      },
+      {
+        "name": "Magerquark",
+        "amount": "120 g"
+      },
+      {
+        "name": "Pfirsich",
+        "amount": "130 g"
+      },
+      {
+        "name": "Eier",
+        "amount": "1 Stück (Größe M)"
+      },
+      {
+        "name": "Pistazien",
+        "amount": "15 g"
+      },
+      {
+        "name": "Zitrone",
+        "amount": "15 g"
+      },
+      {
+        "name": "Honig",
+        "amount": "12 g"
+      },
+      {
+        "name": "Backpulver, Vanille",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Dinkelmehl, Haferflocken, Backpulver, die Hälfte des Magerquarks, das Ei und eine Prise Vanille rasch zu einem weichen Teig verkneten.",
+      "Den Pfirsich waschen, entsteinen und fein würfeln; mit Honig und etwas Zitronensaft vermischen.",
+      "Den Teig halbieren, flach drücken, mit den Pfirsichwürfeln füllen, zu 2 Taschen zusammenklappen und im Airfryer auf Backpapier bei 170 °C 14 Minuten goldbraun backen.",
+      "Mit dem übrigen Magerquark und grob gehackten Pistazien servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "high-protein"
+    ],
+    "allergens": [
+      "gluten",
+      "milch",
+      "ei",
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "airfryer"
+    ]
+  },
+  {
+    "id": "rec_10017",
+    "title": "Vegane Tempeh-Süßkartoffel-Frühstücks-Bowl aus dem Airfryer mit Grünkohl und Tahini",
+    "calories": 545,
+    "protein": 30,
+    "carbs": 43,
+    "fiber": 13,
+    "fat": 30,
+    "servingSizeGrams": 370,
+    "prepTimeMinutes": 20,
+    "suitableMealTypes": [
+      "breakfast"
+    ],
+    "timeOfDay": [
+      "morning"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10017_p031_airfryer_tempeh_suesskartoffel_bowl_tahini.jpg",
+    "ingredients": [
+      {
+        "name": "Tempeh",
+        "amount": "110 g"
+      },
+      {
+        "name": "Süßkartoffel",
+        "amount": "140 g"
+      },
+      {
+        "name": "Grünkohl",
+        "amount": "70 g"
+      },
+      {
+        "name": "Tahini",
+        "amount": "15 g"
+      },
+      {
+        "name": "Sesam",
+        "amount": "8 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Zitrone",
+        "amount": "20 g"
+      },
+      {
+        "name": "Wasser",
+        "amount": "20 ml"
+      },
+      {
+        "name": "Kreuzkümmel, Paprikapulver, Salz",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Die Süßkartoffel schälen und würfeln, den Tempeh in Scheiben schneiden und beides mit Olivenöl, Kreuzkümmel, Paprikapulver und Salz mischen.",
+      "Tempeh und Süßkartoffel im Airfryer bei 190 °C 13 Minuten knusprig rösten; den gewaschenen, grob gezupften Grünkohl in den letzten 3 Minuten dazugeben.",
+      "Tahini mit Zitronensaft und Wasser cremig rühren.",
+      "Alles in einer Bowl anrichten, mit der Tahini-Sauce beträufeln und mit Sesam bestreuen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "ballaststoffreich",
+      "mediterran"
+    ],
+    "allergens": [
+      "soja",
+      "sesam"
+    ],
+    "appliances": [
+      "airfryer"
+    ]
+  },
+  {
+    "id": "rec_10018",
+    "title": "Gebackene Birnen-Hälften aus dem Airfryer mit Hüttenkäse, Hafer-Crunch und Pekannüssen",
+    "calories": 530,
+    "protein": 26,
+    "carbs": 56,
+    "fiber": 10,
+    "fat": 23,
+    "servingSizeGrams": 390,
+    "prepTimeMinutes": 18,
+    "suitableMealTypes": [
+      "breakfast"
+    ],
+    "timeOfDay": [
+      "morning"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10018_p031_airfryer_gebackene_birnen_huettenkaese_hafer.jpg",
+    "ingredients": [
+      {
+        "name": "Birne",
+        "amount": "170 g"
+      },
+      {
+        "name": "Hüttenkäse",
+        "amount": "150 g"
+      },
+      {
+        "name": "Haferflocken",
+        "amount": "35 g"
+      },
+      {
+        "name": "Pekannüsse",
+        "amount": "18 g"
+      },
+      {
+        "name": "Honig",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Rapsöl",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Zimt, Vanille",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Die Birne waschen, halbieren und das Kerngehäuse mit einem kleinen Löffel ausstechen.",
+      "Die Pekannüsse grob hacken und mit Haferflocken, Rapsöl, der Hälfte des Honigs, Zimt und Vanille mischen.",
+      "Die Birnenhälften mit der Schnittfläche nach oben im Airfryer bei 180 °C 12 Minuten weich backen; den Hafer-Pekannuss-Crunch in den letzten 5 Minuten auf Backpapier daneben knusprig rösten.",
+      "Die warmen Birnenhälften mit Hüttenkäse füllen, mit dem Hafer-Crunch bestreuen und mit dem übrigen Honig beträufeln."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "ballaststoffreich"
+    ],
+    "allergens": [
+      "gluten",
+      "milch",
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "airfryer"
+    ]
+  },
+  {
+    "id": "rec_10019",
+    "title": "Knusprige Airfryer-Zucchini-Chips mit Mandel-Kräuter-Dip",
+    "calories": 285,
+    "protein": 15,
+    "carbs": 9,
+    "fiber": 7,
+    "fat": 19,
+    "servingSizeGrams": 340,
+    "prepTimeMinutes": 18,
+    "suitableMealTypes": [
+      "snack"
+    ],
+    "timeOfDay": [
+      "afternoon"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10019_p031_airfryer_zucchini_chips_mandel_dip.jpg",
+    "ingredients": [
+      {
+        "name": "Zucchini",
+        "amount": "200 g"
+      },
+      {
+        "name": "Hefeflocken",
+        "amount": "12 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "8 g"
+      },
+      {
+        "name": "Sojajoghurt",
+        "amount": "90 g"
+      },
+      {
+        "name": "Mandelmus",
+        "amount": "15 g"
+      },
+      {
+        "name": "Zitrone",
+        "amount": "15 g"
+      },
+      {
+        "name": "Salz, Pfeffer, Petersilie, Schnittlauch",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Die Zucchini waschen, in sehr dünne gleichmäßige Scheiben schneiden und auf Küchenpapier kurz trocken tupfen.",
+      "Die Zucchinischeiben mit Olivenöl, Hefeflocken, Salz und Pfeffer mischen.",
+      "Die Scheiben nebeneinander im Airfryer bei 180 °C 12 Minuten knusprig rösten, dabei zweimal wenden.",
+      "Sojajoghurt, Mandelmus, Zitronensaft, fein gehackte Petersilie, Schnittlauch, Salz und Pfeffer glatt rühren und als Dip zu den warmen Chips servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "glutenfrei",
+      "laktosefrei",
+      "kalorienarm",
+      "low-carb",
+      "mediterran"
+    ],
+    "allergens": [
+      "schalenfruechte",
+      "soja"
+    ],
+    "appliances": [
+      "airfryer"
+    ]
+  },
+  {
+    "id": "rec_10020",
+    "title": "Knusprige Airfryer-Feta-Würfel mit Sesamkruste und Gurken-Minz-Joghurt",
+    "calories": 500,
+    "protein": 31,
+    "carbs": 9,
+    "fiber": 3,
+    "fat": 36,
+    "servingSizeGrams": 340,
+    "prepTimeMinutes": 15,
+    "suitableMealTypes": [
+      "snack"
+    ],
+    "timeOfDay": [
+      "afternoon"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10020_p031_airfryer_feta_wuerfel_sesam_minzjoghurt.jpg",
+    "ingredients": [
+      {
+        "name": "Feta",
+        "amount": "80 g"
+      },
+      {
+        "name": "Eier",
+        "amount": "1 Stück (Größe M)"
+      },
+      {
+        "name": "Sesam",
+        "amount": "18 g"
+      },
+      {
+        "name": "Gurke",
+        "amount": "90 g"
+      },
+      {
+        "name": "Naturjoghurt (1,5 %)",
+        "amount": "90 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Salz, Pfeffer, Minze",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Den Feta in mundgerechte Würfel schneiden; das Ei in einer kleinen Schüssel verquirlen und den Sesam auf einen Teller geben.",
+      "Die Fetawürfel zuerst im Ei, dann rundum im Sesam wenden, mit Olivenöl beträufeln und im Airfryer auf Backpapier bei 190 °C 8 Minuten goldbraun backen.",
+      "Die Gurke fein würfeln und mit Naturjoghurt, fein gehackter Minze, Salz und Pfeffer verrühren.",
+      "Die heißen knusprigen Fetawürfel sofort mit dem kühlen Gurken-Minz-Joghurt servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "glutenfrei",
+      "high-protein",
+      "low-carb"
+    ],
+    "allergens": [
+      "milch",
+      "ei",
+      "sesam"
+    ],
+    "appliances": [
+      "airfryer"
+    ]
+  },
+  {
+    "id": "rec_10021",
+    "title": "Keto-Lachsfilet aus dem Airfryer mit gegrillter Zucchini, Oliven und Zitronen-Kräuterbutter",
+    "calories": 640,
+    "protein": 34,
+    "carbs": 5,
+    "fiber": 3,
+    "fat": 53,
+    "servingSizeGrams": 385,
+    "prepTimeMinutes": 18,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10021_p031_airfryer_keto_lachs_zucchini_oliven_butter.jpg",
+    "ingredients": [
+      {
+        "name": "Lachsfilet",
+        "amount": "160 g"
+      },
+      {
+        "name": "Zucchini",
+        "amount": "140 g"
+      },
+      {
+        "name": "Oliven",
+        "amount": "35 g"
+      },
+      {
+        "name": "Butter",
+        "amount": "15 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1½ EL"
+      },
+      {
+        "name": "Zitrone",
+        "amount": "20 g"
+      },
+      {
+        "name": "Salz, Pfeffer, Dill",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Die Zucchini waschen, in halbierte Scheiben schneiden und mit Olivenöl, Oliven, Salz und Pfeffer mischen.",
+      "Die Zucchini-Oliven-Mischung im Airfryer bei 190 °C 6 Minuten vorrösten.",
+      "Das Lachsfilet mit Salz und Pfeffer würzen, zu den Zucchini in den Korb legen und bei 185 °C weitere 9 Minuten saftig garen.",
+      "Die Butter mit fein gehacktem Dill und Zitronensaft auf dem heißen Lachs schmelzen lassen und sofort servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "high-protein",
+      "keto",
+      "low-carb",
+      "pescetarisch",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "milch",
+      "fisch"
+    ],
+    "appliances": [
+      "airfryer"
+    ]
+  },
+  {
+    "id": "rec_10022",
+    "title": "Knusprige Hähnchenschenkel aus dem Airfryer mit grünen Bohnen, Walnüssen und Rosmarinöl",
+    "calories": 665,
+    "protein": 41,
+    "carbs": 8,
+    "fiber": 5,
+    "fat": 53,
+    "servingSizeGrams": 355,
+    "prepTimeMinutes": 24,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10022_p031_airfryer_keto_haehnchenschenkel_bohnen_walnuesse.jpg",
+    "ingredients": [
+      {
+        "name": "Hähnchenschenkel (ohne Knochen)",
+        "amount": "175 g"
+      },
+      {
+        "name": "Grüne Bohnen",
+        "amount": "130 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "2 EL"
+      },
+      {
+        "name": "Knoblauchöl",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Walnüsse",
+        "amount": "22 g"
+      },
+      {
+        "name": "Salz, Pfeffer, Rosmarin",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Die grünen Bohnen waschen, die Enden abschneiden und halbieren; die Walnüsse grob hacken.",
+      "Die Hähnchenschenkel mit der Hälfte des Olivenöls, Rosmarin, Salz und Pfeffer einreiben und im Airfryer bei 190 °C 12 Minuten vorrösten.",
+      "Die grünen Bohnen mit dem übrigen Olivenöl und Knoblauchöl mischen, zu den Hähnchenschenkeln geben und bei 185 °C weitere 8 Minuten garen; die Walnüsse in den letzten 2 Minuten mitrösten.",
+      "Alles heiß auf einem Teller anrichten und mit dem aromatischen Rosmarinöl beträufeln."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "keto",
+      "low-carb",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "airfryer"
+    ]
+  },
+  {
+    "id": "rec_10023",
+    "title": "Rinderhack-Bällchen aus dem Airfryer mit gegrillter Aubergine, Feta und Oregano-Olivenöl",
+    "calories": 565,
+    "protein": 42,
+    "carbs": 5,
+    "fiber": 4,
+    "fat": 41,
+    "servingSizeGrams": 380,
+    "prepTimeMinutes": 22,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10023_p031_airfryer_keto_rinderhack_aubergine_feta.jpg",
+    "ingredients": [
+      {
+        "name": "Rinderhackfleisch",
+        "amount": "160 g"
+      },
+      {
+        "name": "Aubergine",
+        "amount": "140 g"
+      },
+      {
+        "name": "Feta",
+        "amount": "38 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "2½ EL"
+      },
+      {
+        "name": "Frühlingszwiebel (nur das Grün)",
+        "amount": "15 g"
+      },
+      {
+        "name": "Salz, Pfeffer, Oregano",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Das Frühlingszwiebelgrün fein schneiden und mit Rinderhackfleisch, der Hälfte des Oreganos, Salz und Pfeffer verkneten; daraus 6 kleine Bällchen formen.",
+      "Die Aubergine waschen, würfeln und mit 15 ml Olivenöl, Salz und Pfeffer mischen.",
+      "Hackbällchen und Auberginenwürfel im Airfryer bei 190 °C 13 Minuten garen, nach der Hälfte einmal schütteln.",
+      "Alles anrichten, den Feta darüberbröckeln und mit dem übrigen Olivenöl und Oregano beträufeln."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "high-protein",
+      "keto",
+      "low-carb",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "milch"
+    ],
+    "appliances": [
+      "airfryer"
+    ]
+  },
+  {
+    "id": "rec_10024",
+    "title": "Airfryer-Halloumi mit geröstetem Brokkoli, Macadamianüssen und Limetten-Olivenöl",
+    "calories": 685,
+    "protein": 19,
+    "carbs": 9,
+    "fiber": 7,
+    "fat": 64,
+    "servingSizeGrams": 315,
+    "prepTimeMinutes": 18,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10024_p031_airfryer_keto_halloumi_brokkoli_macadamia.jpg",
+    "ingredients": [
+      {
+        "name": "Halloumi",
+        "amount": "60 g"
+      },
+      {
+        "name": "Brokkoli",
+        "amount": "70 g"
+      },
+      {
+        "name": "Zucchini",
+        "amount": "110 g"
+      },
+      {
+        "name": "Macadamianüsse",
+        "amount": "35 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "22 g"
+      },
+      {
+        "name": "Limette",
+        "amount": "20 g"
+      },
+      {
+        "name": "Salz, Pfeffer, Petersilie",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Brokkoli in kleine Röschen teilen, Zucchini in dicke Scheiben und den Halloumi in Streifen schneiden; die Macadamianüsse grob hacken.",
+      "Brokkoli und Zucchini mit 15 ml Olivenöl, Salz und Pfeffer mischen und im Airfryer bei 190 °C 6 Minuten vorrösten.",
+      "Die Halloumistreifen dazugeben und bei 190 °C weitere 7 Minuten goldbraun backen; die Macadamianüsse in den letzten 2 Minuten mitrösten.",
+      "Mit dem restlichen Olivenöl, frisch gepresstem Limettensaft und gehackter Petersilie beträufeln und heiß servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "glutenfrei",
+      "keto",
+      "low-carb",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "milch",
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "airfryer"
+    ]
+  },
+  {
+    "id": "rec_10025",
+    "title": "Knusprige Entenbrust aus dem Airfryer mit Pak Choi, Ingwer und Sesamöl",
+    "calories": 630,
+    "protein": 36,
+    "carbs": 6,
+    "fiber": 3,
+    "fat": 51,
+    "servingSizeGrams": 370,
+    "prepTimeMinutes": 22,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10025_p031_airfryer_keto_entenbrust_pakchoi_sesamoel.jpg",
+    "ingredients": [
+      {
+        "name": "Entenbrust (mit Haut)",
+        "amount": "160 g"
+      },
+      {
+        "name": "Pak Choi",
+        "amount": "150 g"
+      },
+      {
+        "name": "Sesamöl",
+        "amount": "1½ EL"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Sesam",
+        "amount": "10 g"
+      },
+      {
+        "name": "Ingwer",
+        "amount": "8 g"
+      },
+      {
+        "name": "Frühlingszwiebel (nur das Grün)",
+        "amount": "15 g"
+      },
+      {
+        "name": "Salz, Pfeffer, Chiliflocken",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Die Haut der Entenbrust rautenförmig einritzen und rundum mit Salz und Pfeffer würzen; den Ingwer fein reiben und das Frühlingszwiebelgrün in Ringe schneiden.",
+      "Die Entenbrust mit der Hautseite nach oben im Airfryer bei 185 °C 13 Minuten knusprig braten, danach 3 Minuten ruhen lassen.",
+      "Den Pak Choi waschen, längs halbieren, mit Olivenöl, Ingwer, Salz und Chiliflocken mischen und im Airfryer bei 185 °C 5 Minuten rösten.",
+      "Die Entenbrust in Scheiben schneiden, auf dem Pak Choi anrichten und mit Sesamöl, Sesam und Frühlingszwiebelgrün vollenden."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "keto",
+      "low-carb",
+      "paleo",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "sesam"
+    ],
+    "appliances": [
+      "airfryer"
+    ]
+  },
+  {
+    "id": "rec_10026",
+    "title": "Keto-Garnelen aus dem Airfryer mit gebratenem Spinat, Kirschtomaten und Knoblauchöl-Cheddar-Finish",
+    "calories": 670,
+    "protein": 43,
+    "carbs": 6,
+    "fiber": 4,
+    "fat": 53,
+    "servingSizeGrams": 450,
+    "prepTimeMinutes": 16,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10026_p031_airfryer_keto_garnelen_spinat_cheddar.jpg",
+    "ingredients": [
+      {
+        "name": "Garnelen (geschält)",
+        "amount": "160 g"
+      },
+      {
+        "name": "Spinat",
+        "amount": "130 g"
+      },
+      {
+        "name": "Kirschtomaten",
+        "amount": "65 g"
+      },
+      {
+        "name": "Cheddar",
+        "amount": "38 g"
+      },
+      {
+        "name": "Knoblauchöl",
+        "amount": "2 EL"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "2 EL"
+      },
+      {
+        "name": "Zitrone",
+        "amount": "20 g"
+      },
+      {
+        "name": "Salz, Pfeffer, Petersilie",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Die Garnelen abspülen, trocken tupfen und mit Knoblauchöl, Salz und Pfeffer vermengen; die Kirschtomaten halbieren und den Cheddar reiben.",
+      "Den gewaschenen Spinat und die Kirschtomaten mit Olivenöl in eine kleine backfeste Form geben und im Airfryer bei 185 °C 4 Minuten anrösten.",
+      "Die Garnelen darauf verteilen, mit Cheddar bestreuen und bei 185 °C weitere 6 Minuten garen, bis die Garnelen rosa sind und der Käse geschmolzen ist.",
+      "Mit frischem Zitronensaft und gehackter Petersilie vollenden und sofort servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "high-protein",
+      "keto",
+      "low-carb",
+      "pescetarisch",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "milch",
+      "krebstiere",
+      "sulfite"
+    ],
+    "appliances": [
+      "airfryer"
+    ]
+  },
+  {
+    "id": "rec_10027",
+    "title": "Lammfilet-Spieße aus dem Airfryer mit gegrillter Paprika, Rucola und Pekannuss-Kräuteröl",
+    "calories": 625,
+    "protein": 36,
+    "carbs": 7,
+    "fiber": 5,
+    "fat": 51,
+    "servingSizeGrams": 350,
+    "prepTimeMinutes": 20,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10027_p031_airfryer_keto_lammfilet_paprika_pekannuss.jpg",
+    "ingredients": [
+      {
+        "name": "Lammfilet",
+        "amount": "150 g"
+      },
+      {
+        "name": "Paprika",
+        "amount": "90 g"
+      },
+      {
+        "name": "Rucola",
+        "amount": "50 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "28 g"
+      },
+      {
+        "name": "Pekannüsse",
+        "amount": "18 g"
+      },
+      {
+        "name": "Frühlingszwiebel (nur das Grün)",
+        "amount": "15 g"
+      },
+      {
+        "name": "Salz, Pfeffer, Thymian",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Das Lammfilet in Würfel und die Paprika in gleich große Stücke schneiden; abwechselnd auf 2 kleine Holzspieße stecken.",
+      "Die Spieße mit der Hälfte des Olivenöls, Thymian, Salz und Pfeffer bestreichen und im Airfryer bei 195 °C 10 Minuten braten, nach der Hälfte wenden.",
+      "Die Pekannüsse grob hacken, in den letzten 2 Minuten auf Backpapier im Airfryer anrösten und mit dem übrigen Olivenöl und fein geschnittenem Frühlingszwiebelgrün verrühren.",
+      "Die heißen Lammspieße auf frischem Rucola anrichten und mit dem Pekannuss-Kräuteröl beträufeln."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "keto",
+      "low-carb",
+      "paleo",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "airfryer"
+    ]
+  },
+  {
+    "id": "rec_10028",
+    "title": "Airfryer-Tofu mit Kokos-Sesam-Kruste, gegrilltem Chinakohl und Walnuss-Limetten-Öl",
+    "calories": 695,
+    "protein": 26,
+    "carbs": 10,
+    "fiber": 7,
+    "fat": 62,
+    "servingSizeGrams": 350,
+    "prepTimeMinutes": 20,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10028_p031_airfryer_keto_tofu_kokos_chinakohl_walnuss.jpg",
+    "ingredients": [
+      {
+        "name": "Naturtofu",
+        "amount": "150 g"
+      },
+      {
+        "name": "Chinakohl",
+        "amount": "65 g"
+      },
+      {
+        "name": "Gurke",
+        "amount": "50 g"
+      },
+      {
+        "name": "Kokosöl",
+        "amount": "2 EL"
+      },
+      {
+        "name": "Sesamöl",
+        "amount": "12 g"
+      },
+      {
+        "name": "Walnüsse",
+        "amount": "18 g"
+      },
+      {
+        "name": "Kokosflocken",
+        "amount": "10 g"
+      },
+      {
+        "name": "Sesam",
+        "amount": "8 g"
+      },
+      {
+        "name": "Ingwer",
+        "amount": "6 g"
+      },
+      {
+        "name": "Limette",
+        "amount": "15 g"
+      },
+      {
+        "name": "Salz, Pfeffer, Chiliflocken",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Den Tofu gut trocken tupfen, in Würfel schneiden und mit geschmolzenem Kokosöl, Kokosflocken, Sesam, Salz und Chiliflocken wenden.",
+      "Die Tofuwürfel im Airfryer bei 190 °C 13 Minuten knusprig rösten; den in Streifen geschnittenen Chinakohl in den letzten 4 Minuten mitrösten.",
+      "Die Walnüsse grob hacken, den Ingwer fein reiben und mit Sesamöl und frisch gepresstem Limettensaft zu einem aromatischen Öl verrühren.",
+      "Tofu und Chinakohl mit frischen Gurkenscheiben anrichten und mit dem Walnuss-Limetten-Öl beträufeln."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "glutenfrei",
+      "laktosefrei",
+      "keto",
+      "low-carb",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "schalenfruechte",
+      "soja",
+      "sesam",
+      "sulfite"
+    ],
+    "appliances": [
+      "airfryer"
+    ]
+  },
+  {
+    "id": "rec_10029",
+    "title": "Gebackene Makrele aus dem Airfryer mit geröstetem Fenchel, Kapern und Olivenöl-Zitronen-Marinade",
+    "calories": 640,
+    "protein": 34,
+    "carbs": 7,
+    "fiber": 3,
+    "fat": 53,
+    "servingSizeGrams": 390,
+    "prepTimeMinutes": 20,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10029_p031_airfryer_keto_makrele_fenchel_kapern.jpg",
+    "ingredients": [
+      {
+        "name": "Makrelenfilet",
+        "amount": "160 g"
+      },
+      {
+        "name": "Fenchel",
+        "amount": "45 g"
+      },
+      {
+        "name": "Zucchini",
+        "amount": "120 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "22 g"
+      },
+      {
+        "name": "Kapern",
+        "amount": "10 g"
+      },
+      {
+        "name": "Pinienkerne",
+        "amount": "12 g"
+      },
+      {
+        "name": "Zitrone",
+        "amount": "20 g"
+      },
+      {
+        "name": "Salz, Pfeffer, Dill",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Den Fenchel putzen und in feine Streifen, die Zucchini in halbe Scheiben schneiden und mit der Hälfte des Olivenöls, Salz und Pfeffer mischen.",
+      "Fenchel und Zucchini im Airfryer bei 190 °C 7 Minuten vorrösten.",
+      "Das Makrelenfilet mit Salz und Pfeffer würzen, auf das Gemüse legen und bei 185 °C weitere 8 Minuten gar backen; die Pinienkerne in den letzten 2 Minuten mitrösten.",
+      "Das übrige Olivenöl mit Zitronensaft, Kapern und fein gehacktem Dill verrühren und über Fisch und Gemüse träufeln."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "keto",
+      "low-carb",
+      "paleo",
+      "pescetarisch",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "fisch",
+      "schalenfruechte",
+      "sulfite"
+    ],
+    "appliances": [
+      "airfryer"
+    ]
   }
 ]
