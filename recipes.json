@@ -748506,5 +748506,3407 @@
     "appliances": [
       "airfryer"
     ]
+  },
+  {
+    "id": "rec_10230",
+    "title": "Doradenfilet mit gerösteter Steckrübe, Grapefruit, Rucola und Pistazien",
+    "calories": 495,
+    "protein": 38,
+    "carbs": 21,
+    "fiber": 7,
+    "fat": 29,
+    "servingSizeGrams": 470,
+    "prepTimeMinutes": 20,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10230_p036_airfryer_paleo_dorade_steckruebe_grapefruit.jpg",
+    "ingredients": [
+      {
+        "name": "Doradenfilet",
+        "amount": "160 g"
+      },
+      {
+        "name": "Steckrübe",
+        "amount": "150 g"
+      },
+      {
+        "name": "Grapefruit",
+        "amount": "90 g"
+      },
+      {
+        "name": "Rucola",
+        "amount": "35 g"
+      },
+      {
+        "name": "Pistazien",
+        "amount": "20 g"
+      },
+      {
+        "name": "Avocadoöl",
+        "amount": "1½ EL"
+      },
+      {
+        "name": "Salz, Pfeffer, Dill",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Steckrübe schälen, in kleine Würfel schneiden, mit der Hälfte des Avocadoöls, Salz und Pfeffer mischen und im Airfryer bei 195 °C 10 Minuten vorrösten.",
+      "Doradenfilet trocken tupfen und mit dem restlichen Avocadoöl, Dill, Salz und Pfeffer einreiben.",
+      "Doradenfilet zur Steckrübe in den Airfryer legen und bei 185 °C 7 Minuten garen.",
+      "Grapefruit filetieren, mit frischem Rucola und gehackten Pistazien über Fisch und Steckrübe anrichten."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "paleo",
+      "pescetarisch",
+      "low-gi"
+    ],
+    "allergens": [
+      "fisch",
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "airfryer"
+    ]
+  },
+  {
+    "id": "rec_10231",
+    "title": "Zanderfilet mit gerösteter Roter Bete, Chicorée und Walnüssen",
+    "calories": 490,
+    "protein": 37,
+    "carbs": 17,
+    "fiber": 9,
+    "fat": 30,
+    "servingSizeGrams": 465,
+    "prepTimeMinutes": 22,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10231_p036_airfryer_paleo_zander_rote_bete_chicoree.jpg",
+    "ingredients": [
+      {
+        "name": "Zanderfilet",
+        "amount": "160 g"
+      },
+      {
+        "name": "Rote Bete",
+        "amount": "150 g"
+      },
+      {
+        "name": "Chicorée",
+        "amount": "110 g"
+      },
+      {
+        "name": "Walnüsse",
+        "amount": "20 g"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "10 ml"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1½ EL"
+      },
+      {
+        "name": "Salz, Pfeffer, Thymian",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Rote Bete schälen, in kleine Würfel schneiden, mit der Hälfte des Olivenöls, Thymian, Salz und Pfeffer mischen und im Airfryer bei 195 °C 12 Minuten vorrösten.",
+      "Chicorée längs vierteln, Zanderfilet trocken tupfen und mit dem restlichen Olivenöl, Zitronensaft, Salz und Pfeffer einreiben.",
+      "Zanderfilet, Chicorée und grob gehackte Walnüsse zur Roten Bete in den Airfryer geben und bei 185 °C 7 Minuten garen.",
+      "Warm auf einem Teller anrichten und sofort servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "low-carb",
+      "mediterran",
+      "paleo",
+      "pescetarisch"
+    ],
+    "allergens": [
+      "fisch",
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "airfryer"
+    ]
+  },
+  {
+    "id": "rec_10232",
+    "title": "Saiblingsfilet mit geröstetem Schwarzkohl, Pastinake und Pekannüssen",
+    "calories": 595,
+    "protein": 40,
+    "carbs": 22,
+    "fiber": 12,
+    "fat": 39,
+    "servingSizeGrams": 435,
+    "prepTimeMinutes": 20,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10232_p036_airfryer_paleo_saibling_schwarzkohl_pastinake.jpg",
+    "ingredients": [
+      {
+        "name": "Saiblingsfilet",
+        "amount": "160 g"
+      },
+      {
+        "name": "Pastinake",
+        "amount": "140 g"
+      },
+      {
+        "name": "Schwarzkohl",
+        "amount": "100 g"
+      },
+      {
+        "name": "Pekannüsse",
+        "amount": "20 g"
+      },
+      {
+        "name": "Avocadoöl",
+        "amount": "1½ EL"
+      },
+      {
+        "name": "Salz, Pfeffer, Estragon",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Pastinake schälen, in Scheiben schneiden, mit der Hälfte des Avocadoöls, Salz und Pfeffer mischen und im Airfryer bei 195 °C 9 Minuten vorrösten.",
+      "Schwarzkohl grob zerzupfen, Pekannüsse hacken und Saiblingsfilet mit dem restlichen Avocadoöl, Estragon, Salz und Pfeffer würzen.",
+      "Schwarzkohl, Pekannüsse und Saiblingsfilet in den Airfryer geben und bei 185 °C 7 Minuten garen.",
+      "Sofort anrichten und warm genießen."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "ballaststoffreich",
+      "paleo",
+      "pescetarisch"
+    ],
+    "allergens": [
+      "fisch",
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "airfryer"
+    ]
+  },
+  {
+    "id": "rec_10233",
+    "title": "Seeteufelfilet mit geröstetem Daikon, Grünem Spargel und Cashews",
+    "calories": 430,
+    "protein": 31,
+    "carbs": 16,
+    "fiber": 6,
+    "fat": 27,
+    "servingSizeGrams": 485,
+    "prepTimeMinutes": 19,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10233_p036_airfryer_paleo_seeteufel_daikon_spargel.jpg",
+    "ingredients": [
+      {
+        "name": "Seeteufelfilet",
+        "amount": "160 g"
+      },
+      {
+        "name": "Daikon-Rettich",
+        "amount": "140 g"
+      },
+      {
+        "name": "Grüner Spargel",
+        "amount": "130 g"
+      },
+      {
+        "name": "Ingwer",
+        "amount": "8 g"
+      },
+      {
+        "name": "Cashews",
+        "amount": "20 g"
+      },
+      {
+        "name": "Limettensaft",
+        "amount": "10 ml"
+      },
+      {
+        "name": "Kokosöl",
+        "amount": "1½ EL"
+      },
+      {
+        "name": "Salz, Pfeffer, Koriander",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Daikon-Rettich schälen und in Stifte schneiden, mit geriebenem Ingwer, der Hälfte des geschmolzenen Kokosöls und Salz mischen und im Airfryer bei 195 °C 8 Minuten vorrösten.",
+      "Grünen Spargel dritteln und Seeteufelfilet mit dem restlichen Kokosöl, Limettensaft, Salz und Pfeffer einreiben.",
+      "Seeteufelfilet, Grünen Spargel und Cashews in den Airfryer geben und bei 185 °C 8 Minuten garen.",
+      "Auf einem Teller anrichten und mit frischem Koriander servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "low-carb",
+      "paleo",
+      "pescetarisch"
+    ],
+    "allergens": [
+      "fisch",
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "airfryer"
+    ]
+  },
+  {
+    "id": "rec_10234",
+    "title": "Kabeljaufilet mit gerösteter Aubergine, Paprika, Oliven und Kapern",
+    "calories": 470,
+    "protein": 34,
+    "carbs": 13,
+    "fiber": 8,
+    "fat": 30,
+    "servingSizeGrams": 485,
+    "prepTimeMinutes": 19,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10234_p036_airfryer_paleo_kabeljau_aubergine_paprika.jpg",
+    "ingredients": [
+      {
+        "name": "Kabeljaufilet",
+        "amount": "160 g"
+      },
+      {
+        "name": "Aubergine",
+        "amount": "140 g"
+      },
+      {
+        "name": "Paprika",
+        "amount": "120 g"
+      },
+      {
+        "name": "Oliven",
+        "amount": "25 g"
+      },
+      {
+        "name": "Kapern",
+        "amount": "12 g"
+      },
+      {
+        "name": "Pinienkerne",
+        "amount": "15 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1½ EL"
+      },
+      {
+        "name": "Salz, Pfeffer, Oregano",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Aubergine und Paprika in mundgerechte Würfel schneiden, mit der Hälfte des Olivenöls, Oregano, Salz und Pfeffer mischen und im Airfryer bei 195 °C 9 Minuten vorrösten.",
+      "Kabeljaufilet trocken tupfen und mit dem restlichen Olivenöl, Salz und Pfeffer einreiben.",
+      "Kabeljaufilet, Oliven, Kapern und Pinienkerne zum Gemüse in den Airfryer geben und bei 185 °C 7 Minuten garen.",
+      "Heiß anrichten und mit Oregano bestreut servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "low-carb",
+      "mediterran",
+      "paleo",
+      "pescetarisch"
+    ],
+    "allergens": [
+      "fisch",
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "airfryer"
+    ]
+  },
+  {
+    "id": "rec_10235",
+    "title": "Makrelenfilet mit geröstetem Radicchio, Fenchel, Orange und Mandeln",
+    "calories": 580,
+    "protein": 36,
+    "carbs": 16,
+    "fiber": 8,
+    "fat": 39,
+    "servingSizeGrams": 495,
+    "prepTimeMinutes": 18,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10235_p036_airfryer_paleo_makrele_radicchio_fenchel.jpg",
+    "ingredients": [
+      {
+        "name": "Makrelenfilet",
+        "amount": "150 g"
+      },
+      {
+        "name": "Fenchel",
+        "amount": "130 g"
+      },
+      {
+        "name": "Radicchio",
+        "amount": "100 g"
+      },
+      {
+        "name": "Orange",
+        "amount": "90 g"
+      },
+      {
+        "name": "Mandeln",
+        "amount": "15 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Salz, Pfeffer, Thymian",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Fenchel in dünne Spalten schneiden, mit der Hälfte des Olivenöls, Thymian, Salz und Pfeffer mischen und im Airfryer bei 195 °C 8 Minuten vorrösten.",
+      "Radicchio in grobe Spalten schneiden, Makrelenfilet trocken tupfen und mit dem restlichen Olivenöl, Salz und Pfeffer bestreichen.",
+      "Makrelenfilet, Radicchio und gehackte Mandeln in den Airfryer geben und bei 185 °C 7 Minuten garen.",
+      "Orange filetieren, über Fisch und Gemüse verteilen und sofort servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "low-carb",
+      "paleo",
+      "pescetarisch",
+      "low-gi"
+    ],
+    "allergens": [
+      "fisch",
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "airfryer"
+    ]
+  },
+  {
+    "id": "rec_10236",
+    "title": "Forellenfilet mit geröstetem Blumenkohl, Feige und Haselnüssen",
+    "calories": 545,
+    "protein": 39,
+    "carbs": 17,
+    "fiber": 8,
+    "fat": 35,
+    "servingSizeGrams": 445,
+    "prepTimeMinutes": 19,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10236_p036_airfryer_paleo_forelle_blumenkohl_feige.jpg",
+    "ingredients": [
+      {
+        "name": "Forellenfilet",
+        "amount": "160 g"
+      },
+      {
+        "name": "Blumenkohl",
+        "amount": "160 g"
+      },
+      {
+        "name": "Feige",
+        "amount": "80 g"
+      },
+      {
+        "name": "Haselnüsse",
+        "amount": "20 g"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "10 ml"
+      },
+      {
+        "name": "Avocadoöl",
+        "amount": "1½ EL"
+      },
+      {
+        "name": "Salz, Pfeffer, Petersilie",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Blumenkohl in kleine Röschen teilen, mit der Hälfte des Avocadoöls, Salz und Pfeffer mischen und im Airfryer bei 195 °C 9 Minuten vorrösten.",
+      "Feige vierteln, Haselnüsse grob hacken und Forellenfilet mit dem restlichen Avocadoöl, Zitronensaft, Salz und Pfeffer einreiben.",
+      "Forellenfilet, Feigenspalten und Haselnüsse zum Blumenkohl in den Airfryer legen und bei 185 °C 6 Minuten garen.",
+      "Mit frisch gehackter Petersilie bestreut servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "low-carb",
+      "paleo",
+      "pescetarisch"
+    ],
+    "allergens": [
+      "fisch",
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "airfryer"
+    ]
+  },
+  {
+    "id": "rec_10237",
+    "title": "Thunfischsteak mit geröstetem Chinakohl, Mango und Macadamia",
+    "calories": 540,
+    "protein": 43,
+    "carbs": 18,
+    "fiber": 6,
+    "fat": 34,
+    "servingSizeGrams": 455,
+    "prepTimeMinutes": 16,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10237_p036_airfryer_paleo_thunfisch_chinakohl_mango.jpg",
+    "ingredients": [
+      {
+        "name": "Thunfischsteak",
+        "amount": "160 g"
+      },
+      {
+        "name": "Chinakohl",
+        "amount": "160 g"
+      },
+      {
+        "name": "Mango",
+        "amount": "90 g"
+      },
+      {
+        "name": "Macadamia",
+        "amount": "20 g"
+      },
+      {
+        "name": "Limettensaft",
+        "amount": "10 ml"
+      },
+      {
+        "name": "Avocadoöl",
+        "amount": "1½ EL"
+      },
+      {
+        "name": "Salz, Pfeffer, Koriander",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Chinakohl in grobe Streifen schneiden, mit der Hälfte des Avocadoöls, Salz und Pfeffer mischen und im Airfryer bei 195 °C 6 Minuten vorrösten.",
+      "Thunfischsteak trocken tupfen und mit dem restlichen Avocadoöl, Limettensaft, Salz und Pfeffer einreiben.",
+      "Thunfischsteak und grob gehackte Macadamia in den Airfryer legen und bei 190 °C 5 Minuten garen.",
+      "Mango würfeln, mit frischem Koriander über Thunfisch und Chinakohl anrichten und servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "low-carb",
+      "paleo",
+      "pescetarisch"
+    ],
+    "allergens": [
+      "fisch",
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "airfryer"
+    ]
+  },
+  {
+    "id": "rec_10238",
+    "title": "Garnelen mit geröstetem Grünem Spargel, Zucchini und Cashews",
+    "calories": 445,
+    "protein": 39,
+    "carbs": 14,
+    "fiber": 5,
+    "fat": 26,
+    "servingSizeGrams": 495,
+    "prepTimeMinutes": 15,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10238_p036_airfryer_paleo_garnelen_spargel_zucchini.jpg",
+    "ingredients": [
+      {
+        "name": "Garnelen",
+        "amount": "170 g"
+      },
+      {
+        "name": "Grüner Spargel",
+        "amount": "150 g"
+      },
+      {
+        "name": "Zucchini",
+        "amount": "130 g"
+      },
+      {
+        "name": "Cashews",
+        "amount": "20 g"
+      },
+      {
+        "name": "Limettensaft",
+        "amount": "10 ml"
+      },
+      {
+        "name": "Kokosöl",
+        "amount": "1½ EL"
+      },
+      {
+        "name": "Salz, Pfeffer, Koriander",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Grünen Spargel dritteln, Zucchini in Halbmonde schneiden, mit der Hälfte des geschmolzenen Kokosöls, Salz und Pfeffer mischen und im Airfryer bei 195 °C 6 Minuten vorrösten.",
+      "Garnelen trocken tupfen und mit dem restlichen Kokosöl, Limettensaft, Salz und Pfeffer marinieren.",
+      "Garnelen und Cashews zum Gemüse in den Airfryer geben und bei 190 °C 5 Minuten garen.",
+      "Sofort anrichten und mit frischem Koriander bestreuen."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "low-carb",
+      "paleo",
+      "pescetarisch"
+    ],
+    "allergens": [
+      "krebstiere",
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "airfryer"
+    ]
+  },
+  {
+    "id": "rec_10239",
+    "title": "Seelachsfilet mit geröstetem Brokkoli, Granatapfel und Hanfsamen",
+    "calories": 525,
+    "protein": 43,
+    "carbs": 17,
+    "fiber": 9,
+    "fat": 32,
+    "servingSizeGrams": 425,
+    "prepTimeMinutes": 17,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10239_p036_airfryer_paleo_seelachs_brokkoli_granatapfel.jpg",
+    "ingredients": [
+      {
+        "name": "Seelachsfilet",
+        "amount": "160 g"
+      },
+      {
+        "name": "Brokkoli",
+        "amount": "170 g"
+      },
+      {
+        "name": "Granatapfelkerne",
+        "amount": "50 g"
+      },
+      {
+        "name": "Hanfsamen",
+        "amount": "15 g"
+      },
+      {
+        "name": "Kürbiskerne",
+        "amount": "15 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1½ EL"
+      },
+      {
+        "name": "Salz, Pfeffer, Rosmarin",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Brokkoli in kleine Röschen teilen, mit der Hälfte des Olivenöls, Rosmarin, Salz und Pfeffer mischen und im Airfryer bei 195 °C 7 Minuten vorrösten.",
+      "Seelachsfilet trocken tupfen und mit dem restlichen Olivenöl, Salz und Pfeffer bestreichen.",
+      "Seelachsfilet und Kürbiskerne zum Brokkoli in den Airfryer legen und bei 185 °C 7 Minuten garen.",
+      "Auf einem Teller anrichten und mit Granatapfelkernen sowie Hanfsamen bestreuen."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "low-carb",
+      "mediterran",
+      "paleo",
+      "pescetarisch",
+      "low-gi"
+    ],
+    "allergens": [
+      "fisch"
+    ],
+    "appliances": [
+      "airfryer"
+    ]
+  },
+  {
+    "id": "rec_10240",
+    "title": "Hähnchenbrust mit gerösteter Süßkartoffel, Ananas und Kokosflocken",
+    "calories": 560,
+    "protein": 40,
+    "carbs": 42,
+    "fiber": 8,
+    "fat": 25,
+    "servingSizeGrams": 435,
+    "prepTimeMinutes": 20,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10240_p036_airfryer_paleo_haehnchen_suesskartoffel_ananas.jpg",
+    "ingredients": [
+      {
+        "name": "Hähnchenbrustfilet",
+        "amount": "160 g"
+      },
+      {
+        "name": "Süßkartoffel",
+        "amount": "140 g"
+      },
+      {
+        "name": "Ananas",
+        "amount": "100 g"
+      },
+      {
+        "name": "Kokosflocken",
+        "amount": "12 g"
+      },
+      {
+        "name": "Limettensaft",
+        "amount": "10 ml"
+      },
+      {
+        "name": "Kokosöl",
+        "amount": "1½ EL"
+      },
+      {
+        "name": "Salz, Pfeffer, Kurkuma",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Süßkartoffel schälen und würfeln, mit der Hälfte des geschmolzenen Kokosöls, Kurkuma, Salz und Pfeffer mischen und im Airfryer bei 195 °C 9 Minuten vorrösten.",
+      "Hähnchenbrust in Streifen und Ananas in Stücke schneiden, mit dem restlichen Kokosöl, Limettensaft, Salz und Pfeffer mischen.",
+      "Hähnchen und Ananas zur Süßkartoffel in den Airfryer geben und bei 190 °C 8 Minuten garen.",
+      "Auf einem Teller anrichten und mit Kokosflocken bestreuen."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "paleo"
+    ],
+    "allergens": [],
+    "appliances": [
+      "airfryer"
+    ]
+  },
+  {
+    "id": "rec_10241",
+    "title": "Hähnchenschenkel mit geröstetem Rosenkohl, Quitte und Pekannüssen",
+    "calories": 525,
+    "protein": 42,
+    "carbs": 20,
+    "fiber": 9,
+    "fat": 30,
+    "servingSizeGrams": 435,
+    "prepTimeMinutes": 24,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10241_p036_airfryer_paleo_haehnchenschenkel_rosenkohl_quitte.jpg",
+    "ingredients": [
+      {
+        "name": "Hähnchenschenkel",
+        "amount": "170 g"
+      },
+      {
+        "name": "Rosenkohl",
+        "amount": "140 g"
+      },
+      {
+        "name": "Quitte",
+        "amount": "100 g"
+      },
+      {
+        "name": "Pekannüsse",
+        "amount": "15 g"
+      },
+      {
+        "name": "Avocadoöl",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Salz, Pfeffer, Thymian",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Hähnchenschenkel mit der Hälfte des Avocadoöls, Thymian, Salz und Pfeffer einreiben und im Airfryer bei 190 °C 12 Minuten vorgaren.",
+      "Rosenkohl halbieren und Quitte entkernen und in Spalten schneiden, mit dem restlichen Avocadoöl, Salz und Pfeffer mischen.",
+      "Rosenkohl, Quittenspalten und grob gehackte Pekannüsse zum Hähnchen in den Airfryer geben und bei 190 °C 10 Minuten fertig garen.",
+      "Heiß auf einem Teller anrichten und servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "low-carb",
+      "paleo"
+    ],
+    "allergens": [
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "airfryer"
+    ]
+  },
+  {
+    "id": "rec_10242",
+    "title": "Hähnchenflügel mit geröstetem Knollensellerie, Apfel und Walnüssen",
+    "calories": 645,
+    "protein": 35,
+    "carbs": 23,
+    "fiber": 5,
+    "fat": 45,
+    "servingSizeGrams": 435,
+    "prepTimeMinutes": 24,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10242_p036_airfryer_paleo_haehnchenfluegel_sellerie_apfel.jpg",
+    "ingredients": [
+      {
+        "name": "Hähnchenflügel",
+        "amount": "170 g"
+      },
+      {
+        "name": "Knollensellerie",
+        "amount": "150 g"
+      },
+      {
+        "name": "Apfel",
+        "amount": "90 g"
+      },
+      {
+        "name": "Walnüsse",
+        "amount": "15 g"
+      },
+      {
+        "name": "Avocadoöl",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Salz, Pfeffer, Paprikapulver",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Hähnchenflügel trocken tupfen, mit der Hälfte des Avocadoöls, Paprikapulver, Salz und Pfeffer einreiben und im Airfryer bei 195 °C 12 Minuten vorgaren.",
+      "Knollensellerie schälen und in Stifte schneiden, Apfel entkernen und in Spalten teilen, mit dem restlichen Avocadoöl und Salz mischen.",
+      "Sellerie, Apfelspalten und Walnüsse in den Airfryer zu den Flügeln geben und bei 195 °C 10 Minuten knusprig garen.",
+      "Sofort anrichten und heiß servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "paleo",
+      "low-gi"
+    ],
+    "allergens": [
+      "schalenfruechte",
+      "sellerie"
+    ],
+    "appliances": [
+      "airfryer"
+    ]
+  },
+  {
+    "id": "rec_10243",
+    "title": "Putenbrust mit geröstetem Romanesco, Karotten und Pistazien",
+    "calories": 490,
+    "protein": 47,
+    "carbs": 15,
+    "fiber": 9,
+    "fat": 26,
+    "servingSizeGrams": 465,
+    "prepTimeMinutes": 20,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10243_p036_airfryer_paleo_pute_romanesco_karotten.jpg",
+    "ingredients": [
+      {
+        "name": "Putenbrustfilet",
+        "amount": "160 g"
+      },
+      {
+        "name": "Romanesco",
+        "amount": "150 g"
+      },
+      {
+        "name": "Karotten",
+        "amount": "120 g"
+      },
+      {
+        "name": "Pistazien",
+        "amount": "20 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1½ EL"
+      },
+      {
+        "name": "Salz, Pfeffer, Rosmarin",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Romanesco in Röschen teilen und Karotten in Scheiben schneiden, mit der Hälfte des Olivenöls, Rosmarin, Salz und Pfeffer mischen und im Airfryer bei 195 °C 8 Minuten vorrösten.",
+      "Putenbrustfilet in Medaillons schneiden und mit dem restlichen Olivenöl, Salz und Pfeffer einreiben.",
+      "Putenmedaillons und gehackte Pistazien zum Gemüse in den Airfryer geben und bei 185 °C 9 Minuten garen.",
+      "Auf einem Teller anrichten und warm servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "low-carb",
+      "mediterran",
+      "paleo",
+      "low-gi"
+    ],
+    "allergens": [
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "airfryer"
+    ]
+  },
+  {
+    "id": "rec_10244",
+    "title": "Putenhack-Bällchen mit geröstetem Kürbis, Lauch und Kürbiskernen",
+    "calories": 510,
+    "protein": 45,
+    "carbs": 12,
+    "fiber": 6,
+    "fat": 30,
+    "servingSizeGrams": 445,
+    "prepTimeMinutes": 20,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10244_p036_airfryer_paleo_putenhack_kuerbis_lauch.jpg",
+    "ingredients": [
+      {
+        "name": "Putenhackfleisch",
+        "amount": "160 g"
+      },
+      {
+        "name": "Kürbis",
+        "amount": "150 g"
+      },
+      {
+        "name": "Lauch",
+        "amount": "100 g"
+      },
+      {
+        "name": "Kürbiskerne",
+        "amount": "20 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1½ EL"
+      },
+      {
+        "name": "Salz, Pfeffer, Salbei",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Kürbis würfeln, mit der Hälfte des Olivenöls, Salbei, Salz und Pfeffer mischen und im Airfryer bei 195 °C 8 Minuten vorrösten.",
+      "Putenhackfleisch mit Salz, Pfeffer und fein gehacktem Salbei würzen und zu sechs kleinen Bällchen formen, Lauch in Ringe schneiden.",
+      "Putenbällchen, Lauchringe, restliches Olivenöl und Kürbiskerne in den Airfryer geben und bei 190 °C 10 Minuten garen.",
+      "Heiß anrichten und sofort servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "low-carb",
+      "mediterran",
+      "paleo"
+    ],
+    "allergens": [],
+    "appliances": [
+      "airfryer"
+    ]
+  },
+  {
+    "id": "rec_10245",
+    "title": "Entenbrust mit geröstetem Rotkohl, Zwetschgen und Haselnüssen",
+    "calories": 465,
+    "protein": 34,
+    "carbs": 16,
+    "fiber": 7,
+    "fat": 29,
+    "servingSizeGrams": 435,
+    "prepTimeMinutes": 22,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10245_p036_airfryer_paleo_ente_rotkohl_zwetschgen.jpg",
+    "ingredients": [
+      {
+        "name": "Entenbrustfilet",
+        "amount": "160 g"
+      },
+      {
+        "name": "Rotkohl",
+        "amount": "160 g"
+      },
+      {
+        "name": "Zwetschgen",
+        "amount": "90 g"
+      },
+      {
+        "name": "Haselnüsse",
+        "amount": "15 g"
+      },
+      {
+        "name": "Avocadoöl",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Salz, Pfeffer, Zimt, Thymian",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Rotkohl in Streifen schneiden, mit dem Avocadoöl, einer Prise Zimt, Thymian, Salz und Pfeffer mischen und im Airfryer bei 190 °C 8 Minuten vorrösten.",
+      "Entenbrustfilet trocken tupfen, mit Salz und Pfeffer einreiben und Zwetschgen halbieren und entsteinen.",
+      "Entenbrust, Zwetschgenhälften und grob gehackte Haselnüsse in den Airfryer legen und bei 185 °C 11 Minuten garen.",
+      "Entenbrust kurz ruhen lassen, in Scheiben schneiden und auf Rotkohl und Zwetschgen anrichten."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "low-carb",
+      "paleo",
+      "low-gi"
+    ],
+    "allergens": [
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "airfryer"
+    ]
+  },
+  {
+    "id": "rec_10246",
+    "title": "Entenkeule mit geröstetem Wirsing, Birne und Walnüssen",
+    "calories": 670,
+    "protein": 34,
+    "carbs": 16,
+    "fiber": 8,
+    "fat": 53,
+    "servingSizeGrams": 435,
+    "prepTimeMinutes": 28,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10246_p036_airfryer_paleo_entenkeule_wirsing_birne.jpg",
+    "ingredients": [
+      {
+        "name": "Entenkeule",
+        "amount": "170 g"
+      },
+      {
+        "name": "Wirsing",
+        "amount": "150 g"
+      },
+      {
+        "name": "Birne",
+        "amount": "90 g"
+      },
+      {
+        "name": "Walnüsse",
+        "amount": "15 g"
+      },
+      {
+        "name": "Avocadoöl",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Salz, Pfeffer, Majoran",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Entenkeule mit Salz, Pfeffer und Majoran einreiben und im Airfryer bei 185 °C 18 Minuten vorgaren.",
+      "Wirsing in breite Streifen und Birne in Spalten schneiden, mit Avocadoöl, Salz und Pfeffer mischen.",
+      "Wirsing, Birnenspalten und Walnüsse zur Entenkeule in den Airfryer geben und bei 195 °C 8 Minuten knusprig fertig garen.",
+      "Auf einem vorgewärmten Teller anrichten und servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "low-carb",
+      "paleo",
+      "low-gi"
+    ],
+    "allergens": [
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "airfryer"
+    ]
+  },
+  {
+    "id": "rec_10247",
+    "title": "Gänsebrust mit gerösteter Steckrübe, Spitzkohl und Preiselbeeren",
+    "calories": 510,
+    "protein": 41,
+    "carbs": 17,
+    "fiber": 10,
+    "fat": 29,
+    "servingSizeGrams": 485,
+    "prepTimeMinutes": 24,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10247_p036_airfryer_paleo_gans_steckruebe_spitzkohl.jpg",
+    "ingredients": [
+      {
+        "name": "Gänsebrustfilet",
+        "amount": "150 g"
+      },
+      {
+        "name": "Steckrübe",
+        "amount": "150 g"
+      },
+      {
+        "name": "Spitzkohl",
+        "amount": "120 g"
+      },
+      {
+        "name": "Preiselbeeren (ungesüßt)",
+        "amount": "40 g"
+      },
+      {
+        "name": "Mandeln",
+        "amount": "15 g"
+      },
+      {
+        "name": "Avocadoöl",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Salz, Pfeffer, Majoran",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Steckrübe schälen und würfeln, mit Avocadoöl, Majoran, Salz und Pfeffer mischen und im Airfryer bei 195 °C 10 Minuten vorrösten.",
+      "Gänsebrustfilet mit Salz, Pfeffer und Majoran würzen und Spitzkohl in grobe Streifen schneiden.",
+      "Gänsebrust, Spitzkohl und gehackte Mandeln in den Airfryer legen und bei 185 °C 12 Minuten garen.",
+      "Gänsebrust in Scheiben schneiden, mit Gemüse anrichten und mit ungesüßten Preiselbeeren servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "ballaststoffreich",
+      "low-carb",
+      "paleo",
+      "low-gi"
+    ],
+    "allergens": [
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "airfryer"
+    ]
+  },
+  {
+    "id": "rec_10248",
+    "title": "Wachtelbrust mit gerösteten Austernpilzen, Aprikose und Cashews",
+    "calories": 535,
+    "protein": 42,
+    "carbs": 20,
+    "fiber": 6,
+    "fat": 32,
+    "servingSizeGrams": 395,
+    "prepTimeMinutes": 17,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10248_p036_airfryer_paleo_wachtel_austernpilze_aprikose.jpg",
+    "ingredients": [
+      {
+        "name": "Wachtelbrust",
+        "amount": "150 g"
+      },
+      {
+        "name": "Austernpilze",
+        "amount": "150 g"
+      },
+      {
+        "name": "Aprikose",
+        "amount": "90 g"
+      },
+      {
+        "name": "Cashews",
+        "amount": "20 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1½ EL"
+      },
+      {
+        "name": "Salz, Pfeffer, Thymian",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Austernpilze grob zerzupfen, mit der Hälfte des Olivenöls, Thymian, Salz und Pfeffer mischen und im Airfryer bei 195 °C 6 Minuten vorrösten.",
+      "Wachtelbrüste trocken tupfen, mit dem restlichen Olivenöl, Salz und Pfeffer einreiben und Aprikosen halbieren.",
+      "Wachtelbrüste, Aprikosenhälften und Cashews zu den Pilzen in den Airfryer geben und bei 185 °C 7 Minuten garen.",
+      "Sofort anrichten und mit frischem Thymian servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "low-carb",
+      "mediterran",
+      "paleo"
+    ],
+    "allergens": [
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "airfryer"
+    ]
+  },
+  {
+    "id": "rec_10249",
+    "title": "Hähnchenleber mit gerösteten Champignons, Zwiebel, Apfel und Mandeln",
+    "calories": 505,
+    "protein": 34,
+    "carbs": 19,
+    "fiber": 8,
+    "fat": 31,
+    "servingSizeGrams": 460,
+    "prepTimeMinutes": 17,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10249_p036_airfryer_paleo_haehnchenleber_champignons_apfel.jpg",
+    "ingredients": [
+      {
+        "name": "Hähnchenleber",
+        "amount": "150 g"
+      },
+      {
+        "name": "Champignons",
+        "amount": "150 g"
+      },
+      {
+        "name": "Zwiebel",
+        "amount": "1 mittelgroße"
+      },
+      {
+        "name": "Apfel",
+        "amount": "90 g"
+      },
+      {
+        "name": "Mandeln",
+        "amount": "15 g"
+      },
+      {
+        "name": "Avocadoöl",
+        "amount": "1½ EL"
+      },
+      {
+        "name": "Salz, Pfeffer, Majoran",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Champignons halbieren, Zwiebel in Spalten und Apfel in Spalten schneiden, mit der Hälfte des Avocadoöls, Majoran, Salz und Pfeffer mischen und im Airfryer bei 195 °C 7 Minuten vorrösten.",
+      "Hähnchenleber trocken tupfen und mit dem restlichen Avocadoöl, Majoran, Salz und Pfeffer wenden.",
+      "Hähnchenleber und gehackte Mandeln in den Airfryer geben und bei 185 °C 7 Minuten garen.",
+      "Heiß auf einem Teller anrichten und sofort servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "low-carb",
+      "paleo",
+      "low-gi"
+    ],
+    "allergens": [
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "airfryer"
+    ]
+  },
+  {
+    "id": "rec_10250",
+    "title": "Rindersteak mit geröstetem Rosenkohl, Süßkartoffel und Pekannüssen",
+    "calories": 615,
+    "protein": 45,
+    "carbs": 34,
+    "fiber": 11,
+    "fat": 33,
+    "servingSizeGrams": 460,
+    "prepTimeMinutes": 20,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10250_p036_airfryer_paleo_rindersteak_rosenkohl_suesskartoffel.jpg",
+    "ingredients": [
+      {
+        "name": "Rindersteak",
+        "amount": "160 g"
+      },
+      {
+        "name": "Süßkartoffel",
+        "amount": "140 g"
+      },
+      {
+        "name": "Rosenkohl",
+        "amount": "130 g"
+      },
+      {
+        "name": "Pekannüsse",
+        "amount": "15 g"
+      },
+      {
+        "name": "Avocadoöl",
+        "amount": "1½ EL"
+      },
+      {
+        "name": "Salz, Pfeffer, Rosmarin",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Süßkartoffel würfeln und Rosenkohl halbieren, mit der Hälfte des Avocadoöls, Rosmarin, Salz und Pfeffer mischen und im Airfryer bei 195 °C 10 Minuten vorrösten.",
+      "Rindersteak trocken tupfen und mit dem restlichen Avocadoöl, Salz und Pfeffer einreiben.",
+      "Rindersteak und grob gehackte Pekannüsse zum Gemüse in den Airfryer legen und bei 200 °C 7 Minuten garen.",
+      "Steak kurz ruhen lassen, in Streifen schneiden und mit dem gerösteten Gemüse anrichten."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "ballaststoffreich",
+      "paleo"
+    ],
+    "allergens": [
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "airfryer"
+    ]
+  },
+  {
+    "id": "rec_10251",
+    "title": "Rumpsteak mit gerösteten Steinpilzen, Schwarzkohl und Walnüssen",
+    "calories": 545,
+    "protein": 46,
+    "carbs": 7,
+    "fiber": 8,
+    "fat": 37,
+    "servingSizeGrams": 440,
+    "prepTimeMinutes": 18,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10251_p036_airfryer_paleo_rumpsteak_steinpilze_schwarzkohl.jpg",
+    "ingredients": [
+      {
+        "name": "Rumpsteak",
+        "amount": "160 g"
+      },
+      {
+        "name": "Steinpilze",
+        "amount": "140 g"
+      },
+      {
+        "name": "Schwarzkohl",
+        "amount": "110 g"
+      },
+      {
+        "name": "Walnüsse",
+        "amount": "15 g"
+      },
+      {
+        "name": "Avocadoöl",
+        "amount": "1½ EL"
+      },
+      {
+        "name": "Salz, Pfeffer, Thymian",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Steinpilze in dicke Scheiben schneiden, mit der Hälfte des Avocadoöls, Thymian, Salz und Pfeffer mischen und im Airfryer bei 195 °C 6 Minuten vorrösten.",
+      "Schwarzkohl grob zerzupfen und Rumpsteak mit dem restlichen Avocadoöl, Salz und Pfeffer einreiben.",
+      "Rumpsteak, Schwarzkohl und Walnüsse in den Airfryer geben und bei 200 °C 7 Minuten garen.",
+      "Rumpsteak kurz ruhen lassen, tranchieren und mit Pilzen und Schwarzkohl servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "low-carb",
+      "paleo"
+    ],
+    "allergens": [
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "airfryer"
+    ]
+  },
+  {
+    "id": "rec_10252",
+    "title": "Rinderhack-Frikadellen mit gerösteter Aubergine, Okra und Mandeln",
+    "calories": 495,
+    "protein": 42,
+    "carbs": 10,
+    "fiber": 10,
+    "fat": 31,
+    "servingSizeGrams": 450,
+    "prepTimeMinutes": 20,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10252_p036_airfryer_paleo_rinderhack_aubergine_okra.jpg",
+    "ingredients": [
+      {
+        "name": "Rinderhackfleisch",
+        "amount": "160 g"
+      },
+      {
+        "name": "Aubergine",
+        "amount": "140 g"
+      },
+      {
+        "name": "Okra",
+        "amount": "120 g"
+      },
+      {
+        "name": "Mandeln",
+        "amount": "15 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1½ EL"
+      },
+      {
+        "name": "Salz, Pfeffer, Kreuzkümmel",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Aubergine würfeln und Okraschoten putzen, mit der Hälfte des Olivenöls, Kreuzkümmel, Salz und Pfeffer mischen und im Airfryer bei 195 °C 8 Minuten vorrösten.",
+      "Rinderhackfleisch mit Salz, Pfeffer und Kreuzkümmel verkneten und zu zwei flachen Frikadellen formen.",
+      "Frikadellen mit dem restlichen Olivenöl bestreichen, mit gehackten Mandeln in den Airfryer legen und bei 190 °C 9 Minuten garen.",
+      "Heiß anrichten und sofort servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "ballaststoffreich",
+      "low-carb",
+      "paleo"
+    ],
+    "allergens": [
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "airfryer"
+    ]
+  },
+  {
+    "id": "rec_10253",
+    "title": "Rindergulasch-Spieße mit geröstetem Kürbis, Paprika und Kürbiskernen",
+    "calories": 485,
+    "protein": 41,
+    "carbs": 14,
+    "fiber": 6,
+    "fat": 29,
+    "servingSizeGrams": 460,
+    "prepTimeMinutes": 21,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10253_p036_airfryer_paleo_rindergulasch_kuerbis_paprika.jpg",
+    "ingredients": [
+      {
+        "name": "Rindergulasch",
+        "amount": "160 g"
+      },
+      {
+        "name": "Kürbis",
+        "amount": "150 g"
+      },
+      {
+        "name": "Paprika",
+        "amount": "120 g"
+      },
+      {
+        "name": "Kürbiskerne",
+        "amount": "15 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1½ EL"
+      },
+      {
+        "name": "Salz, Pfeffer, Oregano",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Kürbis und Paprika in grobe Würfel schneiden, mit der Hälfte des Olivenöls, Oregano, Salz und Pfeffer mischen und im Airfryer bei 195 °C 8 Minuten vorrösten.",
+      "Rindfleischwürfel mit dem restlichen Olivenöl, Oregano, Salz und Pfeffer marinieren und auf zwei Holzspieße stecken.",
+      "Rinderspieße und Kürbiskerne in den Airfryer legen und bei 195 °C 9 Minuten garen.",
+      "Sofort anrichten und heiß servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "low-carb",
+      "paleo"
+    ],
+    "allergens": [],
+    "appliances": [
+      "airfryer"
+    ]
+  },
+  {
+    "id": "rec_10254",
+    "title": "Rindfleisch-Streifen mit geröstetem Grünem Spargel, Austernpilzen und Sesam",
+    "calories": 500,
+    "protein": 44,
+    "carbs": 13,
+    "fiber": 8,
+    "fat": 30,
+    "servingSizeGrams": 450,
+    "prepTimeMinutes": 17,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10254_p036_airfryer_paleo_rind_spargel_austernpilze.jpg",
+    "ingredients": [
+      {
+        "name": "Rindfleisch-Streifen",
+        "amount": "160 g"
+      },
+      {
+        "name": "Grüner Spargel",
+        "amount": "140 g"
+      },
+      {
+        "name": "Austernpilze",
+        "amount": "130 g"
+      },
+      {
+        "name": "Sesam",
+        "amount": "15 g"
+      },
+      {
+        "name": "Kokosaminos",
+        "amount": "15 ml"
+      },
+      {
+        "name": "Sesamöl",
+        "amount": "1½ EL"
+      },
+      {
+        "name": "Salz, Pfeffer, Petersilie",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Grünen Spargel dritteln und Austernpilze zerzupfen, mit der Hälfte des Sesamöls, Salz und Pfeffer mischen und im Airfryer bei 195 °C 6 Minuten vorrösten.",
+      "Rindfleisch-Streifen mit Kokosaminos, restlichem Sesamöl und Pfeffer mischen.",
+      "Rindfleisch-Streifen und Sesam zum Gemüse in den Airfryer geben und bei 195 °C 6 Minuten garen.",
+      "Mit frisch gehackter Petersilie bestreut servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "low-carb",
+      "paleo"
+    ],
+    "allergens": [
+      "sesam"
+    ],
+    "appliances": [
+      "airfryer"
+    ]
+  },
+  {
+    "id": "rec_10255",
+    "title": "Kalbsmedaillons mit gerösteten Pfifferlingen, Knollensellerie und Haselnüssen",
+    "calories": 520,
+    "protein": 41,
+    "carbs": 17,
+    "fiber": 9,
+    "fat": 31,
+    "servingSizeGrams": 440,
+    "prepTimeMinutes": 20,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10255_p036_airfryer_paleo_kalb_pfifferlinge_sellerie.jpg",
+    "ingredients": [
+      {
+        "name": "Kalbsmedaillons",
+        "amount": "160 g"
+      },
+      {
+        "name": "Knollensellerie",
+        "amount": "150 g"
+      },
+      {
+        "name": "Pfifferlinge",
+        "amount": "120 g"
+      },
+      {
+        "name": "Haselnüsse",
+        "amount": "20 g"
+      },
+      {
+        "name": "Avocadoöl",
+        "amount": "1½ EL"
+      },
+      {
+        "name": "Salz, Pfeffer, Salbei",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Knollensellerie schälen und würfeln, mit der Hälfte des Avocadoöls, Salbei, Salz und Pfeffer mischen und im Airfryer bei 195 °C 10 Minuten vorrösten.",
+      "Pfifferlinge putzen und Kalbsmedaillons mit dem restlichen Avocadoöl, Salz und Pfeffer einreiben.",
+      "Kalbsmedaillons, Pfifferlinge und gehackte Haselnüsse in den Airfryer geben und bei 190 °C 7 Minuten garen.",
+      "Sofort anrichten und mit knusprigem Salbei servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "low-carb",
+      "paleo",
+      "low-gi"
+    ],
+    "allergens": [
+      "schalenfruechte",
+      "sellerie"
+    ],
+    "appliances": [
+      "airfryer"
+    ]
+  },
+  {
+    "id": "rec_10256",
+    "title": "Kalbsfilet mit gerösteter Zucchini, Kirschtomaten und Pinienkernen",
+    "calories": 440,
+    "protein": 39,
+    "carbs": 8,
+    "fiber": 4,
+    "fat": 29,
+    "servingSizeGrams": 460,
+    "prepTimeMinutes": 18,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10256_p036_airfryer_paleo_kalbsfilet_zucchini_tomaten.jpg",
+    "ingredients": [
+      {
+        "name": "Kalbsfilet",
+        "amount": "160 g"
+      },
+      {
+        "name": "Zucchini",
+        "amount": "150 g"
+      },
+      {
+        "name": "Kirschtomaten",
+        "amount": "120 g"
+      },
+      {
+        "name": "Pinienkerne",
+        "amount": "15 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1½ EL"
+      },
+      {
+        "name": "Salz, Pfeffer, Rosmarin",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Zucchini in dicke Halbmonde schneiden, mit der Hälfte des Olivenöls, Rosmarin, Salz und Pfeffer mischen und im Airfryer bei 195 °C 6 Minuten vorrösten.",
+      "Kalbsfilet trocken tupfen, mit dem restlichen Olivenöl, Salz und Pfeffer einreiben und Kirschtomaten halbieren.",
+      "Kalbsfilet, Kirschtomaten und Pinienkerne in den Airfryer legen und bei 190 °C 9 Minuten garen.",
+      "Kalbsfilet kurz ruhen lassen, in Scheiben schneiden und mit Gemüse und Pinienkernen servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "low-carb",
+      "paleo"
+    ],
+    "allergens": [
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "airfryer"
+    ]
+  },
+  {
+    "id": "rec_10257",
+    "title": "Kalbsleber mit gerösteter Steckrübe, Zwiebel, Birne und Salbei",
+    "calories": 560,
+    "protein": 35,
+    "carbs": 31,
+    "fiber": 8,
+    "fat": 33,
+    "servingSizeGrams": 480,
+    "prepTimeMinutes": 20,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10257_p036_airfryer_paleo_kalbsleber_steckruebe_birne.jpg",
+    "ingredients": [
+      {
+        "name": "Kalbsleber",
+        "amount": "150 g"
+      },
+      {
+        "name": "Steckrübe",
+        "amount": "140 g"
+      },
+      {
+        "name": "Zwiebel",
+        "amount": "1 mittelgroße"
+      },
+      {
+        "name": "Birne",
+        "amount": "90 g"
+      },
+      {
+        "name": "Walnüsse",
+        "amount": "15 g"
+      },
+      {
+        "name": "Avocadoöl",
+        "amount": "1½ EL"
+      },
+      {
+        "name": "Salz, Pfeffer, Salbei",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Steckrübe schälen und würfeln, Zwiebel in Spalten schneiden, mit der Hälfte des Avocadoöls, Salbei, Salz und Pfeffer mischen und im Airfryer bei 195 °C 10 Minuten vorrösten.",
+      "Birne in Spalten schneiden und Kalbsleber in Scheiben mit dem restlichen Avocadoöl, Salz und Pfeffer bestreichen.",
+      "Kalbsleber, Birnenspalten und Walnüsse in den Airfryer geben und bei 185 °C 6 Minuten garen.",
+      "Sofort anrichten und warm genießen."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "paleo",
+      "low-gi"
+    ],
+    "allergens": [
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "airfryer"
+    ]
+  },
+  {
+    "id": "rec_10258",
+    "title": "Rindersteak mit gerösteter Roter Bete, Feige und Haselnüssen",
+    "calories": 575,
+    "protein": 41,
+    "carbs": 25,
+    "fiber": 9,
+    "fat": 34,
+    "servingSizeGrams": 425,
+    "prepTimeMinutes": 22,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10258_p036_airfryer_paleo_rindersteak_rote_bete_feige.jpg",
+    "ingredients": [
+      {
+        "name": "Rindersteak",
+        "amount": "160 g"
+      },
+      {
+        "name": "Rote Bete",
+        "amount": "150 g"
+      },
+      {
+        "name": "Feige",
+        "amount": "80 g"
+      },
+      {
+        "name": "Haselnüsse",
+        "amount": "20 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1½ EL"
+      },
+      {
+        "name": "Salz, Pfeffer, Thymian",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Rote Bete schälen und würfeln, mit der Hälfte des Olivenöls, Thymian, Salz und Pfeffer mischen und im Airfryer bei 195 °C 12 Minuten vorrösten.",
+      "Rindersteak mit dem restlichen Olivenöl, Salz und Pfeffer einreiben und Feigen vierteln.",
+      "Rindersteak, Feigen und grob gehackte Haselnüsse in den Airfryer legen und bei 195 °C 7 Minuten garen.",
+      "Steak kurz ruhen lassen, in Scheiben schneiden und mit Roter Bete und Feigen anrichten."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "paleo"
+    ],
+    "allergens": [
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "airfryer"
+    ]
+  },
+  {
+    "id": "rec_10259",
+    "title": "Kalbsmedaillons mit gerösteter Süßkartoffel, Paprika und Pekannüssen",
+    "calories": 550,
+    "protein": 38,
+    "carbs": 35,
+    "fiber": 8,
+    "fat": 30,
+    "servingSizeGrams": 450,
+    "prepTimeMinutes": 20,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10259_p036_airfryer_paleo_kalb_suesskartoffel_paprika.jpg",
+    "ingredients": [
+      {
+        "name": "Kalbsmedaillons",
+        "amount": "160 g"
+      },
+      {
+        "name": "Süßkartoffel",
+        "amount": "140 g"
+      },
+      {
+        "name": "Paprika",
+        "amount": "120 g"
+      },
+      {
+        "name": "Pekannüsse",
+        "amount": "15 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1½ EL"
+      },
+      {
+        "name": "Salz, Pfeffer, Thymian",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Süßkartoffel würfeln und Paprika in Streifen schneiden, mit der Hälfte des Olivenöls, Thymian, Salz und Pfeffer mischen und im Airfryer bei 195 °C 9 Minuten vorrösten.",
+      "Kalbsmedaillons trocken tupfen und mit dem restlichen Olivenöl, Salz und Pfeffer einreiben.",
+      "Kalbsmedaillons und grob gehackte Pekannüsse in den Airfryer legen und bei 190 °C 7 Minuten garen.",
+      "Warm auf einem Teller anrichten und mit Thymian servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "paleo"
+    ],
+    "allergens": [
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "airfryer"
+    ]
+  },
+  {
+    "id": "rec_10260",
+    "title": "Lammfilet mit gerösteten Artischocken, Feige und Pistazien",
+    "calories": 580,
+    "protein": 42,
+    "carbs": 22,
+    "fiber": 12,
+    "fat": 34,
+    "servingSizeGrams": 425,
+    "prepTimeMinutes": 19,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10260_p036_airfryer_paleo_lammfilet_artischocken_feige.jpg",
+    "ingredients": [
+      {
+        "name": "Lammfilet",
+        "amount": "160 g"
+      },
+      {
+        "name": "Artischockenherzen",
+        "amount": "150 g"
+      },
+      {
+        "name": "Feige",
+        "amount": "80 g"
+      },
+      {
+        "name": "Pistazien",
+        "amount": "20 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1½ EL"
+      },
+      {
+        "name": "Salz, Pfeffer, Rosmarin",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Artischockenherzen halbieren, mit der Hälfte des Olivenöls, Rosmarin, Salz und Pfeffer mischen und im Airfryer bei 195 °C 7 Minuten vorrösten.",
+      "Lammfilet trocken tupfen, mit dem restlichen Olivenöl, Salz und Pfeffer einreiben und Feigen vierteln.",
+      "Lammfilet, Feigen und gehackte Pistazien zu den Artischocken in den Airfryer legen und bei 190 °C 8 Minuten garen.",
+      "Lammfilet kurz ruhen lassen, in Scheiben schneiden und mit Artischocken und Feigen servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "ballaststoffreich",
+      "paleo"
+    ],
+    "allergens": [
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "airfryer"
+    ]
+  },
+  {
+    "id": "rec_10261",
+    "title": "Lammkoteletts mit gerösteter Aubergine, Granatapfel und Pinienkernen",
+    "calories": 570,
+    "protein": 35,
+    "carbs": 15,
+    "fiber": 7,
+    "fat": 41,
+    "servingSizeGrams": 395,
+    "prepTimeMinutes": 19,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10261_p036_airfryer_paleo_lammkoteletts_aubergine_granatapfel.jpg",
+    "ingredients": [
+      {
+        "name": "Lammkoteletts",
+        "amount": "160 g"
+      },
+      {
+        "name": "Aubergine",
+        "amount": "160 g"
+      },
+      {
+        "name": "Granatapfelkerne",
+        "amount": "50 g"
+      },
+      {
+        "name": "Pinienkerne",
+        "amount": "15 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Salz, Pfeffer, Kreuzkümmel, Minze",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Aubergine in grobe Würfel schneiden, mit der Hälfte des Olivenöls, Kreuzkümmel, Salz und Pfeffer mischen und im Airfryer bei 195 °C 8 Minuten vorrösten.",
+      "Lammkoteletts mit dem restlichen Olivenöl, Kreuzkümmel, Salz und Pfeffer einreiben.",
+      "Lammkoteletts und Pinienkerne zur Aubergine in den Airfryer legen und bei 195 °C 8 Minuten garen.",
+      "Auf einem Teller anrichten und mit Granatapfelkernen sowie frischer Minze bestreuen."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "low-carb",
+      "paleo",
+      "low-gi"
+    ],
+    "allergens": [
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "airfryer"
+    ]
+  },
+  {
+    "id": "rec_10262",
+    "title": "Lammkeulen-Spieße mit geröstetem Fenchel, Paprika und Oliven",
+    "calories": 530,
+    "protein": 40,
+    "carbs": 11,
+    "fiber": 9,
+    "fat": 35,
+    "servingSizeGrams": 465,
+    "prepTimeMinutes": 21,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10262_p036_airfryer_paleo_lammkeule_fenchel_paprika.jpg",
+    "ingredients": [
+      {
+        "name": "Lammkeule",
+        "amount": "160 g"
+      },
+      {
+        "name": "Fenchel",
+        "amount": "130 g"
+      },
+      {
+        "name": "Paprika",
+        "amount": "120 g"
+      },
+      {
+        "name": "Oliven",
+        "amount": "25 g"
+      },
+      {
+        "name": "Mandeln",
+        "amount": "15 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1½ EL"
+      },
+      {
+        "name": "Salz, Pfeffer, Oregano",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Fenchel in Spalten und Paprika in Stücke schneiden, mit der Hälfte des Olivenöls, Oregano, Salz und Pfeffer mischen und im Airfryer bei 195 °C 8 Minuten vorrösten.",
+      "Lammkeule in Würfel schneiden, mit dem restlichen Olivenöl, Oregano, Salz und Pfeffer marinieren und auf zwei Holzspieße stecken.",
+      "Lammspieße, Oliven und gehackte Mandeln in den Airfryer legen und bei 195 °C 9 Minuten garen.",
+      "Heiß anrichten und sofort servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "low-carb",
+      "paleo"
+    ],
+    "allergens": [
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "airfryer"
+    ]
+  },
+  {
+    "id": "rec_10263",
+    "title": "Lammhack-Köfte mit gerösteter Zucchini, Okra und Walnüssen",
+    "calories": 470,
+    "protein": 35,
+    "carbs": 9,
+    "fiber": 6,
+    "fat": 32,
+    "servingSizeGrams": 445,
+    "prepTimeMinutes": 20,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10263_p036_airfryer_paleo_lammhack_zucchini_okra.jpg",
+    "ingredients": [
+      {
+        "name": "Lammhackfleisch",
+        "amount": "150 g"
+      },
+      {
+        "name": "Zucchini",
+        "amount": "150 g"
+      },
+      {
+        "name": "Okra",
+        "amount": "120 g"
+      },
+      {
+        "name": "Walnüsse",
+        "amount": "15 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Salz, Pfeffer, Kreuzkümmel, Minze",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Zucchini in Halbmonde schneiden und Okraschoten putzen, mit der Hälfte des Olivenöls, Kreuzkümmel, Salz und Pfeffer mischen und im Airfryer bei 195 °C 7 Minuten vorrösten.",
+      "Lammhackfleisch mit Salz, Pfeffer, Kreuzkümmel und fein gehackter Minze verkneten und zu vier länglichen Köfte formen.",
+      "Köfte mit dem restlichen Olivenöl bestreichen, mit Walnüssen in den Airfryer legen und bei 190 °C 9 Minuten garen.",
+      "Warm anrichten und mit frischer Minze servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "low-carb",
+      "paleo"
+    ],
+    "allergens": [
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "airfryer"
+    ]
+  },
+  {
+    "id": "rec_10264",
+    "title": "Hirschsteak mit geröstetem Rosenkohl, Quitte und Haselnüssen",
+    "calories": 575,
+    "protein": 47,
+    "carbs": 21,
+    "fiber": 10,
+    "fat": 32,
+    "servingSizeGrams": 445,
+    "prepTimeMinutes": 21,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10264_p036_airfryer_paleo_hirschsteak_rosenkohl_quitte.jpg",
+    "ingredients": [
+      {
+        "name": "Hirschsteak",
+        "amount": "160 g"
+      },
+      {
+        "name": "Rosenkohl",
+        "amount": "150 g"
+      },
+      {
+        "name": "Quitte",
+        "amount": "100 g"
+      },
+      {
+        "name": "Haselnüsse",
+        "amount": "20 g"
+      },
+      {
+        "name": "Avocadoöl",
+        "amount": "1½ EL"
+      },
+      {
+        "name": "Salz, Pfeffer, Wacholder, Thymian",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Rosenkohl halbieren und Quitte in Spalten schneiden, mit der Hälfte des Avocadoöls, Wacholder, Thymian, Salz und Pfeffer mischen und im Airfryer bei 195 °C 10 Minuten vorrösten.",
+      "Hirschsteak trocken tupfen und mit dem restlichen Avocadoöl, Salz und Pfeffer einreiben.",
+      "Hirschsteak und gehackte Haselnüsse zum Gemüse in den Airfryer legen und bei 195 °C 7 Minuten garen.",
+      "Hirschsteak kurz ruhen lassen, in Scheiben schneiden und mit Rosenkohl und Quitte anrichten."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "ballaststoffreich",
+      "paleo"
+    ],
+    "allergens": [
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "airfryer"
+    ]
+  },
+  {
+    "id": "rec_10265",
+    "title": "Hirschgulasch-Spieße mit gerösteter Roter Bete, Wirsing und Walnüssen",
+    "calories": 550,
+    "protein": 46,
+    "carbs": 16,
+    "fiber": 9,
+    "fat": 32,
+    "servingSizeGrams": 465,
+    "prepTimeMinutes": 22,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10265_p036_airfryer_paleo_hirsch_rote_bete_wirsing.jpg",
+    "ingredients": [
+      {
+        "name": "Hirschgulasch",
+        "amount": "160 g"
+      },
+      {
+        "name": "Rote Bete",
+        "amount": "150 g"
+      },
+      {
+        "name": "Wirsing",
+        "amount": "120 g"
+      },
+      {
+        "name": "Walnüsse",
+        "amount": "20 g"
+      },
+      {
+        "name": "Avocadoöl",
+        "amount": "1½ EL"
+      },
+      {
+        "name": "Salz, Pfeffer, Wacholder, Thymian",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Rote Bete schälen und würfeln, mit der Hälfte des Avocadoöls, Wacholder, Thymian, Salz und Pfeffer mischen und im Airfryer bei 195 °C 11 Minuten vorrösten.",
+      "Hirschwürfel mit dem restlichen Avocadoöl, Salz und Pfeffer marinieren, auf zwei Holzspieße stecken und Wirsing in Streifen schneiden.",
+      "Hirschspieße, Wirsing und Walnüsse in den Airfryer legen und bei 195 °C 8 Minuten garen.",
+      "Heiß auf einem Teller anrichten und servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "low-carb",
+      "paleo"
+    ],
+    "allergens": [
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "airfryer"
+    ]
+  },
+  {
+    "id": "rec_10266",
+    "title": "Rehrückenfilet mit gerösteten Steinpilzen, Spitzkohl und Zwetschgen",
+    "calories": 510,
+    "protein": 43,
+    "carbs": 14,
+    "fiber": 9,
+    "fat": 30,
+    "servingSizeGrams": 530,
+    "prepTimeMinutes": 19,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10266_p036_airfryer_paleo_reh_steinpilze_spitzkohl.jpg",
+    "ingredients": [
+      {
+        "name": "Rehrückenfilet",
+        "amount": "160 g"
+      },
+      {
+        "name": "Spitzkohl",
+        "amount": "140 g"
+      },
+      {
+        "name": "Steinpilze",
+        "amount": "120 g"
+      },
+      {
+        "name": "Zwetschgen",
+        "amount": "80 g"
+      },
+      {
+        "name": "Pekannüsse",
+        "amount": "15 g"
+      },
+      {
+        "name": "Avocadoöl",
+        "amount": "1½ EL"
+      },
+      {
+        "name": "Salz, Pfeffer, Rosmarin",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Spitzkohl in grobe Streifen und Steinpilze in Scheiben schneiden, mit der Hälfte des Avocadoöls, Rosmarin, Salz und Pfeffer mischen und im Airfryer bei 195 °C 7 Minuten vorrösten.",
+      "Rehrückenfilet mit dem restlichen Avocadoöl, Salz und Pfeffer einreiben und Zwetschgen halbieren und entsteinen.",
+      "Rehrückenfilet, Zwetschgen und gehackte Pekannüsse in den Airfryer legen und bei 190 °C 8 Minuten garen.",
+      "Rehrückenfilet kurz ruhen lassen, in Medaillons schneiden und mit dem Gemüse anrichten."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "low-carb",
+      "paleo"
+    ],
+    "allergens": [
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "airfryer"
+    ]
+  },
+  {
+    "id": "rec_10267",
+    "title": "Rehgeschnetzeltes mit geröstetem Knollensellerie, Birne und Haselnüssen",
+    "calories": 550,
+    "protein": 41,
+    "carbs": 24,
+    "fiber": 7,
+    "fat": 31,
+    "servingSizeGrams": 435,
+    "prepTimeMinutes": 20,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10267_p036_airfryer_paleo_reh_sellerie_birne.jpg",
+    "ingredients": [
+      {
+        "name": "Rehgeschnetzeltes",
+        "amount": "160 g"
+      },
+      {
+        "name": "Knollensellerie",
+        "amount": "150 g"
+      },
+      {
+        "name": "Birne",
+        "amount": "90 g"
+      },
+      {
+        "name": "Haselnüsse",
+        "amount": "20 g"
+      },
+      {
+        "name": "Avocadoöl",
+        "amount": "1½ EL"
+      },
+      {
+        "name": "Salz, Pfeffer, Thymian",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Knollensellerie schälen und würfeln, mit der Hälfte des Avocadoöls, Thymian, Salz und Pfeffer mischen und im Airfryer bei 195 °C 10 Minuten vorrösten.",
+      "Birne in Spalten schneiden und Rehgeschnetzeltes mit dem restlichen Avocadoöl, Salz und Pfeffer mischen.",
+      "Rehgeschnetzeltes, Birnenspalten und gehackte Haselnüsse in den Airfryer geben und bei 195 °C 6 Minuten garen.",
+      "Sofort anrichten und mit frischem Thymian servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "paleo",
+      "low-gi"
+    ],
+    "allergens": [
+      "schalenfruechte",
+      "sellerie"
+    ],
+    "appliances": [
+      "airfryer"
+    ]
+  },
+  {
+    "id": "rec_10268",
+    "title": "Kaninchenfilet mit gerösteten Austernpilzen, Kürbis und Salbei",
+    "calories": 500,
+    "protein": 43,
+    "carbs": 14,
+    "fiber": 7,
+    "fat": 30,
+    "servingSizeGrams": 445,
+    "prepTimeMinutes": 20,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10268_p036_airfryer_paleo_kaninchen_austernpilze_kuerbis.jpg",
+    "ingredients": [
+      {
+        "name": "Kaninchenfilet",
+        "amount": "160 g"
+      },
+      {
+        "name": "Kürbis",
+        "amount": "150 g"
+      },
+      {
+        "name": "Austernpilze",
+        "amount": "130 g"
+      },
+      {
+        "name": "Pinienkerne",
+        "amount": "15 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1½ EL"
+      },
+      {
+        "name": "Salz, Pfeffer, Salbei",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Kürbis würfeln und Austernpilze zerzupfen, mit der Hälfte des Olivenöls, Salbei, Salz und Pfeffer mischen und im Airfryer bei 195 °C 8 Minuten vorrösten.",
+      "Kaninchenfilet trocken tupfen und mit dem restlichen Olivenöl, Salz und Pfeffer einreiben.",
+      "Kaninchenfilet und Pinienkerne in den Airfryer legen und bei 185 °C 8 Minuten garen.",
+      "Kaninchenfilet in Stücke schneiden und mit Kürbis, Austernpilzen und knusprigem Salbei servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "low-carb",
+      "paleo"
+    ],
+    "allergens": [
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "airfryer"
+    ]
+  },
+  {
+    "id": "rec_10269",
+    "title": "Kaninchenkeule mit gerösteter Aprikose, Paprika und Mandeln",
+    "calories": 520,
+    "protein": 44,
+    "carbs": 16,
+    "fiber": 7,
+    "fat": 30,
+    "servingSizeGrams": 435,
+    "prepTimeMinutes": 25,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10269_p036_airfryer_paleo_kaninchenkeule_aprikose_paprika.jpg",
+    "ingredients": [
+      {
+        "name": "Kaninchenkeule",
+        "amount": "170 g"
+      },
+      {
+        "name": "Paprika",
+        "amount": "140 g"
+      },
+      {
+        "name": "Aprikose",
+        "amount": "90 g"
+      },
+      {
+        "name": "Mandeln",
+        "amount": "20 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1½ EL"
+      },
+      {
+        "name": "Salz, Pfeffer, Rosmarin",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Kaninchenkeule mit der Hälfte des Olivenöls, Rosmarin, Salz und Pfeffer einreiben und im Airfryer bei 185 °C 14 Minuten vorgaren.",
+      "Paprika in breite Streifen schneiden, Aprikosen halbieren und entsteinen und mit dem restlichen Olivenöl und Salz mischen.",
+      "Paprika, Aprikosen und Mandeln zur Kaninchenkeule in den Airfryer geben und bei 190 °C 9 Minuten fertig garen.",
+      "Warm auf einem Teller anrichten und mit Rosmarin garniert servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "low-carb",
+      "paleo",
+      "low-gi"
+    ],
+    "allergens": [
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "airfryer"
+    ]
+  },
+  {
+    "id": "rec_10270",
+    "title": "Gefüllte Paprikahälften mit gebackenen Eiern, Artischocken und Walnüssen",
+    "calories": 565,
+    "protein": 28,
+    "carbs": 17,
+    "fiber": 10,
+    "fat": 41,
+    "servingSizeGrams": 495,
+    "prepTimeMinutes": 18,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10270_p036_airfryer_paleo_paprika_ei_artischocken.jpg",
+    "ingredients": [
+      {
+        "name": "Eier",
+        "amount": "3 Stück (Größe M)"
+      },
+      {
+        "name": "Paprika",
+        "amount": "180 g"
+      },
+      {
+        "name": "Artischockenherzen",
+        "amount": "110 g"
+      },
+      {
+        "name": "Kapern",
+        "amount": "12 g"
+      },
+      {
+        "name": "Walnüsse",
+        "amount": "15 g"
+      },
+      {
+        "name": "Avocadoöl",
+        "amount": "1½ EL"
+      },
+      {
+        "name": "Salz, Pfeffer, Oregano",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Paprika längs halbieren und entkernen, mit der Hälfte des Avocadoöls, Oregano, Salz und Pfeffer bestreichen und im Airfryer bei 190 °C 7 Minuten vorrösten.",
+      "Artischockenherzen grob hacken, mit Kapern in die Paprikahälften füllen und die Eier vorsichtig darüber aufschlagen.",
+      "Restliches Avocadoöl, gehackte Walnüsse, Salz und Pfeffer darübergeben und alles im Airfryer bei 175 °C 8 Minuten stocken lassen.",
+      "Vorsichtig herausheben und mit frischem Oregano servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "glutenfrei",
+      "laktosefrei",
+      "ballaststoffreich",
+      "low-carb",
+      "paleo",
+      "low-gi"
+    ],
+    "allergens": [
+      "ei",
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "airfryer"
+    ]
+  },
+  {
+    "id": "rec_10271",
+    "title": "Zucchini-Pfifferling-Frittata mit Rucola und Sonnenblumenkernen",
+    "calories": 560,
+    "protein": 30,
+    "carbs": 12,
+    "fiber": 9,
+    "fat": 42,
+    "servingSizeGrams": 485,
+    "prepTimeMinutes": 19,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10271_p036_airfryer_paleo_zucchini_pfifferling_frittata.jpg",
+    "ingredients": [
+      {
+        "name": "Eier",
+        "amount": "3 Stück (Größe M)"
+      },
+      {
+        "name": "Zucchini",
+        "amount": "150 g"
+      },
+      {
+        "name": "Pfifferlinge",
+        "amount": "120 g"
+      },
+      {
+        "name": "Rucola",
+        "amount": "40 g"
+      },
+      {
+        "name": "Sonnenblumenkerne",
+        "amount": "20 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1½ EL"
+      },
+      {
+        "name": "Salz, Pfeffer, Schnittlauch",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Zucchini in dünne Halbmonde schneiden und Pfifferlinge putzen, mit der Hälfte des Olivenöls, Salz und Pfeffer mischen und im Airfryer bei 190 °C 6 Minuten vorrösten.",
+      "Eier mit Salz, Pfeffer und fein geschnittenem Schnittlauch verquirlen und das geröstete Gemüse in eine kleine, mit dem restlichen Olivenöl geölte Airfryer-Form geben.",
+      "Eiermasse darübergießen, Sonnenblumenkerne aufstreuen und im Airfryer bei 170 °C 10 Minuten stocken lassen.",
+      "Frittata aus der Form lösen, mit frischem Rucola toppen und sofort servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "low-carb",
+      "paleo"
+    ],
+    "allergens": [
+      "ei"
+    ],
+    "appliances": [
+      "airfryer"
+    ]
+  },
+  {
+    "id": "rec_10272",
+    "title": "Auberginen-Schiffchen mit gebackenen Eiern, Tahini und Hanfsamen",
+    "calories": 570,
+    "protein": 31,
+    "carbs": 13,
+    "fiber": 9,
+    "fat": 42,
+    "servingSizeGrams": 495,
+    "prepTimeMinutes": 22,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10272_p036_airfryer_paleo_aubergine_ei_tahini.jpg",
+    "ingredients": [
+      {
+        "name": "Eier",
+        "amount": "3 Stück (Größe M)"
+      },
+      {
+        "name": "Aubergine",
+        "amount": "200 g"
+      },
+      {
+        "name": "Kirschtomaten",
+        "amount": "90 g"
+      },
+      {
+        "name": "Tahini",
+        "amount": "1½ EL"
+      },
+      {
+        "name": "Hanfsamen",
+        "amount": "15 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Salz, Pfeffer, Petersilie",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Aubergine längs halbieren, kreuzweise einritzen, mit Olivenöl, Salz und Pfeffer bestreichen und im Airfryer bei 195 °C 11 Minuten weich rösten.",
+      "Fruchtfleisch mit einem Löffel leicht eindrücken, halbierte Kirschtomaten einlegen und die Eier in die Mulden schlagen.",
+      "Mit Salz und Pfeffer würzen und im Airfryer bei 175 °C 8 Minuten stocken lassen.",
+      "Mit Tahini beträufeln und mit Hanfsamen sowie frischer Petersilie bestreut servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "low-carb",
+      "paleo"
+    ],
+    "allergens": [
+      "ei",
+      "sesam"
+    ],
+    "appliances": [
+      "airfryer"
+    ]
+  },
+  {
+    "id": "rec_10273",
+    "title": "Süßkartoffel-Rösti-Nest mit gebackenen Eiern, Schwarzkohl und Haselnüssen",
+    "calories": 650,
+    "protein": 29,
+    "carbs": 41,
+    "fiber": 10,
+    "fat": 41,
+    "servingSizeGrams": 485,
+    "prepTimeMinutes": 20,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10273_p036_airfryer_paleo_suesskartoffel_nest_ei.jpg",
+    "ingredients": [
+      {
+        "name": "Eier",
+        "amount": "3 Stück (Größe M)"
+      },
+      {
+        "name": "Süßkartoffel",
+        "amount": "160 g"
+      },
+      {
+        "name": "Schwarzkohl",
+        "amount": "80 g"
+      },
+      {
+        "name": "Zwiebel",
+        "amount": "1 kleine"
+      },
+      {
+        "name": "Haselnüsse",
+        "amount": "15 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1½ EL"
+      },
+      {
+        "name": "Salz, Pfeffer, Thymian",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Süßkartoffel schälen, grob raspeln, Zwiebel fein würfeln, mit Olivenöl, Thymian, Salz und Pfeffer mischen, in einer kleinen Airfryer-Form zu einem Nest mit Mulde drücken und im Airfryer bei 195 °C 9 Minuten vorrösten.",
+      "Schwarzkohl in feine Streifen schneiden, in die Mulde legen und die Eier vorsichtig darauf aufschlagen.",
+      "Mit gehackten Haselnüssen, Salz und Pfeffer bestreuen und im Airfryer bei 175 °C 8 Minuten stocken lassen.",
+      "Warm aus der Form heben und mit frischem Thymian servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "glutenfrei",
+      "laktosefrei",
+      "ballaststoffreich",
+      "paleo"
+    ],
+    "allergens": [
+      "ei",
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "airfryer"
+    ]
+  },
+  {
+    "id": "rec_10274",
+    "title": "Kürbis-Schiffchen mit gebackenen Eiern, Shiitake und Pistazien",
+    "calories": 540,
+    "protein": 28,
+    "carbs": 20,
+    "fiber": 8,
+    "fat": 38,
+    "servingSizeGrams": 460,
+    "prepTimeMinutes": 23,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10274_p036_airfryer_paleo_kuerbis_ei_shiitake.jpg",
+    "ingredients": [
+      {
+        "name": "Eier",
+        "amount": "3 Stück (Größe M)"
+      },
+      {
+        "name": "Kürbis",
+        "amount": "180 g"
+      },
+      {
+        "name": "Shiitake",
+        "amount": "100 g"
+      },
+      {
+        "name": "Pistazien",
+        "amount": "15 g"
+      },
+      {
+        "name": "Avocadoöl",
+        "amount": "1½ EL"
+      },
+      {
+        "name": "Salz, Pfeffer, Petersilie",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Kürbis-Spalte entkernen, mit der Hälfte des Avocadoöls, Salz und Pfeffer bestreichen und im Airfryer bei 195 °C 12 Minuten weich rösten.",
+      "Shiitake in Scheiben schneiden, mit dem restlichen Avocadoöl mischen, in die Kürbismulde geben und die Eier darüber aufschlagen.",
+      "Mit gehackten Pistazien, Salz und Pfeffer bestreuen und im Airfryer bei 175 °C 8 Minuten stocken lassen.",
+      "Mit frisch gehackter Petersilie bestreut direkt servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "glutenfrei",
+      "laktosefrei",
+      "low-carb",
+      "paleo"
+    ],
+    "allergens": [
+      "ei",
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "airfryer"
+    ]
+  },
+  {
+    "id": "rec_10275",
+    "title": "Schellfischfilet mit gerösteter Pastinake, Mango und Kokosflocken",
+    "calories": 500,
+    "protein": 40,
+    "carbs": 31,
+    "fiber": 10,
+    "fat": 25,
+    "servingSizeGrams": 415,
+    "prepTimeMinutes": 19,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10275_p036_airfryer_paleo_schellfisch_pastinake_mango.jpg",
+    "ingredients": [
+      {
+        "name": "Schellfischfilet",
+        "amount": "160 g"
+      },
+      {
+        "name": "Pastinake",
+        "amount": "140 g"
+      },
+      {
+        "name": "Mango",
+        "amount": "80 g"
+      },
+      {
+        "name": "Kokosflocken",
+        "amount": "12 g"
+      },
+      {
+        "name": "Limettensaft",
+        "amount": "10 ml"
+      },
+      {
+        "name": "Kokosöl",
+        "amount": "1½ EL"
+      },
+      {
+        "name": "Salz, Pfeffer, Koriander",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Pastinake schälen und in schräge Scheiben schneiden, mit der Hälfte des geschmolzenen Kokosöls und Salz mischen und im Airfryer bei 195 °C 9 Minuten vorrösten.",
+      "Schellfischfilet trocken tupfen und mit dem restlichen Kokosöl, Limettensaft, Salz und Pfeffer bestreichen.",
+      "Schellfischfilet zur Pastinake in den Airfryer legen und bei 185 °C 7 Minuten garen.",
+      "Mango würfeln, mit Kokosflocken und frischem Koriander über Fisch und Pastinake anrichten."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "ballaststoffreich",
+      "paleo",
+      "pescetarisch"
+    ],
+    "allergens": [
+      "fisch"
+    ],
+    "appliances": [
+      "airfryer"
+    ]
+  },
+  {
+    "id": "rec_10276",
+    "title": "Lachsfilet mit geröstetem Chicorée, Radicchio, Orange und Hanfsamen",
+    "calories": 575,
+    "protein": 40,
+    "carbs": 15,
+    "fiber": 7,
+    "fat": 39,
+    "servingSizeGrams": 485,
+    "prepTimeMinutes": 17,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10276_p036_airfryer_paleo_lachs_chicoree_radicchio.jpg",
+    "ingredients": [
+      {
+        "name": "Lachsfilet",
+        "amount": "160 g"
+      },
+      {
+        "name": "Chicorée",
+        "amount": "130 g"
+      },
+      {
+        "name": "Radicchio",
+        "amount": "90 g"
+      },
+      {
+        "name": "Orange",
+        "amount": "80 g"
+      },
+      {
+        "name": "Hanfsamen",
+        "amount": "15 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Salz, Pfeffer, Dill",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Chicorée und Radicchio längs vierteln, mit der Hälfte des Olivenöls, Salz und Pfeffer mischen und im Airfryer bei 195 °C 6 Minuten vorrösten.",
+      "Lachsfilet trocken tupfen und mit dem restlichen Olivenöl, Dill, Salz und Pfeffer einreiben.",
+      "Lachsfilet zum Gemüse in den Airfryer legen und bei 185 °C 8 Minuten garen.",
+      "Orange filetieren, mit Hanfsamen und frischem Dill über Lachs und Gemüse anrichten und servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "low-carb",
+      "mediterran",
+      "paleo",
+      "pescetarisch",
+      "low-gi"
+    ],
+    "allergens": [
+      "fisch"
+    ],
+    "appliances": [
+      "airfryer"
+    ]
+  },
+  {
+    "id": "rec_10277",
+    "title": "Hähnchenbrust-Spieße mit geröstetem Maniok, Avocado und Macadamia",
+    "calories": 755,
+    "protein": 41,
+    "carbs": 54,
+    "fiber": 9,
+    "fat": 40,
+    "servingSizeGrams": 410,
+    "prepTimeMinutes": 22,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10277_p036_airfryer_paleo_haehnchen_maniok_avocado.jpg",
+    "ingredients": [
+      {
+        "name": "Hähnchenbrustfilet",
+        "amount": "160 g"
+      },
+      {
+        "name": "Maniok",
+        "amount": "140 g"
+      },
+      {
+        "name": "Avocado",
+        "amount": "70 g"
+      },
+      {
+        "name": "Macadamia",
+        "amount": "15 g"
+      },
+      {
+        "name": "Limettensaft",
+        "amount": "10 ml"
+      },
+      {
+        "name": "Avocadoöl",
+        "amount": "1½ EL"
+      },
+      {
+        "name": "Salz, Pfeffer, Koriander",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Maniok schälen, holzigen Kern entfernen, in dünne Stifte schneiden, mit der Hälfte des Avocadoöls und Salz mischen und im Airfryer bei 195 °C 11 Minuten vorrösten.",
+      "Hähnchenbrust würfeln, mit dem restlichen Avocadoöl, Limettensaft, Salz und Pfeffer marinieren und auf zwei Holzspieße stecken.",
+      "Hähnchenspieße und gehackte Macadamia zum Maniok in den Airfryer legen und bei 190 °C 8 Minuten garen.",
+      "Avocado in Spalten schneiden, mit frischem Koriander zu Spießen und Maniok servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "paleo"
+    ],
+    "allergens": [
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "airfryer"
+    ]
+  },
+  {
+    "id": "rec_10278",
+    "title": "Putenbrust mit geröstetem Daikon, Brokkoli, Mango und Macadamia",
+    "calories": 530,
+    "protein": 45,
+    "carbs": 23,
+    "fiber": 9,
+    "fat": 29,
+    "servingSizeGrams": 550,
+    "prepTimeMinutes": 19,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10278_p036_airfryer_paleo_pute_daikon_brokkoli.jpg",
+    "ingredients": [
+      {
+        "name": "Putenbrustfilet",
+        "amount": "160 g"
+      },
+      {
+        "name": "Daikon-Rettich",
+        "amount": "140 g"
+      },
+      {
+        "name": "Brokkoli",
+        "amount": "130 g"
+      },
+      {
+        "name": "Mango",
+        "amount": "80 g"
+      },
+      {
+        "name": "Macadamia",
+        "amount": "15 g"
+      },
+      {
+        "name": "Limettensaft",
+        "amount": "10 ml"
+      },
+      {
+        "name": "Kokosöl",
+        "amount": "1½ EL"
+      },
+      {
+        "name": "Salz, Pfeffer, Koriander",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Daikon-Rettich schälen und in Stifte schneiden, Brokkoli in Röschen teilen, mit der Hälfte des geschmolzenen Kokosöls, Salz und Pfeffer mischen und im Airfryer bei 195 °C 8 Minuten vorrösten.",
+      "Putenbrust in Streifen schneiden und mit dem restlichen Kokosöl, Limettensaft, Salz und Pfeffer marinieren.",
+      "Putenstreifen und grob gehackte Macadamia in den Airfryer geben und bei 190 °C 8 Minuten garen.",
+      "Mango würfeln, mit frischem Koriander über Pute und Gemüse anrichten und warm servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "paleo"
+    ],
+    "allergens": [
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "airfryer"
+    ]
+  },
+  {
+    "id": "rec_10279",
+    "title": "Lammfilet mit geröstetem Brokkoli, Ananas und Pistazien",
+    "calories": 570,
+    "protein": 42,
+    "carbs": 21,
+    "fiber": 8,
+    "fat": 34,
+    "servingSizeGrams": 445,
+    "prepTimeMinutes": 19,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10279_p036_airfryer_paleo_lamm_brokkoli_ananas.jpg",
+    "ingredients": [
+      {
+        "name": "Lammfilet",
+        "amount": "160 g"
+      },
+      {
+        "name": "Brokkoli",
+        "amount": "150 g"
+      },
+      {
+        "name": "Ananas",
+        "amount": "90 g"
+      },
+      {
+        "name": "Pistazien",
+        "amount": "20 g"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "10 ml"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1½ EL"
+      },
+      {
+        "name": "Salz, Pfeffer, Dill",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Brokkoli in kleine Röschen teilen, mit der Hälfte des Olivenöls, Salz und Pfeffer mischen und im Airfryer bei 195 °C 7 Minuten vorrösten.",
+      "Lammfilet trocken tupfen, mit dem restlichen Olivenöl, Zitronensaft, Salz und Pfeffer einreiben und Ananas in Stücke schneiden.",
+      "Lammfilet, Ananasstücke und gehackte Pistazien zum Brokkoli in den Airfryer legen und bei 190 °C 8 Minuten garen.",
+      "Lammfilet kurz ruhen lassen, in Scheiben schneiden und mit Brokkoli, Ananas und frischem Dill servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "paleo"
+    ],
+    "allergens": [
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "airfryer"
+    ]
   }
 ]
