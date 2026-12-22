@@ -792099,5 +792099,7321 @@
       "soja"
     ],
     "appliances": []
+  },
+  {
+    "id": "rec_10830",
+    "title": "Mikrowellen-Lachs-Polenta-Schale mit Babyspinat, Mascarpone und Pinienkernen",
+    "calories": 975,
+    "protein": 44,
+    "carbs": 59,
+    "fiber": 5,
+    "fat": 62,
+    "servingSizeGrams": 630,
+    "prepTimeMinutes": 12,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10830_p200_001_mw_lachs_polenta_spinat_mascarpone_pinien.jpg",
+    "ingredients": [
+      {
+        "name": "Polenta (Instant)",
+        "amount": "70 g"
+      },
+      {
+        "name": "Gemüsebrühe",
+        "amount": "260 ml"
+      },
+      {
+        "name": "Lachsfilet",
+        "amount": "150 g"
+      },
+      {
+        "name": "Babyspinat",
+        "amount": "70 g"
+      },
+      {
+        "name": "Mascarpone",
+        "amount": "40 g"
+      },
+      {
+        "name": "Pinienkerne",
+        "amount": "20 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Dill",
+        "amount": "½ Bund"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Instant-Polenta mit Gemüsebrühe, Salz und Pfeffer in einer tiefen mikrowellengeeigneten Schüssel glatt rühren und abgedeckt 4 Minuten bei 800 Watt in der Mikrowelle garen.",
+      "Mascarpone und Babyspinat unter die heiße Polenta ziehen, Lachsfilet in Würfel schneiden und darauf verteilen.",
+      "Abgedeckt weitere 3 Minuten bei 600 Watt in der Mikrowelle garen, bis der Lachs saftig durchgegart ist.",
+      "Mit Olivenöl und Zitronensaft beträufeln, mit Pinienkernen und frischem Dill bestreuen und sofort servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "high-protein",
+      "pescetarisch"
+    ],
+    "allergens": [
+      "milch",
+      "fisch",
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_10831",
+    "title": "Mikrowellen-Kabeljau-Kokos-Reis-Bowl mit Brokkoli, Cashews und Limette",
+    "calories": 740,
+    "protein": 43,
+    "carbs": 71,
+    "fiber": 6,
+    "fat": 30,
+    "servingSizeGrams": 630,
+    "prepTimeMinutes": 12,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10831_p200_001_mw_kabeljau_kokos_reis_brokkoli_cashew.jpg",
+    "ingredients": [
+      {
+        "name": "Basmatireis (gegart)",
+        "amount": "200 g"
+      },
+      {
+        "name": "Kabeljaufilet",
+        "amount": "160 g"
+      },
+      {
+        "name": "Brokkoli",
+        "amount": "110 g"
+      },
+      {
+        "name": "Kokosmilch (vollfett)",
+        "amount": "110 g"
+      },
+      {
+        "name": "Cashewkerne",
+        "amount": "25 g"
+      },
+      {
+        "name": "Sesamöl",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Limettensaft",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Koriander",
+        "amount": "½ Bund"
+      },
+      {
+        "name": "Currypulver, Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Brokkoli in kleine Röschen teilen, Kabeljaufilet würfeln und beides mit Kokosmilch, Currypulver, Salz und Pfeffer in einer mikrowellengeeigneten Schüssel mischen.",
+      "Abgedeckt 4 Minuten bei 800 Watt in der Mikrowelle garen, dann den gegarten Basmatireis unterheben.",
+      "Nochmals abgedeckt 2 Minuten bei 800 Watt in der Mikrowelle erhitzen, bis alles dampfend heiß ist.",
+      "Mit Sesamöl und Limettensaft abschmecken, mit grob gehackten Cashewkernen und frischem Koriander toppen."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "pescetarisch"
+    ],
+    "allergens": [
+      "fisch",
+      "schalenfruechte",
+      "sesam"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_10832",
+    "title": "Mikrowellen-Garnelen-Erdnuss-Reisnudeln mit Pak Choi und Sesam",
+    "calories": 835,
+    "protein": 47,
+    "carbs": 80,
+    "fiber": 7,
+    "fat": 35,
+    "servingSizeGrams": 695,
+    "prepTimeMinutes": 11,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10832_p200_001_mw_garnelen_erdnuss_reisnudeln_pakchoi.jpg",
+    "ingredients": [
+      {
+        "name": "Reisnudeln (trocken)",
+        "amount": "85 g"
+      },
+      {
+        "name": "Gemüsebrühe",
+        "amount": "250 ml"
+      },
+      {
+        "name": "Garnelen (geschält, TK)",
+        "amount": "150 g"
+      },
+      {
+        "name": "Pak Choi",
+        "amount": "110 g"
+      },
+      {
+        "name": "Erdnussbutter",
+        "amount": "35 g"
+      },
+      {
+        "name": "Sojasauce",
+        "amount": "1½ EL"
+      },
+      {
+        "name": "Sesamöl",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Limettensaft",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Sesam",
+        "amount": "10 g"
+      },
+      {
+        "name": "Frühlingszwiebeln",
+        "amount": "30 g"
+      }
+    ],
+    "instructions": [
+      "Reisnudeln in eine tiefe mikrowellengeeignete Schüssel geben, mit Gemüsebrühe übergießen und abgedeckt 4 Minuten bei 800 Watt in der Mikrowelle weich garen.",
+      "Erdnussbutter, Sojasauce, Sesamöl und Limettensaft direkt in der Schüssel cremig einrühren.",
+      "Pak Choi in Streifen schneiden, mit den Garnelen unterheben und abgedeckt 3 Minuten bei 800 Watt in der Mikrowelle fertig garen.",
+      "Mit in Ringe geschnittenen Frühlingszwiebeln und Sesam bestreuen und heiß servieren."
+    ],
+    "dietTags": [
+      "laktosefrei",
+      "high-protein",
+      "pescetarisch"
+    ],
+    "allergens": [
+      "gluten",
+      "krebstiere",
+      "soja",
+      "sesam",
+      "erdnuss",
+      "sulfite"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_10833",
+    "title": "Mikrowellen-Thunfisch-Vollkornpasta mit Pesto, Kirschtomaten und Walnüssen",
+    "calories": 950,
+    "protein": 55,
+    "carbs": 68,
+    "fiber": 14,
+    "fat": 51,
+    "servingSizeGrams": 555,
+    "prepTimeMinutes": 9,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10833_p200_001_mw_thunfisch_vollkornpasta_pesto_walnuss.jpg",
+    "ingredients": [
+      {
+        "name": "Vollkornnudeln (gegart)",
+        "amount": "220 g"
+      },
+      {
+        "name": "Thunfisch (Dose, im eigenen Saft)",
+        "amount": "140 g"
+      },
+      {
+        "name": "Grünes Pesto",
+        "amount": "45 g"
+      },
+      {
+        "name": "Kirschtomaten",
+        "amount": "110 g"
+      },
+      {
+        "name": "Walnüsse",
+        "amount": "25 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Basilikum",
+        "amount": "½ Bund"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Kirschtomaten halbieren, Thunfisch abtropfen lassen und beides mit den gegarten Vollkornnudeln in einer mikrowellengeeigneten Schüssel mischen.",
+      "Grünes Pesto, Olivenöl, Salz und Pfeffer unterrühren und abgedeckt 3 Minuten bei 800 Watt in der Mikrowelle erhitzen.",
+      "Einmal gut durchmischen, weitere 1 Minute bei 800 Watt in der Mikrowelle erwärmen und mit grob gehackten Walnüssen und frischem Basilikum anrichten."
+    ],
+    "dietTags": [
+      "high-protein",
+      "ballaststoffreich",
+      "mediterran",
+      "pescetarisch",
+      "low-gi"
+    ],
+    "allergens": [
+      "gluten",
+      "milch",
+      "fisch",
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_10834",
+    "title": "Mikrowellen-Räucherforelle mit Gnocchi, Erbsen, Frischkäse und Meerrettich",
+    "calories": 810,
+    "protein": 45,
+    "carbs": 86,
+    "fiber": 9,
+    "fat": 31,
+    "servingSizeGrams": 615,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10834_p200_001_mw_raeucherforelle_gnocchi_erbsen_meerrettich.jpg",
+    "ingredients": [
+      {
+        "name": "Gnocchi (Kühlregal)",
+        "amount": "230 g"
+      },
+      {
+        "name": "Räucherforellenfilet",
+        "amount": "125 g"
+      },
+      {
+        "name": "Erbsen (TK)",
+        "amount": "90 g"
+      },
+      {
+        "name": "Frischkäse (Rahmstufe)",
+        "amount": "55 g"
+      },
+      {
+        "name": "Meerrettich",
+        "amount": "15 g"
+      },
+      {
+        "name": "Gemüsebrühe",
+        "amount": "90 ml"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Dill",
+        "amount": "½ Bund"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Gnocchi, Erbsen, Gemüsebrühe, Salz und Pfeffer in einer mikrowellengeeigneten Schüssel mischen und abgedeckt 4 Minuten bei 800 Watt in der Mikrowelle garen.",
+      "Frischkäse und Meerrettich glatt unterrühren, bis eine cremige Sauce entsteht.",
+      "Räucherforellenfilet in grobe Stücke zupfen, daraufgeben und abgedeckt 1 Minute bei 600 Watt in der Mikrowelle sanft erwärmen.",
+      "Mit Olivenöl beträufeln, mit frischem Dill bestreuen und warm genießen."
+    ],
+    "dietTags": [
+      "high-protein",
+      "pescetarisch"
+    ],
+    "allergens": [
+      "gluten",
+      "milch",
+      "fisch",
+      "sulfite"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_10835",
+    "title": "Mikrowellen-Makrelen-Quinoa-Schale mit Avocado, Kirschtomaten und Pistazien",
+    "calories": 895,
+    "protein": 41,
+    "carbs": 51,
+    "fiber": 15,
+    "fat": 57,
+    "servingSizeGrams": 565,
+    "prepTimeMinutes": 9,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10835_p200_001_mw_makrele_quinoa_avocado_pistazien.jpg",
+    "ingredients": [
+      {
+        "name": "Quinoa (gegart)",
+        "amount": "200 g"
+      },
+      {
+        "name": "Makrelenfilet (geräuchert)",
+        "amount": "125 g"
+      },
+      {
+        "name": "Avocado",
+        "amount": "90 g"
+      },
+      {
+        "name": "Kirschtomaten",
+        "amount": "100 g"
+      },
+      {
+        "name": "Pistazien",
+        "amount": "20 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "1½ EL"
+      },
+      {
+        "name": "Petersilie",
+        "amount": "½ Bund"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Gegarte Quinoa mit halbierten Kirschtomaten, Olivenöl, Salz und Pfeffer in einer mikrowellengeeigneten Schüssel mischen und abgedeckt 3 Minuten bei 800 Watt in der Mikrowelle erhitzen.",
+      "Makrelenfilet in Stücke teilen, auf die heiße Quinoa legen und abgedeckt 1 Minute bei 600 Watt in der Mikrowelle leicht erwärmen.",
+      "Avocado würfeln, mit Zitronensaft, gehackten Pistazien und Petersilie über die Bowl geben und sofort servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "ballaststoffreich",
+      "pescetarisch",
+      "low-gi"
+    ],
+    "allergens": [
+      "fisch",
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_10836",
+    "title": "Mikrowellen-Seelachs-Linsen-Schale mit Schmand, Zucchini und Kürbiskernen",
+    "calories": 800,
+    "protein": 55,
+    "carbs": 35,
+    "fiber": 14,
+    "fat": 45,
+    "servingSizeGrams": 620,
+    "prepTimeMinutes": 11,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10836_p200_001_mw_seelachs_linsen_schmand_zucchini.jpg",
+    "ingredients": [
+      {
+        "name": "Linsen (gegart)",
+        "amount": "220 g"
+      },
+      {
+        "name": "Seelachsfilet",
+        "amount": "160 g"
+      },
+      {
+        "name": "Zucchini",
+        "amount": "120 g"
+      },
+      {
+        "name": "Schmand",
+        "amount": "65 g"
+      },
+      {
+        "name": "Kürbiskerne",
+        "amount": "25 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1½ EL"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Schnittlauch",
+        "amount": "½ Bund"
+      },
+      {
+        "name": "Thymian, Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Zucchini in dünne Halbmonde schneiden, Seelachsfilet würfeln und beides mit den gegarten Linsen, Olivenöl, Thymian, Salz und Pfeffer in einer mikrowellengeeigneten Schüssel vermengen.",
+      "Abgedeckt 5 Minuten bei 800 Watt in der Mikrowelle garen, nach der Hälfte einmal vorsichtig umrühren.",
+      "Schmand und Zitronensaft unterziehen, mit Kürbiskernen und geschnittenem Schnittlauch bestreuen und heiß servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "high-protein",
+      "ballaststoffreich",
+      "pescetarisch",
+      "low-gi"
+    ],
+    "allergens": [
+      "milch",
+      "fisch"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_10837",
+    "title": "Mikrowellen-Dorade mit Bulgur, Kichererbsen, Tahini und Paprika",
+    "calories": 785,
+    "protein": 48,
+    "carbs": 63,
+    "fiber": 20,
+    "fat": 38,
+    "servingSizeGrams": 605,
+    "prepTimeMinutes": 11,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10837_p200_001_mw_dorade_bulgur_kichererbsen_tahini.jpg",
+    "ingredients": [
+      {
+        "name": "Bulgur (gegart)",
+        "amount": "180 g"
+      },
+      {
+        "name": "Kichererbsen (Dose)",
+        "amount": "110 g"
+      },
+      {
+        "name": "Doradenfilet",
+        "amount": "150 g"
+      },
+      {
+        "name": "Paprika (rot)",
+        "amount": "100 g"
+      },
+      {
+        "name": "Tahini",
+        "amount": "30 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1½ EL"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "1½ EL"
+      },
+      {
+        "name": "Petersilie",
+        "amount": "½ Bund"
+      },
+      {
+        "name": "Paprikapulver, Kreuzkümmel, Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Paprika fein würfeln, Kichererbsen abspülen und beides mit gegartem Bulgur, Olivenöl, Paprikapulver, Kreuzkümmel, Salz und Pfeffer in einer mikrowellengeeigneten Schüssel mischen.",
+      "Doradenfilet in Stücke schneiden, obenauf legen und abgedeckt 5 Minuten bei 800 Watt in der Mikrowelle garen.",
+      "Tahini mit Zitronensaft und 2 EL heißem Sud aus der Schüssel glatt rühren, über Fisch und Bulgur träufeln und mit Petersilie bestreuen."
+    ],
+    "dietTags": [
+      "laktosefrei",
+      "high-protein",
+      "ballaststoffreich",
+      "mediterran",
+      "pescetarisch",
+      "low-gi"
+    ],
+    "allergens": [
+      "gluten",
+      "fisch",
+      "sesam"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_10838",
+    "title": "Mikrowellen-Sardinen-Bohnen-Schale mit Vollkornreis, Tomaten und Olivenöl",
+    "calories": 795,
+    "protein": 40,
+    "carbs": 71,
+    "fiber": 13,
+    "fat": 38,
+    "servingSizeGrams": 580,
+    "prepTimeMinutes": 9,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10838_p200_001_mw_sardinen_weissebohnen_vollkornreis.jpg",
+    "ingredients": [
+      {
+        "name": "Vollkornreis (gegart)",
+        "amount": "190 g"
+      },
+      {
+        "name": "Weiße Bohnen (Dose)",
+        "amount": "130 g"
+      },
+      {
+        "name": "Sardinen (Dose, in Olivenöl)",
+        "amount": "115 g"
+      },
+      {
+        "name": "Kirschtomaten",
+        "amount": "100 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1½ EL"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Pinienkerne",
+        "amount": "15 g"
+      },
+      {
+        "name": "Petersilie",
+        "amount": "½ Bund"
+      },
+      {
+        "name": "Oregano, Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Weiße Bohnen abspülen, Kirschtomaten halbieren und beides mit dem gegarten Vollkornreis, Olivenöl, Oregano, Salz und Pfeffer in einer mikrowellengeeigneten Schüssel mischen.",
+      "Abgedeckt 3 Minuten bei 800 Watt in der Mikrowelle erhitzen.",
+      "Sardinen abtropfen lassen, auf der heißen Schale verteilen und abgedeckt 1 Minute bei 600 Watt in der Mikrowelle sanft erwärmen.",
+      "Mit Zitronensaft, Pinienkernen und gehackter Petersilie vollenden."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "ballaststoffreich",
+      "mediterran",
+      "pescetarisch"
+    ],
+    "allergens": [
+      "fisch",
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_10839",
+    "title": "Mikrowellen-Heilbutt-Edamame-Reis-Bowl mit Kurkuma-Kokossauce und Cashews",
+    "calories": 820,
+    "protein": 51,
+    "carbs": 68,
+    "fiber": 10,
+    "fat": 37,
+    "servingSizeGrams": 625,
+    "prepTimeMinutes": 12,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10839_p200_001_mw_heilbutt_edamame_reis_kurkuma_kokos.jpg",
+    "ingredients": [
+      {
+        "name": "Vollkornreis (gegart)",
+        "amount": "200 g"
+      },
+      {
+        "name": "Heilbuttfilet",
+        "amount": "155 g"
+      },
+      {
+        "name": "Edamame (geschält, TK)",
+        "amount": "95 g"
+      },
+      {
+        "name": "Kokosmilch (vollfett)",
+        "amount": "105 g"
+      },
+      {
+        "name": "Cashewkerne",
+        "amount": "25 g"
+      },
+      {
+        "name": "Sesamöl",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Limettensaft",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Frühlingszwiebeln",
+        "amount": "25 g"
+      },
+      {
+        "name": "Kurkuma, Ingwerpulver, Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Heilbuttfilet in Würfel schneiden und mit Edamame, Kokosmilch, Kurkuma, Ingwerpulver, Salz und Pfeffer in einer mikrowellengeeigneten Schüssel mischen.",
+      "Abgedeckt 4 Minuten bei 800 Watt in der Mikrowelle garen, dann den gegarten Vollkornreis unterheben.",
+      "Nochmals abgedeckt 2 Minuten bei 800 Watt in der Mikrowelle erhitzen, bis Fisch und Reis durchgehend heiß sind.",
+      "Mit Sesamöl, Limettensaft, Frühlingszwiebelringen und grob gehackten Cashewkernen servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "ballaststoffreich",
+      "pescetarisch"
+    ],
+    "allergens": [
+      "fisch",
+      "schalenfruechte",
+      "soja",
+      "sesam"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_10840",
+    "title": "Mikrowellen-Hähnchen-Satay-Reis-Bowl mit Brokkoli, Erdnusssauce und Sesam",
+    "calories": 855,
+    "protein": 59,
+    "carbs": 68,
+    "fiber": 8,
+    "fat": 36,
+    "servingSizeGrams": 650,
+    "prepTimeMinutes": 12,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10840_p200_001_mw_haehnchen_satay_reis_brokkoli_erdnuss.jpg",
+    "ingredients": [
+      {
+        "name": "Hähnchenbrustfilet",
+        "amount": "165 g"
+      },
+      {
+        "name": "Basmatireis (gegart)",
+        "amount": "200 g"
+      },
+      {
+        "name": "Brokkoli",
+        "amount": "110 g"
+      },
+      {
+        "name": "Erdnussbutter",
+        "amount": "35 g"
+      },
+      {
+        "name": "Gemüsebrühe",
+        "amount": "75 ml"
+      },
+      {
+        "name": "Sojasauce",
+        "amount": "1½ EL"
+      },
+      {
+        "name": "Sesamöl",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Limettensaft",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Sesam",
+        "amount": "10 g"
+      },
+      {
+        "name": "Frühlingszwiebeln",
+        "amount": "25 g"
+      }
+    ],
+    "instructions": [
+      "Hähnchenbrustfilet in kleine Würfel schneiden, Brokkoli in feine Röschen teilen und beides mit 2 EL Gemüsebrühe in einer mikrowellengeeigneten Schüssel abgedeckt 5 Minuten bei 800 Watt in der Mikrowelle garen.",
+      "Erdnussbutter mit der restlichen Gemüsebrühe, Sojasauce, Sesamöl und Limettensaft glatt rühren.",
+      "Gegarten Basmatireis und Erdnusssauce unter Hähnchen und Brokkoli mischen und abgedeckt 2 Minuten bei 800 Watt in der Mikrowelle erhitzen.",
+      "Mit Frühlingszwiebeln und Sesam bestreuen und heiß servieren."
+    ],
+    "dietTags": [
+      "laktosefrei",
+      "high-protein"
+    ],
+    "allergens": [
+      "gluten",
+      "soja",
+      "sesam",
+      "erdnuss"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_10841",
+    "title": "Mikrowellen-Puten-Kokos-Curry-Bowl mit Vollkornreis, Paprika und Cashews",
+    "calories": 770,
+    "protein": 51,
+    "carbs": 67,
+    "fiber": 7,
+    "fat": 32,
+    "servingSizeGrams": 640,
+    "prepTimeMinutes": 12,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10841_p200_001_mw_pute_kokos_curry_vollkornreis_cashew.jpg",
+    "ingredients": [
+      {
+        "name": "Putenbrustfilet",
+        "amount": "165 g"
+      },
+      {
+        "name": "Vollkornreis (gegart)",
+        "amount": "200 g"
+      },
+      {
+        "name": "Paprika (rot)",
+        "amount": "105 g"
+      },
+      {
+        "name": "Kokosmilch (vollfett)",
+        "amount": "120 g"
+      },
+      {
+        "name": "Cashewkerne",
+        "amount": "25 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Limettensaft",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Koriander",
+        "amount": "½ Bund"
+      },
+      {
+        "name": "Currypulver, Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Putenbrustfilet und rote Paprika klein würfeln und mit Kokosmilch, Olivenöl, Currypulver, Salz und Pfeffer in einer mikrowellengeeigneten Schüssel mischen.",
+      "Abgedeckt 5 Minuten bei 800 Watt in der Mikrowelle garen, nach der Hälfte einmal umrühren.",
+      "Gegarten Vollkornreis unterheben und abgedeckt weitere 2 Minuten bei 800 Watt in der Mikrowelle erhitzen.",
+      "Mit Limettensaft abschmecken und mit grob gehackten Cashewkernen und frischem Koriander anrichten."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein"
+    ],
+    "allergens": [
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_10842",
+    "title": "Mikrowellen-Hähnchen-Toskana-Gnocchi mit Babyspinat, Mascarpone und Pinienkernen",
+    "calories": 955,
+    "protein": 51,
+    "carbs": 79,
+    "fiber": 7,
+    "fat": 47,
+    "servingSizeGrams": 690,
+    "prepTimeMinutes": 12,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10842_p200_001_mw_haehnchen_toskana_gnocchi_mascarpone.jpg",
+    "ingredients": [
+      {
+        "name": "Gnocchi (Kühlregal)",
+        "amount": "220 g"
+      },
+      {
+        "name": "Hähnchenbrustfilet",
+        "amount": "150 g"
+      },
+      {
+        "name": "Babyspinat",
+        "amount": "75 g"
+      },
+      {
+        "name": "Kirschtomaten",
+        "amount": "90 g"
+      },
+      {
+        "name": "Mascarpone",
+        "amount": "45 g"
+      },
+      {
+        "name": "Gemüsebrühe",
+        "amount": "90 ml"
+      },
+      {
+        "name": "Pinienkerne",
+        "amount": "20 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Basilikum",
+        "amount": "½ Bund"
+      },
+      {
+        "name": "Oregano, Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Hähnchenbrustfilet klein würfeln, Kirschtomaten halbieren und beides mit Gnocchi, Gemüsebrühe, Olivenöl, Oregano, Salz und Pfeffer in einer mikrowellengeeigneten Schüssel mischen.",
+      "Abgedeckt 6 Minuten bei 800 Watt in der Mikrowelle garen, nach 3 Minuten einmal gut umrühren.",
+      "Mascarpone und Babyspinat unter die heiße Schale ziehen und abgedeckt 1 Minute bei 600 Watt in der Mikrowelle cremig durchziehen lassen.",
+      "Mit Pinienkernen und frischem Basilikum bestreuen und heiß genießen."
+    ],
+    "dietTags": [
+      "high-protein"
+    ],
+    "allergens": [
+      "gluten",
+      "milch",
+      "schalenfruechte",
+      "sulfite"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_10843",
+    "title": "Mikrowellen-Tex-Mex-Putenhack-Quinoa-Bowl mit schwarzen Bohnen, Cheddar und Avocado",
+    "calories": 920,
+    "protein": 62,
+    "carbs": 69,
+    "fiber": 20,
+    "fat": 43,
+    "servingSizeGrams": 730,
+    "prepTimeMinutes": 12,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10843_p200_001_mw_texmex_putenhack_quinoa_bohnen_cheddar.jpg",
+    "ingredients": [
+      {
+        "name": "Putenhackfleisch",
+        "amount": "155 g"
+      },
+      {
+        "name": "Quinoa (gegart)",
+        "amount": "180 g"
+      },
+      {
+        "name": "Schwarze Bohnen (Dose)",
+        "amount": "110 g"
+      },
+      {
+        "name": "Mais (Dose)",
+        "amount": "70 g"
+      },
+      {
+        "name": "Passierte Tomaten",
+        "amount": "90 g"
+      },
+      {
+        "name": "Cheddar (gerieben)",
+        "amount": "35 g"
+      },
+      {
+        "name": "Avocado",
+        "amount": "70 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Limettensaft",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Paprikapulver, Kreuzkümmel, Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Putenhackfleisch mit Olivenöl, Paprikapulver, Kreuzkümmel, Salz und Pfeffer in einer mikrowellengeeigneten Schüssel locker zerkrümeln und abgedeckt 4 Minuten bei 800 Watt in der Mikrowelle garen.",
+      "Hackfleisch mit einer Gabel fein zerteilen, abgespülte schwarze Bohnen, Mais, passierte Tomaten und gegarte Quinoa unterrühren.",
+      "Cheddar darüberstreuen und abgedeckt 3 Minuten bei 800 Watt in der Mikrowelle erhitzen, bis der Käse geschmolzen ist.",
+      "Avocado würfeln, mit Limettensaft über die heiße Bowl geben und sofort servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "high-protein",
+      "ballaststoffreich",
+      "low-gi"
+    ],
+    "allergens": [
+      "milch"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_10844",
+    "title": "Mikrowellen-Hähnchen-Pesto-Vollkornpasta mit Ricotta, Zucchini und Walnüssen",
+    "calories": 975,
+    "protein": 60,
+    "carbs": 66,
+    "fiber": 13,
+    "fat": 51,
+    "servingSizeGrams": 600,
+    "prepTimeMinutes": 11,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10844_p200_001_mw_haehnchen_pesto_pasta_ricotta_walnuss.jpg",
+    "ingredients": [
+      {
+        "name": "Vollkornnudeln (gegart)",
+        "amount": "210 g"
+      },
+      {
+        "name": "Hähnchenbrustfilet",
+        "amount": "150 g"
+      },
+      {
+        "name": "Zucchini",
+        "amount": "110 g"
+      },
+      {
+        "name": "Grünes Pesto",
+        "amount": "40 g"
+      },
+      {
+        "name": "Ricotta",
+        "amount": "55 g"
+      },
+      {
+        "name": "Walnüsse",
+        "amount": "20 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Basilikum",
+        "amount": "½ Bund"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Hähnchenbrustfilet fein würfeln, Zucchini in dünne Halbmonde schneiden und beides mit Olivenöl, Salz und Pfeffer in einer mikrowellengeeigneten Schüssel abgedeckt 5 Minuten bei 800 Watt in der Mikrowelle garen.",
+      "Gegarte Vollkornnudeln, grünes Pesto und Ricotta unterheben und abgedeckt 2 Minuten bei 800 Watt in der Mikrowelle erhitzen.",
+      "Mit grob gehackten Walnüssen und frischem Basilikum toppen und heiß servieren."
+    ],
+    "dietTags": [
+      "high-protein",
+      "ballaststoffreich",
+      "mediterran",
+      "low-gi"
+    ],
+    "allergens": [
+      "gluten",
+      "milch",
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_10845",
+    "title": "Mikrowellen-Paprika-Schmand-Hähnchen mit Kartoffelwürfeln und Schnittlauch",
+    "calories": 740,
+    "protein": 42,
+    "carbs": 48,
+    "fiber": 8,
+    "fat": 42,
+    "servingSizeGrams": 710,
+    "prepTimeMinutes": 14,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10845_p200_001_mw_paprika_schmand_haehnchen_kartoffeln.jpg",
+    "ingredients": [
+      {
+        "name": "Kartoffeln",
+        "amount": "260 g"
+      },
+      {
+        "name": "Hähnchenschenkel (entbeint, ohne Haut)",
+        "amount": "165 g"
+      },
+      {
+        "name": "Paprika (rot)",
+        "amount": "110 g"
+      },
+      {
+        "name": "Schmand",
+        "amount": "75 g"
+      },
+      {
+        "name": "Gemüsebrühe",
+        "amount": "90 ml"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1½ EL"
+      },
+      {
+        "name": "Schnittlauch",
+        "amount": "½ Bund"
+      },
+      {
+        "name": "Paprikapulver, Majoran, Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Kartoffeln schälen und in sehr kleine 1-cm-Würfel schneiden, mit 3 EL Gemüsebrühe in einer mikrowellengeeigneten Schüssel abgedeckt 6 Minuten bei 800 Watt in der Mikrowelle vorgaren.",
+      "Hähnchenschenkel und rote Paprika klein würfeln, mit Olivenöl, restlicher Gemüsebrühe, Paprikapulver, Majoran, Salz und Pfeffer zu den Kartoffeln geben.",
+      "Abgedeckt weitere 5 Minuten bei 800 Watt in der Mikrowelle garen, bis Kartoffeln und Fleisch zart sind.",
+      "Schmand cremig unterrühren, mit geschnittenem Schnittlauch bestreuen und heiß servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "high-protein"
+    ],
+    "allergens": [
+      "milch"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_10846",
+    "title": "Mikrowellen-Marokkanische Puten-Bulgur-Schale mit Kichererbsen, Feta und Mandeln",
+    "calories": 850,
+    "protein": 63,
+    "carbs": 58,
+    "fiber": 18,
+    "fat": 42,
+    "servingSizeGrams": 555,
+    "prepTimeMinutes": 11,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10846_p200_001_mw_marokkanisch_pute_bulgur_kichererbsen_feta.jpg",
+    "ingredients": [
+      {
+        "name": "Bulgur (gegart)",
+        "amount": "190 g"
+      },
+      {
+        "name": "Putenbrustfilet",
+        "amount": "155 g"
+      },
+      {
+        "name": "Kichererbsen (Dose)",
+        "amount": "110 g"
+      },
+      {
+        "name": "Feta",
+        "amount": "45 g"
+      },
+      {
+        "name": "Mandeln (gehobelt)",
+        "amount": "25 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1½ EL"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Petersilie",
+        "amount": "½ Bund"
+      },
+      {
+        "name": "Kreuzkümmel, Zimt, Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Putenbrustfilet klein würfeln und mit Olivenöl, Kreuzkümmel, Zimt, Salz und Pfeffer in einer mikrowellengeeigneten Schüssel abgedeckt 4 Minuten bei 800 Watt in der Mikrowelle garen.",
+      "Abgespülte Kichererbsen und gegarten Bulgur unterheben und abgedeckt 2 Minuten bei 800 Watt in der Mikrowelle erhitzen.",
+      "Mit Zitronensaft beträufeln, Feta darüberbröckeln und mit gehobelten Mandeln sowie Petersilie bestreut servieren."
+    ],
+    "dietTags": [
+      "high-protein",
+      "ballaststoffreich",
+      "low-gi"
+    ],
+    "allergens": [
+      "gluten",
+      "milch",
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_10847",
+    "title": "Mikrowellen-Teriyaki-Hähnchen-Reisnudeln mit Champignons, Babyspinat und Cashews",
+    "calories": 850,
+    "protein": 54,
+    "carbs": 82,
+    "fiber": 6,
+    "fat": 32,
+    "servingSizeGrams": 710,
+    "prepTimeMinutes": 12,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10847_p200_001_mw_teriyaki_haehnchen_reisnudeln_pilze_cashew.jpg",
+    "ingredients": [
+      {
+        "name": "Reisnudeln (trocken)",
+        "amount": "85 g"
+      },
+      {
+        "name": "Gemüsebrühe",
+        "amount": "250 ml"
+      },
+      {
+        "name": "Hähnchenbrustfilet",
+        "amount": "155 g"
+      },
+      {
+        "name": "Champignons",
+        "amount": "100 g"
+      },
+      {
+        "name": "Babyspinat",
+        "amount": "60 g"
+      },
+      {
+        "name": "Cashewkerne",
+        "amount": "30 g"
+      },
+      {
+        "name": "Sojasauce",
+        "amount": "2 EL"
+      },
+      {
+        "name": "Sesamöl",
+        "amount": "1½ EL"
+      },
+      {
+        "name": "Frühlingszwiebeln",
+        "amount": "25 g"
+      }
+    ],
+    "instructions": [
+      "Hähnchenbrustfilet fein würfeln, Champignons in Scheiben schneiden und beides mit Reisnudeln, Gemüsebrühe und Sojasauce in einer tiefen mikrowellengeeigneten Schüssel mischen.",
+      "Abgedeckt 6 Minuten bei 800 Watt in der Mikrowelle garen, nach 3 Minuten einmal umrühren.",
+      "Babyspinat und Sesamöl unter die heißen Nudeln ziehen und abgedeckt 1 Minute ruhen lassen, bis der Spinat zusammenfällt.",
+      "Mit grob gehackten Cashewkernen und Frühlingszwiebelringen bestreuen und sofort servieren."
+    ],
+    "dietTags": [
+      "laktosefrei",
+      "high-protein"
+    ],
+    "allergens": [
+      "gluten",
+      "schalenfruechte",
+      "soja",
+      "sesam"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_10848",
+    "title": "Mikrowellen-Süßkartoffel-Puten-Bowl mit Avocado, Feta und Pinienkernen",
+    "calories": 910,
+    "protein": 53,
+    "carbs": 55,
+    "fiber": 14,
+    "fat": 53,
+    "servingSizeGrams": 610,
+    "prepTimeMinutes": 13,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10848_p200_001_mw_suesskartoffel_pute_avocado_feta_pinien.jpg",
+    "ingredients": [
+      {
+        "name": "Süßkartoffel",
+        "amount": "250 g"
+      },
+      {
+        "name": "Wasser",
+        "amount": "30 ml"
+      },
+      {
+        "name": "Putenbrustfilet",
+        "amount": "160 g"
+      },
+      {
+        "name": "Avocado",
+        "amount": "85 g"
+      },
+      {
+        "name": "Feta",
+        "amount": "45 g"
+      },
+      {
+        "name": "Pinienkerne",
+        "amount": "20 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1½ EL"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Petersilie",
+        "amount": "½ Bund"
+      },
+      {
+        "name": "Paprikapulver, Kreuzkümmel, Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Süßkartoffel schälen, in kleine 1-cm-Würfel schneiden und mit 2 EL Wasser in einer mikrowellengeeigneten Schüssel abgedeckt 6 Minuten bei 800 Watt in der Mikrowelle weich garen.",
+      "Putenbrustfilet klein würfeln, mit Olivenöl, Paprikapulver, Kreuzkümmel, Salz und Pfeffer zu den Süßkartoffelwürfeln geben und abgedeckt 4 Minuten bei 800 Watt in der Mikrowelle garen.",
+      "Avocado würfeln, Feta zerbröckeln und beides mit Zitronensaft, Pinienkernen und Petersilie auf der warmen Bowl anrichten."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "high-protein",
+      "ballaststoffreich"
+    ],
+    "allergens": [
+      "milch",
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_10849",
+    "title": "Mikrowellen-Hähnchen-Polenta-Schale mit Champignons, Schmand und Walnüssen",
+    "calories": 835,
+    "protein": 51,
+    "carbs": 58,
+    "fiber": 6,
+    "fat": 43,
+    "servingSizeGrams": 665,
+    "prepTimeMinutes": 12,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10849_p200_001_mw_haehnchen_polenta_champignons_schmand.jpg",
+    "ingredients": [
+      {
+        "name": "Polenta (Instant)",
+        "amount": "70 g"
+      },
+      {
+        "name": "Gemüsebrühe",
+        "amount": "260 ml"
+      },
+      {
+        "name": "Hähnchenbrustfilet",
+        "amount": "155 g"
+      },
+      {
+        "name": "Champignons",
+        "amount": "110 g"
+      },
+      {
+        "name": "Schmand",
+        "amount": "55 g"
+      },
+      {
+        "name": "Walnüsse",
+        "amount": "25 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Petersilie",
+        "amount": "½ Bund"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Instant-Polenta mit Gemüsebrühe, Salz und Pfeffer in einer tiefen mikrowellengeeigneten Schüssel glatt rühren und abgedeckt 4 Minuten bei 800 Watt in der Mikrowelle garen.",
+      "Hähnchenbrustfilet fein würfeln, Champignons in Scheiben schneiden und beides mit Olivenöl, Salz und Pfeffer auf der Polenta verteilen.",
+      "Abgedeckt 4 Minuten bei 800 Watt in der Mikrowelle garen, bis das Hähnchen durchgegart ist.",
+      "Schmand unterziehen, mit grob gehackten Walnüssen und Petersilie bestreuen und heiß servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "high-protein"
+    ],
+    "allergens": [
+      "milch",
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_10850",
+    "title": "Mikrowellen-Chili-con-Carne-Reis-Bowl mit Kidneybohnen, Cheddar und Avocado",
+    "calories": 930,
+    "protein": 58,
+    "carbs": 78,
+    "fiber": 14,
+    "fat": 40,
+    "servingSizeGrams": 700,
+    "prepTimeMinutes": 12,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10850_p200_001_mw_chili_con_carne_reis_kidney_cheddar.jpg",
+    "ingredients": [
+      {
+        "name": "Rinderhackfleisch (mager)",
+        "amount": "150 g"
+      },
+      {
+        "name": "Basmatireis (gegart)",
+        "amount": "190 g"
+      },
+      {
+        "name": "Kidneybohnen (Dose)",
+        "amount": "120 g"
+      },
+      {
+        "name": "Passierte Tomaten",
+        "amount": "110 g"
+      },
+      {
+        "name": "Cheddar (gerieben)",
+        "amount": "35 g"
+      },
+      {
+        "name": "Avocado",
+        "amount": "65 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Frühlingszwiebeln",
+        "amount": "20 g"
+      },
+      {
+        "name": "Paprikapulver, Kreuzkümmel, Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Rinderhackfleisch mit Olivenöl, Paprikapulver, Kreuzkümmel, Salz und Pfeffer in einer mikrowellengeeigneten Schüssel zerkrümeln und abgedeckt 4 Minuten bei 800 Watt in der Mikrowelle garen.",
+      "Hackfleisch mit einer Gabel fein zerteilen, abgespülte Kidneybohnen, passierte Tomaten und gegarten Basmatireis unterrühren.",
+      "Cheddar darüberstreuen und abgedeckt 3 Minuten bei 800 Watt in der Mikrowelle erhitzen, bis der Käse schmilzt.",
+      "Mit gewürfelter Avocado und Frühlingszwiebeln toppen und heiß servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "high-protein",
+      "ballaststoffreich"
+    ],
+    "allergens": [
+      "milch"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_10851",
+    "title": "Mikrowellen-Bolognese-Vollkornpasta mit Zucchini, Oliven und Mozzarella",
+    "calories": 860,
+    "protein": 60,
+    "carbs": 71,
+    "fiber": 14,
+    "fat": 37,
+    "servingSizeGrams": 705,
+    "prepTimeMinutes": 11,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10851_p200_001_mw_bolognese_vollkornpasta_zucchini_oliven.jpg",
+    "ingredients": [
+      {
+        "name": "Vollkornnudeln (gegart)",
+        "amount": "220 g"
+      },
+      {
+        "name": "Rinderhackfleisch (mager)",
+        "amount": "145 g"
+      },
+      {
+        "name": "Zucchini",
+        "amount": "90 g"
+      },
+      {
+        "name": "Oliven (schwarz, entsteint)",
+        "amount": "35 g"
+      },
+      {
+        "name": "Passierte Tomaten",
+        "amount": "130 g"
+      },
+      {
+        "name": "Mozzarella",
+        "amount": "65 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1½ EL"
+      },
+      {
+        "name": "Basilikum",
+        "amount": "½ Bund"
+      },
+      {
+        "name": "Oregano, Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Zucchini klein würfeln und mit Rinderhackfleisch, Olivenöl, Oregano, Salz und Pfeffer in einer mikrowellengeeigneten Schüssel locker mischen und abgedeckt 4 Minuten bei 800 Watt in der Mikrowelle garen.",
+      "Hackfleisch fein zerteilen, halbierte Oliven, passierte Tomaten und gegarte Vollkornnudeln unterheben.",
+      "Mozzarella in Würfel schneiden, darauf verteilen und abgedeckt 3 Minuten bei 800 Watt in der Mikrowelle erhitzen, bis der Käse weich schmilzt.",
+      "Mit frischem Basilikum garnieren und heiß genießen."
+    ],
+    "dietTags": [
+      "high-protein",
+      "ballaststoffreich",
+      "low-gi"
+    ],
+    "allergens": [
+      "gluten",
+      "milch"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_10852",
+    "title": "Mikrowellen-Lammhack-Quinoa-Schale mit Zucchini, weißen Bohnen, Feta und Pinienkernen",
+    "calories": 900,
+    "protein": 54,
+    "carbs": 59,
+    "fiber": 13,
+    "fat": 49,
+    "servingSizeGrams": 625,
+    "prepTimeMinutes": 12,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10852_p200_001_mw_lammhack_quinoa_zucchini_bohnen_feta.jpg",
+    "ingredients": [
+      {
+        "name": "Lammhackfleisch",
+        "amount": "145 g"
+      },
+      {
+        "name": "Quinoa (gegart)",
+        "amount": "185 g"
+      },
+      {
+        "name": "Weiße Bohnen (Dose)",
+        "amount": "110 g"
+      },
+      {
+        "name": "Zucchini",
+        "amount": "105 g"
+      },
+      {
+        "name": "Feta",
+        "amount": "45 g"
+      },
+      {
+        "name": "Pinienkerne",
+        "amount": "20 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Petersilie",
+        "amount": "½ Bund"
+      },
+      {
+        "name": "Paprikapulver, Kreuzkümmel, Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Zucchini fein würfeln und mit Lammhackfleisch, Olivenöl, Paprikapulver, Kreuzkümmel, Salz und Pfeffer in einer mikrowellengeeigneten Schüssel mischen.",
+      "Abgedeckt 4 Minuten bei 800 Watt in der Mikrowelle garen, dann das Fleisch mit einer Gabel fein zerteilen.",
+      "Abgespülte weiße Bohnen und gegarte Quinoa unterrühren und abgedeckt 2 Minuten bei 800 Watt in der Mikrowelle erhitzen.",
+      "Feta darüberbröckeln, mit Pinienkernen und gehackter Petersilie bestreuen und heiß servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "high-protein",
+      "ballaststoffreich",
+      "low-gi"
+    ],
+    "allergens": [
+      "milch",
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_10853",
+    "title": "Mikrowellen-Rindfleisch-Champignon-Gnocchi mit Schmand und Schnittlauch",
+    "calories": 840,
+    "protein": 44,
+    "carbs": 75,
+    "fiber": 6,
+    "fat": 38,
+    "servingSizeGrams": 605,
+    "prepTimeMinutes": 12,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10853_p200_001_mw_rind_champignon_gnocchi_schmand.jpg",
+    "ingredients": [
+      {
+        "name": "Gnocchi (Kühlregal)",
+        "amount": "225 g"
+      },
+      {
+        "name": "Rindfleisch (mager, fein gewürfelt)",
+        "amount": "145 g"
+      },
+      {
+        "name": "Champignons",
+        "amount": "110 g"
+      },
+      {
+        "name": "Schmand",
+        "amount": "65 g"
+      },
+      {
+        "name": "Gemüsebrühe",
+        "amount": "95 ml"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1½ EL"
+      },
+      {
+        "name": "Schnittlauch",
+        "amount": "½ Bund"
+      },
+      {
+        "name": "Thymian, Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Champignons in dünne Scheiben schneiden und mit dem fein gewürfelten Rindfleisch, Gnocchi, Gemüsebrühe, Olivenöl, Thymian, Salz und Pfeffer in einer mikrowellengeeigneten Schüssel mischen.",
+      "Abgedeckt 6 Minuten bei 800 Watt in der Mikrowelle garen, nach 3 Minuten einmal umrühren.",
+      "Schmand cremig unterrühren, mit geschnittenem Schnittlauch bestreuen und heiß servieren."
+    ],
+    "dietTags": [
+      "high-protein"
+    ],
+    "allergens": [
+      "gluten",
+      "milch",
+      "sulfite"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_10854",
+    "title": "Mikrowellen-Käse-Kartoffel-Gratin-Schale mit Erbsen, Ei und Emmentaler",
+    "calories": 855,
+    "protein": 42,
+    "carbs": 54,
+    "fiber": 11,
+    "fat": 51,
+    "servingSizeGrams": 635,
+    "prepTimeMinutes": 14,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10854_p200_001_mw_kaese_kartoffel_erbsen_ei_emmentaler.jpg",
+    "ingredients": [
+      {
+        "name": "Kartoffeln",
+        "amount": "280 g"
+      },
+      {
+        "name": "Wasser",
+        "amount": "30 ml"
+      },
+      {
+        "name": "Erbsen (TK)",
+        "amount": "100 g"
+      },
+      {
+        "name": "Eier",
+        "amount": "2 Stück (Größe M)"
+      },
+      {
+        "name": "Emmentaler (gerieben)",
+        "amount": "55 g"
+      },
+      {
+        "name": "Schmand",
+        "amount": "55 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Schnittlauch",
+        "amount": "½ Bund"
+      },
+      {
+        "name": "Muskat, Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Kartoffeln schälen, in kleine 1-cm-Würfel schneiden und mit 2 EL Wasser in einer mikrowellengeeigneten Schüssel abgedeckt 6 Minuten bei 800 Watt in der Mikrowelle weich garen.",
+      "Erbsen, Schmand, Olivenöl, Muskat, Salz und Pfeffer unter die heißen Kartoffeln mischen und die Eier verquirlt unterheben.",
+      "Geriebenen Emmentaler darüberstreuen und abgedeckt 4 Minuten bei 600 Watt in der Mikrowelle stocken und schmelzen lassen.",
+      "Mit frischem Schnittlauch bestreuen und warm genießen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "glutenfrei",
+      "high-protein",
+      "ballaststoffreich"
+    ],
+    "allergens": [
+      "milch",
+      "ei"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_10855",
+    "title": "Mikrowellen-Spinat-Ricotta-Gnocchi mit Mascarpone, Kirschtomaten und Walnüssen",
+    "calories": 875,
+    "protein": 27,
+    "carbs": 87,
+    "fiber": 9,
+    "fat": 45,
+    "servingSizeGrams": 660,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10855_p200_001_mw_spinat_ricotta_gnocchi_mascarpone_walnuss.jpg",
+    "ingredients": [
+      {
+        "name": "Gnocchi (Kühlregal)",
+        "amount": "240 g"
+      },
+      {
+        "name": "Babyspinat",
+        "amount": "95 g"
+      },
+      {
+        "name": "Ricotta",
+        "amount": "75 g"
+      },
+      {
+        "name": "Mascarpone",
+        "amount": "45 g"
+      },
+      {
+        "name": "Kirschtomaten",
+        "amount": "100 g"
+      },
+      {
+        "name": "Walnüsse",
+        "amount": "25 g"
+      },
+      {
+        "name": "Gemüsebrühe",
+        "amount": "80 ml"
+      },
+      {
+        "name": "Basilikum",
+        "amount": "½ Bund"
+      },
+      {
+        "name": "Muskat, Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Gnocchi, halbierte Kirschtomaten, Gemüsebrühe, Muskat, Salz und Pfeffer in einer mikrowellengeeigneten Schüssel mischen und abgedeckt 4 Minuten bei 800 Watt in der Mikrowelle garen.",
+      "Babyspinat, Ricotta und Mascarpone unter die heißen Gnocchi ziehen und abgedeckt 2 Minuten bei 600 Watt in der Mikrowelle cremig erhitzen.",
+      "Mit grob gehackten Walnüssen und frischem Basilikum toppen und sofort servieren."
+    ],
+    "dietTags": [
+      "vegetarisch"
+    ],
+    "allergens": [
+      "gluten",
+      "milch",
+      "schalenfruechte",
+      "sulfite"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_10856",
+    "title": "Mikrowellen-Ziegenkäse-Polenta-Schale mit Kirschtomaten, Babyspinat und Walnüssen",
+    "calories": 865,
+    "protein": 29,
+    "carbs": 68,
+    "fiber": 7,
+    "fat": 52,
+    "servingSizeGrams": 685,
+    "prepTimeMinutes": 11,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10856_p200_001_mw_ziegenkaese_polenta_tomaten_walnuesse.jpg",
+    "ingredients": [
+      {
+        "name": "Polenta (Instant)",
+        "amount": "80 g"
+      },
+      {
+        "name": "Gemüsebrühe",
+        "amount": "300 ml"
+      },
+      {
+        "name": "Ziegenkäse (Weichkäse)",
+        "amount": "75 g"
+      },
+      {
+        "name": "Kirschtomaten",
+        "amount": "110 g"
+      },
+      {
+        "name": "Babyspinat",
+        "amount": "75 g"
+      },
+      {
+        "name": "Walnüsse",
+        "amount": "30 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1½ EL"
+      },
+      {
+        "name": "Basilikum",
+        "amount": "½ Bund"
+      },
+      {
+        "name": "Thymian, Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Instant-Polenta mit Gemüsebrühe, Olivenöl, Thymian, Salz und Pfeffer in einer tiefen mikrowellengeeigneten Schüssel glatt rühren und abgedeckt 4 Minuten bei 800 Watt in der Mikrowelle garen.",
+      "Halbierte Kirschtomaten und Babyspinat unter die heiße Polenta heben, weichen Ziegenkäse in Stückchen daraufsetzen.",
+      "Abgedeckt 2 Minuten bei 600 Watt in der Mikrowelle erwärmen, bis der Käse weich anschmilzt, und mit grob gehackten Walnüssen sowie frischem Basilikum servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "glutenfrei"
+    ],
+    "allergens": [
+      "milch",
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_10857",
+    "title": "Mikrowellen-Pesto-Mozzarella-Vollkornpasta mit weißen Bohnen und Pinienkernen",
+    "calories": 905,
+    "protein": 40,
+    "carbs": 86,
+    "fiber": 20,
+    "fat": 44,
+    "servingSizeGrams": 575,
+    "prepTimeMinutes": 9,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10857_p200_001_mw_pesto_mozzarella_pasta_weissebohnen.jpg",
+    "ingredients": [
+      {
+        "name": "Vollkornnudeln (gegart)",
+        "amount": "220 g"
+      },
+      {
+        "name": "Weiße Bohnen (Dose)",
+        "amount": "130 g"
+      },
+      {
+        "name": "Grünes Pesto",
+        "amount": "45 g"
+      },
+      {
+        "name": "Mozzarella",
+        "amount": "65 g"
+      },
+      {
+        "name": "Kirschtomaten",
+        "amount": "90 g"
+      },
+      {
+        "name": "Pinienkerne",
+        "amount": "20 g"
+      },
+      {
+        "name": "Basilikum",
+        "amount": "½ Bund"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Weiße Bohnen abspülen, Kirschtomaten halbieren und beides mit den gegarten Vollkornnudeln, grünem Pesto, Salz und Pfeffer in einer mikrowellengeeigneten Schüssel mischen.",
+      "Mozzarella in kleine Würfel schneiden, darauf verteilen und abgedeckt 3 Minuten bei 800 Watt in der Mikrowelle erhitzen, bis der Käse weich schmilzt.",
+      "Mit Pinienkernen und frischem Basilikum toppen und sofort servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "high-protein",
+      "ballaststoffreich",
+      "low-gi"
+    ],
+    "allergens": [
+      "gluten",
+      "milch",
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_10858",
+    "title": "Mikrowellen-Feta-Tomaten-Quinoa-Bowl mit Ei, Avocado und Kürbiskernen",
+    "calories": 950,
+    "protein": 40,
+    "carbs": 50,
+    "fiber": 14,
+    "fat": 64,
+    "servingSizeGrams": 600,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10858_p200_001_mw_feta_tomaten_quinoa_ei_avocado.jpg",
+    "ingredients": [
+      {
+        "name": "Quinoa (gegart)",
+        "amount": "200 g"
+      },
+      {
+        "name": "Kirschtomaten",
+        "amount": "110 g"
+      },
+      {
+        "name": "Feta",
+        "amount": "65 g"
+      },
+      {
+        "name": "Eier",
+        "amount": "2 Stück (Größe M)"
+      },
+      {
+        "name": "Avocado",
+        "amount": "75 g"
+      },
+      {
+        "name": "Kürbiskerne",
+        "amount": "20 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1½ EL"
+      },
+      {
+        "name": "Petersilie",
+        "amount": "½ Bund"
+      },
+      {
+        "name": "Oregano, Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Gegarte Quinoa mit halbierten Kirschtomaten, zerbröckeltem Feta, Olivenöl, Oregano, Salz und Pfeffer in einer mikrowellengeeigneten Schüssel mischen und abgedeckt 3 Minuten bei 800 Watt in der Mikrowelle erhitzen.",
+      "Die Eier verquirlen, unter die heiße Quinoa-Mischung heben und abgedeckt 3 Minuten bei 600 Watt in der Mikrowelle stocken lassen.",
+      "Avocado würfeln und mit Kürbiskernen sowie gehackter Petersilie über die Bowl geben."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "glutenfrei",
+      "high-protein",
+      "ballaststoffreich",
+      "low-gi"
+    ],
+    "allergens": [
+      "milch",
+      "ei"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_10859",
+    "title": "Mikrowellen-Mexikanische Rinderhack-Mais-Quinoa-Bowl mit Schmand und Cheddar",
+    "calories": 945,
+    "protein": 51,
+    "carbs": 61,
+    "fiber": 10,
+    "fat": 55,
+    "servingSizeGrams": 640,
+    "prepTimeMinutes": 12,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10859_p200_001_mw_mexikanisch_rinderhack_mais_quinoa_schmand.jpg",
+    "ingredients": [
+      {
+        "name": "Rinderhackfleisch (15 % Fett)",
+        "amount": "150 g"
+      },
+      {
+        "name": "Quinoa (gegart)",
+        "amount": "185 g"
+      },
+      {
+        "name": "Mais (Dose)",
+        "amount": "90 g"
+      },
+      {
+        "name": "Paprika (rot)",
+        "amount": "95 g"
+      },
+      {
+        "name": "Schmand",
+        "amount": "55 g"
+      },
+      {
+        "name": "Cheddar (gerieben)",
+        "amount": "40 g"
+      },
+      {
+        "name": "Frühlingszwiebeln",
+        "amount": "25 g"
+      },
+      {
+        "name": "Paprikapulver, Kreuzkümmel, Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Paprika fein würfeln und mit dem Rinderhackfleisch, Paprikapulver, Kreuzkümmel, Salz und Pfeffer in einer mikrowellengeeigneten Schüssel locker mischen.",
+      "Abgedeckt 4 Minuten bei 800 Watt in der Mikrowelle garen, dann das Hackfleisch mit einer Gabel fein zerteilen.",
+      "Gegarte Quinoa und abgetropften Mais unterheben, Cheddar darüberstreuen und abgedeckt 3 Minuten bei 800 Watt in der Mikrowelle erhitzen.",
+      "Einen Klecks Schmand daraufsetzen, mit Frühlingszwiebeln bestreuen und heiß servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "high-protein",
+      "ballaststoffreich",
+      "low-gi"
+    ],
+    "allergens": [
+      "milch"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_10860",
+    "title": "Mikrowellen-Erdnuss-Tofu-Udon-Bowl mit Paprika, Zucchini und Koriander",
+    "calories": 1045,
+    "protein": 54,
+    "carbs": 126,
+    "fiber": 13,
+    "fat": 36,
+    "servingSizeGrams": 870,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10860_p200_001_mw_vg_erdnuss_tofu_udon_paprika_zucchini.jpg",
+    "ingredients": [
+      {
+        "name": "Udon-Nudeln (vorgegart)",
+        "amount": "200 g"
+      },
+      {
+        "name": "Gemüsebrühe",
+        "amount": "100 ml"
+      },
+      {
+        "name": "Naturtofu",
+        "amount": "170 g"
+      },
+      {
+        "name": "Paprika (rot)",
+        "amount": "95 g"
+      },
+      {
+        "name": "Zucchini",
+        "amount": "95 g"
+      },
+      {
+        "name": "Erdnussbutter",
+        "amount": "40 g"
+      },
+      {
+        "name": "Sojasauce",
+        "amount": "1½ EL"
+      },
+      {
+        "name": "Limettensaft",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Koriander",
+        "amount": "½ Bund"
+      }
+    ],
+    "instructions": [
+      "Naturtofu würfeln, Paprika in Streifen und Zucchini in dünne Halbmonde schneiden und mit den vorgegarten Udon-Nudeln und Gemüsebrühe in einer mikrowellengeeigneten Schüssel mischen.",
+      "Abgedeckt 4 Minuten bei 800 Watt in der Mikrowelle garen.",
+      "Erdnussbutter, Sojasauce und Limettensaft glatt einrühren und abgedeckt weitere 1 Minute bei 800 Watt in der Mikrowelle erhitzen.",
+      "Mit frischem Koriander toppen und dampfend heiß servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "laktosefrei",
+      "high-protein",
+      "ballaststoffreich"
+    ],
+    "allergens": [
+      "gluten",
+      "soja",
+      "erdnuss"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_10861",
+    "title": "Mikrowellen-Tempeh-Kokos-Curry-Bowl mit Vollkornreis, Pak Choi und Cashews",
+    "calories": 880,
+    "protein": 41,
+    "carbs": 77,
+    "fiber": 11,
+    "fat": 48,
+    "servingSizeGrams": 635,
+    "prepTimeMinutes": 11,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10861_p200_001_mw_vg_tempeh_kokos_curry_vollkornreis.jpg",
+    "ingredients": [
+      {
+        "name": "Tempeh",
+        "amount": "150 g"
+      },
+      {
+        "name": "Vollkornreis (gegart)",
+        "amount": "200 g"
+      },
+      {
+        "name": "Pak Choi",
+        "amount": "110 g"
+      },
+      {
+        "name": "Kokosmilch (vollfett)",
+        "amount": "125 g"
+      },
+      {
+        "name": "Cashewkerne",
+        "amount": "25 g"
+      },
+      {
+        "name": "Sesamöl",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Limettensaft",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Koriander",
+        "amount": "½ Bund"
+      },
+      {
+        "name": "Currypulver, Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Tempeh in kleine Scheiben und Pak Choi in Streifen schneiden, mit Kokosmilch, Currypulver, Salz und Pfeffer in einer mikrowellengeeigneten Schüssel mischen.",
+      "Abgedeckt 4 Minuten bei 800 Watt in der Mikrowelle garen, dann den gegarten Vollkornreis unterheben.",
+      "Nochmals abgedeckt 2 Minuten bei 800 Watt in der Mikrowelle erhitzen.",
+      "Mit Sesamöl, Limettensaft, grob gehackten Cashewkernen und frischem Koriander anrichten."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "ballaststoffreich"
+    ],
+    "allergens": [
+      "schalenfruechte",
+      "soja",
+      "sesam"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_10862",
+    "title": "Mikrowellen-Süßkartoffel-Weiße-Bohnen-Bowl mit Pak Choi, Tahini und Walnüssen",
+    "calories": 910,
+    "protein": 28,
+    "carbs": 83,
+    "fiber": 24,
+    "fat": 52,
+    "servingSizeGrams": 680,
+    "prepTimeMinutes": 13,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10862_p200_001_mw_vg_suesskartoffel_weissebohnen_pakchoi_tahini.jpg",
+    "ingredients": [
+      {
+        "name": "Süßkartoffel",
+        "amount": "255 g"
+      },
+      {
+        "name": "Wasser",
+        "amount": "60 ml"
+      },
+      {
+        "name": "Weiße Bohnen (Dose)",
+        "amount": "180 g"
+      },
+      {
+        "name": "Pak Choi",
+        "amount": "100 g"
+      },
+      {
+        "name": "Tahini",
+        "amount": "35 g"
+      },
+      {
+        "name": "Walnüsse",
+        "amount": "25 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1½ EL"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "1½ EL"
+      },
+      {
+        "name": "Petersilie",
+        "amount": "½ Bund"
+      },
+      {
+        "name": "Paprikapulver, Kreuzkümmel, Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Süßkartoffel schälen, in 1-cm-Würfel schneiden und mit 2 EL Wasser in einer mikrowellengeeigneten Schüssel abgedeckt 6 Minuten bei 800 Watt in der Mikrowelle weich garen.",
+      "Pak Choi in Streifen schneiden und mit abgespülten weißen Bohnen, Olivenöl, Paprikapulver, Kreuzkümmel, Salz und Pfeffer unterheben, dann abgedeckt 3 Minuten bei 800 Watt in der Mikrowelle garen.",
+      "Tahini mit Zitronensaft und dem restlichen warmen Wasser glatt rühren, über die Bowl träufeln und mit grob gehackten Walnüssen sowie Petersilie bestreuen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "glutenfrei",
+      "laktosefrei",
+      "ballaststoffreich",
+      "mediterran"
+    ],
+    "allergens": [
+      "schalenfruechte",
+      "sesam"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_10863",
+    "title": "Mikrowellen-Räuchertofu-Polenta-Schale mit Brokkoli, Kirschtomaten und Kürbiskernen",
+    "calories": 960,
+    "protein": 54,
+    "carbs": 75,
+    "fiber": 13,
+    "fat": 47,
+    "servingSizeGrams": 785,
+    "prepTimeMinutes": 12,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10863_p200_001_mw_vg_raeuchertofu_polenta_brokkoli_kuerbiskerne.jpg",
+    "ingredients": [
+      {
+        "name": "Polenta (Instant)",
+        "amount": "80 g"
+      },
+      {
+        "name": "Gemüsebrühe",
+        "amount": "300 ml"
+      },
+      {
+        "name": "Räuchertofu",
+        "amount": "155 g"
+      },
+      {
+        "name": "Brokkoli",
+        "amount": "100 g"
+      },
+      {
+        "name": "Kirschtomaten",
+        "amount": "90 g"
+      },
+      {
+        "name": "Kürbiskerne",
+        "amount": "30 g"
+      },
+      {
+        "name": "Hefeflocken",
+        "amount": "15 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1½ EL"
+      },
+      {
+        "name": "Schnittlauch",
+        "amount": "½ Bund"
+      },
+      {
+        "name": "Thymian, Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Räuchertofu klein würfeln, Brokkoli in feine Röschen teilen und Kirschtomaten halbieren; alles mit Olivenöl, Thymian, Salz und Pfeffer in einer mikrowellengeeigneten Schüssel abgedeckt 4 Minuten bei 800 Watt in der Mikrowelle vorgaren.",
+      "Instant-Polenta, Gemüsebrühe und Hefeflocken direkt einrühren und abgedeckt 4 Minuten bei 800 Watt in der Mikrowelle cremig garen.",
+      "Mit Kürbiskernen und frischem Schnittlauch toppen und heiß servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "ballaststoffreich"
+    ],
+    "allergens": [
+      "soja"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_10864",
+    "title": "Mikrowellen-Schwarze-Bohnen-Reis-Bowl mit Avocado, Kirschtomaten und Kürbiskernen",
+    "calories": 840,
+    "protein": 26,
+    "carbs": 80,
+    "fiber": 25,
+    "fat": 44,
+    "servingSizeGrams": 625,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10864_p200_001_mw_vg_schwarzebohnen_reis_avocado_kuerbiskerne.jpg",
+    "ingredients": [
+      {
+        "name": "Vollkornreis (gegart)",
+        "amount": "200 g"
+      },
+      {
+        "name": "Schwarze Bohnen (Dose)",
+        "amount": "170 g"
+      },
+      {
+        "name": "Kirschtomaten",
+        "amount": "100 g"
+      },
+      {
+        "name": "Avocado",
+        "amount": "95 g"
+      },
+      {
+        "name": "Kürbiskerne",
+        "amount": "25 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1½ EL"
+      },
+      {
+        "name": "Limettensaft",
+        "amount": "1½ EL"
+      },
+      {
+        "name": "Koriander",
+        "amount": "½ Bund"
+      },
+      {
+        "name": "Paprikapulver, Kreuzkümmel, Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Abgespülte schwarze Bohnen, halbierte Kirschtomaten und gegarten Vollkornreis mit Olivenöl, Paprikapulver, Kreuzkümmel, Salz und Pfeffer in einer mikrowellengeeigneten Schüssel mischen.",
+      "Abgedeckt 4 Minuten bei 800 Watt in der Mikrowelle erhitzen, nach der Hälfte einmal umrühren.",
+      "Avocado würfeln, mit Limettensaft, Kürbiskernen und frischem Koriander auf der warmen Bowl verteilen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "glutenfrei",
+      "laktosefrei",
+      "ballaststoffreich",
+      "mediterran"
+    ],
+    "allergens": [],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_10865",
+    "title": "Mikrowellen-Linsen-Bolognese-Vollkornpasta mit Walnüssen und Hefeflocken",
+    "calories": 945,
+    "protein": 41,
+    "carbs": 94,
+    "fiber": 26,
+    "fat": 43,
+    "servingSizeGrams": 600,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10865_p200_001_mw_vg_linsen_bolognese_pasta_walnuesse.jpg",
+    "ingredients": [
+      {
+        "name": "Vollkornnudeln (gegart)",
+        "amount": "220 g"
+      },
+      {
+        "name": "Linsen (gegart)",
+        "amount": "170 g"
+      },
+      {
+        "name": "Passierte Tomaten",
+        "amount": "140 g"
+      },
+      {
+        "name": "Walnüsse",
+        "amount": "35 g"
+      },
+      {
+        "name": "Hefeflocken",
+        "amount": "15 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1½ EL"
+      },
+      {
+        "name": "Basilikum",
+        "amount": "½ Bund"
+      },
+      {
+        "name": "Oregano, Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Walnüsse fein hacken und mit gegarten Linsen, passierten Tomaten, Olivenöl, Hefeflocken, Oregano, Salz und Pfeffer in einer mikrowellengeeigneten Schüssel mischen.",
+      "Gegarte Vollkornnudeln unterheben und abgedeckt 4 Minuten bei 800 Watt in der Mikrowelle erhitzen, nach 2 Minuten einmal umrühren.",
+      "Mit frischem Basilikum garnieren und heiß genießen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "laktosefrei",
+      "high-protein",
+      "ballaststoffreich",
+      "mediterran",
+      "low-gi"
+    ],
+    "allergens": [
+      "gluten",
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_10866",
+    "title": "Mikrowellen-Edamame-Mandelmus-Reis-Bowl mit Zucchini, Sesam und Sojasauce",
+    "calories": 900,
+    "protein": 38,
+    "carbs": 74,
+    "fiber": 16,
+    "fat": 49,
+    "servingSizeGrams": 630,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10866_p200_001_mw_vg_edamame_mandelmus_reis_zucchini.jpg",
+    "ingredients": [
+      {
+        "name": "Basmatireis (gegart)",
+        "amount": "200 g"
+      },
+      {
+        "name": "Wasser",
+        "amount": "60 ml"
+      },
+      {
+        "name": "Edamame (geschält, TK)",
+        "amount": "150 g"
+      },
+      {
+        "name": "Zucchini",
+        "amount": "110 g"
+      },
+      {
+        "name": "Mandelmus",
+        "amount": "40 g"
+      },
+      {
+        "name": "Sojasauce",
+        "amount": "1½ EL"
+      },
+      {
+        "name": "Sesamöl",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Limettensaft",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Sesam",
+        "amount": "15 g"
+      },
+      {
+        "name": "Frühlingszwiebeln",
+        "amount": "25 g"
+      }
+    ],
+    "instructions": [
+      "Zucchini in dünne Halbmonde schneiden und mit Edamame und 2 EL Wasser in einer mikrowellengeeigneten Schüssel abgedeckt 4 Minuten bei 800 Watt in der Mikrowelle garen.",
+      "Mandelmus mit Sojasauce, Sesamöl, Limettensaft und 2 EL warmem Wasser glatt rühren.",
+      "Gegarten Basmatireis und Mandelmus-Sauce unter das Gemüse mischen und abgedeckt 2 Minuten bei 800 Watt in der Mikrowelle erhitzen.",
+      "Mit Sesam und Frühlingszwiebeln bestreuen und sofort servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "laktosefrei",
+      "high-protein",
+      "ballaststoffreich"
+    ],
+    "allergens": [
+      "gluten",
+      "schalenfruechte",
+      "soja",
+      "sesam"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_10867",
+    "title": "Mikrowellen-Weiße-Bohnen-Seidentofu-Pasta mit Kirschtomaten und Pinienkernen",
+    "calories": 935,
+    "protein": 41,
+    "carbs": 90,
+    "fiber": 24,
+    "fat": 45,
+    "servingSizeGrams": 640,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10867_p200_001_mw_vg_weissebohnen_seidentofu_pasta_pinien.jpg",
+    "ingredients": [
+      {
+        "name": "Vollkornnudeln (gegart)",
+        "amount": "215 g"
+      },
+      {
+        "name": "Weiße Bohnen (Dose)",
+        "amount": "150 g"
+      },
+      {
+        "name": "Seidentofu",
+        "amount": "110 g"
+      },
+      {
+        "name": "Kirschtomaten",
+        "amount": "100 g"
+      },
+      {
+        "name": "Pinienkerne",
+        "amount": "25 g"
+      },
+      {
+        "name": "Hefeflocken",
+        "amount": "15 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "2 EL"
+      },
+      {
+        "name": "Basilikum",
+        "amount": "½ Bund"
+      },
+      {
+        "name": "Oregano, Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Seidentofu mit Olivenöl, Hefeflocken, Oregano, Salz und Pfeffer in einer mikrowellengeeigneten Schüssel mit einer Gabel cremig rühren.",
+      "Abgespülte weiße Bohnen, halbierte Kirschtomaten und gegarte Vollkornnudeln unterheben.",
+      "Abgedeckt 4 Minuten bei 800 Watt in der Mikrowelle erhitzen, nach der Hälfte einmal umrühren.",
+      "Mit Pinienkernen und frischem Basilikum toppen und heiß servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "laktosefrei",
+      "high-protein",
+      "ballaststoffreich",
+      "mediterran",
+      "low-gi"
+    ],
+    "allergens": [
+      "gluten",
+      "schalenfruechte",
+      "soja"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_10868",
+    "title": "Mikrowellen-Kichererbsen-Kokos-Bulgur-Bowl mit Paprika, Spinat und Cashews",
+    "calories": 745,
+    "protein": 26,
+    "carbs": 84,
+    "fiber": 24,
+    "fat": 34,
+    "servingSizeGrams": 715,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10868_p200_001_mw_vg_kichererbsen_kokos_bulgur_paprika.jpg",
+    "ingredients": [
+      {
+        "name": "Bulgur (gegart)",
+        "amount": "200 g"
+      },
+      {
+        "name": "Kichererbsen (Dose)",
+        "amount": "170 g"
+      },
+      {
+        "name": "Paprika (rot)",
+        "amount": "100 g"
+      },
+      {
+        "name": "Babyspinat",
+        "amount": "70 g"
+      },
+      {
+        "name": "Kokosmilch (vollfett)",
+        "amount": "130 g"
+      },
+      {
+        "name": "Cashewkerne",
+        "amount": "25 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Limettensaft",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Currypulver, Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Paprika fein würfeln und mit abgespülten Kichererbsen, Kokosmilch, Olivenöl, Currypulver, Salz und Pfeffer in einer mikrowellengeeigneten Schüssel mischen.",
+      "Gegarten Bulgur unterheben und abgedeckt 4 Minuten bei 800 Watt in der Mikrowelle erhitzen.",
+      "Babyspinat unter die heiße Bowl ziehen, bis er zusammenfällt, mit Limettensaft abschmecken und mit grob gehackten Cashewkernen servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "laktosefrei",
+      "ballaststoffreich"
+    ],
+    "allergens": [
+      "gluten",
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_10869",
+    "title": "Mikrowellen-Tofu-Avocado-Vollkornreis-Bowl mit Tahini, Brokkoli und Kürbiskernen",
+    "calories": 925,
+    "protein": 45,
+    "carbs": 66,
+    "fiber": 18,
+    "fat": 52,
+    "servingSizeGrams": 690,
+    "prepTimeMinutes": 11,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10869_p200_001_mw_vg_tofu_avocado_vollkornreis_tahini.jpg",
+    "ingredients": [
+      {
+        "name": "Vollkornreis (gegart)",
+        "amount": "200 g"
+      },
+      {
+        "name": "Wasser",
+        "amount": "60 ml"
+      },
+      {
+        "name": "Naturtofu",
+        "amount": "170 g"
+      },
+      {
+        "name": "Brokkoli",
+        "amount": "110 g"
+      },
+      {
+        "name": "Avocado",
+        "amount": "80 g"
+      },
+      {
+        "name": "Tahini",
+        "amount": "30 g"
+      },
+      {
+        "name": "Kürbiskerne",
+        "amount": "20 g"
+      },
+      {
+        "name": "Sojasauce",
+        "amount": "1½ EL"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Naturtofu in Würfel schneiden, Brokkoli in kleine Röschen teilen und beides mit Sojasauce und 2 EL Wasser in einer mikrowellengeeigneten Schüssel abgedeckt 4 Minuten bei 800 Watt in der Mikrowelle garen.",
+      "Gegarten Vollkornreis unterheben und abgedeckt 2 Minuten bei 800 Watt in der Mikrowelle erhitzen.",
+      "Tahini mit Zitronensaft und 2 EL warmem Wasser glatt rühren, über die Bowl träufeln und mit gewürfelter Avocado sowie Kürbiskernen anrichten."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "laktosefrei",
+      "high-protein",
+      "ballaststoffreich"
+    ],
+    "allergens": [
+      "gluten",
+      "soja",
+      "sesam"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_10870",
+    "title": "Herzhafter Mikrowellen-Polenta-Becher mit Ei, Brokkoli, Paprika und Ziegenkäse",
+    "calories": 345,
+    "protein": 18,
+    "carbs": 40,
+    "fiber": 4,
+    "fat": 11,
+    "servingSizeGrams": 410,
+    "prepTimeMinutes": 8,
+    "suitableMealTypes": [
+      "breakfast"
+    ],
+    "timeOfDay": [
+      "morning"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10870_p200_001_mw_bf_polenta_becher_ei_brokkoli_ziegenkaese.jpg",
+    "ingredients": [
+      {
+        "name": "Polenta (Instant)",
+        "amount": "45 g"
+      },
+      {
+        "name": "Gemüsebrühe",
+        "amount": "180 ml"
+      },
+      {
+        "name": "Eier",
+        "amount": "1 Stück (Größe M)"
+      },
+      {
+        "name": "Brokkoli",
+        "amount": "55 g"
+      },
+      {
+        "name": "Paprika (rot)",
+        "amount": "45 g"
+      },
+      {
+        "name": "Ziegenkäse (Weichkäse)",
+        "amount": "25 g"
+      },
+      {
+        "name": "Schnittlauch",
+        "amount": "½ Bund"
+      },
+      {
+        "name": "Thymian, Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Brokkoli sehr fein hacken, Paprika klein würfeln und beides mit Instant-Polenta, Gemüsebrühe, Thymian, Salz und Pfeffer in einer großen mikrowellengeeigneten Tasse glatt rühren.",
+      "Abgedeckt 3 Minuten bei 800 Watt in der Mikrowelle garen, eine Mulde eindrücken, das Ei hineinschlagen und das Eigelb leicht anstechen.",
+      "Weichen Ziegenkäse in Flöckchen darum verteilen und abgedeckt 2 Minuten bei 600 Watt in der Mikrowelle garen, bis das Eiweiß fest ist.",
+      "Mit frischem Schnittlauch bestreuen und löffelwarm genießen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "glutenfrei",
+      "kalorienarm",
+      "quick-win"
+    ],
+    "allergens": [
+      "milch",
+      "ei"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_10871",
+    "title": "Würzige Mikrowellen-Shakshuka-Tasse mit weißen Bohnen, Spinat, Feta und Ei",
+    "calories": 400,
+    "protein": 27,
+    "carbs": 18,
+    "fiber": 7,
+    "fat": 23,
+    "servingSizeGrams": 420,
+    "prepTimeMinutes": 8,
+    "suitableMealTypes": [
+      "breakfast"
+    ],
+    "timeOfDay": [
+      "morning"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10871_p200_001_mw_bf_shakshuka_weissebohnen_spinat_feta.jpg",
+    "ingredients": [
+      {
+        "name": "Passierte Tomaten",
+        "amount": "140 g"
+      },
+      {
+        "name": "Weiße Bohnen (Dose)",
+        "amount": "80 g"
+      },
+      {
+        "name": "Babyspinat",
+        "amount": "50 g"
+      },
+      {
+        "name": "Feta",
+        "amount": "30 g"
+      },
+      {
+        "name": "Eier",
+        "amount": "2 Stück (Größe M)"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Petersilie",
+        "amount": "½ Bund"
+      },
+      {
+        "name": "Paprikapulver, Kreuzkümmel, Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Abgespülte weiße Bohnen mit passierten Tomaten, Olivenöl, Paprikapulver, Kreuzkümmel, Salz und Pfeffer in einer tiefen mikrowellengeeigneten Tasse mischen und abgedeckt 3 Minuten bei 800 Watt in der Mikrowelle erhitzen.",
+      "Babyspinat unterrühren, zerbröckelten Feta daraufstreuen und die Eier vorsichtig auf die heiße Sauce schlagen; beide Eigelbe leicht anstechen.",
+      "Abgedeckt 2 Minuten bei 600 Watt in der Mikrowelle stocken lassen, mit frischer Petersilie bestreuen und warm löffeln."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "glutenfrei",
+      "low-carb",
+      "low-gi",
+      "quick-win"
+    ],
+    "allergens": [
+      "milch",
+      "ei"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_10872",
+    "title": "Herzhafte Mikrowellen-Bulgur-Frühstücksbowl mit Rührei, Avocado, Radieschen und Feta",
+    "calories": 425,
+    "protein": 23,
+    "carbs": 27,
+    "fiber": 10,
+    "fat": 24,
+    "servingSizeGrams": 370,
+    "prepTimeMinutes": 7,
+    "suitableMealTypes": [
+      "breakfast"
+    ],
+    "timeOfDay": [
+      "morning"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10872_p200_001_mw_bf_bulgur_ruehrei_avocado_radieschen_feta.jpg",
+    "ingredients": [
+      {
+        "name": "Bulgur (gegart)",
+        "amount": "125 g"
+      },
+      {
+        "name": "Eier",
+        "amount": "2 Stück (Größe M)"
+      },
+      {
+        "name": "Avocado",
+        "amount": "55 g"
+      },
+      {
+        "name": "Radieschen",
+        "amount": "50 g"
+      },
+      {
+        "name": "Feta",
+        "amount": "25 g"
+      },
+      {
+        "name": "Schnittlauch",
+        "amount": "½ Bund"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Eier mit Salz und Pfeffer in einer mikrowellengeeigneten Schüssel verquirlen und abgedeckt 2 Minuten bei 600 Watt in der Mikrowelle zu lockerem Rührei garen, nach 1 Minute einmal durchrühren.",
+      "Gegarten Bulgur dazugeben und abgedeckt 1 Minute bei 800 Watt in der Mikrowelle gemeinsam erwärmen.",
+      "Avocado würfeln, Radieschen in dünne Scheiben schneiden und beides mit zerbröckeltem Feta sowie Schnittlauch auf der warmen Bowl anrichten."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "ballaststoffreich",
+      "low-gi"
+    ],
+    "allergens": [
+      "gluten",
+      "milch",
+      "ei"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_10873",
+    "title": "Mikrowellen-Tassen-Omelett mit Räucherlachs, Frischkäse und Schnittlauch",
+    "calories": 360,
+    "protein": 30,
+    "carbs": 5,
+    "fiber": 1,
+    "fat": 24,
+    "servingSizeGrams": 255,
+    "prepTimeMinutes": 6,
+    "suitableMealTypes": [
+      "breakfast"
+    ],
+    "timeOfDay": [
+      "morning"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10873_p200_001_mw_bf_tassen_omelett_raeucherlachs_frischkaese.jpg",
+    "ingredients": [
+      {
+        "name": "Eier",
+        "amount": "2 Stück (Größe M)"
+      },
+      {
+        "name": "Vollmilch",
+        "amount": "30 ml"
+      },
+      {
+        "name": "Räucherlachs",
+        "amount": "60 g"
+      },
+      {
+        "name": "Frischkäse (Rahmstufe)",
+        "amount": "30 g"
+      },
+      {
+        "name": "Frühlingszwiebeln",
+        "amount": "20 g"
+      },
+      {
+        "name": "Schnittlauch",
+        "amount": "½ Bund"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Eier mit Vollmilch, Salz und Pfeffer in einer großen mikrowellengeeigneten Tasse gründlich verquirlen.",
+      "Frühlingszwiebeln in feine Ringe schneiden, mit dem Frischkäse in Flöckchen in die Eimasse geben und abgedeckt 2 Minuten bei 600 Watt in der Mikrowelle stocken lassen, nach 1 Minute einmal kurz auflockern.",
+      "Räucherlachs in Streifen schneiden, auf das heiße Omelett legen, mit Schnittlauch bestreuen und sofort genießen."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "high-protein",
+      "low-carb",
+      "pescetarisch"
+    ],
+    "allergens": [
+      "milch",
+      "ei",
+      "fisch"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_10874",
+    "title": "Herzhafter Mikrowellen-Hafer-Becher mit weichem Ei, Babyspinat und Sesam",
+    "calories": 355,
+    "protein": 19,
+    "carbs": 34,
+    "fiber": 8,
+    "fat": 14,
+    "servingSizeGrams": 375,
+    "prepTimeMinutes": 7,
+    "suitableMealTypes": [
+      "breakfast"
+    ],
+    "timeOfDay": [
+      "morning"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10874_p200_001_mw_bf_hafer_becher_ei_spinat_sesam.jpg",
+    "ingredients": [
+      {
+        "name": "Haferflocken (zart)",
+        "amount": "50 g"
+      },
+      {
+        "name": "Gemüsebrühe",
+        "amount": "180 ml"
+      },
+      {
+        "name": "Eier",
+        "amount": "1 Stück (Größe M)"
+      },
+      {
+        "name": "Babyspinat",
+        "amount": "55 g"
+      },
+      {
+        "name": "Sojasauce",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Sesam",
+        "amount": "10 g"
+      },
+      {
+        "name": "Frühlingszwiebeln",
+        "amount": "20 g"
+      },
+      {
+        "name": "Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Zarte Haferflocken mit Gemüsebrühe, Sojasauce und Pfeffer in einer mikrowellengeeigneten Schüssel mischen und abgedeckt 2 Minuten bei 800 Watt in der Mikrowelle cremig garen.",
+      "Babyspinat unter den heißen Hafer ziehen, eine Mulde formen und das Ei hineinschlagen; das Eigelb leicht anstechen.",
+      "Abgedeckt 2 Minuten bei 600 Watt in der Mikrowelle garen, bis das Eiweiß gestockt ist, und mit Frühlingszwiebeln sowie Sesam toppen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "laktosefrei",
+      "low-gi"
+    ],
+    "allergens": [
+      "gluten",
+      "ei",
+      "soja",
+      "sesam"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_10875",
+    "title": "Vegane herzhafte Mikrowellen-Kichererbsen-Tasse mit Räuchertofu, Tomaten und Rucola",
+    "calories": 425,
+    "protein": 26,
+    "carbs": 30,
+    "fiber": 11,
+    "fat": 22,
+    "servingSizeGrams": 360,
+    "prepTimeMinutes": 7,
+    "suitableMealTypes": [
+      "breakfast"
+    ],
+    "timeOfDay": [
+      "morning"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10875_p200_001_mw_bf_vg_kichererbsen_raeuchertofu_rucola.jpg",
+    "ingredients": [
+      {
+        "name": "Kichererbsen (Dose)",
+        "amount": "140 g"
+      },
+      {
+        "name": "Räuchertofu",
+        "amount": "85 g"
+      },
+      {
+        "name": "Kirschtomaten",
+        "amount": "80 g"
+      },
+      {
+        "name": "Rucola",
+        "amount": "35 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Paprikapulver, Kreuzkümmel, Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Räuchertofu klein würfeln, Kirschtomaten halbieren und beides mit abgespülten Kichererbsen, Olivenöl, Paprikapulver, Kreuzkümmel, Salz und Pfeffer in einer mikrowellengeeigneten Schüssel mischen.",
+      "Abgedeckt 3 Minuten bei 800 Watt in der Mikrowelle heiß garen, nach der Hälfte einmal umrühren.",
+      "Mit Zitronensaft abschmecken, frischen Rucola darauf verteilen und warm zum Frühstück genießen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "glutenfrei",
+      "laktosefrei",
+      "ballaststoffreich",
+      "mediterran",
+      "low-gi",
+      "quick-win"
+    ],
+    "allergens": [
+      "soja"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_10876",
+    "title": "Mikrowellen-Kartoffel-Ei-Frühstücksbecher mit Paprika, Feta und Petersilie",
+    "calories": 405,
+    "protein": 22,
+    "carbs": 27,
+    "fiber": 4,
+    "fat": 22,
+    "servingSizeGrams": 380,
+    "prepTimeMinutes": 10,
+    "suitableMealTypes": [
+      "breakfast"
+    ],
+    "timeOfDay": [
+      "morning"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10876_p200_001_mw_bf_kartoffel_ei_paprika_feta.jpg",
+    "ingredients": [
+      {
+        "name": "Kartoffeln",
+        "amount": "150 g"
+      },
+      {
+        "name": "Wasser",
+        "amount": "30 ml"
+      },
+      {
+        "name": "Eier",
+        "amount": "2 Stück (Größe M)"
+      },
+      {
+        "name": "Paprika (rot)",
+        "amount": "60 g"
+      },
+      {
+        "name": "Feta",
+        "amount": "30 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Petersilie",
+        "amount": "½ Bund"
+      },
+      {
+        "name": "Paprikapulver, Kreuzkümmel, Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Kartoffeln schälen, in feine 1-cm-Würfel schneiden und mit 2 EL Wasser in einer mikrowellengeeigneten Schüssel abgedeckt 5 Minuten bei 800 Watt in der Mikrowelle weich garen.",
+      "Paprika fein würfeln und mit Olivenöl, Paprikapulver, Kreuzkümmel, Salz, Pfeffer und verquirlten Eiern unter die heißen Kartoffelwürfel mischen.",
+      "Feta darüberbröckeln und abgedeckt 3 Minuten bei 600 Watt in der Mikrowelle stocken lassen.",
+      "Mit gehackter Petersilie bestreuen und warm genießen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "glutenfrei",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "milch",
+      "ei"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_10877",
+    "title": "Herzhafter Mikrowellen-Hafer-Becher mit Hüttenkäse, Kirschtomaten, Rucola und Kürbiskernen",
+    "calories": 410,
+    "protein": 25,
+    "carbs": 37,
+    "fiber": 7,
+    "fat": 17,
+    "servingSizeGrams": 435,
+    "prepTimeMinutes": 7,
+    "suitableMealTypes": [
+      "breakfast"
+    ],
+    "timeOfDay": [
+      "morning"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10877_p200_001_mw_bf_hafer_huettenkaese_tomaten_kuerbiskerne.jpg",
+    "ingredients": [
+      {
+        "name": "Haferflocken (zart)",
+        "amount": "50 g"
+      },
+      {
+        "name": "Gemüsebrühe",
+        "amount": "180 ml"
+      },
+      {
+        "name": "Kirschtomaten",
+        "amount": "80 g"
+      },
+      {
+        "name": "Hüttenkäse",
+        "amount": "90 g"
+      },
+      {
+        "name": "Rucola",
+        "amount": "25 g"
+      },
+      {
+        "name": "Kürbiskerne",
+        "amount": "15 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Oregano, Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Zarte Haferflocken mit Gemüsebrühe, halbierten Kirschtomaten, Olivenöl, Oregano, Salz und Pfeffer in einer mikrowellengeeigneten Schüssel mischen.",
+      "Abgedeckt 3 Minuten bei 800 Watt in der Mikrowelle cremig garen, nach der Hälfte einmal umrühren.",
+      "Hüttenkäse daraufsetzen, mit frischem Rucola und Kürbiskernen toppen und warm genießen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "mediterran",
+      "low-gi",
+      "quick-win"
+    ],
+    "allergens": [
+      "gluten",
+      "milch"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_10878",
+    "title": "Mexikanische Mikrowellen-Frühstücksbowl mit schwarzen Bohnen, Rührei, Mais und Avocado",
+    "calories": 430,
+    "protein": 23,
+    "carbs": 23,
+    "fiber": 13,
+    "fat": 26,
+    "servingSizeGrams": 345,
+    "prepTimeMinutes": 7,
+    "suitableMealTypes": [
+      "breakfast"
+    ],
+    "timeOfDay": [
+      "morning"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10878_p200_001_mw_bf_mexikanisch_bohnen_ruehrei_avocado.jpg",
+    "ingredients": [
+      {
+        "name": "Schwarze Bohnen (Dose)",
+        "amount": "100 g"
+      },
+      {
+        "name": "Mais (Dose)",
+        "amount": "50 g"
+      },
+      {
+        "name": "Eier",
+        "amount": "2 Stück (Größe M)"
+      },
+      {
+        "name": "Avocado",
+        "amount": "60 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "1 TL"
+      },
+      {
+        "name": "Frühlingszwiebeln",
+        "amount": "20 g"
+      },
+      {
+        "name": "Paprikapulver, Kreuzkümmel, Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Abgespülte schwarze Bohnen und abgetropften Mais mit Olivenöl, Paprikapulver, Kreuzkümmel, Salz und Pfeffer in einer mikrowellengeeigneten Schüssel abgedeckt 2 Minuten bei 800 Watt in der Mikrowelle erhitzen.",
+      "Eier verquirlen, daneben in die Schüssel geben und abgedeckt 2 Minuten bei 600 Watt in der Mikrowelle zu lockerem Rührei garen, nach 1 Minute einmal vorsichtig durchrühren.",
+      "Avocado würfeln und mit Frühlingszwiebeln auf der heißen Frühstücksbowl anrichten."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "glutenfrei",
+      "laktosefrei",
+      "ballaststoffreich",
+      "low-gi"
+    ],
+    "allergens": [
+      "ei"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_10879",
+    "title": "Vegane herzhafte Mikrowellen-Polenta-Tasse mit Edamame, Champignons, Tahini und Kresse",
+    "calories": 370,
+    "protein": 19,
+    "carbs": 42,
+    "fiber": 8,
+    "fat": 13,
+    "servingSizeGrams": 410,
+    "prepTimeMinutes": 8,
+    "suitableMealTypes": [
+      "breakfast"
+    ],
+    "timeOfDay": [
+      "morning"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10879_p200_001_mw_bf_vg_polenta_edamame_pilze_tahini.jpg",
+    "ingredients": [
+      {
+        "name": "Polenta (Instant)",
+        "amount": "45 g"
+      },
+      {
+        "name": "Gemüsebrühe",
+        "amount": "190 ml"
+      },
+      {
+        "name": "Wasser",
+        "amount": "20 ml"
+      },
+      {
+        "name": "Edamame (geschält, TK)",
+        "amount": "75 g"
+      },
+      {
+        "name": "Champignons",
+        "amount": "75 g"
+      },
+      {
+        "name": "Tahini",
+        "amount": "15 g"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Brunnenkresse",
+        "amount": "1 Handvoll"
+      },
+      {
+        "name": "Thymian, Salz, Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Champignons in dünne Scheiben schneiden und mit Edamame, Instant-Polenta, Gemüsebrühe, Thymian, Salz und Pfeffer in einer tiefen mikrowellengeeigneten Schüssel glatt rühren.",
+      "Abgedeckt 4 Minuten bei 800 Watt in der Mikrowelle cremig garen, nach 2 Minuten einmal umrühren.",
+      "Tahini mit Zitronensaft und 1 EL warmem Wasser verrühren, über die heiße Polenta träufeln und mit frischer Brunnenkresse servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "glutenfrei",
+      "laktosefrei",
+      "quick-win"
+    ],
+    "allergens": [
+      "soja",
+      "sesam"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_10880",
+    "title": "Warmes Mango-Kardamom-Hirseflocken-Porridge aus der Mikrowelle mit Kokosjoghurt und Cashews",
+    "calories": 495,
+    "protein": 11,
+    "carbs": 65,
+    "fiber": 6,
+    "fat": 21,
+    "servingSizeGrams": 475,
+    "prepTimeMinutes": 6,
+    "suitableMealTypes": [
+      "breakfast"
+    ],
+    "timeOfDay": [
+      "morning"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10880_p200_002_mango_kardamom_hirseflocken_porridge.jpg",
+    "ingredients": [
+      {
+        "name": "Hirseflocken",
+        "amount": "55 g"
+      },
+      {
+        "name": "Mandeldrink",
+        "amount": "220 ml"
+      },
+      {
+        "name": "Mango",
+        "amount": "90 g"
+      },
+      {
+        "name": "Kokosjoghurt",
+        "amount": "80 g"
+      },
+      {
+        "name": "Cashewkerne",
+        "amount": "18 g"
+      },
+      {
+        "name": "Ahornsirup",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Kardamom, Prise Salz",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Mango würfeln und Cashewkerne grob hacken.",
+      "Hirseflocken, Mandeldrink, Kardamom und eine Prise Salz in einer tiefen mikrowellengeeigneten Schüssel mit einem Löffel glatt verrühren.",
+      "In der Mikrowelle bei 800 Watt 2 Minuten garen, einmal gründlich umrühren und weitere 60 Sekunden cremig ziehen lassen.",
+      "Kokosjoghurt als Klecks auf das warme Porridge setzen, Mango, Cashewkerne und Ahornsirup darübergeben und sofort servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "glutenfrei",
+      "laktosefrei"
+    ],
+    "allergens": [
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_10881",
+    "title": "Warmes Brombeer-Mohn-Dinkelflocken-Porridge aus der Mikrowelle mit Ricotta und Honig",
+    "calories": 595,
+    "protein": 28,
+    "carbs": 65,
+    "fiber": 13,
+    "fat": 24,
+    "servingSizeGrams": 460,
+    "prepTimeMinutes": 6,
+    "suitableMealTypes": [
+      "breakfast"
+    ],
+    "timeOfDay": [
+      "morning"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10881_p200_002_brombeer_mohn_dinkelflocken_porridge.jpg",
+    "ingredients": [
+      {
+        "name": "Dinkelflocken",
+        "amount": "55 g"
+      },
+      {
+        "name": "Milch (1,5 %)",
+        "amount": "210 ml"
+      },
+      {
+        "name": "Brombeeren",
+        "amount": "90 g"
+      },
+      {
+        "name": "Ricotta",
+        "amount": "70 g"
+      },
+      {
+        "name": "Mohn",
+        "amount": "10 g"
+      },
+      {
+        "name": "Mandeln",
+        "amount": "15 g"
+      },
+      {
+        "name": "Honig",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Zitronenabrieb, Prise Salz",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Brombeeren waschen und Mandeln grob hacken.",
+      "Dinkelflocken, Milch, Mohn, Zitronenabrieb und eine Prise Salz in einer großen mikrowellengeeigneten Schüssel verrühren.",
+      "Offen bei 800 Watt 3 Minuten in der Mikrowelle garen, nach 90 Sekunden einmal umrühren, dann die Hälfte der Brombeeren unterheben.",
+      "Mit Ricotta, den übrigen Brombeeren, Mandeln und Honig toppen und warm genießen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "ballaststoffreich"
+    ],
+    "allergens": [
+      "gluten",
+      "milch",
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_10882",
+    "title": "Warmes Zwetschgen-Zimt-Buchweizenflocken-Porridge aus der Mikrowelle mit Skyr und Walnüssen",
+    "calories": 540,
+    "protein": 29,
+    "carbs": 67,
+    "fiber": 8,
+    "fat": 17,
+    "servingSizeGrams": 575,
+    "prepTimeMinutes": 6,
+    "suitableMealTypes": [
+      "breakfast"
+    ],
+    "timeOfDay": [
+      "morning"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10882_p200_002_zwetschgen_zimt_buchweizenflocken_porridge.jpg",
+    "ingredients": [
+      {
+        "name": "Buchweizenflocken",
+        "amount": "55 g"
+      },
+      {
+        "name": "Milch (1,5 %)",
+        "amount": "210 ml"
+      },
+      {
+        "name": "Zwetschgen",
+        "amount": "100 g"
+      },
+      {
+        "name": "Skyr",
+        "amount": "100 g"
+      },
+      {
+        "name": "Walnüsse",
+        "amount": "18 g"
+      },
+      {
+        "name": "Honig",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Zimt, Prise Salz",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Zwetschgen entsteinen und in Spalten schneiden, Walnüsse grob brechen.",
+      "Buchweizenflocken, Milch, Zimt und eine Prise Salz in einer tiefen mikrowellengeeigneten Schüssel mischen.",
+      "Die Zwetschgenspalten obenauf legen und alles bei 800 Watt 2 Minuten in der Mikrowelle garen, dann umrühren und weitere 60 Sekunden erhitzen.",
+      "Skyr daraufsetzen, mit Walnüssen und Honig vollenden und warm servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "glutenfrei"
+    ],
+    "allergens": [
+      "milch",
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_10883",
+    "title": "Veganes Ananas-Kokos-Quinoaflocken-Porridge aus der Mikrowelle mit Sojaskyr und Macadamia",
+    "calories": 565,
+    "protein": 17,
+    "carbs": 56,
+    "fiber": 9,
+    "fat": 28,
+    "servingSizeGrams": 490,
+    "prepTimeMinutes": 6,
+    "suitableMealTypes": [
+      "breakfast"
+    ],
+    "timeOfDay": [
+      "morning"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10883_p200_002_ananas_kokos_quinoaflocken_porridge.jpg",
+    "ingredients": [
+      {
+        "name": "Quinoaflocken",
+        "amount": "55 g"
+      },
+      {
+        "name": "Kokosmilch (light)",
+        "amount": "100 ml"
+      },
+      {
+        "name": "Wasser",
+        "amount": "120 ml"
+      },
+      {
+        "name": "Ananas",
+        "amount": "100 g"
+      },
+      {
+        "name": "Sojaskyr",
+        "amount": "90 g"
+      },
+      {
+        "name": "Macadamianüsse",
+        "amount": "15 g"
+      },
+      {
+        "name": "Kokosflocken",
+        "amount": "8 g"
+      },
+      {
+        "name": "Ahornsirup",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Limettenabrieb, Prise Salz",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Ananas fein würfeln und Macadamianüsse grob hacken.",
+      "Quinoaflocken, Kokosmilch, Wasser, Limettenabrieb und eine Prise Salz in einer tiefen mikrowellengeeigneten Schüssel verrühren.",
+      "Bei 800 Watt 3 Minuten in der Mikrowelle garen, nach 90 Sekunden einmal gut durchrühren.",
+      "Mit Sojaskyr, Ananaswürfeln, Macadamianüssen, Kokosflocken und Ahornsirup anrichten und warm genießen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "glutenfrei",
+      "laktosefrei"
+    ],
+    "allergens": [
+      "schalenfruechte",
+      "soja",
+      "sulfite"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_10884",
+    "title": "Warmes Rhabarber-Erdbeer-Haferkleie-Porridge aus der Mikrowelle mit Magerquark und Cashews",
+    "calories": 515,
+    "protein": 27,
+    "carbs": 62,
+    "fiber": 15,
+    "fat": 17,
+    "servingSizeGrams": 550,
+    "prepTimeMinutes": 7,
+    "suitableMealTypes": [
+      "breakfast"
+    ],
+    "timeOfDay": [
+      "morning"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10884_p200_002_rhabarber_erdbeer_haferkleie_porridge.jpg",
+    "ingredients": [
+      {
+        "name": "Haferkleie",
+        "amount": "45 g"
+      },
+      {
+        "name": "Leinsamen (geschrotet)",
+        "amount": "8 g"
+      },
+      {
+        "name": "Haferdrink",
+        "amount": "230 ml"
+      },
+      {
+        "name": "Rhabarber",
+        "amount": "70 g"
+      },
+      {
+        "name": "Erdbeeren",
+        "amount": "70 g"
+      },
+      {
+        "name": "Magerquark",
+        "amount": "100 g"
+      },
+      {
+        "name": "Cashewkerne",
+        "amount": "15 g"
+      },
+      {
+        "name": "Ahornsirup",
+        "amount": "12 g"
+      },
+      {
+        "name": "Vanille, Prise Salz",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Rhabarber in dünne Scheiben schneiden, Erdbeeren vierteln und Cashewkerne grob hacken.",
+      "Rhabarber mit der Hälfte des Ahornsirups in einer tiefen mikrowellengeeigneten Schüssel bei 800 Watt 90 Sekunden weich garen.",
+      "Haferkleie, geschrotete Leinsamen, Haferdrink, Vanille und eine Prise Salz einrühren und weitere 2 Minuten bei 800 Watt in der Mikrowelle cremig garen.",
+      "Magerquark daraufsetzen, mit Erdbeeren, Cashewkernen und dem übrigen Ahornsirup toppen und warm servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "ballaststoffreich"
+    ],
+    "allergens": [
+      "gluten",
+      "milch",
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_10885",
+    "title": "Warmes Mirabellen-Vanille-Reisflocken-Porridge aus der Mikrowelle mit Hüttenkäse und Pistazien",
+    "calories": 540,
+    "protein": 26,
+    "carbs": 80,
+    "fiber": 4,
+    "fat": 13,
+    "servingSizeGrams": 485,
+    "prepTimeMinutes": 6,
+    "suitableMealTypes": [
+      "breakfast"
+    ],
+    "timeOfDay": [
+      "morning"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10885_p200_002_mirabellen_vanille_reisflocken_porridge.jpg",
+    "ingredients": [
+      {
+        "name": "Reisflocken",
+        "amount": "55 g"
+      },
+      {
+        "name": "Milch (1,5 %)",
+        "amount": "220 ml"
+      },
+      {
+        "name": "Mirabellen",
+        "amount": "95 g"
+      },
+      {
+        "name": "Hüttenkäse",
+        "amount": "90 g"
+      },
+      {
+        "name": "Pistazien",
+        "amount": "16 g"
+      },
+      {
+        "name": "Honig",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Vanille, Prise Salz",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Mirabellen halbieren und entsteinen, Pistazien grob hacken.",
+      "Reisflocken, Milch, Vanille und eine Prise Salz in einer tiefen mikrowellengeeigneten Schüssel glatt rühren.",
+      "Bei 800 Watt 2 Minuten in der Mikrowelle garen, umrühren, Mirabellen darauflegen und weitere 60 Sekunden erwärmen.",
+      "Hüttenkäse als Klecks daraufgeben, mit Pistazien und Honig abrunden und warm genießen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "glutenfrei"
+    ],
+    "allergens": [
+      "milch",
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_10886",
+    "title": "Veganes Granatapfel-Kakao-Gerstenflocken-Porridge aus der Mikrowelle mit Sojajoghurt und Haselnüssen",
+    "calories": 545,
+    "protein": 16,
+    "carbs": 76,
+    "fiber": 15,
+    "fat": 19,
+    "servingSizeGrams": 465,
+    "prepTimeMinutes": 6,
+    "suitableMealTypes": [
+      "breakfast"
+    ],
+    "timeOfDay": [
+      "morning"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10886_p200_002_granatapfel_kakao_gerstenflocken_porridge.jpg",
+    "ingredients": [
+      {
+        "name": "Gerstenflocken",
+        "amount": "55 g"
+      },
+      {
+        "name": "Haferdrink",
+        "amount": "220 ml"
+      },
+      {
+        "name": "Backkakao",
+        "amount": "8 g"
+      },
+      {
+        "name": "Granatapfelkerne",
+        "amount": "60 g"
+      },
+      {
+        "name": "Sojajoghurt",
+        "amount": "90 g"
+      },
+      {
+        "name": "Haselnüsse",
+        "amount": "18 g"
+      },
+      {
+        "name": "Ahornsirup",
+        "amount": "12 g"
+      },
+      {
+        "name": "Zimt, Prise Salz",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Haselnüsse grob hacken.",
+      "Gerstenflocken, Haferdrink, Backkakao, Zimt, Ahornsirup und eine Prise Salz in einer tiefen mikrowellengeeigneten Schüssel klümpchenfrei verrühren.",
+      "In der Mikrowelle bei 800 Watt 3 Minuten cremig garen, nach 90 Sekunden einmal gut umrühren.",
+      "Mit Sojajoghurt, leuchtenden Granatapfelkernen und Haselnüssen toppen und warm servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "laktosefrei",
+      "ballaststoffreich"
+    ],
+    "allergens": [
+      "gluten",
+      "schalenfruechte",
+      "soja"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_10887",
+    "title": "Warmes Stachelbeer-Ahorn-Roggenflocken-Porridge aus der Mikrowelle mit Ricotta und Sonnenblumenkernen",
+    "calories": 565,
+    "protein": 20,
+    "carbs": 72,
+    "fiber": 14,
+    "fat": 21,
+    "servingSizeGrams": 470,
+    "prepTimeMinutes": 6,
+    "suitableMealTypes": [
+      "breakfast"
+    ],
+    "timeOfDay": [
+      "morning"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10887_p200_002_stachelbeer_ahorn_roggenflocken_porridge.jpg",
+    "ingredients": [
+      {
+        "name": "Roggenflocken",
+        "amount": "55 g"
+      },
+      {
+        "name": "Haferdrink",
+        "amount": "220 ml"
+      },
+      {
+        "name": "Stachelbeeren",
+        "amount": "90 g"
+      },
+      {
+        "name": "Ricotta",
+        "amount": "75 g"
+      },
+      {
+        "name": "Sonnenblumenkerne",
+        "amount": "18 g"
+      },
+      {
+        "name": "Ahornsirup",
+        "amount": "12 g"
+      },
+      {
+        "name": "Kardamom, Prise Salz",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Stachelbeeren waschen und halbieren.",
+      "Roggenflocken, Haferdrink, Kardamom und eine Prise Salz in einer tiefen mikrowellengeeigneten Schüssel verrühren.",
+      "Stachelbeeren dazugeben und bei 800 Watt 3 Minuten in der Mikrowelle garen, nach der Hälfte der Zeit einmal umrühren.",
+      "Mit Ricotta, Sonnenblumenkernen und Ahornsirup anrichten und warm servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "ballaststoffreich"
+    ],
+    "allergens": [
+      "gluten",
+      "milch"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_10888",
+    "title": "Warmes Mandarinen-Lebkuchen-Hafer-Porridge aus der Mikrowelle mit Skyr und Pekannüssen",
+    "calories": 570,
+    "protein": 28,
+    "carbs": 65,
+    "fiber": 9,
+    "fat": 20,
+    "servingSizeGrams": 495,
+    "prepTimeMinutes": 6,
+    "suitableMealTypes": [
+      "breakfast"
+    ],
+    "timeOfDay": [
+      "morning"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10888_p200_002_mandarinen_gewuerz_hafer_porridge.jpg",
+    "ingredients": [
+      {
+        "name": "Haferflocken (zart)",
+        "amount": "55 g"
+      },
+      {
+        "name": "Milch (1,5 %)",
+        "amount": "210 ml"
+      },
+      {
+        "name": "Mandarine",
+        "amount": "100 g"
+      },
+      {
+        "name": "Skyr",
+        "amount": "100 g"
+      },
+      {
+        "name": "Pekannüsse",
+        "amount": "18 g"
+      },
+      {
+        "name": "Ahornsirup",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Zimt, Nelke, Prise Salz",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Mandarine schälen und in Filets teilen, Pekannüsse grob hacken.",
+      "Haferflocken, Milch, Zimt, Nelke und eine Prise Salz in einer tiefen mikrowellengeeigneten Schüssel gut vermischen.",
+      "Offen 2 Minuten bei 800 Watt in der Mikrowelle garen, umrühren und weitere 60 Sekunden cremig ziehen lassen.",
+      "Mit Skyr, Mandarinenfilets, Pekannüssen und Ahornsirup toppen und warm genießen."
+    ],
+    "dietTags": [
+      "vegetarisch"
+    ],
+    "allergens": [
+      "gluten",
+      "milch",
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_10889",
+    "title": "Veganes Papaya-Ingwer-Amaranth-Hafer-Porridge aus der Mikrowelle mit Sojamilch und Hanfsamen",
+    "calories": 485,
+    "protein": 23,
+    "carbs": 57,
+    "fiber": 9,
+    "fat": 17,
+    "servingSizeGrams": 500,
+    "prepTimeMinutes": 6,
+    "suitableMealTypes": [
+      "breakfast"
+    ],
+    "timeOfDay": [
+      "morning"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10889_p200_002_papaya_ingwer_amaranth_hafer_porridge.jpg",
+    "ingredients": [
+      {
+        "name": "Haferflocken (zart)",
+        "amount": "40 g"
+      },
+      {
+        "name": "Amaranth (gepufft)",
+        "amount": "15 g"
+      },
+      {
+        "name": "Sojamilch",
+        "amount": "220 ml"
+      },
+      {
+        "name": "Papaya",
+        "amount": "100 g"
+      },
+      {
+        "name": "Sojajoghurt",
+        "amount": "80 g"
+      },
+      {
+        "name": "Hanfsamen",
+        "amount": "15 g"
+      },
+      {
+        "name": "Ahornsirup",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Ingwer, Prise Salz",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Papaya schälen, entkernen und in mundgerechte Würfel schneiden.",
+      "Haferflocken, gepufften Amaranth, Sojamilch, Ingwer und eine Prise Salz in einer tiefen mikrowellengeeigneten Schüssel verrühren.",
+      "Bei 800 Watt 3 Minuten in der Mikrowelle garen, nach 90 Sekunden einmal gut durchrühren.",
+      "Mit Sojajoghurt, Papayawürfeln, Hanfsamen und Ahornsirup anrichten und warm servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "laktosefrei"
+    ],
+    "allergens": [
+      "gluten",
+      "soja"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_10890",
+    "title": "Cremiger Sauerkirsch-Vanille-Grießbrei aus der Mikrowelle mit Magerquark und Mandeln",
+    "calories": 505,
+    "protein": 28,
+    "carbs": 67,
+    "fiber": 5,
+    "fat": 12,
+    "servingSizeGrams": 500,
+    "prepTimeMinutes": 6,
+    "suitableMealTypes": [
+      "breakfast"
+    ],
+    "timeOfDay": [
+      "morning"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10890_p200_002_sauerkirsch_vanille_griessbrei_quark.jpg",
+    "ingredients": [
+      {
+        "name": "Weichweizengrieß",
+        "amount": "45 g"
+      },
+      {
+        "name": "Milch (1,5 %)",
+        "amount": "250 ml"
+      },
+      {
+        "name": "Sauerkirschen",
+        "amount": "90 g"
+      },
+      {
+        "name": "Magerquark",
+        "amount": "90 g"
+      },
+      {
+        "name": "Mandelblättchen",
+        "amount": "15 g"
+      },
+      {
+        "name": "Honig",
+        "amount": "12 g"
+      },
+      {
+        "name": "Vanille, Prise Salz",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Weichweizengrieß, Milch, Vanille und eine Prise Salz in einer hohen mikrowellengeeigneten Schüssel mit einem Schneebesen glatt rühren.",
+      "Offen bei 800 Watt 2 Minuten in der Mikrowelle garen, dann kräftig durchrühren und weitere 90 Sekunden cremig garen.",
+      "Sauerkirschen 30 Sekunden darauf in der Mikrowelle mit erwärmen, Magerquark locker unterziehen und mit Mandelblättchen und Honig servieren."
+    ],
+    "dietTags": [
+      "vegetarisch"
+    ],
+    "allergens": [
+      "gluten",
+      "milch",
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_10891",
+    "title": "Warmes Apfelmus-Zimt-Dinkelgrieß-Frühstück aus der Mikrowelle mit Skyr und Walnüssen",
+    "calories": 515,
+    "protein": 26,
+    "carbs": 67,
+    "fiber": 4,
+    "fat": 16,
+    "servingSizeGrams": 490,
+    "prepTimeMinutes": 6,
+    "suitableMealTypes": [
+      "breakfast"
+    ],
+    "timeOfDay": [
+      "morning"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10891_p200_002_apfelmus_zimt_dinkelgriess_skyr.jpg",
+    "ingredients": [
+      {
+        "name": "Dinkelgrieß",
+        "amount": "45 g"
+      },
+      {
+        "name": "Milch (1,5 %)",
+        "amount": "240 ml"
+      },
+      {
+        "name": "Apfelmus (ungesüßt)",
+        "amount": "85 g"
+      },
+      {
+        "name": "Skyr",
+        "amount": "90 g"
+      },
+      {
+        "name": "Walnüsse",
+        "amount": "18 g"
+      },
+      {
+        "name": "Ahornsirup",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Zimt, Prise Salz",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Walnüsse grob hacken.",
+      "Dinkelgrieß, Milch, Zimt und eine Prise Salz in einer hohen mikrowellengeeigneten Schüssel mit einem Schneebesen verrühren.",
+      "Bei 800 Watt 3 Minuten in der Mikrowelle garen, alle 60 Sekunden kurz umrühren, damit der Brei schön glatt bleibt.",
+      "Apfelmus und Skyr auf den heißen Dinkelgrieß geben, mit Walnüssen und Ahornsirup toppen und warm servieren."
+    ],
+    "dietTags": [
+      "vegetarisch"
+    ],
+    "allergens": [
+      "gluten",
+      "milch",
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_10892",
+    "title": "Vegane Orangen-Feigen-Polenta aus der Mikrowelle mit Sojajoghurt und Pistazien",
+    "calories": 495,
+    "protein": 14,
+    "carbs": 77,
+    "fiber": 8,
+    "fat": 15,
+    "servingSizeGrams": 650,
+    "prepTimeMinutes": 7,
+    "suitableMealTypes": [
+      "breakfast"
+    ],
+    "timeOfDay": [
+      "morning"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10892_p200_002_orangen_feigen_polenta_pistazien.jpg",
+    "ingredients": [
+      {
+        "name": "Maisgrieß (Polenta)",
+        "amount": "45 g"
+      },
+      {
+        "name": "Haferdrink",
+        "amount": "250 ml"
+      },
+      {
+        "name": "Feigen",
+        "amount": "80 g"
+      },
+      {
+        "name": "Sojajoghurt",
+        "amount": "90 g"
+      },
+      {
+        "name": "Pistazien",
+        "amount": "18 g"
+      },
+      {
+        "name": "Ahornsirup",
+        "amount": "12 g"
+      },
+      {
+        "name": "Orangenschale, Prise Salz",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Feigen vierteln und Pistazien grob hacken.",
+      "Maisgrieß, Haferdrink, Orangenschale und eine Prise Salz in einer hohen mikrowellengeeigneten Schüssel klümpchenfrei verrühren.",
+      "Bei 800 Watt 3 Minuten in der Mikrowelle garen, nach 90 Sekunden gut durchrühren und weitere 60 Sekunden quellen lassen.",
+      "Mit Sojajoghurt, Feigenvierteln, Pistazien und Ahornsirup anrichten und warm genießen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "laktosefrei"
+    ],
+    "allergens": [
+      "gluten",
+      "schalenfruechte",
+      "soja"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_10893",
+    "title": "Warmer Milchreis-Cup aus der Mikrowelle mit Zimt, Birne und Haselnüssen",
+    "calories": 470,
+    "protein": 19,
+    "carbs": 69,
+    "fiber": 5,
+    "fat": 13,
+    "servingSizeGrams": 455,
+    "prepTimeMinutes": 6,
+    "suitableMealTypes": [
+      "breakfast"
+    ],
+    "timeOfDay": [
+      "morning"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10893_p200_002_milchreis_cup_zimt_birne_haselnuesse.jpg",
+    "ingredients": [
+      {
+        "name": "Reis (vorgegart)",
+        "amount": "140 g"
+      },
+      {
+        "name": "Milch (1,5 %)",
+        "amount": "130 ml"
+      },
+      {
+        "name": "Birne",
+        "amount": "90 g"
+      },
+      {
+        "name": "Magerquark",
+        "amount": "70 g"
+      },
+      {
+        "name": "Haselnüsse",
+        "amount": "16 g"
+      },
+      {
+        "name": "Honig",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Zimt, Vanille",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Birne fein würfeln und Haselnüsse grob hacken.",
+      "Vorgegarten Reis, Milch, Zimt und Vanille in einer großen mikrowellengeeigneten Tasse gut verrühren.",
+      "Bei 800 Watt 3 Minuten in der Mikrowelle cremig garen, nach der Hälfte der Zeit einmal umrühren, dann Birnenwürfel unterheben und 30 Sekunden erwärmen.",
+      "Magerquark locker daraufgeben, mit Haselnüssen und Honig vollenden und warm löffeln."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "glutenfrei"
+    ],
+    "allergens": [
+      "milch",
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_10894",
+    "title": "Veganer Kokos-Mango-Milchreis-Becher aus der Mikrowelle mit Sojaskyr und Cashews",
+    "calories": 485,
+    "protein": 14,
+    "carbs": 67,
+    "fiber": 4,
+    "fat": 17,
+    "servingSizeGrams": 475,
+    "prepTimeMinutes": 6,
+    "suitableMealTypes": [
+      "breakfast"
+    ],
+    "timeOfDay": [
+      "morning"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10894_p200_002_kokos_mango_milchreis_becher.jpg",
+    "ingredients": [
+      {
+        "name": "Reis (vorgegart)",
+        "amount": "140 g"
+      },
+      {
+        "name": "Kokosmilch (light)",
+        "amount": "110 ml"
+      },
+      {
+        "name": "Wasser",
+        "amount": "40 ml"
+      },
+      {
+        "name": "Mango",
+        "amount": "90 g"
+      },
+      {
+        "name": "Sojaskyr",
+        "amount": "80 g"
+      },
+      {
+        "name": "Cashewkerne",
+        "amount": "16 g"
+      },
+      {
+        "name": "Ahornsirup",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Vanille, Prise Salz",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Mango in Würfel schneiden und Cashewkerne grob hacken.",
+      "Vorgegarten Reis, Kokosmilch, Wasser, Vanille und eine Prise Salz in einem großen mikrowellengeeigneten Becher verrühren.",
+      "Bei 800 Watt 3 Minuten in der Mikrowelle cremig garen, nach 90 Sekunden einmal umrühren.",
+      "Sojaskyr, Mangowürfel, Cashewkerne und Ahornsirup daraufgeben und warm servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "glutenfrei",
+      "laktosefrei"
+    ],
+    "allergens": [
+      "schalenfruechte",
+      "soja"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_10895",
+    "title": "Warmer Kürbis-Zimt-Hafer-Cup aus der Mikrowelle mit Hüttenkäse und Pekannüssen",
+    "calories": 455,
+    "protein": 23,
+    "carbs": 43,
+    "fiber": 9,
+    "fat": 20,
+    "servingSizeGrams": 460,
+    "prepTimeMinutes": 8,
+    "suitableMealTypes": [
+      "breakfast"
+    ],
+    "timeOfDay": [
+      "morning"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10895_p200_002_kuerbis_zimt_hafer_cup_huettenkaese.jpg",
+    "ingredients": [
+      {
+        "name": "Hokkaido-Kürbis",
+        "amount": "100 g"
+      },
+      {
+        "name": "Haferflocken (zart)",
+        "amount": "45 g"
+      },
+      {
+        "name": "Mandeldrink",
+        "amount": "190 ml"
+      },
+      {
+        "name": "Hüttenkäse",
+        "amount": "90 g"
+      },
+      {
+        "name": "Pekannüsse",
+        "amount": "12 g"
+      },
+      {
+        "name": "Kürbiskerne",
+        "amount": "10 g"
+      },
+      {
+        "name": "Ahornsirup",
+        "amount": "12 g"
+      },
+      {
+        "name": "Zimt, Muskat, Prise Salz",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Hokkaido-Kürbis sehr fein würfeln, Pekannüsse grob hacken und den Kürbis mit 2 EL des Mandeldrinks in einer mikrowellengeeigneten Schüssel bei 800 Watt 3 Minuten weich garen.",
+      "Den weichen Kürbis mit einer Gabel zerdrücken, Haferflocken, übrigen Mandeldrink, Zimt, Muskat und eine Prise Salz unterrühren.",
+      "Weitere 2 Minuten bei 800 Watt in der Mikrowelle cremig garen, zwischendurch einmal umrühren.",
+      "Mit Hüttenkäse, Pekannüssen, Kürbiskernen und Ahornsirup anrichten und warm servieren."
+    ],
+    "dietTags": [
+      "vegetarisch"
+    ],
+    "allergens": [
+      "gluten",
+      "milch",
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_10896",
+    "title": "Warmer Süßkartoffel-Erdnuss-Porridge-Becher aus der Mikrowelle mit Banane und Kakaonibs",
+    "calories": 520,
+    "protein": 19,
+    "carbs": 62,
+    "fiber": 13,
+    "fat": 19,
+    "servingSizeGrams": 425,
+    "prepTimeMinutes": 8,
+    "suitableMealTypes": [
+      "breakfast"
+    ],
+    "timeOfDay": [
+      "morning"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10896_p200_002_suesskartoffel_erdnuss_porridge_becher.jpg",
+    "ingredients": [
+      {
+        "name": "Süßkartoffel",
+        "amount": "100 g"
+      },
+      {
+        "name": "Haferflocken (zart)",
+        "amount": "40 g"
+      },
+      {
+        "name": "Sojamilch",
+        "amount": "200 ml"
+      },
+      {
+        "name": "Banane",
+        "amount": "60 g"
+      },
+      {
+        "name": "Erdnussbutter",
+        "amount": "15 g"
+      },
+      {
+        "name": "Kakaonibs",
+        "amount": "10 g"
+      },
+      {
+        "name": "Zimt, Prise Salz",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Süßkartoffel schälen, sehr klein würfeln und mit 2 EL Sojamilch in einer tiefen mikrowellengeeigneten Schüssel bei 800 Watt 3 Minuten weich garen.",
+      "Die Süßkartoffel mit einer Gabel zerdrücken, Haferflocken, übrige Sojamilch, Zimt und eine Prise Salz einrühren.",
+      "In der Mikrowelle bei 800 Watt 2 Minuten cremig garen, Banane in Scheiben schneiden.",
+      "Mit Bananenscheiben, einem Klecks Erdnussbutter und Kakaonibs toppen und warm servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "laktosefrei",
+      "ballaststoffreich"
+    ],
+    "allergens": [
+      "gluten",
+      "soja",
+      "erdnuss"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_10897",
+    "title": "Warmes Himbeer-Zitronen-Chia-Porridge aus der Mikrowelle mit Skyr und Mandelmus",
+    "calories": 545,
+    "protein": 30,
+    "carbs": 55,
+    "fiber": 17,
+    "fat": 18,
+    "servingSizeGrams": 485,
+    "prepTimeMinutes": 6,
+    "suitableMealTypes": [
+      "breakfast"
+    ],
+    "timeOfDay": [
+      "morning"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10897_p200_002_himbeer_zitronen_chia_porridge.jpg",
+    "ingredients": [
+      {
+        "name": "Haferflocken (zart)",
+        "amount": "45 g"
+      },
+      {
+        "name": "Chiasamen",
+        "amount": "15 g"
+      },
+      {
+        "name": "Milch (1,5 %)",
+        "amount": "230 ml"
+      },
+      {
+        "name": "Himbeeren",
+        "amount": "85 g"
+      },
+      {
+        "name": "Skyr",
+        "amount": "90 g"
+      },
+      {
+        "name": "Mandelmus",
+        "amount": "12 g"
+      },
+      {
+        "name": "Honig",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Zitronenabrieb, Prise Salz",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Haferflocken, Chiasamen, Milch, Zitronenabrieb und eine Prise Salz in einer tiefen mikrowellengeeigneten Schüssel gut verrühren.",
+      "Bei 800 Watt 2 Minuten in der Mikrowelle garen, gründlich umrühren und weitere 60 Sekunden dickcremig ziehen lassen.",
+      "Die Hälfte der Himbeeren leicht eindrücken, mit Skyr, den übrigen Himbeeren, Mandelmus und Honig anrichten und warm servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "high-protein",
+      "ballaststoffreich"
+    ],
+    "allergens": [
+      "gluten",
+      "milch",
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_10898",
+    "title": "Cremiger Trauben-Kardamom-Grießbrei aus der Mikrowelle mit Naturjoghurt und Pekannüssen",
+    "calories": 540,
+    "protein": 24,
+    "carbs": 70,
+    "fiber": 4,
+    "fat": 17,
+    "servingSizeGrams": 495,
+    "prepTimeMinutes": 6,
+    "suitableMealTypes": [
+      "breakfast"
+    ],
+    "timeOfDay": [
+      "morning"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10898_p200_002_trauben_kardamom_griessbrei_joghurt.jpg",
+    "ingredients": [
+      {
+        "name": "Weichweizengrieß",
+        "amount": "45 g"
+      },
+      {
+        "name": "Milch (1,5 %)",
+        "amount": "240 ml"
+      },
+      {
+        "name": "Trauben",
+        "amount": "90 g"
+      },
+      {
+        "name": "Naturjoghurt",
+        "amount": "90 g"
+      },
+      {
+        "name": "Pekannüsse",
+        "amount": "18 g"
+      },
+      {
+        "name": "Honig",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Kardamom, Prise Salz",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Trauben halbieren und Pekannüsse grob hacken.",
+      "Weichweizengrieß, Milch, Kardamom und eine Prise Salz in einer hohen mikrowellengeeigneten Schüssel mit einem Schneebesen glatt rühren.",
+      "Bei 800 Watt 3 Minuten in der Mikrowelle garen, nach 90 Sekunden einmal gut durchrühren.",
+      "Mit Naturjoghurt, halbierten Trauben, Pekannüssen und Honig toppen und warm genießen."
+    ],
+    "dietTags": [
+      "vegetarisch"
+    ],
+    "allergens": [
+      "gluten",
+      "milch",
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_10899",
+    "title": "Veganes Pfirsich-Mandel-Polenta-Frühstück aus der Mikrowelle mit Kokosjoghurt und Sonnenblumenkernen",
+    "calories": 450,
+    "protein": 10,
+    "carbs": 55,
+    "fiber": 7,
+    "fat": 20,
+    "servingSizeGrams": 665,
+    "prepTimeMinutes": 7,
+    "suitableMealTypes": [
+      "breakfast"
+    ],
+    "timeOfDay": [
+      "morning"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10899_p200_002_pfirsich_mandel_polenta_fruehstueck.jpg",
+    "ingredients": [
+      {
+        "name": "Maisgrieß (Polenta)",
+        "amount": "45 g"
+      },
+      {
+        "name": "Mandeldrink",
+        "amount": "250 ml"
+      },
+      {
+        "name": "Pfirsich",
+        "amount": "100 g"
+      },
+      {
+        "name": "Kokosjoghurt",
+        "amount": "85 g"
+      },
+      {
+        "name": "Sonnenblumenkerne",
+        "amount": "16 g"
+      },
+      {
+        "name": "Ahornsirup",
+        "amount": "12 g"
+      },
+      {
+        "name": "Vanille, Prise Salz",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Pfirsich entsteinen und in Spalten schneiden.",
+      "Maisgrieß, Mandeldrink, Vanille und eine Prise Salz in einer hohen mikrowellengeeigneten Schüssel glatt verrühren.",
+      "In der Mikrowelle bei 800 Watt 3 Minuten garen, nach 90 Sekunden einmal gut durchrühren und 60 Sekunden ruhen lassen.",
+      "Mit Kokosjoghurt, Pfirsichspalten, Sonnenblumenkernen und Ahornsirup anrichten und warm servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "glutenfrei",
+      "laktosefrei"
+    ],
+    "allergens": [
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_10900",
+    "title": "Saftiger Bananenbrot-Protein-Mug-Cake aus der Mikrowelle mit Walnüssen, Kakaonibs und Skyr",
+    "calories": 605,
+    "protein": 44,
+    "carbs": 45,
+    "fiber": 11,
+    "fat": 25,
+    "servingSizeGrams": 345,
+    "prepTimeMinutes": 6,
+    "suitableMealTypes": [
+      "breakfast"
+    ],
+    "timeOfDay": [
+      "morning"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10900_p200_002_bananenbrot_protein_mug_cake_walnuesse.jpg",
+    "ingredients": [
+      {
+        "name": "Banane",
+        "amount": "90 g"
+      },
+      {
+        "name": "Haferflocken (zart)",
+        "amount": "35 g"
+      },
+      {
+        "name": "Whey-Protein (Vanille)",
+        "amount": "25 g"
+      },
+      {
+        "name": "Eier",
+        "amount": "1 Stück (Größe M)"
+      },
+      {
+        "name": "Mandeldrink",
+        "amount": "50 ml"
+      },
+      {
+        "name": "Chiasamen",
+        "amount": "6 g"
+      },
+      {
+        "name": "Kakaonibs",
+        "amount": "8 g"
+      },
+      {
+        "name": "Walnüsse",
+        "amount": "15 g"
+      },
+      {
+        "name": "Skyr",
+        "amount": "60 g"
+      },
+      {
+        "name": "Backpulver",
+        "amount": "½ TL"
+      },
+      {
+        "name": "Zimt, Prise Salz",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Banane in einer großen mikrowellengeeigneten Tasse mit einer Gabel fein zerdrücken und Walnüsse grob hacken.",
+      "Ei, Mandeldrink, Haferflocken, Chiasamen, Whey-Protein, Backpulver, Zimt und eine Prise Salz einrühren, die Hälfte der Walnüsse und Kakaonibs unterheben.",
+      "In der Mikrowelle bei 800 Watt 2 Minuten locker garen, kurz abkühlen lassen und mit Skyr, den übrigen Walnüssen und Kakaonibs servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "high-protein",
+      "ballaststoffreich"
+    ],
+    "allergens": [
+      "gluten",
+      "milch",
+      "ei",
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_10901",
+    "title": "Lockerer Schoko-Kirsch-Protein-Mug-Cake aus der Mikrowelle mit Joghurt und Haselnüssen",
+    "calories": 525,
+    "protein": 43,
+    "carbs": 48,
+    "fiber": 7,
+    "fat": 17,
+    "servingSizeGrams": 365,
+    "prepTimeMinutes": 6,
+    "suitableMealTypes": [
+      "breakfast"
+    ],
+    "timeOfDay": [
+      "morning"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10901_p200_002_schoko_kirsch_protein_mug_cake.jpg",
+    "ingredients": [
+      {
+        "name": "Dinkelmehl (Typ 630)",
+        "amount": "35 g"
+      },
+      {
+        "name": "Whey-Protein (Schoko)",
+        "amount": "25 g"
+      },
+      {
+        "name": "Backkakao",
+        "amount": "10 g"
+      },
+      {
+        "name": "Eier",
+        "amount": "1 Stück (Größe M)"
+      },
+      {
+        "name": "Mandeldrink",
+        "amount": "70 ml"
+      },
+      {
+        "name": "Kirschen (entsteint)",
+        "amount": "75 g"
+      },
+      {
+        "name": "Naturjoghurt",
+        "amount": "75 g"
+      },
+      {
+        "name": "Haselnüsse",
+        "amount": "12 g"
+      },
+      {
+        "name": "Ahornsirup",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Backpulver",
+        "amount": "½ TL"
+      },
+      {
+        "name": "Vanille, Prise Salz",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Kirschen halbieren und Haselnüsse grob hacken.",
+      "Dinkelmehl, Whey-Protein, Backkakao, Backpulver, Vanille, eine Prise Salz, Ei, Mandeldrink und Ahornsirup in einer großen mikrowellengeeigneten Tasse glatt verrühren.",
+      "Die Hälfte der Kirschen vorsichtig eindrücken und bei 800 Watt 90 Sekunden in der Mikrowelle saftig garen.",
+      "Mit Naturjoghurt, den übrigen Kirschen und Haselnüssen toppen und warm löffeln."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "high-protein"
+    ],
+    "allergens": [
+      "gluten",
+      "milch",
+      "ei",
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_10902",
+    "title": "Veganer Erdnussbutter-Kakao-Baked-Oats-Mug aus der Mikrowelle mit Banane und Sojajoghurt",
+    "calories": 495,
+    "protein": 34,
+    "carbs": 48,
+    "fiber": 11,
+    "fat": 16,
+    "servingSizeGrams": 325,
+    "prepTimeMinutes": 6,
+    "suitableMealTypes": [
+      "breakfast"
+    ],
+    "timeOfDay": [
+      "morning"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10902_p200_002_erdnussbutter_kakao_baked_oats_mug.jpg",
+    "ingredients": [
+      {
+        "name": "Haferflocken (zart)",
+        "amount": "45 g"
+      },
+      {
+        "name": "Sojaprotein",
+        "amount": "20 g"
+      },
+      {
+        "name": "Backkakao",
+        "amount": "8 g"
+      },
+      {
+        "name": "Banane",
+        "amount": "75 g"
+      },
+      {
+        "name": "Sojamilch",
+        "amount": "90 ml"
+      },
+      {
+        "name": "Erdnussbutter",
+        "amount": "15 g"
+      },
+      {
+        "name": "Sojajoghurt",
+        "amount": "70 g"
+      },
+      {
+        "name": "Backpulver",
+        "amount": "½ TL"
+      },
+      {
+        "name": "Vanille, Prise Salz",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Banane in einer großen mikrowellengeeigneten Tasse mit einer Gabel zerdrücken.",
+      "Haferflocken, Sojaprotein, Backkakao, Backpulver, Vanille, eine Prise Salz und Sojamilch gründlich zu einem glatten Teig verrühren.",
+      "Die Erdnussbutter als Klecks in die Mitte drücken und bei 800 Watt 2 Minuten in der Mikrowelle garen.",
+      "Mit Sojajoghurt anrichten und warm genießen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "laktosefrei",
+      "high-protein",
+      "ballaststoffreich"
+    ],
+    "allergens": [
+      "gluten",
+      "soja",
+      "erdnuss"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_10903",
+    "title": "Saftiger Apfel-Zimt-Pekan-Buchweizen-Mug-Cake aus der Mikrowelle mit Skyr",
+    "calories": 515,
+    "protein": 39,
+    "carbs": 45,
+    "fiber": 5,
+    "fat": 19,
+    "servingSizeGrams": 340,
+    "prepTimeMinutes": 6,
+    "suitableMealTypes": [
+      "breakfast"
+    ],
+    "timeOfDay": [
+      "morning"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10903_p200_002_apfel_zimt_pekan_buchweizen_mug_cake.jpg",
+    "ingredients": [
+      {
+        "name": "Buchweizenmehl",
+        "amount": "35 g"
+      },
+      {
+        "name": "Whey-Protein (Vanille)",
+        "amount": "20 g"
+      },
+      {
+        "name": "Eier",
+        "amount": "1 Stück (Größe M)"
+      },
+      {
+        "name": "Milch (1,5 %)",
+        "amount": "60 ml"
+      },
+      {
+        "name": "Apfel",
+        "amount": "75 g"
+      },
+      {
+        "name": "Pekannüsse",
+        "amount": "15 g"
+      },
+      {
+        "name": "Skyr",
+        "amount": "70 g"
+      },
+      {
+        "name": "Ahornsirup",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Backpulver",
+        "amount": "½ TL"
+      },
+      {
+        "name": "Zimt, Prise Salz",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Apfel sehr fein würfeln und Pekannüsse grob hacken.",
+      "Buchweizenmehl, Whey-Protein, Backpulver, Zimt, eine Prise Salz, Ei, Milch und Ahornsirup in einer großen mikrowellengeeigneten Tasse glatt rühren.",
+      "Apfelwürfel unterheben und bei 800 Watt 2 Minuten in der Mikrowelle locker garen.",
+      "Mit Skyr und Pekannüssen toppen und warm servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "glutenfrei",
+      "high-protein"
+    ],
+    "allergens": [
+      "milch",
+      "ei",
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_10904",
+    "title": "Lockerer Karotten-Kokos-Protein-Mug-Cake aus der Mikrowelle mit Naturjoghurt",
+    "calories": 470,
+    "protein": 38,
+    "carbs": 45,
+    "fiber": 5,
+    "fat": 15,
+    "servingSizeGrams": 330,
+    "prepTimeMinutes": 7,
+    "suitableMealTypes": [
+      "breakfast"
+    ],
+    "timeOfDay": [
+      "morning"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10904_p200_002_karotten_kokos_protein_mug_cake.jpg",
+    "ingredients": [
+      {
+        "name": "Dinkelmehl (Typ 630)",
+        "amount": "35 g"
+      },
+      {
+        "name": "Whey-Protein (Vanille)",
+        "amount": "20 g"
+      },
+      {
+        "name": "Karotte",
+        "amount": "65 g"
+      },
+      {
+        "name": "Eier",
+        "amount": "1 Stück (Größe M)"
+      },
+      {
+        "name": "Milch (1,5 %)",
+        "amount": "60 ml"
+      },
+      {
+        "name": "Kokosflocken",
+        "amount": "12 g"
+      },
+      {
+        "name": "Naturjoghurt",
+        "amount": "75 g"
+      },
+      {
+        "name": "Honig",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Backpulver",
+        "amount": "½ TL"
+      },
+      {
+        "name": "Zimt, Muskat, Prise Salz",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Karotte sehr fein raspeln.",
+      "Dinkelmehl, Whey-Protein, Backpulver, Zimt, Muskat, eine Prise Salz, Ei, Milch und Honig in einer großen mikrowellengeeigneten Tasse glatt verrühren.",
+      "Karottenraspel und die Hälfte der Kokosflocken unterheben und bei 800 Watt 2 Minuten in der Mikrowelle garen.",
+      "Mit Naturjoghurt und den übrigen Kokosflocken toppen und warm servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "high-protein"
+    ],
+    "allergens": [
+      "gluten",
+      "milch",
+      "ei",
+      "sulfite"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_10905",
+    "title": "Saftiger Himbeer-Pistazien-Mandelmehl-Mug-Cake aus der Mikrowelle mit Magerquark",
+    "calories": 605,
+    "protein": 44,
+    "carbs": 34,
+    "fiber": 11,
+    "fat": 32,
+    "servingSizeGrams": 360,
+    "prepTimeMinutes": 6,
+    "suitableMealTypes": [
+      "breakfast"
+    ],
+    "timeOfDay": [
+      "morning"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10905_p200_002_himbeer_pistazien_mandelmehl_mug_cake.jpg",
+    "ingredients": [
+      {
+        "name": "Mandelmehl",
+        "amount": "35 g"
+      },
+      {
+        "name": "Reismehl",
+        "amount": "15 g"
+      },
+      {
+        "name": "Whey-Protein (Vanille)",
+        "amount": "20 g"
+      },
+      {
+        "name": "Eier",
+        "amount": "1 Stück (Größe M)"
+      },
+      {
+        "name": "Mandeldrink",
+        "amount": "70 ml"
+      },
+      {
+        "name": "Himbeeren",
+        "amount": "70 g"
+      },
+      {
+        "name": "Pistazien",
+        "amount": "15 g"
+      },
+      {
+        "name": "Magerquark",
+        "amount": "70 g"
+      },
+      {
+        "name": "Honig",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Backpulver",
+        "amount": "½ TL"
+      },
+      {
+        "name": "Vanille, Prise Salz",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Pistazien grob hacken.",
+      "Mandelmehl, Reismehl, Whey-Protein, Backpulver, Vanille, eine Prise Salz, Ei, Mandeldrink und Honig in einer großen mikrowellengeeigneten Tasse glatt rühren.",
+      "Die Hälfte der Himbeeren unterheben und bei 800 Watt 90 Sekunden in der Mikrowelle locker garen.",
+      "Mit Magerquark, den übrigen Himbeeren und Pistazien anrichten und warm genießen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "glutenfrei",
+      "high-protein",
+      "ballaststoffreich"
+    ],
+    "allergens": [
+      "milch",
+      "ei",
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_10906",
+    "title": "Aromatischer Espresso-Haselnuss-Protein-Mug-Cake aus der Mikrowelle mit Skyr",
+    "calories": 565,
+    "protein": 46,
+    "carbs": 33,
+    "fiber": 9,
+    "fat": 26,
+    "servingSizeGrams": 300,
+    "prepTimeMinutes": 6,
+    "suitableMealTypes": [
+      "breakfast"
+    ],
+    "timeOfDay": [
+      "morning"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10906_p200_002_espresso_haselnuss_protein_mug_cake.jpg",
+    "ingredients": [
+      {
+        "name": "Haferflocken (zart)",
+        "amount": "40 g"
+      },
+      {
+        "name": "Whey-Protein (Schoko)",
+        "amount": "25 g"
+      },
+      {
+        "name": "Backkakao",
+        "amount": "8 g"
+      },
+      {
+        "name": "Eier",
+        "amount": "1 Stück (Größe M)"
+      },
+      {
+        "name": "Espresso (abgekühlt)",
+        "amount": "40 ml"
+      },
+      {
+        "name": "Milch (1,5 %)",
+        "amount": "45 ml"
+      },
+      {
+        "name": "Haselnussmus",
+        "amount": "12 g"
+      },
+      {
+        "name": "Haselnüsse",
+        "amount": "12 g"
+      },
+      {
+        "name": "Skyr",
+        "amount": "65 g"
+      },
+      {
+        "name": "Backpulver",
+        "amount": "½ TL"
+      },
+      {
+        "name": "Vanille, Prise Salz",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Haselnüsse grob hacken.",
+      "Haferflocken, Whey-Protein, Backkakao, Backpulver, Vanille, eine Prise Salz, Ei, Espresso, Milch und Haselnussmus in einer großen mikrowellengeeigneten Tasse glatt verrühren.",
+      "Bei 800 Watt 90 Sekunden in der Mikrowelle saftig garen, kurz ruhen lassen und mit Skyr und Haselnüssen toppen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "high-protein",
+      "low-gi"
+    ],
+    "allergens": [
+      "gluten",
+      "milch",
+      "ei",
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_10907",
+    "title": "Veganer Mango-Kokos-Baked-Oats-Mug aus der Mikrowelle mit Erbsenprotein und Kokosjoghurt",
+    "calories": 490,
+    "protein": 25,
+    "carbs": 54,
+    "fiber": 9,
+    "fat": 19,
+    "servingSizeGrams": 380,
+    "prepTimeMinutes": 6,
+    "suitableMealTypes": [
+      "breakfast"
+    ],
+    "timeOfDay": [
+      "morning"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10907_p200_002_mango_kokos_baked_oats_mug.jpg",
+    "ingredients": [
+      {
+        "name": "Haferflocken (zart)",
+        "amount": "45 g"
+      },
+      {
+        "name": "Erbsenprotein",
+        "amount": "20 g"
+      },
+      {
+        "name": "Mandeldrink",
+        "amount": "100 ml"
+      },
+      {
+        "name": "Apfelmus (ungesüßt)",
+        "amount": "45 g"
+      },
+      {
+        "name": "Mango",
+        "amount": "80 g"
+      },
+      {
+        "name": "Kokosflocken",
+        "amount": "10 g"
+      },
+      {
+        "name": "Kokosjoghurt",
+        "amount": "70 g"
+      },
+      {
+        "name": "Ahornsirup",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Backpulver",
+        "amount": "½ TL"
+      },
+      {
+        "name": "Vanille, Prise Salz",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Mango fein würfeln.",
+      "Haferflocken, Erbsenprotein, Backpulver, Vanille, eine Prise Salz, Mandeldrink, Apfelmus und Ahornsirup in einer großen mikrowellengeeigneten Tasse glatt verrühren.",
+      "Die Hälfte der Mangowürfel unterheben und bei 800 Watt 2 Minuten in der Mikrowelle garen.",
+      "Mit Kokosjoghurt, den übrigen Mangowürfeln und Kokosflocken anrichten und warm servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "laktosefrei"
+    ],
+    "allergens": [
+      "gluten",
+      "schalenfruechte",
+      "sulfite"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_10908",
+    "title": "Grüner Matcha-Mandel-Protein-Mug-Cake aus der Mikrowelle mit Heidelbeeren und Skyr",
+    "calories": 495,
+    "protein": 41,
+    "carbs": 48,
+    "fiber": 7,
+    "fat": 15,
+    "servingSizeGrams": 345,
+    "prepTimeMinutes": 6,
+    "suitableMealTypes": [
+      "breakfast"
+    ],
+    "timeOfDay": [
+      "morning"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10908_p200_002_matcha_mandel_protein_mug_cake.jpg",
+    "ingredients": [
+      {
+        "name": "Reismehl",
+        "amount": "35 g"
+      },
+      {
+        "name": "Whey-Protein (Vanille)",
+        "amount": "25 g"
+      },
+      {
+        "name": "Matcha-Pulver",
+        "amount": "3 g"
+      },
+      {
+        "name": "Eier",
+        "amount": "1 Stück (Größe M)"
+      },
+      {
+        "name": "Mandeldrink",
+        "amount": "65 ml"
+      },
+      {
+        "name": "Mandelmus",
+        "amount": "12 g"
+      },
+      {
+        "name": "Heidelbeeren",
+        "amount": "70 g"
+      },
+      {
+        "name": "Skyr",
+        "amount": "70 g"
+      },
+      {
+        "name": "Honig",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Backpulver",
+        "amount": "½ TL"
+      },
+      {
+        "name": "Vanille, Prise Salz",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Reismehl, Whey-Protein, Matcha-Pulver, Backpulver, Vanille und eine Prise Salz in einer großen mikrowellengeeigneten Tasse mischen.",
+      "Ei, Mandeldrink, Mandelmus und Honig klümpchenfrei unterrühren, dann die Hälfte der Heidelbeeren vorsichtig eindrücken.",
+      "In der Mikrowelle bei 800 Watt 90 Sekunden locker garen, mit Skyr und den übrigen Heidelbeeren toppen und warm servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "glutenfrei",
+      "high-protein"
+    ],
+    "allergens": [
+      "milch",
+      "ei",
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_10909",
+    "title": "Fluffiger Zitronen-Mandel-Eiklar-Mug-Cake aus der Mikrowelle mit Magerquark und Himbeeren",
+    "calories": 415,
+    "protein": 32,
+    "carbs": 48,
+    "fiber": 8,
+    "fat": 10,
+    "servingSizeGrams": 365,
+    "prepTimeMinutes": 6,
+    "suitableMealTypes": [
+      "breakfast"
+    ],
+    "timeOfDay": [
+      "morning"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10909_p200_002_zitronen_mandel_eiklar_mug_cake.jpg",
+    "ingredients": [
+      {
+        "name": "Dinkelmehl (Typ 630)",
+        "amount": "40 g"
+      },
+      {
+        "name": "Eiklar",
+        "amount": "100 g"
+      },
+      {
+        "name": "Magerquark",
+        "amount": "90 g"
+      },
+      {
+        "name": "Milch (1,5 %)",
+        "amount": "40 ml"
+      },
+      {
+        "name": "Himbeeren",
+        "amount": "70 g"
+      },
+      {
+        "name": "Mandeln",
+        "amount": "15 g"
+      },
+      {
+        "name": "Honig",
+        "amount": "12 g"
+      },
+      {
+        "name": "Backpulver",
+        "amount": "½ TL"
+      },
+      {
+        "name": "Zitronenabrieb, Prise Salz",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Mandeln grob hacken.",
+      "Dinkelmehl, Backpulver, Zitronenabrieb, eine Prise Salz, Eiklar, die Hälfte des Magerquarks, Milch und Honig in einer großen mikrowellengeeigneten Tasse glatt verrühren.",
+      "Bei 800 Watt 2 Minuten in der Mikrowelle fluffig garen, kurz ruhen lassen und mit dem übrigen Magerquark, Himbeeren und Mandeln toppen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "high-protein"
+    ],
+    "allergens": [
+      "gluten",
+      "milch",
+      "ei",
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_10910",
+    "title": "Warme Apfel-Rosinen-French-Toast-Tasse aus der Mikrowelle mit Ricotta und Pekannüssen",
+    "calories": 530,
+    "protein": 21,
+    "carbs": 54,
+    "fiber": 7,
+    "fat": 24,
+    "servingSizeGrams": 370,
+    "prepTimeMinutes": 6,
+    "suitableMealTypes": [
+      "breakfast"
+    ],
+    "timeOfDay": [
+      "morning"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10910_p200_002_apfel_rosinen_french_toast_tasse.jpg",
+    "ingredients": [
+      {
+        "name": "Dinkelbrot",
+        "amount": "60 g"
+      },
+      {
+        "name": "Eier",
+        "amount": "1 Stück (Größe M)"
+      },
+      {
+        "name": "Mandeldrink",
+        "amount": "75 ml"
+      },
+      {
+        "name": "Apfel",
+        "amount": "80 g"
+      },
+      {
+        "name": "Rosinen",
+        "amount": "12 g"
+      },
+      {
+        "name": "Ricotta",
+        "amount": "65 g"
+      },
+      {
+        "name": "Pekannüsse",
+        "amount": "15 g"
+      },
+      {
+        "name": "Ahornsirup",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Zimt, Vanille",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Dinkelbrot in kleine Würfel schneiden, Apfel fein würfeln und Pekannüsse grob hacken.",
+      "Ei, Mandeldrink, Zimt, Vanille und die Hälfte des Ahornsirups in einer großen mikrowellengeeigneten Tasse verquirlen.",
+      "Brotwürfel, Apfelwürfel und Rosinen unterheben, kurz vollsaugen lassen und bei 800 Watt 90 Sekunden in der Mikrowelle stocken lassen.",
+      "Mit Ricotta, Pekannüssen und dem übrigen Ahornsirup toppen und warm servieren."
+    ],
+    "dietTags": [
+      "vegetarisch"
+    ],
+    "allergens": [
+      "gluten",
+      "milch",
+      "ei",
+      "schalenfruechte",
+      "sulfite"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_10911",
+    "title": "Warme Heidelbeer-Zitronen-Brioche-French-Toast-Tasse aus der Mikrowelle mit Ricotta",
+    "calories": 555,
+    "protein": 25,
+    "carbs": 50,
+    "fiber": 7,
+    "fat": 27,
+    "servingSizeGrams": 345,
+    "prepTimeMinutes": 6,
+    "suitableMealTypes": [
+      "breakfast"
+    ],
+    "timeOfDay": [
+      "morning"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10911_p200_002_heidelbeer_zitronen_brioche_french_toast.jpg",
+    "ingredients": [
+      {
+        "name": "Brioche",
+        "amount": "55 g"
+      },
+      {
+        "name": "Eier",
+        "amount": "1 Stück (Größe M)"
+      },
+      {
+        "name": "Milch (1,5 %)",
+        "amount": "70 ml"
+      },
+      {
+        "name": "Heidelbeeren",
+        "amount": "80 g"
+      },
+      {
+        "name": "Ricotta",
+        "amount": "65 g"
+      },
+      {
+        "name": "Mandelblättchen",
+        "amount": "12 g"
+      },
+      {
+        "name": "Honig",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Zitronenabrieb, Prise Salz",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Brioche in mundgerechte Würfel schneiden.",
+      "Ei, Milch, Zitronenabrieb und eine Prise Salz in einer großen mikrowellengeeigneten Tasse verquirlen.",
+      "Briochewürfel und die Hälfte der Heidelbeeren unterheben und bei 800 Watt 90 Sekunden in der Mikrowelle locker garen.",
+      "Mit Ricotta, den übrigen Heidelbeeren, Mandelblättchen und Honig anrichten und warm genießen."
+    ],
+    "dietTags": [
+      "vegetarisch"
+    ],
+    "allergens": [
+      "gluten",
+      "milch",
+      "ei",
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_10912",
+    "title": "Warme Bananen-Erdnuss-French-Toast-Tasse aus der Mikrowelle mit Magerquark",
+    "calories": 495,
+    "protein": 28,
+    "carbs": 55,
+    "fiber": 6,
+    "fat": 16,
+    "servingSizeGrams": 360,
+    "prepTimeMinutes": 6,
+    "suitableMealTypes": [
+      "breakfast"
+    ],
+    "timeOfDay": [
+      "morning"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10912_p200_002_bananen_erdnuss_french_toast_tasse.jpg",
+    "ingredients": [
+      {
+        "name": "Vollkorntoast",
+        "amount": "60 g"
+      },
+      {
+        "name": "Eier",
+        "amount": "1 Stück (Größe M)"
+      },
+      {
+        "name": "Milch (1,5 %)",
+        "amount": "70 ml"
+      },
+      {
+        "name": "Banane",
+        "amount": "80 g"
+      },
+      {
+        "name": "Erdnussbutter",
+        "amount": "15 g"
+      },
+      {
+        "name": "Magerquark",
+        "amount": "70 g"
+      },
+      {
+        "name": "Honig",
+        "amount": "8 g"
+      },
+      {
+        "name": "Zimt, Prise Salz",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Vollkorntoast in kleine Würfel und Banane in Scheiben schneiden.",
+      "Ei, Milch, Zimt und eine Prise Salz in einer großen mikrowellengeeigneten Tasse verquirlen und die Brotwürfel sowie die Hälfte der Bananenscheiben unterheben.",
+      "Bei 800 Watt 90 Sekunden in der Mikrowelle stocken lassen, mit Magerquark, den übrigen Bananenscheiben, Erdnussbutter und Honig toppen."
+    ],
+    "dietTags": [
+      "vegetarisch"
+    ],
+    "allergens": [
+      "gluten",
+      "milch",
+      "ei",
+      "erdnuss"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_10913",
+    "title": "Warme Birnen-Kardamom-Dinkelbrot-French-Toast-Tasse aus der Mikrowelle mit Joghurt",
+    "calories": 475,
+    "protein": 25,
+    "carbs": 54,
+    "fiber": 7,
+    "fat": 17,
+    "servingSizeGrams": 385,
+    "prepTimeMinutes": 6,
+    "suitableMealTypes": [
+      "breakfast"
+    ],
+    "timeOfDay": [
+      "morning"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10913_p200_002_birnen_kardamom_dinkelbrot_french_toast.jpg",
+    "ingredients": [
+      {
+        "name": "Dinkelbrot",
+        "amount": "60 g"
+      },
+      {
+        "name": "Eier",
+        "amount": "1 Stück (Größe M)"
+      },
+      {
+        "name": "Milch (1,5 %)",
+        "amount": "80 ml"
+      },
+      {
+        "name": "Birne",
+        "amount": "85 g"
+      },
+      {
+        "name": "Naturjoghurt",
+        "amount": "80 g"
+      },
+      {
+        "name": "Haselnüsse",
+        "amount": "15 g"
+      },
+      {
+        "name": "Honig",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Kardamom, Prise Salz",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Dinkelbrot und Birne in kleine Würfel schneiden, Haselnüsse grob hacken.",
+      "Ei, Milch, Kardamom und eine Prise Salz in einer großen mikrowellengeeigneten Tasse verquirlen, Brot- und Birnenwürfel unterheben.",
+      "In der Mikrowelle bei 800 Watt 2 Minuten stocken lassen, mit Naturjoghurt, Haselnüssen und Honig toppen und warm servieren."
+    ],
+    "dietTags": [
+      "vegetarisch"
+    ],
+    "allergens": [
+      "gluten",
+      "milch",
+      "ei",
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_10914",
+    "title": "Warme Kirsch-Mandel-French-Toast-Tasse aus der Mikrowelle mit Skyr",
+    "calories": 455,
+    "protein": 26,
+    "carbs": 47,
+    "fiber": 7,
+    "fat": 16,
+    "servingSizeGrams": 380,
+    "prepTimeMinutes": 6,
+    "suitableMealTypes": [
+      "breakfast"
+    ],
+    "timeOfDay": [
+      "morning"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10914_p200_002_kirsch_mandel_french_toast_tasse.jpg",
+    "ingredients": [
+      {
+        "name": "Vollkorntoast",
+        "amount": "60 g"
+      },
+      {
+        "name": "Eier",
+        "amount": "1 Stück (Größe M)"
+      },
+      {
+        "name": "Mandeldrink",
+        "amount": "75 ml"
+      },
+      {
+        "name": "Kirschen (entsteint)",
+        "amount": "85 g"
+      },
+      {
+        "name": "Skyr",
+        "amount": "80 g"
+      },
+      {
+        "name": "Mandeln",
+        "amount": "15 g"
+      },
+      {
+        "name": "Ahornsirup",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Vanille, Prise Salz",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Vollkorntoast in kleine Würfel schneiden, Kirschen halbieren und Mandeln grob hacken.",
+      "Ei, Mandeldrink, Vanille und eine Prise Salz in einer großen mikrowellengeeigneten Tasse verquirlen, Brotwürfel und die Hälfte der Kirschen unterheben.",
+      "Bei 800 Watt 90 Sekunden in der Mikrowelle garen, mit Skyr, den übrigen Kirschen, Mandeln und Ahornsirup servieren."
+    ],
+    "dietTags": [
+      "vegetarisch"
+    ],
+    "allergens": [
+      "gluten",
+      "milch",
+      "ei",
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_10915",
+    "title": "Warmer Apfel-Zimt-Hafer-Crumble-Cup aus der Mikrowelle mit Magerquark und Mandeln",
+    "calories": 535,
+    "protein": 25,
+    "carbs": 54,
+    "fiber": 11,
+    "fat": 23,
+    "servingSizeGrams": 335,
+    "prepTimeMinutes": 7,
+    "suitableMealTypes": [
+      "breakfast"
+    ],
+    "timeOfDay": [
+      "morning"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10915_p200_002_apfel_zimt_hafer_crumble_cup.jpg",
+    "ingredients": [
+      {
+        "name": "Apfel",
+        "amount": "150 g"
+      },
+      {
+        "name": "Haferflocken (zart)",
+        "amount": "35 g"
+      },
+      {
+        "name": "Mandelmehl",
+        "amount": "15 g"
+      },
+      {
+        "name": "Mandelmus",
+        "amount": "12 g"
+      },
+      {
+        "name": "Magerquark",
+        "amount": "100 g"
+      },
+      {
+        "name": "Mandeln",
+        "amount": "12 g"
+      },
+      {
+        "name": "Ahornsirup",
+        "amount": "12 g"
+      },
+      {
+        "name": "Zimt, Prise Salz",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Apfel klein würfeln, mit der Hälfte des Zimts in einer mikrowellengeeigneten Schüssel mischen und bei 800 Watt 2 Minuten weich garen.",
+      "Haferflocken, Mandelmehl, Mandelmus, Ahornsirup, übrigen Zimt, gehackte Mandeln und eine Prise Salz mit einer Gabel zu Streuseln zerkrümeln.",
+      "Die Streusel auf die warmen Äpfel geben und weitere 90 Sekunden bei 800 Watt in der Mikrowelle erhitzen.",
+      "Mit Magerquark anrichten und warm löffeln."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "ballaststoffreich"
+    ],
+    "allergens": [
+      "gluten",
+      "milch",
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_10916",
+    "title": "Warmer Birnen-Haselnuss-Dinkel-Crumble-Cup aus der Mikrowelle mit Skyr",
+    "calories": 465,
+    "protein": 19,
+    "carbs": 56,
+    "fiber": 9,
+    "fat": 18,
+    "servingSizeGrams": 320,
+    "prepTimeMinutes": 7,
+    "suitableMealTypes": [
+      "breakfast"
+    ],
+    "timeOfDay": [
+      "morning"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10916_p200_002_birnen_haselnuss_dinkel_crumble_cup.jpg",
+    "ingredients": [
+      {
+        "name": "Birne",
+        "amount": "150 g"
+      },
+      {
+        "name": "Dinkelflocken",
+        "amount": "35 g"
+      },
+      {
+        "name": "Haselnüsse",
+        "amount": "18 g"
+      },
+      {
+        "name": "Kokosöl",
+        "amount": "6 g"
+      },
+      {
+        "name": "Skyr",
+        "amount": "100 g"
+      },
+      {
+        "name": "Honig",
+        "amount": "12 g"
+      },
+      {
+        "name": "Kardamom, Prise Salz",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Birne würfeln, mit Kardamom in einer mikrowellengeeigneten Schüssel mischen und bei 800 Watt 2 Minuten weich garen.",
+      "Haselnüsse hacken und mit Dinkelflocken, Kokosöl, Honig und einer Prise Salz zu knusprigen Streuseln vermengen.",
+      "Die Streusel über die warmen Birnen streuen, weitere 90 Sekunden bei 800 Watt in der Mikrowelle garen und mit Skyr servieren."
+    ],
+    "dietTags": [
+      "vegetarisch"
+    ],
+    "allergens": [
+      "gluten",
+      "milch",
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_10917",
+    "title": "Warmer Zwetschgen-Pekan-Crumble-Cup aus der Mikrowelle mit Naturjoghurt",
+    "calories": 485,
+    "protein": 20,
+    "carbs": 49,
+    "fiber": 9,
+    "fat": 23,
+    "servingSizeGrams": 325,
+    "prepTimeMinutes": 7,
+    "suitableMealTypes": [
+      "breakfast"
+    ],
+    "timeOfDay": [
+      "morning"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10917_p200_002_zwetschgen_pekan_crumble_cup.jpg",
+    "ingredients": [
+      {
+        "name": "Zwetschgen",
+        "amount": "150 g"
+      },
+      {
+        "name": "Haferflocken (zart)",
+        "amount": "35 g"
+      },
+      {
+        "name": "Pekannüsse",
+        "amount": "18 g"
+      },
+      {
+        "name": "Mandelmus",
+        "amount": "12 g"
+      },
+      {
+        "name": "Naturjoghurt",
+        "amount": "100 g"
+      },
+      {
+        "name": "Honig",
+        "amount": "12 g"
+      },
+      {
+        "name": "Zimt, Prise Salz",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Zwetschgen entsteinen, würfeln, mit Zimt mischen und in einer mikrowellengeeigneten Schüssel bei 800 Watt 2 Minuten weich garen.",
+      "Pekannüsse hacken und mit Haferflocken, Mandelmus, Honig und einer Prise Salz zu Streuseln zerkrümeln.",
+      "Streusel auf den Zwetschgen verteilen, 90 Sekunden bei 800 Watt in der Mikrowelle erhitzen und mit Naturjoghurt genießen."
+    ],
+    "dietTags": [
+      "vegetarisch"
+    ],
+    "allergens": [
+      "gluten",
+      "milch",
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_10918",
+    "title": "Veganer Rhabarber-Erdbeer-Crumble-Cup aus der Mikrowelle mit Sojajoghurt und Pistazien",
+    "calories": 470,
+    "protein": 16,
+    "carbs": 42,
+    "fiber": 12,
+    "fat": 25,
+    "servingSizeGrams": 355,
+    "prepTimeMinutes": 7,
+    "suitableMealTypes": [
+      "breakfast"
+    ],
+    "timeOfDay": [
+      "morning"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10918_p200_002_rhabarber_erdbeer_crumble_cup.jpg",
+    "ingredients": [
+      {
+        "name": "Rhabarber",
+        "amount": "90 g"
+      },
+      {
+        "name": "Erdbeeren",
+        "amount": "80 g"
+      },
+      {
+        "name": "Haferflocken (zart)",
+        "amount": "35 g"
+      },
+      {
+        "name": "Mandelmehl",
+        "amount": "15 g"
+      },
+      {
+        "name": "Pistazien",
+        "amount": "15 g"
+      },
+      {
+        "name": "Kokosöl",
+        "amount": "6 g"
+      },
+      {
+        "name": "Sojajoghurt",
+        "amount": "100 g"
+      },
+      {
+        "name": "Ahornsirup",
+        "amount": "14 g"
+      },
+      {
+        "name": "Vanille, Prise Salz",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Rhabarber in dünne Scheiben schneiden, Erdbeeren vierteln und beides mit Vanille und der Hälfte des Ahornsirups in einer mikrowellengeeigneten Schüssel bei 800 Watt 2 Minuten garen.",
+      "Pistazien hacken und mit Haferflocken, Mandelmehl, Kokosöl, übrigem Ahornsirup und einer Prise Salz zu Streuseln mischen.",
+      "Die Streusel über das warme Obst streuen, weitere 90 Sekunden bei 800 Watt in der Mikrowelle garen und mit Sojajoghurt servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "laktosefrei",
+      "ballaststoffreich"
+    ],
+    "allergens": [
+      "gluten",
+      "schalenfruechte",
+      "soja"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_10919",
+    "title": "Veganer Pfirsich-Himbeer-Crumble-Cup aus der Mikrowelle mit Kokosjoghurt und Cashews",
+    "calories": 485,
+    "protein": 11,
+    "carbs": 49,
+    "fiber": 12,
+    "fat": 27,
+    "servingSizeGrams": 330,
+    "prepTimeMinutes": 7,
+    "suitableMealTypes": [
+      "breakfast"
+    ],
+    "timeOfDay": [
+      "morning"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10919_p200_002_pfirsich_himbeer_crumble_cup.jpg",
+    "ingredients": [
+      {
+        "name": "Pfirsich",
+        "amount": "100 g"
+      },
+      {
+        "name": "Himbeeren",
+        "amount": "70 g"
+      },
+      {
+        "name": "Haferflocken (zart)",
+        "amount": "35 g"
+      },
+      {
+        "name": "Cashewkerne",
+        "amount": "18 g"
+      },
+      {
+        "name": "Kokosöl",
+        "amount": "6 g"
+      },
+      {
+        "name": "Kokosjoghurt",
+        "amount": "90 g"
+      },
+      {
+        "name": "Ahornsirup",
+        "amount": "12 g"
+      },
+      {
+        "name": "Vanille, Prise Salz",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Pfirsich würfeln, mit Himbeeren und Vanille in einer mikrowellengeeigneten Schüssel mischen und bei 800 Watt 2 Minuten weich garen.",
+      "Cashewkerne grob hacken und mit Haferflocken, Kokosöl, Ahornsirup und einer Prise Salz zu Streuseln verkneten.",
+      "Die Streusel auf dem warmen Obst verteilen, 90 Sekunden bei 800 Watt in der Mikrowelle garen und mit Kokosjoghurt servieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "laktosefrei",
+      "ballaststoffreich"
+    ],
+    "allergens": [
+      "gluten",
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_10920",
+    "title": "Saftiger Schoko-Kirsch-Tassen-Brownie aus der Mikrowelle mit Zartbitterschokolade",
+    "calories": 350,
+    "protein": 11,
+    "carbs": 39,
+    "fiber": 7,
+    "fat": 15,
+    "servingSizeGrams": 175,
+    "prepTimeMinutes": 5,
+    "suitableMealTypes": [
+      "snack"
+    ],
+    "timeOfDay": [
+      "afternoon"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10920_p200_002_schoko_kirsch_tassen_brownie.jpg",
+    "ingredients": [
+      {
+        "name": "Dinkelmehl (Typ 630)",
+        "amount": "25 g"
+      },
+      {
+        "name": "Backkakao",
+        "amount": "10 g"
+      },
+      {
+        "name": "Zartbitterschokolade (85 %)",
+        "amount": "12 g"
+      },
+      {
+        "name": "Milch (1,5 %)",
+        "amount": "55 ml"
+      },
+      {
+        "name": "Mandelmus",
+        "amount": "12 g"
+      },
+      {
+        "name": "Kirschen (entsteint)",
+        "amount": "50 g"
+      },
+      {
+        "name": "Ahornsirup",
+        "amount": "12 g"
+      },
+      {
+        "name": "Backpulver",
+        "amount": "½ TL"
+      },
+      {
+        "name": "Vanille, Prise Salz",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Zartbitterschokolade grob hacken und Kirschen halbieren.",
+      "Dinkelmehl, Backkakao, Backpulver, Vanille, eine Prise Salz, Milch, Mandelmus und Ahornsirup in einer mikrowellengeeigneten Tasse glatt rühren.",
+      "Schokoladenstücke und Kirschen leicht eindrücken und bei 800 Watt 75 Sekunden in der Mikrowelle saftig garen, warm löffeln."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "kalorienarm"
+    ],
+    "allergens": [
+      "gluten",
+      "milch",
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_10921",
+    "title": "Warmer Apfel-Rosinen-Kompott-Becher aus der Mikrowelle mit Skyr, Hafer und Walnüssen",
+    "calories": 345,
+    "protein": 17,
+    "carbs": 45,
+    "fiber": 5,
+    "fat": 11,
+    "servingSizeGrams": 300,
+    "prepTimeMinutes": 5,
+    "suitableMealTypes": [
+      "snack"
+    ],
+    "timeOfDay": [
+      "afternoon"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10921_p200_002_apfel_rosinen_kompott_becher_skyr.jpg",
+    "ingredients": [
+      {
+        "name": "Apfel",
+        "amount": "130 g"
+      },
+      {
+        "name": "Rosinen",
+        "amount": "12 g"
+      },
+      {
+        "name": "Haferflocken (zart)",
+        "amount": "15 g"
+      },
+      {
+        "name": "Skyr",
+        "amount": "110 g"
+      },
+      {
+        "name": "Walnüsse",
+        "amount": "14 g"
+      },
+      {
+        "name": "Ahornsirup",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Wasser",
+        "amount": "20 ml"
+      },
+      {
+        "name": "Zimt, Prise Salz",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Apfel klein würfeln und Walnüsse grob hacken.",
+      "Apfelwürfel, Rosinen, Wasser, Zimt und eine Prise Salz in einem mikrowellengeeigneten Becher mischen und bei 800 Watt 2 Minuten weich garen.",
+      "Mit Skyr, Haferflocken, Walnüssen und Ahornsirup toppen und warm genießen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "kalorienarm"
+    ],
+    "allergens": [
+      "gluten",
+      "milch",
+      "schalenfruechte",
+      "sulfite"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_10922",
+    "title": "Cremiger Schoko-Protein-Pudding-Mug aus der Mikrowelle mit Banane und Erdnussbutter",
+    "calories": 360,
+    "protein": 31,
+    "carbs": 34,
+    "fiber": 4,
+    "fat": 10,
+    "servingSizeGrams": 295,
+    "prepTimeMinutes": 5,
+    "suitableMealTypes": [
+      "snack"
+    ],
+    "timeOfDay": [
+      "afternoon"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10922_p200_002_schoko_protein_pudding_mug_banane.jpg",
+    "ingredients": [
+      {
+        "name": "Milch (1,5 %)",
+        "amount": "180 ml"
+      },
+      {
+        "name": "Whey-Protein (Schoko)",
+        "amount": "25 g"
+      },
+      {
+        "name": "Speisestärke",
+        "amount": "12 g"
+      },
+      {
+        "name": "Backkakao",
+        "amount": "8 g"
+      },
+      {
+        "name": "Banane",
+        "amount": "60 g"
+      },
+      {
+        "name": "Erdnussbutter",
+        "amount": "10 g"
+      },
+      {
+        "name": "Vanille, Prise Salz",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Speisestärke, Backkakao, Whey-Protein, Vanille und eine Prise Salz mit der Milch in einer großen mikrowellengeeigneten Tasse klümpchenfrei verrühren.",
+      "Bei 800 Watt 90 Sekunden in der Mikrowelle erhitzen, alle 30 Sekunden kräftig umrühren, bis der Pudding dickcremig ist.",
+      "Banane in Scheiben schneiden, mit Erdnussbutter auf dem warmen Pudding anrichten und sofort genießen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "glutenfrei",
+      "high-protein"
+    ],
+    "allergens": [
+      "milch",
+      "erdnuss"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_10923",
+    "title": "Saftiger Bananen-Hafer-Tassenkuchen aus der Mikrowelle mit Kakaonibs",
+    "calories": 385,
+    "protein": 15,
+    "carbs": 46,
+    "fiber": 8,
+    "fat": 14,
+    "servingSizeGrams": 230,
+    "prepTimeMinutes": 5,
+    "suitableMealTypes": [
+      "snack"
+    ],
+    "timeOfDay": [
+      "afternoon"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10923_p200_002_bananen_hafer_tassenkuchen_kakaonibs.jpg",
+    "ingredients": [
+      {
+        "name": "Banane",
+        "amount": "80 g"
+      },
+      {
+        "name": "Haferflocken (zart)",
+        "amount": "35 g"
+      },
+      {
+        "name": "Eier",
+        "amount": "1 Stück (Größe M)"
+      },
+      {
+        "name": "Milch (1,5 %)",
+        "amount": "40 ml"
+      },
+      {
+        "name": "Kakaonibs",
+        "amount": "10 g"
+      },
+      {
+        "name": "Honig",
+        "amount": "8 g"
+      },
+      {
+        "name": "Backpulver",
+        "amount": "½ TL"
+      },
+      {
+        "name": "Zimt, Prise Salz",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Banane in einer großen mikrowellengeeigneten Tasse mit einer Gabel zerdrücken.",
+      "Ei, Milch, Haferflocken, Backpulver, Zimt, Honig und eine Prise Salz glatt unterrühren, die Hälfte der Kakaonibs unterheben.",
+      "Bei 800 Watt 90 Sekunden in der Mikrowelle locker garen, mit den übrigen Kakaonibs bestreuen und warm genießen."
+    ],
+    "dietTags": [
+      "vegetarisch"
+    ],
+    "allergens": [
+      "gluten",
+      "milch",
+      "ei"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_10924",
+    "title": "Warmer Heidelbeer-Magerquark-Cup aus der Mikrowelle mit Vanille und Mandeln",
+    "calories": 250,
+    "protein": 19,
+    "carbs": 23,
+    "fiber": 7,
+    "fat": 8,
+    "servingSizeGrams": 255,
+    "prepTimeMinutes": 5,
+    "suitableMealTypes": [
+      "snack"
+    ],
+    "timeOfDay": [
+      "afternoon"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10924_p200_002_heidelbeer_magerquark_cup_mandeln.jpg",
+    "ingredients": [
+      {
+        "name": "Heidelbeeren",
+        "amount": "100 g"
+      },
+      {
+        "name": "Magerquark",
+        "amount": "130 g"
+      },
+      {
+        "name": "Mandelblättchen",
+        "amount": "15 g"
+      },
+      {
+        "name": "Honig",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Vanille, Prise Salz",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Heidelbeeren mit Vanille und der Hälfte des Honigs in einem mikrowellengeeigneten Becher mischen und bei 800 Watt 90 Sekunden saftig erwärmen.",
+      "Magerquark mit dem übrigen Honig und einer Prise Salz glatt rühren und auf die warmen Heidelbeeren setzen.",
+      "Mit Mandelblättchen bestreuen und sofort löffeln."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "glutenfrei",
+      "kalorienarm"
+    ],
+    "allergens": [
+      "milch",
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_10925",
+    "title": "Veganer Schoko-Chia-Hafer-Mug-Snack aus der Mikrowelle mit Himbeeren und Kokos",
+    "calories": 340,
+    "protein": 13,
+    "carbs": 32,
+    "fiber": 15,
+    "fat": 15,
+    "servingSizeGrams": 295,
+    "prepTimeMinutes": 6,
+    "suitableMealTypes": [
+      "snack"
+    ],
+    "timeOfDay": [
+      "afternoon"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10925_p200_002_schoko_chia_mug_snack_himbeeren.jpg",
+    "ingredients": [
+      {
+        "name": "Chiasamen",
+        "amount": "8 g"
+      },
+      {
+        "name": "Haferflocken (zart)",
+        "amount": "25 g"
+      },
+      {
+        "name": "Sojamilch",
+        "amount": "160 ml"
+      },
+      {
+        "name": "Backkakao",
+        "amount": "8 g"
+      },
+      {
+        "name": "Himbeeren",
+        "amount": "70 g"
+      },
+      {
+        "name": "Kokosflocken",
+        "amount": "10 g"
+      },
+      {
+        "name": "Ahornsirup",
+        "amount": "12 g"
+      },
+      {
+        "name": "Vanille, Prise Salz",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Chiasamen, Haferflocken, Sojamilch, Backkakao, Ahornsirup, Vanille und eine Prise Salz in einer mikrowellengeeigneten Tasse gründlich verrühren.",
+      "Bei 600 Watt 90 Sekunden in der Mikrowelle erhitzen, gut umrühren und weitere 3 Minuten quellen lassen, bis die Masse cremig ist.",
+      "Mit Himbeeren und Kokosflocken toppen und lauwarm genießen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "laktosefrei",
+      "kalorienarm",
+      "ballaststoffreich"
+    ],
+    "allergens": [
+      "gluten",
+      "soja",
+      "sulfite"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_10926",
+    "title": "Warmer Birnen-Dattel-Kompott-Becher aus der Mikrowelle mit Ricotta, Dinkel und Pistazien",
+    "calories": 390,
+    "protein": 15,
+    "carbs": 46,
+    "fiber": 8,
+    "fat": 15,
+    "servingSizeGrams": 275,
+    "prepTimeMinutes": 5,
+    "suitableMealTypes": [
+      "snack"
+    ],
+    "timeOfDay": [
+      "afternoon"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10926_p200_002_birnen_dattel_kompott_becher_ricotta.jpg",
+    "ingredients": [
+      {
+        "name": "Birne",
+        "amount": "130 g"
+      },
+      {
+        "name": "Datteln (entsteint)",
+        "amount": "15 g"
+      },
+      {
+        "name": "Dinkelflocken",
+        "amount": "15 g"
+      },
+      {
+        "name": "Ricotta",
+        "amount": "85 g"
+      },
+      {
+        "name": "Pistazien",
+        "amount": "14 g"
+      },
+      {
+        "name": "Ahornsirup",
+        "amount": "8 g"
+      },
+      {
+        "name": "Wasser",
+        "amount": "20 ml"
+      },
+      {
+        "name": "Kardamom, Prise Salz",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Birne würfeln, Datteln fein schneiden und Pistazien grob hacken.",
+      "Birnenwürfel, Datteln, Wasser, Kardamom und eine Prise Salz in einem mikrowellengeeigneten Becher mischen und bei 800 Watt 2 Minuten weich garen.",
+      "Mit Ricotta, Dinkelflocken, gehackten Pistazien und Ahornsirup anrichten und warm servieren."
+    ],
+    "dietTags": [
+      "vegetarisch"
+    ],
+    "allergens": [
+      "gluten",
+      "milch",
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_10927",
+    "title": "Warmer Pfirsich-Mandel-Crumble-Becher aus der Mikrowelle mit Naturjoghurt",
+    "calories": 375,
+    "protein": 19,
+    "carbs": 39,
+    "fiber": 8,
+    "fat": 15,
+    "servingSizeGrams": 280,
+    "prepTimeMinutes": 6,
+    "suitableMealTypes": [
+      "snack"
+    ],
+    "timeOfDay": [
+      "afternoon"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10927_p200_002_pfirsich_mandel_crumble_becher.jpg",
+    "ingredients": [
+      {
+        "name": "Pfirsich",
+        "amount": "130 g"
+      },
+      {
+        "name": "Haferflocken (zart)",
+        "amount": "25 g"
+      },
+      {
+        "name": "Mandeln",
+        "amount": "15 g"
+      },
+      {
+        "name": "Mandelmus",
+        "amount": "10 g"
+      },
+      {
+        "name": "Naturjoghurt",
+        "amount": "90 g"
+      },
+      {
+        "name": "Honig",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Vanille, Prise Salz",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Pfirsich würfeln, mit Vanille in einem mikrowellengeeigneten Becher mischen und bei 800 Watt 90 Sekunden weich garen.",
+      "Mandeln hacken und mit Haferflocken, Mandelmus, Honig und einer Prise Salz zu Streuseln vermengen.",
+      "Streusel auf den Pfirsich geben, 60 Sekunden bei 800 Watt in der Mikrowelle erhitzen und mit Naturjoghurt servieren."
+    ],
+    "dietTags": [
+      "vegetarisch"
+    ],
+    "allergens": [
+      "gluten",
+      "milch",
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_10928",
+    "title": "Veganer Erdnuss-Dattel-Hafer-Mug-Cookie aus der Mikrowelle mit Kakaonibs",
+    "calories": 410,
+    "protein": 13,
+    "carbs": 38,
+    "fiber": 10,
+    "fat": 22,
+    "servingSizeGrams": 140,
+    "prepTimeMinutes": 5,
+    "suitableMealTypes": [
+      "snack"
+    ],
+    "timeOfDay": [
+      "afternoon"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10928_p200_002_erdnuss_dattel_hafer_mug_cookie.jpg",
+    "ingredients": [
+      {
+        "name": "Haferflocken (zart)",
+        "amount": "30 g"
+      },
+      {
+        "name": "Mandelmehl",
+        "amount": "15 g"
+      },
+      {
+        "name": "Erdnussbutter",
+        "amount": "15 g"
+      },
+      {
+        "name": "Datteln (entsteint)",
+        "amount": "25 g"
+      },
+      {
+        "name": "Mandeldrink",
+        "amount": "45 ml"
+      },
+      {
+        "name": "Kakaonibs",
+        "amount": "8 g"
+      },
+      {
+        "name": "Backpulver",
+        "amount": "½ TL"
+      },
+      {
+        "name": "Vanille, Prise Salz",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Datteln sehr fein hacken.",
+      "Haferflocken, Mandelmehl, Backpulver, Vanille, eine Prise Salz, Erdnussbutter, Mandeldrink und Datteln in einer mikrowellengeeigneten Tasse zu einem weichen Teig verrühren.",
+      "Kakaonibs daraufstreuen, bei 800 Watt 60 Sekunden in der Mikrowelle weich garen und warm löffeln."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "laktosefrei",
+      "ballaststoffreich"
+    ],
+    "allergens": [
+      "gluten",
+      "schalenfruechte",
+      "erdnuss"
+    ],
+    "appliances": [
+      "microwave"
+    ]
+  },
+  {
+    "id": "rec_10929",
+    "title": "Warmer Zwetschgen-Zimt-Hüttenkäse-Cup aus der Mikrowelle mit Haselnüssen",
+    "calories": 270,
+    "protein": 18,
+    "carbs": 24,
+    "fiber": 4,
+    "fat": 11,
+    "servingSizeGrams": 275,
+    "prepTimeMinutes": 5,
+    "suitableMealTypes": [
+      "snack"
+    ],
+    "timeOfDay": [
+      "afternoon"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_10929_p200_002_zwetschgen_zimt_huettenkaese_cup.jpg",
+    "ingredients": [
+      {
+        "name": "Zwetschgen",
+        "amount": "130 g"
+      },
+      {
+        "name": "Hüttenkäse",
+        "amount": "120 g"
+      },
+      {
+        "name": "Haselnüsse",
+        "amount": "15 g"
+      },
+      {
+        "name": "Honig",
+        "amount": "1 EL"
+      },
+      {
+        "name": "Zimt, Prise Salz",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Zwetschgen entsteinen, würfeln und Haselnüsse grob hacken.",
+      "Zwetschgenwürfel mit Zimt und einer Prise Salz in einem mikrowellengeeigneten Becher mischen und bei 800 Watt 2 Minuten weich garen.",
+      "Hüttenkäse daraufsetzen, mit gehackten Haselnüssen und Honig vollenden und warm genießen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "glutenfrei",
+      "kalorienarm"
+    ],
+    "allergens": [
+      "milch",
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "microwave"
+    ]
   }
 ]
