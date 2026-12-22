@@ -834768,5 +834768,3922 @@
     "appliances": [
       "toaster"
     ]
+  },
+  {
+    "id": "rec_11430",
+    "title": "Sauerteig-Toast mit Roastbeef, Avocado, Cheddar & Walnüssen",
+    "calories": 870,
+    "protein": 50,
+    "carbs": 50,
+    "fiber": 9,
+    "fat": 52,
+    "servingSizeGrams": 395,
+    "prepTimeMinutes": 8,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_11430_p200_013_toaster_sauerteig_roastbeef_avocado_cheddar.jpg",
+    "ingredients": [
+      {
+        "name": "Sauerteigbrot",
+        "amount": "100 g"
+      },
+      {
+        "name": "Roastbeef (gegart, in Scheiben)",
+        "amount": "130 g"
+      },
+      {
+        "name": "Avocado",
+        "amount": "55 g"
+      },
+      {
+        "name": "Cheddar (in Scheiben)",
+        "amount": "40 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "10 ml"
+      },
+      {
+        "name": "Walnüsse (gehackt)",
+        "amount": "20 g"
+      },
+      {
+        "name": "Rucola",
+        "amount": "30 g"
+      },
+      {
+        "name": "Meerrettich",
+        "amount": "10 g"
+      },
+      {
+        "name": "Salz und Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Die Scheiben Sauerteigbrot im Toaster goldbraun und knusprig rösten.",
+      "Avocado mit einer Gabel zerdrücken, mit Meerrettich, Salz und Pfeffer verrühren und auf das warme Brot streichen.",
+      "Rucola, Cheddar und die Scheiben Roastbeef locker darauf schichten.",
+      "Mit Olivenöl beträufeln, mit gehackten Walnüssen bestreuen und sofort servieren."
+    ],
+    "dietTags": [
+      "high-protein"
+    ],
+    "allergens": [
+      "gluten",
+      "milch",
+      "schalenfruechte",
+      "sulfite"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_11431",
+    "title": "Gerösteter Vollkorn-Bagel mit Rinderpastrami, Emmentaler & Essiggurken",
+    "calories": 825,
+    "protein": 53,
+    "carbs": 66,
+    "fiber": 4,
+    "fat": 38,
+    "servingSizeGrams": 400,
+    "prepTimeMinutes": 8,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_11431_p200_013_toaster_bagel_rinderpastrami_emmentaler.jpg",
+    "ingredients": [
+      {
+        "name": "Vollkorn-Bagel",
+        "amount": "120 g"
+      },
+      {
+        "name": "Rinderpastrami (in Scheiben)",
+        "amount": "130 g"
+      },
+      {
+        "name": "Emmentaler (in Scheiben)",
+        "amount": "45 g"
+      },
+      {
+        "name": "Mayonnaise",
+        "amount": "22 g"
+      },
+      {
+        "name": "Dijon-Senf",
+        "amount": "10 g"
+      },
+      {
+        "name": "Essiggurken (in Scheiben)",
+        "amount": "40 g"
+      },
+      {
+        "name": "Eisbergsalat",
+        "amount": "35 g"
+      },
+      {
+        "name": "Salz und Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Den Vollkorn-Bagel halbieren und beide Hälften im Toaster knusprig rösten.",
+      "Mayonnaise mit Dijon-Senf, Salz und Pfeffer glatt rühren und auf beide Bagel-Hälften streichen.",
+      "Die untere Hälfte mit Eisbergsalat, Emmentaler, Rinderpastrami und Essiggurkenscheiben belegen.",
+      "Die obere Bagel-Hälfte aufsetzen, leicht andrücken und servieren."
+    ],
+    "dietTags": [
+      "high-protein"
+    ],
+    "allergens": [
+      "gluten",
+      "milch",
+      "ei",
+      "senf",
+      "sulfite"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_11432",
+    "title": "Geröstetes Walnussbrot mit Rinder-Pastrami, Bergkäse, Feigen & Senfcreme",
+    "calories": 860,
+    "protein": 49,
+    "carbs": 62,
+    "fiber": 6,
+    "fat": 46,
+    "servingSizeGrams": 385,
+    "prepTimeMinutes": 8,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_11432_p200_013_toaster_walnussbrot_pastrami_bergkaese_feigen.jpg",
+    "ingredients": [
+      {
+        "name": "Walnussbrot",
+        "amount": "110 g"
+      },
+      {
+        "name": "Rinder-Pastrami",
+        "amount": "110 g"
+      },
+      {
+        "name": "Gereifter Bergkäse",
+        "amount": "65 g"
+      },
+      {
+        "name": "Frische Feigen",
+        "amount": "60 g"
+      },
+      {
+        "name": "Crème fraîche",
+        "amount": "25 g"
+      },
+      {
+        "name": "Grobkörniger Senf",
+        "amount": "12 g"
+      },
+      {
+        "name": "Feldsalat",
+        "amount": "20 g"
+      },
+      {
+        "name": "Schwarzer Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Die Walnussbrotscheiben im Toaster knusprig und aromatisch rösten.",
+      "Crème fraîche mit grobkörnigem Senf und frisch gemahlenem schwarzem Pfeffer verrühren und auf das warme Brot streichen.",
+      "Das getoastete Brot großzügig mit Feldsalat, Rinder-Pastrami und dünnen Bergkäsescheiben belegen.",
+      "Frische Feigen vierteln, darauf anrichten und das herzhafte Toastbrot sofort servieren."
+    ],
+    "dietTags": [
+      "high-protein"
+    ],
+    "allergens": [
+      "gluten",
+      "milch",
+      "schalenfruechte",
+      "senf"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_11433",
+    "title": "Geröstetes Fladenbrot mit Lammfilet, Feta, Tahini & Oliven",
+    "calories": 865,
+    "protein": 51,
+    "carbs": 55,
+    "fiber": 6,
+    "fat": 47,
+    "servingSizeGrams": 410,
+    "prepTimeMinutes": 9,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_11433_p200_013_toaster_fladenbrot_lammfilet_feta_tahini.jpg",
+    "ingredients": [
+      {
+        "name": "Fladenbrot",
+        "amount": "100 g"
+      },
+      {
+        "name": "Lammfilet (gegart, in Scheiben)",
+        "amount": "140 g"
+      },
+      {
+        "name": "Feta",
+        "amount": "55 g"
+      },
+      {
+        "name": "Tahini",
+        "amount": "20 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "10 ml"
+      },
+      {
+        "name": "Schwarze Oliven (entsteint)",
+        "amount": "30 g"
+      },
+      {
+        "name": "Gurke",
+        "amount": "50 g"
+      },
+      {
+        "name": "Frische Minze",
+        "amount": "6 g"
+      },
+      {
+        "name": "Salz und Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Das Fladenbrot in toastgerechte Stücke schneiden und im Toaster knusprig rösten.",
+      "Tahini mit Olivenöl, Salz und Pfeffer cremig verrühren und auf das warme Fladenbrot streichen.",
+      "Gurke in dünne Scheiben schneiden und zusammen mit den Lammfilet-Scheiben und schwarzen Oliven darauf anrichten.",
+      "Feta darüberbröckeln, mit gezupfter frischer Minze garnieren und servieren."
+    ],
+    "dietTags": [
+      "high-protein"
+    ],
+    "allergens": [
+      "gluten",
+      "milch",
+      "sesam"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_11434",
+    "title": "Keto-Saatenbrot-Toast mit Räucherlachs, Frischkäse & Dill",
+    "calories": 715,
+    "protein": 38,
+    "carbs": 7,
+    "fiber": 12,
+    "fat": 58,
+    "servingSizeGrams": 340,
+    "prepTimeMinutes": 7,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_11434_p200_013_keto_saatenbrot_raeucherlachs_frischkaese_dill.jpg",
+    "ingredients": [
+      {
+        "name": "Keto-Saatenbrot (glutenfrei)",
+        "amount": "90 g"
+      },
+      {
+        "name": "Räucherlachs",
+        "amount": "100 g"
+      },
+      {
+        "name": "Laktosefreier Frischkäse",
+        "amount": "40 g"
+      },
+      {
+        "name": "Avocado",
+        "amount": "30 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "15 ml"
+      },
+      {
+        "name": "Gurke",
+        "amount": "45 g"
+      },
+      {
+        "name": "Frischer Dill",
+        "amount": "8 g"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "10 ml"
+      },
+      {
+        "name": "Salz und Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Die Scheiben Keto-Saatenbrot im Toaster kross rösten.",
+      "Laktosefreien Frischkäse mit fein gehacktem Dill, Salz und Pfeffer glatt rühren und auf das warme Brot streichen.",
+      "Gurke und Avocado in dünne Scheiben schneiden und zusammen mit dem Räucherlachs auf dem Brot anrichten.",
+      "Mit Zitronensaft und Olivenöl beträufeln und sofort genießen."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "high-protein",
+      "ballaststoffreich",
+      "keto",
+      "low-carb",
+      "pescetarisch",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "milch",
+      "fisch"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_11435",
+    "title": "Keto-Leinsamen-Chia-Toast mit Stremellachs, Ei & Radieschen",
+    "calories": 780,
+    "protein": 40,
+    "carbs": 4,
+    "fiber": 10,
+    "fat": 65,
+    "servingSizeGrams": 325,
+    "prepTimeMinutes": 8,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_11435_p200_013_keto_leinsamen_stremellachs_ei_radieschen.jpg",
+    "ingredients": [
+      {
+        "name": "Keto-Leinsamen-Chia-Brot (glutenfrei)",
+        "amount": "90 g"
+      },
+      {
+        "name": "Stremellachs (heißgeräuchert)",
+        "amount": "100 g"
+      },
+      {
+        "name": "Butter",
+        "amount": "18 g"
+      },
+      {
+        "name": "Ei (hartgekocht)",
+        "amount": "55 g"
+      },
+      {
+        "name": "Avocadoöl",
+        "amount": "12 ml"
+      },
+      {
+        "name": "Radieschen",
+        "amount": "40 g"
+      },
+      {
+        "name": "Frischer Schnittlauch",
+        "amount": "8 g"
+      },
+      {
+        "name": "Salz und Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Das Keto-Leinsamen-Chia-Brot im Toaster knusprig rösten und sofort mit Butter bestreichen.",
+      "Das hartgekochte Ei und die Radieschen in feine Scheiben schneiden.",
+      "Stremellachs in grobe Stücke zupfen und mit Ei- sowie Radieschenscheiben auf dem Toast verteilen.",
+      "Mit Avocadoöl beträufeln, Schnittlauchröllchen, Salz und Pfeffer darübergeben und servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "high-protein",
+      "ballaststoffreich",
+      "keto",
+      "low-carb",
+      "pescetarisch",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "milch",
+      "ei",
+      "fisch"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_11436",
+    "title": "Keto-Flohsamen-Toast mit Räucherlachs, Camembert & Pekannüssen",
+    "calories": 800,
+    "protein": 43,
+    "carbs": 5,
+    "fiber": 11,
+    "fat": 67,
+    "servingSizeGrams": 295,
+    "prepTimeMinutes": 7,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_11436_p200_013_keto_flohsamen_raeucherlachs_camembert_pekan.jpg",
+    "ingredients": [
+      {
+        "name": "Keto-Flohsamen-Toastbrot (glutenfrei)",
+        "amount": "90 g"
+      },
+      {
+        "name": "Räucherlachs",
+        "amount": "90 g"
+      },
+      {
+        "name": "Camembert",
+        "amount": "40 g"
+      },
+      {
+        "name": "Pekannüsse (gehackt)",
+        "amount": "20 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "15 ml"
+      },
+      {
+        "name": "Rucola",
+        "amount": "30 g"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "10 ml"
+      },
+      {
+        "name": "Salz und Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Die Scheiben Keto-Flohsamen-Toastbrot im Toaster goldbraun rösten.",
+      "Camembert in dünne Scheiben schneiden und auf das noch warme Brot legen, damit er leicht anschmilzt.",
+      "Rucola und Räucherlachs locker auf dem Käse anrichten.",
+      "Mit Olivenöl und Zitronensaft beträufeln, gehackte Pekannüsse sowie Salz und Pfeffer darüberstreuen."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "high-protein",
+      "ballaststoffreich",
+      "keto",
+      "low-carb",
+      "pescetarisch",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "milch",
+      "fisch",
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_11437",
+    "title": "Keto-Kürbiskern-Toast mit Wildlachs, Burrata & Kapern",
+    "calories": 690,
+    "protein": 38,
+    "carbs": 4,
+    "fiber": 10,
+    "fat": 56,
+    "servingSizeGrams": 300,
+    "prepTimeMinutes": 8,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_11437_p200_013_keto_kuerbiskern_wildlachs_burrata_kapern.jpg",
+    "ingredients": [
+      {
+        "name": "Keto-Kürbiskern-Brot (glutenfrei)",
+        "amount": "90 g"
+      },
+      {
+        "name": "Wildlachsfilet (gegart, gezupft)",
+        "amount": "100 g"
+      },
+      {
+        "name": "Burrata",
+        "amount": "40 g"
+      },
+      {
+        "name": "Knoblauchöl",
+        "amount": "15 ml"
+      },
+      {
+        "name": "Kapern",
+        "amount": "12 g"
+      },
+      {
+        "name": "Babyspinat",
+        "amount": "35 g"
+      },
+      {
+        "name": "Frische Petersilie",
+        "amount": "6 g"
+      },
+      {
+        "name": "Salz und Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Das Keto-Kürbiskern-Brot im Toaster knusprig rösten.",
+      "Babyspinat auf die warmen Brotscheiben legen und die Burrata in kleinen Stücken darauf verteilen.",
+      "Das gegarte, gezupfte Wildlachsfilet sowie abgetropfte Kapern darauf anrichten.",
+      "Mit Knoblauchöl beträufeln, gehackte Petersilie, Salz und Pfeffer darübergeben und servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "high-protein",
+      "ballaststoffreich",
+      "keto",
+      "low-carb",
+      "pescetarisch",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "milch",
+      "fisch",
+      "sulfite"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_11438",
+    "title": "Keto-Hanfsamen-Toast mit gegartem Lachs, Fenchel & Macadamia",
+    "calories": 855,
+    "protein": 44,
+    "carbs": 6,
+    "fiber": 12,
+    "fat": 71,
+    "servingSizeGrams": 315,
+    "prepTimeMinutes": 8,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_11438_p200_013_keto_hanfsamen_lachs_fenchel_macadamia.jpg",
+    "ingredients": [
+      {
+        "name": "Keto-Hanfsamen-Brot (glutenfrei)",
+        "amount": "90 g"
+      },
+      {
+        "name": "Lachsfilet (gegart, in Stücken)",
+        "amount": "100 g"
+      },
+      {
+        "name": "Bergkäse (gehobelt)",
+        "amount": "35 g"
+      },
+      {
+        "name": "Macadamianüsse (gehackt)",
+        "amount": "20 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "12 ml"
+      },
+      {
+        "name": "Fenchel (fein gehobelt)",
+        "amount": "40 g"
+      },
+      {
+        "name": "Limettensaft",
+        "amount": "10 ml"
+      },
+      {
+        "name": "Frischer Dill",
+        "amount": "6 g"
+      },
+      {
+        "name": "Salz und Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Die Scheiben Keto-Hanfsamen-Brot im Toaster kross rösten.",
+      "Den fein gehobelten Fenchel mit Limettensaft, Olivenöl, Salz und Pfeffer marinieren.",
+      "Gegartes Lachsfilet, marinierten Fenchel und gehobelten Bergkäse auf dem gerösteten Brot schichten.",
+      "Mit gehackten Macadamianüssen und frischem Dill bestreuen und sofort servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "high-protein",
+      "ballaststoffreich",
+      "keto",
+      "low-carb",
+      "pescetarisch",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "milch",
+      "fisch",
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_11439",
+    "title": "Keto-Saatenbrot-Toast mit Räucherforelle, Feldsalat & Walnüssen",
+    "calories": 750,
+    "protein": 40,
+    "carbs": 6,
+    "fiber": 11,
+    "fat": 62,
+    "servingSizeGrams": 310,
+    "prepTimeMinutes": 7,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_11439_p200_013_keto_saatenbrot_raeucherforelle_feldsalat_walnuss.jpg",
+    "ingredients": [
+      {
+        "name": "Keto-Saatenbrot (glutenfrei)",
+        "amount": "90 g"
+      },
+      {
+        "name": "Räucherforelle (Filet)",
+        "amount": "100 g"
+      },
+      {
+        "name": "Laktosefreier Frischkäse",
+        "amount": "40 g"
+      },
+      {
+        "name": "Walnüsse (gehackt)",
+        "amount": "20 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "15 ml"
+      },
+      {
+        "name": "Feldsalat",
+        "amount": "35 g"
+      },
+      {
+        "name": "Apfelessig",
+        "amount": "8 ml"
+      },
+      {
+        "name": "Salz und Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Das Keto-Saatenbrot im Toaster goldbraun und knusprig rösten.",
+      "Feldsalat mit Apfelessig, Olivenöl, Salz und Pfeffer locker anmachen.",
+      "Die warmen Brotscheiben mit laktosefreiem Frischkäse bestreichen und mit Feldsalat sowie gezupfter Räucherforelle belegen.",
+      "Mit gehackten Walnüssen bestreuen und direkt servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "high-protein",
+      "ballaststoffreich",
+      "keto",
+      "low-carb",
+      "pescetarisch",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "milch",
+      "fisch",
+      "schalenfruechte",
+      "sulfite"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_11440",
+    "title": "Keto-Leinsamen-Chia-Toast mit Räucherforelle, Manchego & Oliven",
+    "calories": 725,
+    "protein": 44,
+    "carbs": 5,
+    "fiber": 10,
+    "fat": 58,
+    "servingSizeGrams": 315,
+    "prepTimeMinutes": 7,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_11440_p200_013_keto_leinsamen_raeucherforelle_manchego_oliven.jpg",
+    "ingredients": [
+      {
+        "name": "Keto-Leinsamen-Chia-Brot (glutenfrei)",
+        "amount": "90 g"
+      },
+      {
+        "name": "Räucherforelle (Filet)",
+        "amount": "100 g"
+      },
+      {
+        "name": "Manchego (gehobelt)",
+        "amount": "35 g"
+      },
+      {
+        "name": "Grüne Oliven (entsteint)",
+        "amount": "40 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "15 ml"
+      },
+      {
+        "name": "Brunnenkresse",
+        "amount": "25 g"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "10 ml"
+      },
+      {
+        "name": "Salz und Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Die Scheiben Keto-Leinsamen-Chia-Brot im Toaster knusprig rösten.",
+      "Grüne Oliven in Ringe schneiden und die Brunnenkresse auf das warme Brot legen.",
+      "Räucherforelle in Stücken, Olivenringe und gehobelten Manchego darauf verteilen.",
+      "Mit Olivenöl, Zitronensaft, Salz und Pfeffer abschmecken und servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "high-protein",
+      "ballaststoffreich",
+      "keto",
+      "low-carb",
+      "pescetarisch",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "milch",
+      "fisch"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_11441",
+    "title": "Keto-Flohsamen-Toast mit Forellenfilet, Gruyère & Kerbel",
+    "calories": 765,
+    "protein": 46,
+    "carbs": 5,
+    "fiber": 10,
+    "fat": 61,
+    "servingSizeGrams": 325,
+    "prepTimeMinutes": 8,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_11441_p200_013_keto_flohsamen_forelle_gruyere_kerbel.jpg",
+    "ingredients": [
+      {
+        "name": "Keto-Flohsamen-Toastbrot (glutenfrei)",
+        "amount": "90 g"
+      },
+      {
+        "name": "Forellenfilet (gegart)",
+        "amount": "110 g"
+      },
+      {
+        "name": "Ghee",
+        "amount": "15 g"
+      },
+      {
+        "name": "Gruyère (gehobelt)",
+        "amount": "35 g"
+      },
+      {
+        "name": "Avocadoöl",
+        "amount": "10 ml"
+      },
+      {
+        "name": "Gurke",
+        "amount": "45 g"
+      },
+      {
+        "name": "Frischer Kerbel",
+        "amount": "8 g"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "10 ml"
+      },
+      {
+        "name": "Salz und Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Das Keto-Flohsamen-Toastbrot im Toaster kross rösten und dünn mit Ghee bestreichen.",
+      "Gurke in feine Scheiben hobeln und dachziegelartig auf das Brot legen.",
+      "Das gegarte Forellenfilet zerteilen und zusammen mit gehobeltem Gruyère darauf anrichten.",
+      "Mit Avocadoöl und Zitronensaft beträufeln, mit frischem Kerbel, Salz und Pfeffer garnieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "high-protein",
+      "ballaststoffreich",
+      "keto",
+      "low-carb",
+      "pescetarisch",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "milch",
+      "fisch"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_11442",
+    "title": "Keto-Kürbiskern-Toast mit Lachsforelle, Avocado & Hanfsamen",
+    "calories": 780,
+    "protein": 40,
+    "carbs": 6,
+    "fiber": 12,
+    "fat": 65,
+    "servingSizeGrams": 290,
+    "prepTimeMinutes": 8,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_11442_p200_013_keto_kuerbiskern_lachsforelle_avocado_hanf.jpg",
+    "ingredients": [
+      {
+        "name": "Keto-Kürbiskern-Brot (glutenfrei)",
+        "amount": "90 g"
+      },
+      {
+        "name": "Lachsforellenfilet (gegart)",
+        "amount": "100 g"
+      },
+      {
+        "name": "Butter",
+        "amount": "15 g"
+      },
+      {
+        "name": "Avocado",
+        "amount": "30 g"
+      },
+      {
+        "name": "Hanfsamen",
+        "amount": "20 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "12 ml"
+      },
+      {
+        "name": "Frühlingszwiebel (nur grüner Teil)",
+        "amount": "12 g"
+      },
+      {
+        "name": "Limettensaft",
+        "amount": "10 ml"
+      },
+      {
+        "name": "Salz und Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Das Keto-Kürbiskern-Brot im Toaster knusprig rösten und mit Butter bestreichen.",
+      "Avocado in Spalten schneiden und das Grün der Frühlingszwiebel in feine Ringe schneiden.",
+      "Gegartes Lachsforellenfilet und Avocado auf dem Toast anrichten.",
+      "Mit Limettensaft und Olivenöl beträufeln, mit Hanfsamen, Frühlingszwiebel-Grün, Salz und Pfeffer toppen."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "high-protein",
+      "ballaststoffreich",
+      "keto",
+      "low-carb",
+      "pescetarisch",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "milch",
+      "fisch"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_11443",
+    "title": "Keto-Saatenbrot-Toast mit Thunfisch, Kapern, Oliven & Ei",
+    "calories": 675,
+    "protein": 46,
+    "carbs": 5,
+    "fiber": 11,
+    "fat": 51,
+    "servingSizeGrams": 345,
+    "prepTimeMinutes": 8,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_11443_p200_013_keto_saatenbrot_thunfisch_kapern_oliven_ei.jpg",
+    "ingredients": [
+      {
+        "name": "Keto-Saatenbrot (glutenfrei)",
+        "amount": "90 g"
+      },
+      {
+        "name": "Thunfisch (im eigenen Saft, abgetropft)",
+        "amount": "100 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "20 ml"
+      },
+      {
+        "name": "Ei (hartgekocht)",
+        "amount": "55 g"
+      },
+      {
+        "name": "Schwarze Oliven (entsteint)",
+        "amount": "35 g"
+      },
+      {
+        "name": "Kapern",
+        "amount": "12 g"
+      },
+      {
+        "name": "Rucola",
+        "amount": "25 g"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "10 ml"
+      },
+      {
+        "name": "Salz und Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Die Scheiben Keto-Saatenbrot im Toaster kross rösten.",
+      "Thunfisch mit Olivenöl, Zitronensaft, Kapern, Salz und Pfeffer in einer Schüssel vermengen.",
+      "Rucola auf das geröstete Brot legen und die Thunfisch-Mischung gleichmäßig darauf verteilen.",
+      "Das hartgekochte Ei in Scheiben schneiden, mit schwarzen Oliven anrichten und servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "ballaststoffreich",
+      "keto",
+      "low-carb",
+      "pescetarisch",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "ei",
+      "fisch",
+      "sulfite"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_11444",
+    "title": "Keto-Leinsamen-Chia-Toast mit Thunfisch, Cheddar & Avocado",
+    "calories": 745,
+    "protein": 50,
+    "carbs": 5,
+    "fiber": 12,
+    "fat": 57,
+    "servingSizeGrams": 330,
+    "prepTimeMinutes": 8,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_11444_p200_013_keto_leinsamen_thunfisch_cheddar_avocado.jpg",
+    "ingredients": [
+      {
+        "name": "Keto-Leinsamen-Chia-Brot (glutenfrei)",
+        "amount": "90 g"
+      },
+      {
+        "name": "Thunfisch (im eigenen Saft, abgetropft)",
+        "amount": "100 g"
+      },
+      {
+        "name": "Cheddar (gerieben)",
+        "amount": "40 g"
+      },
+      {
+        "name": "Avocado",
+        "amount": "30 g"
+      },
+      {
+        "name": "Avocadoöl",
+        "amount": "18 ml"
+      },
+      {
+        "name": "Dijon-Senf",
+        "amount": "8 g"
+      },
+      {
+        "name": "Frühlingszwiebel (nur grüner Teil)",
+        "amount": "12 g"
+      },
+      {
+        "name": "Babyspinat",
+        "amount": "30 g"
+      },
+      {
+        "name": "Salz und Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Das Keto-Leinsamen-Chia-Brot im Toaster goldbraun rösten.",
+      "Thunfisch mit Avocadoöl, Dijon-Senf, fein geschnittenem Frühlingszwiebel-Grün, Salz und Pfeffer mischen.",
+      "Babyspinat und die Thunfisch-Mischung auf das warme Brot geben und geriebenen Cheddar darüberstreuen.",
+      "Avocado in dünne Scheiben schneiden, darauflegen und sofort servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "high-protein",
+      "ballaststoffreich",
+      "keto",
+      "low-carb",
+      "pescetarisch",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "milch",
+      "fisch",
+      "senf",
+      "sulfite"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_11445",
+    "title": "Keto-Flohsamen-Toast mit Thunfischsteak, Sesam & Rettich",
+    "calories": 720,
+    "protein": 43,
+    "carbs": 7,
+    "fiber": 12,
+    "fat": 57,
+    "servingSizeGrams": 325,
+    "prepTimeMinutes": 8,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_11445_p200_013_keto_flohsamen_thunfischsteak_sesam_rettich.jpg",
+    "ingredients": [
+      {
+        "name": "Keto-Flohsamen-Toastbrot (glutenfrei)",
+        "amount": "90 g"
+      },
+      {
+        "name": "Thunfischsteak (gegart, in Scheiben)",
+        "amount": "110 g"
+      },
+      {
+        "name": "Sesamöl",
+        "amount": "15 ml"
+      },
+      {
+        "name": "Rapsöl",
+        "amount": "12 ml"
+      },
+      {
+        "name": "Sesam",
+        "amount": "15 g"
+      },
+      {
+        "name": "Rettich (fein gehobelt)",
+        "amount": "40 g"
+      },
+      {
+        "name": "Babyspinat",
+        "amount": "25 g"
+      },
+      {
+        "name": "Limettensaft",
+        "amount": "10 ml"
+      },
+      {
+        "name": "Frischer Schnittlauch",
+        "amount": "6 g"
+      },
+      {
+        "name": "Salz und Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Die Scheiben Keto-Flohsamen-Toastbrot im Toaster knusprig rösten.",
+      "Sesamöl, Rapsöl, Limettensaft, Salz und Pfeffer zu einem würzigen Dressing verrühren.",
+      "Babyspinat, fein gehobelten Rettich und die gegarten Thunfischsteak-Scheiben auf das Brot legen.",
+      "Mit dem Dressing beträufeln, mit Sesam und Schnittlauch bestreuen und servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "ballaststoffreich",
+      "keto",
+      "low-carb",
+      "pescetarisch",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "fisch",
+      "sesam"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_11446",
+    "title": "Keto-Kürbiskern-Toast mit Thunfisch, Mozzarella & Basilikum",
+    "calories": 645,
+    "protein": 45,
+    "carbs": 5,
+    "fiber": 10,
+    "fat": 48,
+    "servingSizeGrams": 310,
+    "prepTimeMinutes": 7,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_11446_p200_013_keto_kuerbiskern_thunfisch_mozzarella_basilikum.jpg",
+    "ingredients": [
+      {
+        "name": "Keto-Kürbiskern-Brot (glutenfrei)",
+        "amount": "90 g"
+      },
+      {
+        "name": "Thunfisch (im eigenen Saft, abgetropft)",
+        "amount": "100 g"
+      },
+      {
+        "name": "Mozzarella (vollfett)",
+        "amount": "40 g"
+      },
+      {
+        "name": "Knoblauchöl",
+        "amount": "20 ml"
+      },
+      {
+        "name": "Kirschtomaten",
+        "amount": "50 g"
+      },
+      {
+        "name": "Frisches Basilikum",
+        "amount": "8 g"
+      },
+      {
+        "name": "Salz und Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Das Keto-Kürbiskern-Brot im Toaster goldbraun und kross rösten.",
+      "Kirschtomaten halbieren und Mozzarella in dünne Scheiben schneiden.",
+      "Die warmen Brotscheiben mit Mozzarella, abgetropftem Thunfisch und Kirschtomaten belegen.",
+      "Mit Knoblauchöl beträufeln, mit frischem Basilikum, Salz und Pfeffer abschmecken und servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "high-protein",
+      "ballaststoffreich",
+      "keto",
+      "low-carb",
+      "pescetarisch",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "milch",
+      "fisch"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_11447",
+    "title": "Keto-Hanfsamen-Toast mit geräucherter Makrele, Butter & Radieschen",
+    "calories": 690,
+    "protein": 32,
+    "carbs": 5,
+    "fiber": 10,
+    "fat": 59,
+    "servingSizeGrams": 280,
+    "prepTimeMinutes": 7,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_11447_p200_013_keto_hanfsamen_makrele_butter_radieschen.jpg",
+    "ingredients": [
+      {
+        "name": "Keto-Hanfsamen-Brot (glutenfrei)",
+        "amount": "90 g"
+      },
+      {
+        "name": "Makrelenfilet (geräuchert)",
+        "amount": "100 g"
+      },
+      {
+        "name": "Butter",
+        "amount": "18 g"
+      },
+      {
+        "name": "Rapsöl",
+        "amount": "10 ml"
+      },
+      {
+        "name": "Radieschen",
+        "amount": "45 g"
+      },
+      {
+        "name": "Frischer Dill",
+        "amount": "8 g"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "10 ml"
+      },
+      {
+        "name": "Salz und Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Die Scheiben Keto-Hanfsamen-Brot im Toaster kross rösten und sofort mit Butter bestreichen.",
+      "Radieschen in dünne Scheiben schneiden und auf die gebutterten Brotscheiben legen.",
+      "Das geräucherte Makrelenfilet in mundgerechte Stücke zupfen und darauf verteilen.",
+      "Mit Rapsöl und Zitronensaft beträufeln, mit Dill, Salz und Pfeffer garnieren und servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "high-protein",
+      "ballaststoffreich",
+      "keto",
+      "low-carb",
+      "pescetarisch",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "milch",
+      "fisch"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_11448",
+    "title": "Keto-Saatenbrot-Toast mit Makrele, Feta, Endivie & Walnüssen",
+    "calories": 780,
+    "protein": 40,
+    "carbs": 4,
+    "fiber": 11,
+    "fat": 65,
+    "servingSizeGrams": 300,
+    "prepTimeMinutes": 8,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_11448_p200_013_keto_saatenbrot_makrele_feta_endivie.jpg",
+    "ingredients": [
+      {
+        "name": "Keto-Saatenbrot (glutenfrei)",
+        "amount": "90 g"
+      },
+      {
+        "name": "Makrelenfilet (geräuchert)",
+        "amount": "100 g"
+      },
+      {
+        "name": "Feta",
+        "amount": "35 g"
+      },
+      {
+        "name": "Walnüsse (gehackt)",
+        "amount": "18 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "12 ml"
+      },
+      {
+        "name": "Endiviensalat",
+        "amount": "35 g"
+      },
+      {
+        "name": "Weißweinessig",
+        "amount": "8 ml"
+      },
+      {
+        "name": "Salz und Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Das Keto-Saatenbrot im Toaster knusprig rösten.",
+      "Endiviensalat in feine Streifen schneiden und mit Weißweinessig, Olivenöl, Salz und Pfeffer anmachen.",
+      "Den angemachten Endiviensalat und zerzupftes Makrelenfilet auf dem warmen Toast anrichten.",
+      "Feta darüberbröckeln, mit gehackten Walnüssen bestreuen und servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "high-protein",
+      "ballaststoffreich",
+      "keto",
+      "low-carb",
+      "pescetarisch",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "milch",
+      "fisch",
+      "schalenfruechte",
+      "sulfite"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_11449",
+    "title": "Keto-Leinsamen-Chia-Toast mit Makrele, Radicchio & Parmesan",
+    "calories": 815,
+    "protein": 45,
+    "carbs": 6,
+    "fiber": 10,
+    "fat": 67,
+    "servingSizeGrams": 295,
+    "prepTimeMinutes": 8,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_11449_p200_013_keto_leinsamen_makrele_radicchio_parmesan.jpg",
+    "ingredients": [
+      {
+        "name": "Keto-Leinsamen-Chia-Brot (glutenfrei)",
+        "amount": "90 g"
+      },
+      {
+        "name": "Makrelenfilet (gegart)",
+        "amount": "100 g"
+      },
+      {
+        "name": "Parmesan (gehobelt)",
+        "amount": "30 g"
+      },
+      {
+        "name": "Pinienkerne",
+        "amount": "14 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "15 ml"
+      },
+      {
+        "name": "Radicchio (in Streifen)",
+        "amount": "35 g"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "10 ml"
+      },
+      {
+        "name": "Salz und Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Die Scheiben Keto-Leinsamen-Chia-Brot im Toaster kross rösten.",
+      "Radicchio-Streifen mit Zitronensaft, Olivenöl, Salz und Pfeffer kurz durchmischen.",
+      "Den Radicchio und das gegarte, zerteilte Makrelenfilet auf das warme Brot schichten.",
+      "Gehobelten Parmesan und Pinienkerne darüberstreuen und sofort servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "high-protein",
+      "ballaststoffreich",
+      "keto",
+      "low-carb",
+      "pescetarisch",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "milch",
+      "fisch",
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_11450",
+    "title": "Keto-Flohsamen-Toast mit Sardinen, Tomate, Kapern & Petersilie",
+    "calories": 695,
+    "protein": 38,
+    "carbs": 6,
+    "fiber": 11,
+    "fat": 56,
+    "servingSizeGrams": 305,
+    "prepTimeMinutes": 7,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_11450_p200_013_keto_flohsamen_sardinen_tomate_kapern.jpg",
+    "ingredients": [
+      {
+        "name": "Keto-Flohsamen-Toastbrot (glutenfrei)",
+        "amount": "90 g"
+      },
+      {
+        "name": "Sardinen (abgetropft)",
+        "amount": "100 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "20 ml"
+      },
+      {
+        "name": "Tomate",
+        "amount": "50 g"
+      },
+      {
+        "name": "Kapern",
+        "amount": "12 g"
+      },
+      {
+        "name": "Kürbiskerne",
+        "amount": "15 g"
+      },
+      {
+        "name": "Frische Petersilie",
+        "amount": "8 g"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "10 ml"
+      },
+      {
+        "name": "Salz und Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Das Keto-Flohsamen-Toastbrot im Toaster goldbraun und knusprig rösten.",
+      "Tomate in dünne Scheiben schneiden und auf das warme Brot legen.",
+      "Abgetropfte Sardinen und Kapern dekorativ auf den Tomatenscheiben verteilen.",
+      "Mit Olivenöl und Zitronensaft beträufeln, Kürbiskerne, gehackte Petersilie, Salz und Pfeffer darübergeben."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "ballaststoffreich",
+      "keto",
+      "low-carb",
+      "pescetarisch",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "fisch",
+      "sulfite"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_11451",
+    "title": "Keto-Kürbiskern-Toast mit Sardinen, Chili, Oliven & Frischkäse",
+    "calories": 695,
+    "protein": 36,
+    "carbs": 7,
+    "fiber": 11,
+    "fat": 57,
+    "servingSizeGrams": 320,
+    "prepTimeMinutes": 7,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_11451_p200_013_keto_kuerbiskern_sardinen_chili_oliven.jpg",
+    "ingredients": [
+      {
+        "name": "Keto-Kürbiskern-Brot (glutenfrei)",
+        "amount": "90 g"
+      },
+      {
+        "name": "Sardinen (abgetropft)",
+        "amount": "100 g"
+      },
+      {
+        "name": "Laktosefreier Frischkäse",
+        "amount": "35 g"
+      },
+      {
+        "name": "Grüne Oliven (entsteint)",
+        "amount": "40 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "15 ml"
+      },
+      {
+        "name": "Rucola",
+        "amount": "25 g"
+      },
+      {
+        "name": "Chilischote (fein gehackt)",
+        "amount": "5 g"
+      },
+      {
+        "name": "Limettensaft",
+        "amount": "10 ml"
+      },
+      {
+        "name": "Salz und Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Das Keto-Kürbiskern-Brot im Toaster knusprig rösten.",
+      "Laktosefreien Frischkäse mit Limettensaft, Salz und Pfeffer verrühren und auf das warme Brot streichen.",
+      "Rucola, abgetropfte Sardinen und in Scheiben geschnittene grüne Oliven darauf schichten.",
+      "Mit Olivenöl beträufeln, fein gehackte Chilischote darüberstreuen und servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "high-protein",
+      "ballaststoffreich",
+      "keto",
+      "low-carb",
+      "pescetarisch",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "milch",
+      "fisch"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_11452",
+    "title": "Keto-Hanfsamen-Toast mit Sardinen, Paprika, Bergkäse & Mandeln",
+    "calories": 795,
+    "protein": 45,
+    "carbs": 6,
+    "fiber": 12,
+    "fat": 64,
+    "servingSizeGrams": 295,
+    "prepTimeMinutes": 8,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_11452_p200_013_keto_hanfsamen_sardinen_paprika_mandeln.jpg",
+    "ingredients": [
+      {
+        "name": "Keto-Hanfsamen-Brot (glutenfrei)",
+        "amount": "90 g"
+      },
+      {
+        "name": "Sardinen (abgetropft)",
+        "amount": "95 g"
+      },
+      {
+        "name": "Bergkäse (gehobelt)",
+        "amount": "35 g"
+      },
+      {
+        "name": "Mandeln (gehackt)",
+        "amount": "18 g"
+      },
+      {
+        "name": "Knoblauchöl",
+        "amount": "15 ml"
+      },
+      {
+        "name": "Rote Paprika (fein gewürfelt)",
+        "amount": "35 g"
+      },
+      {
+        "name": "Frische Petersilie",
+        "amount": "6 g"
+      },
+      {
+        "name": "Salz und Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Die Scheiben Keto-Hanfsamen-Brot im Toaster kross rösten.",
+      "Gehobelten Bergkäse auf das noch warme Brot legen.",
+      "Abgetropfte Sardinen und fein gewürfelte rote Paprika darauf anrichten.",
+      "Mit Knoblauchöl beträufeln, gehackte Mandeln, Petersilie, Salz und Pfeffer darübergeben."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "high-protein",
+      "ballaststoffreich",
+      "keto",
+      "low-carb",
+      "pescetarisch",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "milch",
+      "fisch",
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_11453",
+    "title": "Keto-Saatenbrot-Toast mit Matjes, Butter, Rettich & Ei",
+    "calories": 750,
+    "protein": 38,
+    "carbs": 5,
+    "fiber": 10,
+    "fat": 62,
+    "servingSizeGrams": 325,
+    "prepTimeMinutes": 8,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_11453_p200_013_keto_saatenbrot_matjes_butter_rettich_ei.jpg",
+    "ingredients": [
+      {
+        "name": "Keto-Saatenbrot (glutenfrei)",
+        "amount": "90 g"
+      },
+      {
+        "name": "Matjesfilet (abgetropft)",
+        "amount": "100 g"
+      },
+      {
+        "name": "Butter",
+        "amount": "18 g"
+      },
+      {
+        "name": "Ei (hartgekocht)",
+        "amount": "55 g"
+      },
+      {
+        "name": "Rapsöl",
+        "amount": "12 ml"
+      },
+      {
+        "name": "Rettich (fein gehobelt)",
+        "amount": "40 g"
+      },
+      {
+        "name": "Frischer Schnittlauch",
+        "amount": "8 g"
+      },
+      {
+        "name": "Salz und Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Das Keto-Saatenbrot im Toaster knusprig rösten und warm mit Butter bestreichen.",
+      "Den fein gehobelten Rettich und das in Scheiben geschnittene hartgekochte Ei auf das Brot legen.",
+      "Matjesfilet in mundgerechte Stücke schneiden und dekorativ darauf anrichten.",
+      "Mit Rapsöl beträufeln, Schnittlauch, Salz und Pfeffer darüberstreuen und servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "high-protein",
+      "ballaststoffreich",
+      "keto",
+      "low-carb",
+      "pescetarisch",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "milch",
+      "ei",
+      "fisch"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_11454",
+    "title": "Keto-Leinsamen-Chia-Toast mit Matjes, Frischkäse, Gurke & Dill",
+    "calories": 630,
+    "protein": 34,
+    "carbs": 7,
+    "fiber": 10,
+    "fat": 51,
+    "servingSizeGrams": 310,
+    "prepTimeMinutes": 7,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_11454_p200_013_keto_leinsamen_matjes_frischkaese_gurke_dill.jpg",
+    "ingredients": [
+      {
+        "name": "Keto-Leinsamen-Chia-Brot (glutenfrei)",
+        "amount": "90 g"
+      },
+      {
+        "name": "Matjesfilet (abgetropft)",
+        "amount": "100 g"
+      },
+      {
+        "name": "Laktosefreier Frischkäse",
+        "amount": "40 g"
+      },
+      {
+        "name": "Avocadoöl",
+        "amount": "12 ml"
+      },
+      {
+        "name": "Gurke",
+        "amount": "50 g"
+      },
+      {
+        "name": "Frühlingszwiebel (nur grüner Teil)",
+        "amount": "12 g"
+      },
+      {
+        "name": "Frischer Dill",
+        "amount": "8 g"
+      },
+      {
+        "name": "Salz und Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Die Scheiben Keto-Leinsamen-Chia-Brot im Toaster kross rösten.",
+      "Laktosefreien Frischkäse mit gehacktem Dill, Salz und Pfeffer verrühren und auf das warme Brot streichen.",
+      "Gurke in dünne Scheiben schneiden und mit dem abgetropften Matjesfilet auf dem Brot anrichten.",
+      "Mit Avocadoöl beträufeln, Frühlingszwiebel-Grün darüberstreuen und sofort servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "high-protein",
+      "ballaststoffreich",
+      "keto",
+      "low-carb",
+      "pescetarisch",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "milch",
+      "fisch"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_11455",
+    "title": "Keto-Flohsamen-Toast mit Heringsfilet, Emmentaler & Dijon-Senf",
+    "calories": 700,
+    "protein": 42,
+    "carbs": 4,
+    "fiber": 10,
+    "fat": 55,
+    "servingSizeGrams": 300,
+    "prepTimeMinutes": 8,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_11455_p200_013_keto_flohsamen_hering_emmentaler_senf.jpg",
+    "ingredients": [
+      {
+        "name": "Keto-Flohsamen-Toastbrot (glutenfrei)",
+        "amount": "90 g"
+      },
+      {
+        "name": "Heringsfilet (gegart)",
+        "amount": "100 g"
+      },
+      {
+        "name": "Ghee",
+        "amount": "14 g"
+      },
+      {
+        "name": "Emmentaler (gehobelt)",
+        "amount": "35 g"
+      },
+      {
+        "name": "Dijon-Senf",
+        "amount": "8 g"
+      },
+      {
+        "name": "Babyspinat",
+        "amount": "35 g"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "10 ml"
+      },
+      {
+        "name": "Frische Petersilie",
+        "amount": "6 g"
+      },
+      {
+        "name": "Salz und Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Das Keto-Flohsamen-Toastbrot im Toaster goldbraun rösten und mit Ghee sowie Dijon-Senf bestreichen.",
+      "Babyspinat auf die Brotscheiben legen und gehobelten Emmentaler darüber verteilen.",
+      "Das gegarte Heringsfilet in Stücken darauf anrichten.",
+      "Mit Zitronensaft beträufeln, gehackte Petersilie, Salz und Pfeffer darüberstreuen und servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "high-protein",
+      "ballaststoffreich",
+      "keto",
+      "low-carb",
+      "pescetarisch",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "milch",
+      "fisch",
+      "senf",
+      "sulfite"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_11456",
+    "title": "Keto-Kürbiskern-Toast mit Garnelen, Knoblauchöl, Avocado & Koriander",
+    "calories": 735,
+    "protein": 33,
+    "carbs": 7,
+    "fiber": 13,
+    "fat": 63,
+    "servingSizeGrams": 320,
+    "prepTimeMinutes": 7,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_11456_p200_013_keto_kuerbiskern_garnelen_knoblauchoel_avocado.jpg",
+    "ingredients": [
+      {
+        "name": "Keto-Kürbiskern-Brot (glutenfrei)",
+        "amount": "90 g"
+      },
+      {
+        "name": "Garnelen (gegart, geschält)",
+        "amount": "100 g"
+      },
+      {
+        "name": "Knoblauchöl",
+        "amount": "24 ml"
+      },
+      {
+        "name": "Avocado",
+        "amount": "30 g"
+      },
+      {
+        "name": "Macadamianüsse (gehackt)",
+        "amount": "18 g"
+      },
+      {
+        "name": "Gurke",
+        "amount": "40 g"
+      },
+      {
+        "name": "Limettensaft",
+        "amount": "10 ml"
+      },
+      {
+        "name": "Frischer Koriander",
+        "amount": "8 g"
+      },
+      {
+        "name": "Salz und Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Das Keto-Kürbiskern-Brot im Toaster knusprig rösten.",
+      "Garnelen mit Knoblauchöl, Limettensaft, gehacktem Koriander, Salz und Pfeffer vermengen.",
+      "Gurke und Avocado in dünne Scheiben schneiden und auf das warme Brot legen.",
+      "Die marinierten Garnelen darauf anrichten, mit gehackten Macadamianüssen bestreuen und servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "ballaststoffreich",
+      "keto",
+      "low-carb",
+      "pescetarisch",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "krebstiere",
+      "schalenfruechte",
+      "sulfite"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_11457",
+    "title": "Keto-Hanfsamen-Toast mit Garnelen, Feta & Kirschtomaten",
+    "calories": 705,
+    "protein": 37,
+    "carbs": 7,
+    "fiber": 11,
+    "fat": 57,
+    "servingSizeGrams": 340,
+    "prepTimeMinutes": 7,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_11457_p200_013_keto_hanfsamen_garnelen_feta_tomaten.jpg",
+    "ingredients": [
+      {
+        "name": "Keto-Hanfsamen-Brot (glutenfrei)",
+        "amount": "90 g"
+      },
+      {
+        "name": "Garnelen (gegart, geschält)",
+        "amount": "100 g"
+      },
+      {
+        "name": "Feta",
+        "amount": "40 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "24 ml"
+      },
+      {
+        "name": "Kirschtomaten",
+        "amount": "50 g"
+      },
+      {
+        "name": "Schwarze Oliven (entsteint)",
+        "amount": "30 g"
+      },
+      {
+        "name": "Frisches Basilikum",
+        "amount": "8 g"
+      },
+      {
+        "name": "Salz und Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Die Scheiben Keto-Hanfsamen-Brot im Toaster goldbraun und kross rösten.",
+      "Kirschtomaten halbieren und schwarze Oliven in Ringe schneiden.",
+      "Garnelen, Kirschtomaten, Oliven und zerbröckelten Feta auf dem warmen Toast verteilen.",
+      "Großzügig mit Olivenöl beträufeln, mit frischem Basilikum, Salz und Pfeffer garnieren und servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "high-protein",
+      "ballaststoffreich",
+      "keto",
+      "low-carb",
+      "pescetarisch",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "milch",
+      "krebstiere",
+      "sulfite"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_11458",
+    "title": "Keto-Saatenbrot-Toast mit Garnelen, Ei, Butter & Chili",
+    "calories": 690,
+    "protein": 39,
+    "carbs": 5,
+    "fiber": 10,
+    "fat": 56,
+    "servingSizeGrams": 315,
+    "prepTimeMinutes": 8,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_11458_p200_013_keto_saatenbrot_garnelen_ei_butter_chili.jpg",
+    "ingredients": [
+      {
+        "name": "Keto-Saatenbrot (glutenfrei)",
+        "amount": "90 g"
+      },
+      {
+        "name": "Garnelen (gegart, geschält)",
+        "amount": "100 g"
+      },
+      {
+        "name": "Butter",
+        "amount": "18 g"
+      },
+      {
+        "name": "Ei (hartgekocht)",
+        "amount": "55 g"
+      },
+      {
+        "name": "Avocadoöl",
+        "amount": "15 ml"
+      },
+      {
+        "name": "Rucola",
+        "amount": "25 g"
+      },
+      {
+        "name": "Chilischote (fein gehackt)",
+        "amount": "5 g"
+      },
+      {
+        "name": "Frischer Dill",
+        "amount": "8 g"
+      },
+      {
+        "name": "Salz und Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Das Keto-Saatenbrot im Toaster kross rösten und sofort mit Butter bestreichen.",
+      "Rucola auf das Brot legen und das hartgekochte Ei in Scheiben darauf anrichten.",
+      "Die gegarten Garnelen darauf verteilen und mit Avocadoöl beträufeln.",
+      "Mit fein gehackter Chilischote, frischem Dill, Salz und Pfeffer bestreuen und servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "high-protein",
+      "ballaststoffreich",
+      "keto",
+      "low-carb",
+      "pescetarisch",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "milch",
+      "ei",
+      "krebstiere",
+      "sulfite"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_11459",
+    "title": "Keto-Leinsamen-Chia-Toast mit Nordseekrabben, Butter & Dill",
+    "calories": 650,
+    "protein": 32,
+    "carbs": 5,
+    "fiber": 10,
+    "fat": 54,
+    "servingSizeGrams": 325,
+    "prepTimeMinutes": 7,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_11459_p200_013_keto_leinsamen_nordseekrabben_butter_dill.jpg",
+    "ingredients": [
+      {
+        "name": "Keto-Leinsamen-Chia-Brot (glutenfrei)",
+        "amount": "90 g"
+      },
+      {
+        "name": "Nordseekrabben (gegart)",
+        "amount": "100 g"
+      },
+      {
+        "name": "Butter",
+        "amount": "18 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "18 ml"
+      },
+      {
+        "name": "Gurke",
+        "amount": "45 g"
+      },
+      {
+        "name": "Radieschen",
+        "amount": "35 g"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "10 ml"
+      },
+      {
+        "name": "Frischer Dill",
+        "amount": "8 g"
+      },
+      {
+        "name": "Salz und Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Die Scheiben Keto-Leinsamen-Chia-Brot im Toaster knusprig rösten und mit Butter bestreichen.",
+      "Gurke und Radieschen in dünne Scheiben schneiden und auf das Brot legen.",
+      "Nordseekrabben mit Olivenöl, Zitronensaft, Salz und Pfeffer mischen und darauf häufen.",
+      "Mit reichlich frischem Dill garnieren und sofort servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "high-protein",
+      "ballaststoffreich",
+      "keto",
+      "low-carb",
+      "pescetarisch",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "milch",
+      "krebstiere",
+      "sulfite"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_11460",
+    "title": "Keto-Flohsamen-Toast mit Krebsfleisch, Frischkäse & Schnittlauch",
+    "calories": 665,
+    "protein": 35,
+    "carbs": 6,
+    "fiber": 12,
+    "fat": 54,
+    "servingSizeGrams": 325,
+    "prepTimeMinutes": 7,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_11460_p200_013_keto_flohsamen_krebsfleisch_frischkaese_schnittlauch.jpg",
+    "ingredients": [
+      {
+        "name": "Keto-Flohsamen-Toastbrot (glutenfrei)",
+        "amount": "90 g"
+      },
+      {
+        "name": "Krebsfleisch (gegart, abgetropft)",
+        "amount": "100 g"
+      },
+      {
+        "name": "Laktosefreier Frischkäse",
+        "amount": "40 g"
+      },
+      {
+        "name": "Avocadoöl",
+        "amount": "20 ml"
+      },
+      {
+        "name": "Avocado",
+        "amount": "30 g"
+      },
+      {
+        "name": "Brunnenkresse",
+        "amount": "25 g"
+      },
+      {
+        "name": "Frischer Schnittlauch",
+        "amount": "8 g"
+      },
+      {
+        "name": "Limettensaft",
+        "amount": "10 ml"
+      },
+      {
+        "name": "Salz und Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Das Keto-Flohsamen-Toastbrot im Toaster goldbraun rösten.",
+      "Laktosefreien Frischkäse auf das warme Brot streichen und mit Brunnenkresse belegen.",
+      "Abgetropftes Krebsfleisch mit Avocadoöl, Limettensaft, Schnittlauch, Salz und Pfeffer mischen und darauf verteilen.",
+      "Avocadoscheiben darauflegen und sofort servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "high-protein",
+      "ballaststoffreich",
+      "keto",
+      "low-carb",
+      "pescetarisch",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "milch",
+      "krebstiere"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_11461",
+    "title": "Keto-Kürbiskern-Toast mit Krebsfleisch, Camembert & Pekannüssen",
+    "calories": 735,
+    "protein": 40,
+    "carbs": 4,
+    "fiber": 11,
+    "fat": 61,
+    "servingSizeGrams": 300,
+    "prepTimeMinutes": 8,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_11461_p200_013_keto_kuerbiskern_krebsfleisch_camembert_pekan.jpg",
+    "ingredients": [
+      {
+        "name": "Keto-Kürbiskern-Brot (glutenfrei)",
+        "amount": "90 g"
+      },
+      {
+        "name": "Krebsfleisch (gegart, abgetropft)",
+        "amount": "95 g"
+      },
+      {
+        "name": "Camembert",
+        "amount": "40 g"
+      },
+      {
+        "name": "Pekannüsse (gehackt)",
+        "amount": "18 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "18 ml"
+      },
+      {
+        "name": "Feldsalat",
+        "amount": "30 g"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "10 ml"
+      },
+      {
+        "name": "Salz und Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Das Keto-Kürbiskern-Brot im Toaster knusprig rösten.",
+      "Camembert in Scheiben schneiden und auf das warme Brot legen.",
+      "Feldsalat und abgetropftes Krebsfleisch locker auf dem Käse anrichten.",
+      "Mit Olivenöl und Zitronensaft beträufeln, gehackte Pekannüsse, Salz und Pfeffer darüberstreuen."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "high-protein",
+      "ballaststoffreich",
+      "keto",
+      "low-carb",
+      "pescetarisch",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "milch",
+      "krebstiere",
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_11462",
+    "title": "Keto-Hanfsamen-Toast mit Oktopus, Fenchel, Oliven & Knoblauchöl",
+    "calories": 710,
+    "protein": 33,
+    "carbs": 9,
+    "fiber": 12,
+    "fat": 59,
+    "servingSizeGrams": 330,
+    "prepTimeMinutes": 8,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_11462_p200_013_keto_hanfsamen_oktopus_fenchel_oliven.jpg",
+    "ingredients": [
+      {
+        "name": "Keto-Hanfsamen-Brot (glutenfrei)",
+        "amount": "90 g"
+      },
+      {
+        "name": "Oktopus (gegart, in Scheiben)",
+        "amount": "100 g"
+      },
+      {
+        "name": "Knoblauchöl",
+        "amount": "25 ml"
+      },
+      {
+        "name": "Grüne Oliven (entsteint)",
+        "amount": "40 g"
+      },
+      {
+        "name": "Fenchel (fein gehobelt)",
+        "amount": "40 g"
+      },
+      {
+        "name": "Hanfsamen",
+        "amount": "15 g"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "10 ml"
+      },
+      {
+        "name": "Frische Petersilie",
+        "amount": "8 g"
+      },
+      {
+        "name": "Salz und Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Die Scheiben Keto-Hanfsamen-Brot im Toaster kross rösten.",
+      "Die gegarten Oktopusscheiben mit Knoblauchöl, Zitronensaft, gehackter Petersilie, Salz und Pfeffer marinieren.",
+      "Fein gehobelten Fenchel, Olivenringe und die marinierten Oktopusscheiben auf dem Toast schichten.",
+      "Mit Hanfsamen bestreuen und sofort servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "ballaststoffreich",
+      "keto",
+      "low-carb",
+      "pescetarisch",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "weichtiere"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_11463",
+    "title": "Keto-Saatenbrot-Toast mit Oktopus, Burrata, Kapern & Rucola",
+    "calories": 650,
+    "protein": 33,
+    "carbs": 7,
+    "fiber": 10,
+    "fat": 53,
+    "servingSizeGrams": 305,
+    "prepTimeMinutes": 8,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_11463_p200_013_keto_saatenbrot_oktopus_burrata_kapern.jpg",
+    "ingredients": [
+      {
+        "name": "Keto-Saatenbrot (glutenfrei)",
+        "amount": "90 g"
+      },
+      {
+        "name": "Oktopus (gegart, in Scheiben)",
+        "amount": "100 g"
+      },
+      {
+        "name": "Burrata",
+        "amount": "40 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "24 ml"
+      },
+      {
+        "name": "Kapern",
+        "amount": "12 g"
+      },
+      {
+        "name": "Rucola",
+        "amount": "30 g"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "10 ml"
+      },
+      {
+        "name": "Salz und Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Das Keto-Saatenbrot im Toaster knusprig rösten.",
+      "Rucola auf das warme Brot legen und die Burrata in kleinen Stücken darauf zupfen.",
+      "Die gegarten Oktopusscheiben und abgetropfte Kapern auf dem Käse anrichten.",
+      "Mit Olivenöl und Zitronensaft beträufeln, mit Salz und Pfeffer würzen und servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "high-protein",
+      "ballaststoffreich",
+      "keto",
+      "low-carb",
+      "pescetarisch",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "milch",
+      "weichtiere",
+      "sulfite"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_11464",
+    "title": "Keto-Leinsamen-Chia-Toast mit Tintenfisch, Manchego & Sesamöl",
+    "calories": 710,
+    "protein": 38,
+    "carbs": 5,
+    "fiber": 10,
+    "fat": 59,
+    "servingSizeGrams": 305,
+    "prepTimeMinutes": 8,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_11464_p200_013_keto_leinsamen_tintenfisch_manchego_sesam.jpg",
+    "ingredients": [
+      {
+        "name": "Keto-Leinsamen-Chia-Brot (glutenfrei)",
+        "amount": "90 g"
+      },
+      {
+        "name": "Tintenfischringe (gegart)",
+        "amount": "100 g"
+      },
+      {
+        "name": "Manchego (gehobelt)",
+        "amount": "35 g"
+      },
+      {
+        "name": "Sesamöl",
+        "amount": "12 ml"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "14 ml"
+      },
+      {
+        "name": "Babyspinat",
+        "amount": "30 g"
+      },
+      {
+        "name": "Frühlingszwiebel (nur grüner Teil)",
+        "amount": "12 g"
+      },
+      {
+        "name": "Limettensaft",
+        "amount": "10 ml"
+      },
+      {
+        "name": "Salz und Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Die Scheiben Keto-Leinsamen-Chia-Brot im Toaster kross rösten.",
+      "Gegarte Tintenfischringe mit Sesamöl, Olivenöl, Limettensaft, Salz und Pfeffer marinieren.",
+      "Babyspinat, gehobelten Manchego und die Tintenfischringe auf dem Toast anrichten.",
+      "Mit feinen Ringen vom Frühlingszwiebel-Grün bestreuen und sofort servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "high-protein",
+      "ballaststoffreich",
+      "keto",
+      "low-carb",
+      "pescetarisch",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "milch",
+      "weichtiere",
+      "sesam"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_11465",
+    "title": "Keto-Flohsamen-Toast mit Miesmuscheln, Parmesan & Knoblauchöl",
+    "calories": 690,
+    "protein": 37,
+    "carbs": 8,
+    "fiber": 10,
+    "fat": 55,
+    "servingSizeGrams": 305,
+    "prepTimeMinutes": 7,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_11465_p200_013_keto_flohsamen_miesmuscheln_parmesan_knoblauchoel.jpg",
+    "ingredients": [
+      {
+        "name": "Keto-Flohsamen-Toastbrot (glutenfrei)",
+        "amount": "90 g"
+      },
+      {
+        "name": "Miesmuscheln (gegart, ohne Schale)",
+        "amount": "95 g"
+      },
+      {
+        "name": "Parmesan (gehobelt)",
+        "amount": "35 g"
+      },
+      {
+        "name": "Knoblauchöl",
+        "amount": "24 ml"
+      },
+      {
+        "name": "Kirschtomaten",
+        "amount": "45 g"
+      },
+      {
+        "name": "Frische Petersilie",
+        "amount": "8 g"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "10 ml"
+      },
+      {
+        "name": "Salz und Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Das Keto-Flohsamen-Toastbrot im Toaster goldbraun rösten.",
+      "Die gegarten Miesmuscheln mit Knoblauchöl, Zitronensaft, gehackter Petersilie, Salz und Pfeffer mischen.",
+      "Halbierte Kirschtomaten und die marinierten Miesmuscheln auf den warmen Brotscheiben verteilen.",
+      "Gehobelten Parmesan darübergeben und sofort servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "high-protein",
+      "ballaststoffreich",
+      "keto",
+      "low-carb",
+      "pescetarisch",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "milch",
+      "weichtiere"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_11466",
+    "title": "Keto-Kürbiskern-Toast mit Jakobsmuscheln, Ghee, Cheddar & Kerbel",
+    "calories": 735,
+    "protein": 33,
+    "carbs": 7,
+    "fiber": 10,
+    "fat": 62,
+    "servingSizeGrams": 295,
+    "prepTimeMinutes": 8,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_11466_p200_013_keto_kuerbiskern_jakobsmuscheln_ghee_cheddar.jpg",
+    "ingredients": [
+      {
+        "name": "Keto-Kürbiskern-Brot (glutenfrei)",
+        "amount": "90 g"
+      },
+      {
+        "name": "Jakobsmuscheln (gegart, in Scheiben)",
+        "amount": "95 g"
+      },
+      {
+        "name": "Ghee",
+        "amount": "18 g"
+      },
+      {
+        "name": "Cheddar (gerieben)",
+        "amount": "35 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "12 ml"
+      },
+      {
+        "name": "Radieschen",
+        "amount": "35 g"
+      },
+      {
+        "name": "Frischer Kerbel",
+        "amount": "8 g"
+      },
+      {
+        "name": "Salz und Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Das Keto-Kürbiskern-Brot im Toaster knusprig rösten und sofort mit Ghee bestreichen.",
+      "Geriebenen Cheddar auf das warme Brot streuen und dünne Radieschenscheiben darauflegen.",
+      "Die gegarten Jakobsmuschel-Scheiben darauf anrichten und mit Olivenöl beträufeln.",
+      "Mit frischem Kerbel, Salz und Pfeffer vollenden und servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "high-protein",
+      "ballaststoffreich",
+      "keto",
+      "low-carb",
+      "pescetarisch",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "milch",
+      "weichtiere"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_11467",
+    "title": "Keto-Hanfsamen-Toast mit Jakobsmuscheln, Haselnüssen & Feldsalat",
+    "calories": 710,
+    "protein": 27,
+    "carbs": 8,
+    "fiber": 11,
+    "fat": 62,
+    "servingSizeGrams": 280,
+    "prepTimeMinutes": 8,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_11467_p200_013_keto_hanfsamen_jakobsmuscheln_haselnuss_feldsalat.jpg",
+    "ingredients": [
+      {
+        "name": "Keto-Hanfsamen-Brot (glutenfrei)",
+        "amount": "90 g"
+      },
+      {
+        "name": "Jakobsmuscheln (gegart, in Scheiben)",
+        "amount": "95 g"
+      },
+      {
+        "name": "Butter",
+        "amount": "18 g"
+      },
+      {
+        "name": "Haselnüsse (gehackt)",
+        "amount": "15 g"
+      },
+      {
+        "name": "Avocadoöl",
+        "amount": "18 ml"
+      },
+      {
+        "name": "Feldsalat",
+        "amount": "35 g"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "10 ml"
+      },
+      {
+        "name": "Salz und Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Die Scheiben Keto-Hanfsamen-Brot im Toaster kross rösten und warm mit Butter bestreichen.",
+      "Feldsalat mit Avocadoöl, Zitronensaft, Salz und Pfeffer locker anmachen und auf das Brot legen.",
+      "Die gegarten Jakobsmuschel-Scheiben dekorativ darauf verteilen.",
+      "Mit gehackten Haselnüssen bestreuen und sofort servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "ballaststoffreich",
+      "keto",
+      "low-carb",
+      "pescetarisch",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "milch",
+      "weichtiere",
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_11468",
+    "title": "Keto-Saatenbrot-Toast mit Kabeljau, schwarzen Oliven & Knoblauchöl",
+    "calories": 735,
+    "protein": 42,
+    "carbs": 6,
+    "fiber": 11,
+    "fat": 58,
+    "servingSizeGrams": 345,
+    "prepTimeMinutes": 7,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_11468_p200_013_keto_saatenbrot_kabeljau_oliven_knoblauchoel.jpg",
+    "ingredients": [
+      {
+        "name": "Keto-Saatenbrot (glutenfrei)",
+        "amount": "90 g"
+      },
+      {
+        "name": "Kabeljaufilet (gegart, gezupft)",
+        "amount": "100 g"
+      },
+      {
+        "name": "Knoblauchöl",
+        "amount": "24 ml"
+      },
+      {
+        "name": "Schwarze Oliven (entsteint)",
+        "amount": "40 g"
+      },
+      {
+        "name": "Parmesan (gehobelt)",
+        "amount": "30 g"
+      },
+      {
+        "name": "Tomate",
+        "amount": "45 g"
+      },
+      {
+        "name": "Frische Petersilie",
+        "amount": "8 g"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "10 ml"
+      },
+      {
+        "name": "Salz und Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Die Scheiben Keto-Saatenbrot im Toaster kross rösten.",
+      "Tomate in dünne Scheiben schneiden und auf das warme Brot legen.",
+      "Gezupftes Kabeljaufilet mit Knoblauchöl, Zitronensaft, Salz und Pfeffer mischen und darauf verteilen.",
+      "Schwarze Oliven, gehobelten Parmesan und gehackte Petersilie darübergeben und servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "high-protein",
+      "ballaststoffreich",
+      "keto",
+      "low-carb",
+      "pescetarisch",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "milch",
+      "fisch"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_11469",
+    "title": "Keto-Leinsamen-Chia-Toast mit Dorade, Feta & Fenchel",
+    "calories": 775,
+    "protein": 40,
+    "carbs": 7,
+    "fiber": 11,
+    "fat": 64,
+    "servingSizeGrams": 325,
+    "prepTimeMinutes": 8,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_11469_p200_013_keto_leinsamen_dorade_feta_fenchel.jpg",
+    "ingredients": [
+      {
+        "name": "Keto-Leinsamen-Chia-Brot (glutenfrei)",
+        "amount": "90 g"
+      },
+      {
+        "name": "Doradenfilet (gegart)",
+        "amount": "100 g"
+      },
+      {
+        "name": "Feta",
+        "amount": "40 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "24 ml"
+      },
+      {
+        "name": "Fenchel (fein gehobelt)",
+        "amount": "40 g"
+      },
+      {
+        "name": "Pinienkerne",
+        "amount": "14 g"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "10 ml"
+      },
+      {
+        "name": "Frischer Dill",
+        "amount": "6 g"
+      },
+      {
+        "name": "Salz und Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Das Keto-Leinsamen-Chia-Brot im Toaster goldbraun rösten.",
+      "Fein gehobelten Fenchel mit Zitronensaft, Olivenöl, Salz und Pfeffer kurz marinieren.",
+      "Fenchel und das gegarte, zerteilte Doradenfilet auf dem warmen Toast anrichten.",
+      "Feta darüberbröckeln, mit Pinienkernen und frischem Dill toppen und servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "high-protein",
+      "ballaststoffreich",
+      "keto",
+      "low-carb",
+      "pescetarisch",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "milch",
+      "fisch",
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_11470",
+    "title": "Keto-Flohsamen-Toast mit Heilbutt, Ghee, Macadamia & Spinat",
+    "calories": 805,
+    "protein": 34,
+    "carbs": 5,
+    "fiber": 12,
+    "fat": 70,
+    "servingSizeGrams": 295,
+    "prepTimeMinutes": 8,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_11470_p200_013_keto_flohsamen_heilbutt_ghee_macadamia.jpg",
+    "ingredients": [
+      {
+        "name": "Keto-Flohsamen-Toastbrot (glutenfrei)",
+        "amount": "90 g"
+      },
+      {
+        "name": "Heilbuttfilet (gegart)",
+        "amount": "100 g"
+      },
+      {
+        "name": "Ghee",
+        "amount": "18 g"
+      },
+      {
+        "name": "Macadamianüsse (gehackt)",
+        "amount": "25 g"
+      },
+      {
+        "name": "Avocadoöl",
+        "amount": "12 ml"
+      },
+      {
+        "name": "Babyspinat",
+        "amount": "35 g"
+      },
+      {
+        "name": "Limettensaft",
+        "amount": "10 ml"
+      },
+      {
+        "name": "Frischer Schnittlauch",
+        "amount": "6 g"
+      },
+      {
+        "name": "Salz und Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Die Scheiben Keto-Flohsamen-Toastbrot im Toaster knusprig rösten und sofort mit Ghee bestreichen.",
+      "Babyspinat auf das Brot legen und das gegarte Heilbuttfilet in Stücken darauf verteilen.",
+      "Mit Avocadoöl und Limettensaft beträufeln und mit Salz und Pfeffer würzen.",
+      "Mit gehackten Macadamianüssen und Schnittlauch bestreuen und sofort servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "high-protein",
+      "ballaststoffreich",
+      "keto",
+      "low-carb",
+      "pescetarisch",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "milch",
+      "fisch",
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_11471",
+    "title": "Keto-Kürbiskern-Toast mit Zander, Bergkäse, Kapern & Gurke",
+    "calories": 740,
+    "protein": 42,
+    "carbs": 5,
+    "fiber": 10,
+    "fat": 60,
+    "servingSizeGrams": 320,
+    "prepTimeMinutes": 8,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_11471_p200_013_keto_kuerbiskern_zander_bergkaese_kapern.jpg",
+    "ingredients": [
+      {
+        "name": "Keto-Kürbiskern-Brot (glutenfrei)",
+        "amount": "90 g"
+      },
+      {
+        "name": "Zanderfilet (gegart)",
+        "amount": "100 g"
+      },
+      {
+        "name": "Butter",
+        "amount": "16 g"
+      },
+      {
+        "name": "Bergkäse (gehobelt)",
+        "amount": "35 g"
+      },
+      {
+        "name": "Rapsöl",
+        "amount": "15 ml"
+      },
+      {
+        "name": "Kapern",
+        "amount": "12 g"
+      },
+      {
+        "name": "Gurke",
+        "amount": "45 g"
+      },
+      {
+        "name": "Frischer Dill",
+        "amount": "8 g"
+      },
+      {
+        "name": "Salz und Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Das Keto-Kürbiskern-Brot im Toaster knusprig rösten und warm mit Butter bestreichen.",
+      "Gurkenscheiben und gehobelten Bergkäse auf dem Brot verteilen.",
+      "Das gegarte Zanderfilet zerteilen und zusammen mit Kapern darauf anrichten.",
+      "Mit Rapsöl beträufeln, frischen Dill, Salz und Pfeffer darüberstreuen und servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "high-protein",
+      "ballaststoffreich",
+      "keto",
+      "low-carb",
+      "pescetarisch",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "milch",
+      "fisch",
+      "sulfite"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_11472",
+    "title": "Keto-Hanfsamen-Toast mit Seelachs, Cheddar, Ei & Dijon-Senf",
+    "calories": 760,
+    "protein": 48,
+    "carbs": 5,
+    "fiber": 10,
+    "fat": 60,
+    "servingSizeGrams": 345,
+    "prepTimeMinutes": 8,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_11472_p200_013_keto_hanfsamen_seelachs_cheddar_ei_senf.jpg",
+    "ingredients": [
+      {
+        "name": "Keto-Hanfsamen-Brot (glutenfrei)",
+        "amount": "90 g"
+      },
+      {
+        "name": "Seelachsfilet (gegart, gezupft)",
+        "amount": "100 g"
+      },
+      {
+        "name": "Cheddar (gerieben)",
+        "amount": "40 g"
+      },
+      {
+        "name": "Ei (hartgekocht)",
+        "amount": "55 g"
+      },
+      {
+        "name": "Avocadoöl",
+        "amount": "20 ml"
+      },
+      {
+        "name": "Dijon-Senf",
+        "amount": "8 g"
+      },
+      {
+        "name": "Rucola",
+        "amount": "30 g"
+      },
+      {
+        "name": "Salz und Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Die Scheiben Keto-Hanfsamen-Brot im Toaster kross rösten.",
+      "Gezupftes Seelachsfilet mit Avocadoöl, Dijon-Senf, Salz und Pfeffer cremig vermengen.",
+      "Rucola und die Seelachs-Mischung auf das warme Brot geben und mit geriebenem Cheddar bestreuen.",
+      "Das hartgekochte Ei in Scheiben darauf anrichten und sofort servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "high-protein",
+      "ballaststoffreich",
+      "keto",
+      "low-carb",
+      "pescetarisch",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "milch",
+      "ei",
+      "fisch",
+      "senf",
+      "sulfite"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_11473",
+    "title": "Keto-Saatenbrot-Toast mit Rotbarsch, Mozzarella & Kirschtomaten",
+    "calories": 670,
+    "protein": 39,
+    "carbs": 5,
+    "fiber": 10,
+    "fat": 54,
+    "servingSizeGrams": 310,
+    "prepTimeMinutes": 7,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_11473_p200_013_keto_saatenbrot_rotbarsch_mozzarella_tomaten.jpg",
+    "ingredients": [
+      {
+        "name": "Keto-Saatenbrot (glutenfrei)",
+        "amount": "90 g"
+      },
+      {
+        "name": "Rotbarschfilet (gegart)",
+        "amount": "100 g"
+      },
+      {
+        "name": "Mozzarella (vollfett)",
+        "amount": "40 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "24 ml"
+      },
+      {
+        "name": "Kirschtomaten",
+        "amount": "50 g"
+      },
+      {
+        "name": "Frisches Basilikum",
+        "amount": "8 g"
+      },
+      {
+        "name": "Salz und Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Das Keto-Saatenbrot im Toaster goldbraun und knusprig rösten.",
+      "Mozzarella in dünne Scheiben schneiden, Kirschtomaten halbieren und beides auf das warme Brot legen.",
+      "Das gegarte Rotbarschfilet in Stücken darauf anrichten.",
+      "Mit Olivenöl beträufeln, frisches Basilikum, Salz und Pfeffer darübergeben und servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "high-protein",
+      "ballaststoffreich",
+      "keto",
+      "low-carb",
+      "pescetarisch",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "milch",
+      "fisch"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_11474",
+    "title": "Keto-Leinsamen-Chia-Toast mit Schellfisch, Frischkäse & Kürbiskernen",
+    "calories": 720,
+    "protein": 44,
+    "carbs": 7,
+    "fiber": 11,
+    "fat": 56,
+    "servingSizeGrams": 315,
+    "prepTimeMinutes": 7,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_11474_p200_013_keto_leinsamen_schellfisch_frischkaese_kuerbis.jpg",
+    "ingredients": [
+      {
+        "name": "Keto-Leinsamen-Chia-Brot (glutenfrei)",
+        "amount": "90 g"
+      },
+      {
+        "name": "Schellfischfilet (gegart)",
+        "amount": "100 g"
+      },
+      {
+        "name": "Laktosefreier Frischkäse",
+        "amount": "40 g"
+      },
+      {
+        "name": "Kürbiskerne",
+        "amount": "20 g"
+      },
+      {
+        "name": "Avocadoöl",
+        "amount": "18 ml"
+      },
+      {
+        "name": "Radieschen",
+        "amount": "40 g"
+      },
+      {
+        "name": "Frischer Schnittlauch",
+        "amount": "8 g"
+      },
+      {
+        "name": "Salz und Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Die Scheiben Keto-Leinsamen-Chia-Brot im Toaster knusprig rösten.",
+      "Laktosefreien Frischkäse mit Schnittlauch, Salz und Pfeffer glatt rühren und auf das warme Brot streichen.",
+      "Radieschen in Scheiben schneiden und mit dem zerteilten gegarten Schellfischfilet darauf anrichten.",
+      "Mit Avocadoöl beträufeln, Kürbiskerne darüberstreuen und sofort servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "high-protein",
+      "ballaststoffreich",
+      "keto",
+      "low-carb",
+      "pescetarisch",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "milch",
+      "fisch"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_11475",
+    "title": "Keto-Flohsamen-Toast mit Saibling, Gruyère, Feldsalat & Walnüssen",
+    "calories": 875,
+    "protein": 48,
+    "carbs": 5,
+    "fiber": 11,
+    "fat": 73,
+    "servingSizeGrams": 315,
+    "prepTimeMinutes": 8,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_11475_p200_013_keto_flohsamen_saibling_gruyere_walnuss.jpg",
+    "ingredients": [
+      {
+        "name": "Keto-Flohsamen-Toastbrot (glutenfrei)",
+        "amount": "90 g"
+      },
+      {
+        "name": "Saiblingsfilet (gegart)",
+        "amount": "100 g"
+      },
+      {
+        "name": "Butter",
+        "amount": "16 g"
+      },
+      {
+        "name": "Gruyère (gehobelt)",
+        "amount": "35 g"
+      },
+      {
+        "name": "Walnüsse (gehackt)",
+        "amount": "18 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "12 ml"
+      },
+      {
+        "name": "Feldsalat",
+        "amount": "35 g"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "10 ml"
+      },
+      {
+        "name": "Salz und Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Das Keto-Flohsamen-Toastbrot im Toaster kross rösten und warm mit Butter bestreichen.",
+      "Feldsalat auf das Brot legen und das gegarte Saiblingsfilet in Stücken darauf verteilen.",
+      "Gehobelten Gruyère und gehackte Walnüsse darüberstreuen.",
+      "Mit Olivenöl, Zitronensaft, Salz und Pfeffer abschmecken und sofort servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "high-protein",
+      "ballaststoffreich",
+      "keto",
+      "low-carb",
+      "pescetarisch",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "milch",
+      "fisch",
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_11476",
+    "title": "Keto-Kürbiskern-Toast mit Schollenfilet, Emmentaler & Mandeln",
+    "calories": 750,
+    "protein": 43,
+    "carbs": 6,
+    "fiber": 12,
+    "fat": 61,
+    "servingSizeGrams": 325,
+    "prepTimeMinutes": 8,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_11476_p200_013_keto_kuerbiskern_scholle_emmentaler_mandeln.jpg",
+    "ingredients": [
+      {
+        "name": "Keto-Kürbiskern-Brot (glutenfrei)",
+        "amount": "90 g"
+      },
+      {
+        "name": "Schollenfilet (gegart)",
+        "amount": "100 g"
+      },
+      {
+        "name": "Emmentaler (gehobelt)",
+        "amount": "35 g"
+      },
+      {
+        "name": "Mandeln (gehackt)",
+        "amount": "18 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "20 ml"
+      },
+      {
+        "name": "Gurke",
+        "amount": "45 g"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "10 ml"
+      },
+      {
+        "name": "Frischer Dill",
+        "amount": "8 g"
+      },
+      {
+        "name": "Salz und Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Das Keto-Kürbiskern-Brot im Toaster knusprig rösten.",
+      "Gurke in feine Scheiben schneiden und zusammen mit gehobeltem Emmentaler auf das warme Brot legen.",
+      "Das gegarte Schollenfilet in Stücken darauf anrichten und mit Olivenöl sowie Zitronensaft beträufeln.",
+      "Mit gehackten Mandeln, frischem Dill, Salz und Pfeffer bestreuen und servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "high-protein",
+      "ballaststoffreich",
+      "keto",
+      "low-carb",
+      "pescetarisch",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "milch",
+      "fisch",
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_11477",
+    "title": "Keto-Hanfsamen-Toast mit Seehecht, Manchego, Paprika & Oliven",
+    "calories": 725,
+    "protein": 39,
+    "carbs": 6,
+    "fiber": 11,
+    "fat": 59,
+    "servingSizeGrams": 325,
+    "prepTimeMinutes": 8,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_11477_p200_013_keto_hanfsamen_seehecht_manchego_paprika.jpg",
+    "ingredients": [
+      {
+        "name": "Keto-Hanfsamen-Brot (glutenfrei)",
+        "amount": "90 g"
+      },
+      {
+        "name": "Seehechtfilet (gegart)",
+        "amount": "100 g"
+      },
+      {
+        "name": "Manchego (gehobelt)",
+        "amount": "35 g"
+      },
+      {
+        "name": "Grüne Oliven (entsteint)",
+        "amount": "35 g"
+      },
+      {
+        "name": "Knoblauchöl",
+        "amount": "22 ml"
+      },
+      {
+        "name": "Rote Paprika (fein gewürfelt)",
+        "amount": "35 g"
+      },
+      {
+        "name": "Frische Petersilie",
+        "amount": "8 g"
+      },
+      {
+        "name": "Salz und Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Die Scheiben Keto-Hanfsamen-Brot im Toaster goldbraun und kross rösten.",
+      "Gehobelten Manchego auf das warme Brot legen und fein gewürfelte rote Paprika sowie Olivenringe darauf verteilen.",
+      "Das gegarte Seehechtfilet zerteilen und locker darauf anrichten.",
+      "Mit Knoblauchöl beträufeln, gehackte Petersilie, Salz und Pfeffer darübergeben und servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "high-protein",
+      "ballaststoffreich",
+      "keto",
+      "low-carb",
+      "pescetarisch",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "milch",
+      "fisch"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_11478",
+    "title": "Keto-Saatenbrot-Toast mit Wolfsbarsch, Burrata & Radicchio",
+    "calories": 665,
+    "protein": 36,
+    "carbs": 5,
+    "fiber": 10,
+    "fat": 54,
+    "servingSizeGrams": 305,
+    "prepTimeMinutes": 8,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_11478_p200_013_keto_saatenbrot_wolfsbarsch_burrata_radicchio.jpg",
+    "ingredients": [
+      {
+        "name": "Keto-Saatenbrot (glutenfrei)",
+        "amount": "90 g"
+      },
+      {
+        "name": "Wolfsbarschfilet (gegart)",
+        "amount": "100 g"
+      },
+      {
+        "name": "Burrata",
+        "amount": "40 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "24 ml"
+      },
+      {
+        "name": "Radicchio (in Streifen)",
+        "amount": "35 g"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "10 ml"
+      },
+      {
+        "name": "Frisches Basilikum",
+        "amount": "6 g"
+      },
+      {
+        "name": "Salz und Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Das Keto-Saatenbrot im Toaster kross rösten.",
+      "Radicchio-Streifen auf das Brot legen und die Burrata in cremigen Stücken darauf zupfen.",
+      "Das gegarte Wolfsbarschfilet in Stücken darauf anrichten.",
+      "Mit Olivenöl und Zitronensaft beträufeln, mit Basilikum, Salz und Pfeffer garnieren und servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "high-protein",
+      "ballaststoffreich",
+      "keto",
+      "low-carb",
+      "pescetarisch",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "milch",
+      "fisch"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_11479",
+    "title": "Keto-Leinsamen-Chia-Toast mit Tilapia, Endivie, Avocado & Sesam",
+    "calories": 705,
+    "protein": 37,
+    "carbs": 6,
+    "fiber": 14,
+    "fat": 58,
+    "servingSizeGrams": 310,
+    "prepTimeMinutes": 7,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_11479_p200_013_keto_leinsamen_tilapia_avocado_sesam.jpg",
+    "ingredients": [
+      {
+        "name": "Keto-Leinsamen-Chia-Brot (glutenfrei)",
+        "amount": "90 g"
+      },
+      {
+        "name": "Tilapiafilet (gegart)",
+        "amount": "100 g"
+      },
+      {
+        "name": "Avocado",
+        "amount": "30 g"
+      },
+      {
+        "name": "Sesam",
+        "amount": "15 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "24 ml"
+      },
+      {
+        "name": "Endiviensalat",
+        "amount": "35 g"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "10 ml"
+      },
+      {
+        "name": "Frischer Koriander",
+        "amount": "8 g"
+      },
+      {
+        "name": "Salz und Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Die Scheiben Keto-Leinsamen-Chia-Brot im Toaster knusprig rösten.",
+      "Endiviensalat in feine Streifen schneiden und zusammen mit dünnen Avocadoscheiben auf das warme Brot legen.",
+      "Das gegarte Tilapiafilet zerteilen, mit Olivenöl, Zitronensaft, Salz und Pfeffer mischen und darauf anrichten.",
+      "Mit Sesam und frischem Koriander bestreuen und sofort servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "ballaststoffreich",
+      "keto",
+      "low-carb",
+      "pescetarisch",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "fisch",
+      "sesam"
+    ],
+    "appliances": [
+      "toaster"
+    ]
   }
 ]
