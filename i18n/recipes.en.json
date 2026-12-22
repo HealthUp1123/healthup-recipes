@@ -223251,5 +223251,928 @@
       "Slice the red bell pepper into thin strips and the black olives into rings.",
       "Scatter crumbled light feta, bell pepper, olives, parsley, sesame seeds, oregano, salt and pepper over the warm flatbread."
     ]
+  },
+  {
+    "id": "rec_11280",
+    "title": "Spelt sourdough toast with lemon skyr, blackberries and poppy seeds",
+    "ingredients": [
+      "Spelt sourdough bread",
+      "Skyr",
+      "Blackberries",
+      "Red currants",
+      "Poppy seeds",
+      "Hemp seeds",
+      "Maple syrup",
+      "Lemon zest"
+    ],
+    "instructions": [
+      "Toast the slice of spelt sourdough bread in the toaster until golden brown and crisp.",
+      "Stir the skyr smoothly in a small bowl with the lemon zest and poppy seeds.",
+      "Spread the lemon skyr onto the toasted bread, top with fresh blackberries, red currants and hemp seeds and drizzle thinly with maple syrup."
+    ]
+  },
+  {
+    "id": "rec_11281",
+    "title": "Toasted brioche with cardamom ricotta, fresh fig and pistachios",
+    "ingredients": [
+      "Brioche",
+      "Ricotta",
+      "Fresh fig",
+      "Pistachios (chopped)",
+      "Maple syrup",
+      "Cardamom"
+    ],
+    "instructions": [
+      "Toast the slice of brioche briefly in the toaster until golden yellow and lightly crisp on the surface.",
+      "Stir the ricotta creamy with a pinch of cardamom and slice the fresh fig into wedges.",
+      "Spread the toasted brioche with cardamom ricotta, arrange the fig wedges on top, scatter chopped pistachios over it and drizzle with maple syrup."
+    ]
+  },
+  {
+    "id": "rec_11282",
+    "title": "Cocoa quark wholemeal toast with raspberries and cacao nibs",
+    "ingredients": [
+      "Wholemeal toast",
+      "Low-fat quark",
+      "Cocoa powder",
+      "Raspberries",
+      "Cacao nibs",
+      "Honey"
+    ],
+    "instructions": [
+      "Toast the wholemeal toast in the toaster until crisp and golden brown.",
+      "Stir the low-fat quark with cocoa powder and half the honey into a smooth chocolate cream.",
+      "Spread the cocoa quark over the warm toast, garnish with fresh raspberries and cacao nibs and drizzle with the remaining honey."
+    ]
+  },
+  {
+    "id": "rec_11283",
+    "title": "Rye toast with cinnamon cottage cheese, pear slices and walnuts",
+    "ingredients": [
+      "Rye sourdough bread",
+      "Cottage cheese",
+      "Pear",
+      "Pomegranate seeds",
+      "Walnuts (chopped)",
+      "Honey",
+      "Cardamom",
+      "Cinnamon"
+    ],
+    "instructions": [
+      "Toast the slice of rye sourdough bread in the toaster until deeply crisp.",
+      "Wash, core and thinly slice the pear. Mix the cottage cheese with cinnamon and cardamom.",
+      "Spoon the spiced cottage cheese onto the toasted rye bread, arrange pear slices, pomegranate seeds and chopped walnuts on top and drizzle with honey."
+    ]
+  },
+  {
+    "id": "rec_11284",
+    "title": "Toasted English muffin with soy skyr, mango and desiccated coconut",
+    "ingredients": [
+      "English muffin",
+      "Soy skyr",
+      "Mango",
+      "Desiccated coconut",
+      "Orange zest",
+      "Fresh mint"
+    ],
+    "instructions": [
+      "Split the English muffin horizontally and toast both halves in the toaster until golden brown.",
+      "Stir the soy skyr with orange zest and cut the mango flesh into neat small cubes.",
+      "Spread both toasted halves with soy skyr, top with mango cubes and desiccated coconut, and garnish with fresh mint."
+    ]
+  },
+  {
+    "id": "rec_11285",
+    "title": "Crisp wholemeal toast with almond butter, apple slices and chia seeds",
+    "ingredients": [
+      "Wholemeal bread",
+      "Almond butter",
+      "Apple",
+      "Chia seeds",
+      "Cinnamon"
+    ],
+    "instructions": [
+      "Toast the slice of wholemeal bread in the toaster until golden brown and crisp.",
+      "Wash, core and thinly slice the apple.",
+      "Spread the warm bread evenly with almond butter, overlap the apple slices on top and sprinkle with cinnamon and chia seeds."
+    ]
+  },
+  {
+    "id": "rec_11286",
+    "title": "Toasted pumpernickel with vanilla cream cheese, sour cherries and almonds",
+    "ingredients": [
+      "Pumpernickel bread",
+      "Light cream cheese",
+      "Sour cherries (drained)",
+      "Flaked almonds",
+      "Vanilla extract"
+    ],
+    "instructions": [
+      "Toast the slice of pumpernickel in the toaster on a medium setting until lightly crisp.",
+      "Stir the light cream cheese smoothly with vanilla extract and drain the sour cherries well.",
+      "Spread the vanilla cream cheese on the toasted pumpernickel, arrange the sour cherries over it and scatter flaked almonds on top."
+    ]
+  },
+  {
+    "id": "rec_11287",
+    "title": "Toasted wholemeal bagel with Greek yogurt, nectarine and hemp seeds",
+    "ingredients": [
+      "Wholemeal bagel",
+      "Greek yogurt (10%)",
+      "Nectarine",
+      "Hemp seeds",
+      "Honey"
+    ],
+    "instructions": [
+      "Toast the wholemeal bagel half in the toaster until golden brown and crisp.",
+      "Wash, pit and thinly slice the nectarine into wedges.",
+      "Spread the toasted bagel with Greek yogurt, arrange the nectarine wedges in a ring on top, sprinkle with hemp seeds and drizzle with honey."
+    ]
+  },
+  {
+    "id": "rec_11288",
+    "title": "Strawberry skyr toast with chopped pistachios and fresh mint",
+    "ingredients": [
+      "Wholemeal toast",
+      "Skyr",
+      "Strawberries",
+      "Pistachios (chopped)",
+      "Chia seeds",
+      "Maple syrup",
+      "Lemon zest",
+      "Fresh mint"
+    ],
+    "instructions": [
+      "Toast the wholemeal toast in the toaster until crisp and golden brown.",
+      "Stir the skyr smoothly with lemon zest. Wash, hull and thinly slice the strawberries.",
+      "Spread the toasted bread with lemon skyr, arrange the strawberry slices on top, sprinkle with chopped pistachios, chia seeds and mint and drizzle with maple syrup."
+    ]
+  },
+  {
+    "id": "rec_11289",
+    "title": "Spelt toast with hazelnut butter, banana slices and cacao nibs",
+    "ingredients": [
+      "Spelt sourdough bread",
+      "Hazelnut butter",
+      "Banana",
+      "Cacao nibs",
+      "Cinnamon"
+    ],
+    "instructions": [
+      "Toast the slice of spelt sourdough bread in the toaster until crisp and golden brown.",
+      "Peel and slice the banana into even thin rounds.",
+      "Spread the warm bread with hazelnut butter, arrange the banana slices on top and scatter cacao nibs and a pinch of cinnamon over it."
+    ]
+  },
+  {
+    "id": "rec_11290",
+    "title": "Crisp wholemeal pita with lemon quark, blueberries and maple syrup",
+    "ingredients": [
+      "Wholemeal pita",
+      "Low-fat quark",
+      "Blueberries",
+      "Flaked almonds",
+      "Poppy seeds",
+      "Maple syrup",
+      "Lemon zest"
+    ],
+    "instructions": [
+      "Warm the wholemeal pita in the toaster for 2 minutes until golden brown and crisp.",
+      "Stir the low-fat quark smoothly with lemon zest and poppy seeds and rinse the blueberries briefly.",
+      "Spread the warm flatbread pita with the lemon poppy-seed quark, scatter blueberries and flaked almonds over it and drizzle with maple syrup."
+    ]
+  },
+  {
+    "id": "rec_11291",
+    "title": "Gluten-free coconut yogurt toast with kiwi, pomegranate seeds and chia",
+    "ingredients": [
+      "Gluten-free bread",
+      "Coconut yogurt",
+      "Kiwi",
+      "Pomegranate seeds",
+      "Chia seeds"
+    ],
+    "instructions": [
+      "Toast the slice of gluten-free bread in the toaster until golden brown and crisp.",
+      "Peel and thinly slice the kiwi.",
+      "Spread the toasted bread with coconut yogurt, top with kiwi slices and pomegranate seeds and sprinkle with chia seeds."
+    ]
+  },
+  {
+    "id": "rec_11292",
+    "title": "Rye sourdough toast with orange ricotta, persimmon and cinnamon",
+    "ingredients": [
+      "Rye sourdough bread",
+      "Ricotta",
+      "Persimmon",
+      "Orange zest",
+      "Cinnamon"
+    ],
+    "instructions": [
+      "Toast the slice of rye sourdough bread in the toaster until crisp.",
+      "Stir the ricotta creamy with orange zest and wash and thinly slice the persimmon.",
+      "Spread the orange ricotta over the warm rye bread, fan the persimmon slices on top and dust with a pinch of cinnamon."
+    ]
+  },
+  {
+    "id": "rec_11293",
+    "title": "Wholemeal toast with yogurt, fresh plums and flaked almonds",
+    "ingredients": [
+      "Wholemeal bread",
+      "Plain yogurt",
+      "Plums",
+      "Flaked almonds",
+      "Honey",
+      "Cinnamon"
+    ],
+    "instructions": [
+      "Toast the slice of wholemeal bread in the toaster until golden brown and crisp.",
+      "Wash, pit and thinly slice the plums into wedges.",
+      "Spread the toasted bread with plain yogurt, arrange the plum wedges on top, sprinkle with flaked almonds and cinnamon and drizzle with honey."
+    ]
+  },
+  {
+    "id": "rec_11294",
+    "title": "Rye sourdough tartine with smoked salmon, fennel and horseradish",
+    "ingredients": [
+      "Rye sourdough bread",
+      "Smoked salmon",
+      "Light cream cheese",
+      "Grated horseradish",
+      "Fennel",
+      "Capers",
+      "Lemon juice",
+      "Fresh dill",
+      "Salt, pepper"
+    ],
+    "instructions": [
+      "Toast both slices of rye sourdough bread in the toaster until golden brown and crisp.",
+      "Stir the light cream cheese smoothly with grated horseradish, lemon juice and pepper. Thinly shave the fennel.",
+      "Spread the toasted bread slices with the horseradish cream cheese, drape the smoked salmon loosely on top and garnish with fennel, capers and fresh dill."
+    ]
+  },
+  {
+    "id": "rec_11295",
+    "title": "Spelt tartine with smoked trout, beetroot and chive skyr",
+    "ingredients": [
+      "Spelt sourdough bread",
+      "Smoked trout",
+      "Pre-cooked beetroot",
+      "Skyr",
+      "Lemon juice",
+      "Chives",
+      "Salt, pepper"
+    ],
+    "instructions": [
+      "Toast the slices of spelt sourdough bread in the toaster until crisp.",
+      "Thinly slice the pre-cooked beetroot and stir the skyr with lemon juice, finely snipped chives, salt and pepper.",
+      "Spread the toasted bread with the chive skyr, layer the beetroot slices and flaked smoked trout on top and finish with pepper."
+    ]
+  },
+  {
+    "id": "rec_11296",
+    "title": "Ciabatta toast with creamy tuna, celery, gherkins and radishes",
+    "ingredients": [
+      "Ciabatta bread",
+      "Tuna (in brine, drained)",
+      "Light cream cheese",
+      "Celery",
+      "Gherkins",
+      "Radishes",
+      "Medium-hot mustard",
+      "Lime juice",
+      "Chives",
+      "Salt, pepper"
+    ],
+    "instructions": [
+      "Cut the ciabatta into two slices and toast in the toaster until golden brown and crisp.",
+      "Finely dice the celery and gherkins and thinly slice the radishes. Stir the light cream cheese smoothly with mustard, lime juice, chives, salt and pepper and fold in the drained tuna, celery and gherkins.",
+      "Spread the creamy tuna mixture generously onto the toasted ciabatta and garnish with the radish slices."
+    ]
+  },
+  {
+    "id": "rec_11297",
+    "title": "Sourdough toast with smoked mackerel, apple and celery cottage cheese",
+    "ingredients": [
+      "Sourdough bread",
+      "Smoked mackerel",
+      "Cottage cheese",
+      "Apple",
+      "Celery",
+      "Medium-hot mustard",
+      "Lemon juice",
+      "Salt, pepper"
+    ],
+    "instructions": [
+      "Toast both slices of sourdough bread in the toaster until crisp.",
+      "Finely dice the apple and celery and mix with the cottage cheese, mustard, lemon juice, salt and pepper.",
+      "Flake the smoked mackerel into bite-sized pieces, spread the celery-apple cream over the warm toast and arrange the mackerel on top."
+    ]
+  },
+  {
+    "id": "rec_11298",
+    "title": "Wholemeal tartine with sardines, avocado, red onion and arugula",
+    "ingredients": [
+      "Wholemeal bread",
+      "Sardines (drained)",
+      "Avocado",
+      "Red onion",
+      "Arugula",
+      "Lemon juice",
+      "Salt, pepper"
+    ],
+    "instructions": [
+      "Toast both slices of wholemeal bread in the toaster until crisp.",
+      "Mash the avocado with lemon juice, salt and pepper. Slice the red onion into paper-thin rings and wash the arugula.",
+      "Spread the toasted bread slices with the avocado mash, top with arugula and arrange the drained sardines and red onion rings over them."
+    ]
+  },
+  {
+    "id": "rec_11299",
+    "title": "Toasted wholemeal bagel with shrimp, lime avocado and cucumber",
+    "ingredients": [
+      "Wholemeal bagel",
+      "Pre-cooked shrimp",
+      "Avocado",
+      "Cucumber",
+      "Lime juice",
+      "Cilantro",
+      "Salt, pepper"
+    ],
+    "instructions": [
+      "Halve the wholemeal bagel and toast both halves in the toaster until golden brown.",
+      "Mash the avocado with half the lime juice, salt and pepper. Thinly slice the cucumber and toss the pre-cooked shrimp with the remaining lime juice and chopped cilantro.",
+      "Spread both toasted bagel halves with avocado cream, layer with cucumber slices and pile the lime shrimp on top."
+    ]
+  },
+  {
+    "id": "rec_11300",
+    "title": "Toasted pumpernickel with matjes herring, apple cottage cheese and gherkins",
+    "ingredients": [
+      "Pumpernickel bread",
+      "Matjes herring fillet",
+      "Cottage cheese",
+      "Apple",
+      "Gherkins",
+      "Fresh dill",
+      "Salt, pepper"
+    ],
+    "instructions": [
+      "Toast both slices of pumpernickel in the toaster on a medium setting until lightly crisp.",
+      "Finely dice the apple and gherkins and mix with the cottage cheese, chopped dill and pepper.",
+      "Spread the apple-gherkin cream onto the toasted pumpernickel and arrange the sliced matjes herring fillets on top."
+    ]
+  },
+  {
+    "id": "rec_11301",
+    "title": "Crisp wholemeal pita with brown shrimp, dill skyr and radishes",
+    "ingredients": [
+      "Wholemeal pita",
+      "Brown shrimp",
+      "Skyr",
+      "Cucumber",
+      "Radishes",
+      "Lemon juice",
+      "Fresh dill",
+      "Salt, pepper"
+    ],
+    "instructions": [
+      "Warm the wholemeal pita in the toaster for 2 minutes until golden brown and crisp, then slice open along one side.",
+      "Thinly slice the cucumber and radishes. Stir the skyr smoothly with lemon juice, chopped dill, salt and pepper.",
+      "Spread the dill skyr inside the warm pita pocket and fill alternately with cucumber, radishes and brown shrimp."
+    ]
+  },
+  {
+    "id": "rec_11302",
+    "title": "Wholemeal toast with hummus, tuna, black olives and arugula",
+    "ingredients": [
+      "Wholemeal toast",
+      "Hummus",
+      "Tuna (in brine, drained)",
+      "Black olives (pitted)",
+      "Arugula",
+      "Lemon juice",
+      "Salt, pepper"
+    ],
+    "instructions": [
+      "Toast both slices of wholemeal toast in the toaster until crisp and golden brown.",
+      "Flake the drained tuna with lemon juice and pepper and slice the pitted black olives into rings.",
+      "Spread the toasted slices with hummus, layer with arugula and top with the tuna and olive rings."
+    ]
+  },
+  {
+    "id": "rec_11303",
+    "title": "Seed bread toast with smoked salmon, lemon ricotta and baby spinach",
+    "ingredients": [
+      "Seed bread",
+      "Smoked salmon",
+      "Ricotta",
+      "Baby spinach",
+      "Radishes",
+      "Lemon juice",
+      "Salt, pepper"
+    ],
+    "instructions": [
+      "Toast both slices of seed bread in the toaster until golden brown and crisp.",
+      "Stir the ricotta creamy with lemon juice, salt and pepper. Thinly slice the radishes and wash the baby spinach.",
+      "Spread the toasted seed bread with the lemon ricotta and arrange the baby spinach, smoked salmon and radish slices on top."
+    ]
+  },
+  {
+    "id": "rec_11304",
+    "title": "Sourdough toast with cream cheese, shrimp, cherry tomatoes and spring onion",
+    "ingredients": [
+      "Sourdough bread",
+      "Pre-cooked shrimp",
+      "Cream cheese",
+      "Cherry tomatoes",
+      "Spring onion",
+      "Lemon juice",
+      "Salt, pepper"
+    ],
+    "instructions": [
+      "Toast both slices of sourdough bread in the toaster until crisp and golden brown.",
+      "Quarter the cherry tomatoes, thinly slice the spring onion into rings and toss both with the pre-cooked shrimp, lemon juice, salt and pepper.",
+      "Spread the toasted bread slices with cream cheese and spoon the shrimp and tomato topping evenly over them."
+    ]
+  },
+  {
+    "id": "rec_11305",
+    "title": "Spelt tartine with smoked trout, avocado and cucumber slices",
+    "ingredients": [
+      "Spelt sourdough bread",
+      "Smoked trout",
+      "Avocado",
+      "Cucumber",
+      "Lemon juice",
+      "Chives",
+      "Salt, pepper"
+    ],
+    "instructions": [
+      "Toast both slices of spelt sourdough bread in the toaster until crisp.",
+      "Slice the avocado and drizzle with lemon juice. Thinly slice the cucumber.",
+      "Layer the toasted bread slices with cucumber and avocado slices, flake the smoked trout on top and sprinkle with chives, salt and pepper."
+    ]
+  },
+  {
+    "id": "rec_11306",
+    "title": "Ciabatta tartine with ricotta, sardines, cherry tomatoes and green olives",
+    "ingredients": [
+      "Ciabatta bread",
+      "Ricotta",
+      "Sardines (drained)",
+      "Cherry tomatoes",
+      "Green olives (pitted)",
+      "Lemon juice",
+      "Fresh basil",
+      "Salt, pepper"
+    ],
+    "instructions": [
+      "Cut the ciabatta into two slices and toast in the toaster until golden brown.",
+      "Stir the ricotta smoothly with lemon juice, salt and pepper. Halve the cherry tomatoes and slice the green olives into rings.",
+      "Spread the toasted bread slices with ricotta, top with the drained sardines, cherry tomatoes and olive rings and garnish with fresh basil."
+    ]
+  },
+  {
+    "id": "rec_11307",
+    "title": "Toasted wholemeal bagel with avocado, smoked salmon, radishes and capers",
+    "ingredients": [
+      "Wholemeal bagel",
+      "Avocado",
+      "Smoked salmon",
+      "Radishes",
+      "Capers",
+      "Lemon juice",
+      "Fresh dill",
+      "Salt, pepper"
+    ],
+    "instructions": [
+      "Split the wholemeal bagel horizontally and toast both halves in the toaster until crisp and golden brown.",
+      "Mash the avocado creamy with lemon juice, salt and pepper and thinly slice the radishes.",
+      "Spread both toasted bagel halves with the avocado cream, fold the smoked salmon loosely on top and garnish with radishes, capers and fresh dill."
+    ]
+  },
+  {
+    "id": "rec_11308",
+    "title": "Rye sourdough toast with smoked mackerel, beetroot and horseradish skyr",
+    "ingredients": [
+      "Rye sourdough bread",
+      "Smoked mackerel",
+      "Pre-cooked beetroot",
+      "Skyr",
+      "Grated horseradish",
+      "Chives",
+      "Salt, pepper"
+    ],
+    "instructions": [
+      "Toast both slices of rye sourdough bread in the toaster until crisp.",
+      "Stir the skyr smoothly with grated horseradish, salt and pepper. Thinly slice the pre-cooked beetroot.",
+      "Spread the toasted bread with horseradish skyr, arrange the beetroot slices and flaked smoked mackerel on top and scatter fresh chives over it."
+    ]
+  },
+  {
+    "id": "rec_11309",
+    "title": "Toasted wholemeal pita with ajvar skyr, tuna and yellow bell pepper",
+    "ingredients": [
+      "Wholemeal pita",
+      "Tuna (in brine, drained)",
+      "Ajvar",
+      "Skyr",
+      "Yellow bell pepper",
+      "Red onion",
+      "Parsley",
+      "Salt, pepper"
+    ],
+    "instructions": [
+      "Warm the wholemeal pita in the toaster for 2 minutes until golden brown and crisp and slice open along one side.",
+      "Stir the skyr with ajvar, salt and pepper. Finely dice the yellow bell pepper and red onion and mix with the drained tuna and chopped parsley.",
+      "Spread the ajvar skyr cream inside the warm pita pocket and stuff generously with the tuna and pepper mixture."
+    ]
+  },
+  {
+    "id": "rec_11310",
+    "title": "Wholemeal tartine with matjes herring, mustard skyr, cucumber and red onion",
+    "ingredients": [
+      "Wholemeal bread",
+      "Matjes herring fillet",
+      "Skyr",
+      "Medium-hot mustard",
+      "Cucumber",
+      "Red onion",
+      "Fresh dill",
+      "Salt, pepper"
+    ],
+    "instructions": [
+      "Toast both slices of wholemeal bread in the toaster until crisp.",
+      "Stir the skyr smoothly with mustard, finely chopped dill, salt and pepper. Slice the cucumber and cut the red onion into thin rings.",
+      "Spread the toasted bread slices with the mustard skyr, layer with cucumber and arrange the matjes herring fillet and red onion rings on top."
+    ]
+  },
+  {
+    "id": "rec_11311",
+    "title": "Toasted English muffin with brown shrimp, egg and chive cream cheese",
+    "ingredients": [
+      "English muffin",
+      "Brown shrimp",
+      "Hard-boiled eggs (peeled)",
+      "Light cream cheese",
+      "Lemon juice",
+      "Chives",
+      "Salt, pepper"
+    ],
+    "instructions": [
+      "Split the English muffin horizontally and toast both halves in the toaster until golden brown and crisp.",
+      "Stir the light cream cheese smoothly with lemon juice, chives, salt and pepper. Slice the peeled hard-boiled egg.",
+      "Spread both toasted muffin halves with chive cream cheese, layer with the egg slices and pile the brown shrimp loosely on top."
+    ]
+  },
+  {
+    "id": "rec_11312",
+    "title": "Sourdough tartine with creamy burrata, cherry tomatoes and basil pesto",
+    "ingredients": [
+      "Sourdough bread",
+      "Burrata",
+      "Basil pesto",
+      "Cherry tomatoes",
+      "Green olives (pitted)",
+      "Capers",
+      "Arugula",
+      "Balsamic vinegar",
+      "Salt, pepper"
+    ],
+    "instructions": [
+      "Toast both slices of sourdough bread in the toaster until crisp and golden brown.",
+      "Halve the cherry tomatoes, slice the green olives into rings and toss both with capers, balsamic vinegar, salt and pepper. Wash the arugula.",
+      "Spread the toasted bread thinly with basil pesto, top with arugula and the tomato-olive mixture and tear the creamy burrata over it."
+    ]
+  },
+  {
+    "id": "rec_11313",
+    "title": "Spelt tartine with goat cheese, fresh fig, walnuts and thyme",
+    "ingredients": [
+      "Spelt sourdough bread",
+      "Goat cheese",
+      "Fresh fig",
+      "Radishes",
+      "Walnuts (chopped)",
+      "Pumpkin seeds",
+      "Arugula",
+      "Balsamic vinegar",
+      "Honey",
+      "Thyme",
+      "Salt, pepper"
+    ],
+    "instructions": [
+      "Toast both slices of spelt sourdough bread in the toaster until golden brown and crisp.",
+      "Slice the fresh fig into wedges and thinly slice the radishes. Wash and dry the arugula.",
+      "Spread the warm bread slices with goat cheese, top with arugula, fig wedges and radishes, scatter chopped walnuts, pumpkin seeds and thyme over them and finish with balsamic vinegar, honey and pepper."
+    ]
+  },
+  {
+    "id": "rec_11314",
+    "title": "Rye sourdough toast with camembert, pear slices, walnuts and mustard",
+    "ingredients": [
+      "Rye sourdough bread",
+      "Camembert",
+      "Pear",
+      "Walnuts (chopped)",
+      "Baby spinach",
+      "Medium-hot mustard",
+      "Salt, pepper"
+    ],
+    "instructions": [
+      "Toast both slices of rye sourdough bread in the toaster until crisp.",
+      "Thinly slice the camembert and cut the washed pear into fine wedges.",
+      "Spread the warm bread thinly with mustard, layer baby spinach, camembert and pear wedges on top and sprinkle with chopped walnuts and freshly ground pepper."
+    ]
+  },
+  {
+    "id": "rec_11315",
+    "title": "Wholemeal tartine with avocado, hard-boiled eggs, radishes and chives",
+    "ingredients": [
+      "Wholemeal bread",
+      "Hard-boiled eggs (peeled)",
+      "Avocado",
+      "Radishes",
+      "Lemon juice",
+      "Chives",
+      "Salt, pepper"
+    ],
+    "instructions": [
+      "Toast both slices of wholemeal bread in the toaster until golden brown and crisp.",
+      "Mash the avocado with lemon juice, salt and pepper. Thinly slice the peeled hard-boiled eggs and radishes.",
+      "Spread the toasted bread with the avocado cream, arrange the egg and radish slices on top and sprinkle with finely snipped chives and pepper."
+    ]
+  },
+  {
+    "id": "rec_11316",
+    "title": "Crisp caprese ciabatta toast with mozzarella, tomato and pine nuts",
+    "ingredients": [
+      "Ciabatta bread",
+      "Mozzarella",
+      "Tomato",
+      "Arugula",
+      "Green olives (pitted)",
+      "Red onion",
+      "Pine nuts",
+      "Olive oil",
+      "Balsamic vinegar",
+      "Fresh basil",
+      "Salt, pepper"
+    ],
+    "instructions": [
+      "Cut the ciabatta into two slices and toast in the toaster until golden brown and crisp.",
+      "Slice the tomato and mozzarella evenly and cut the green olives and red onion into thin rings. Wash the arugula and pick the basil leaves.",
+      "Layer the warm ciabatta slices with arugula and alternating tomato and mozzarella slices, scatter olives and red onion on top, drizzle with olive oil and balsamic vinegar and finish with pine nuts, basil, salt and pepper."
+    ]
+  },
+  {
+    "id": "rec_11317",
+    "title": "Seed bread tartine with feta, beetroot, arugula and pumpkin seeds",
+    "ingredients": [
+      "Seed bread",
+      "Feta cheese",
+      "Pre-cooked beetroot",
+      "Pumpkin seeds",
+      "Arugula",
+      "Balsamic vinegar",
+      "Salt, pepper"
+    ],
+    "instructions": [
+      "Toast both slices of seed bread in the toaster until crisp.",
+      "Thinly slice the pre-cooked beetroot and toss with balsamic vinegar, salt and pepper.",
+      "Top the toasted bread slices with arugula and beetroot, crumble the feta over them and scatter pumpkin seeds on top."
+    ]
+  },
+  {
+    "id": "rec_11318",
+    "title": "Toasted wholemeal pita with hummus, spiced chickpeas and pomegranate",
+    "ingredients": [
+      "Wholemeal pita",
+      "Hummus",
+      "Chickpeas (drained)",
+      "Cucumber",
+      "Radishes",
+      "Arugula",
+      "Pomegranate seeds",
+      "Sesame seeds",
+      "Lemon juice",
+      "Cumin",
+      "Fresh mint",
+      "Salt, pepper"
+    ],
+    "instructions": [
+      "Warm the wholemeal pita in the toaster for 2 minutes until crisp and golden brown and slice open along one side.",
+      "Toss the drained chickpeas with lemon juice, cumin, salt and pepper. Finely dice the cucumber, thinly slice the radishes and wash the arugula.",
+      "Spread hummus inside the warm pita pocket and fill with arugula, spiced chickpeas, cucumber, radishes, pomegranate seeds, sesame seeds and fresh mint."
+    ]
+  },
+  {
+    "id": "rec_11319",
+    "title": "Sourdough tartine with creamy white beans, red bell pepper and sunflower seeds",
+    "ingredients": [
+      "Sourdough bread",
+      "White beans (drained)",
+      "Red bell pepper",
+      "Olive oil",
+      "Sunflower seeds",
+      "Lemon juice",
+      "Smoked paprika",
+      "Parsley",
+      "Salt, pepper"
+    ],
+    "instructions": [
+      "Toast both slices of sourdough bread in the toaster until golden brown and crisp.",
+      "Mash the drained white beans creamy with a fork along with olive oil, lemon juice, smoked paprika, salt and pepper. Finely dice the red bell pepper.",
+      "Spread the white bean mash generously onto the toasted bread slices and top with red bell pepper, sunflower seeds and fresh parsley."
+    ]
+  },
+  {
+    "id": "rec_11320",
+    "title": "Rye sourdough toast with smoked tofu, horseradish mustard and gherkins",
+    "ingredients": [
+      "Rye sourdough bread",
+      "Smoked tofu",
+      "Medium-hot mustard",
+      "Grated horseradish",
+      "Gherkins",
+      "Radishes",
+      "Chives",
+      "Salt, pepper"
+    ],
+    "instructions": [
+      "Toast both slices of rye sourdough bread in the toaster until deeply crisp.",
+      "Slice the smoked tofu very thinly. Mix the mustard with grated horseradish and thinly slice the gherkins and radishes.",
+      "Spread the toasted bread slices with the horseradish mustard, layer with smoked tofu, gherkins and radishes and garnish with chives and pepper."
+    ]
+  },
+  {
+    "id": "rec_11321",
+    "title": "Tex-Mex wholemeal toast with black beans, avocado, sweetcorn and cilantro",
+    "ingredients": [
+      "Wholemeal bread",
+      "Black beans (drained)",
+      "Avocado",
+      "Sweetcorn (drained)",
+      "Cherry tomatoes",
+      "Radishes",
+      "Spring onion",
+      "Lime juice",
+      "Cumin",
+      "Cilantro",
+      "Salt, pepper"
+    ],
+    "instructions": [
+      "Toast both slices of wholemeal bread in the toaster until crisp and golden brown.",
+      "Mash the avocado with half the lime juice, salt and pepper. Quarter the cherry tomatoes, thinly slice the radishes and spring onion and toss everything with the drained black beans, sweetcorn, remaining lime juice, cumin and cilantro.",
+      "Spread the toasted bread slices with the avocado cream and pile the colorful black bean and corn topping generously on top."
+    ]
+  },
+  {
+    "id": "rec_11322",
+    "title": "Spelt tartine with edamame tahini mash, carrot ribbons and sesame",
+    "ingredients": [
+      "Spelt sourdough bread",
+      "Edamame (shelled, pre-cooked)",
+      "Tahini",
+      "Carrot",
+      "Soy sauce",
+      "Lemon juice",
+      "Sesame seeds",
+      "Salt, pepper"
+    ],
+    "instructions": [
+      "Toast both slices of spelt sourdough bread in the toaster until crisp and golden brown.",
+      "Coarsely mash the pre-cooked edamame with tahini, soy sauce, lemon juice and pepper. Peel the carrot and shave it into thin ribbons with a vegetable peeler.",
+      "Spread the edamame tahini mash onto the toasted bread slices, drape the carrot ribbons loosely on top and sprinkle with sesame seeds."
+    ]
+  },
+  {
+    "id": "rec_11323",
+    "title": "Toasted wholemeal bagel with cottage cheese, cherry tomatoes, cucumber and pumpkin seeds",
+    "ingredients": [
+      "Wholemeal bagel",
+      "Cottage cheese",
+      "Cherry tomatoes",
+      "Cucumber",
+      "Pumpkin seeds",
+      "Chives",
+      "Salt, pepper"
+    ],
+    "instructions": [
+      "Halve the wholemeal bagel and toast both halves in the toaster until golden brown and crisp.",
+      "Halve the cherry tomatoes and thinly slice the cucumber. Mix the cottage cheese with chives, salt and pepper.",
+      "Spread both toasted bagel halves generously with the chive cottage cheese, layer with cucumber and cherry tomatoes and scatter pumpkin seeds on top."
+    ]
+  },
+  {
+    "id": "rec_11324",
+    "title": "Toasted pumpernickel with lentil salad, feta and spring onion",
+    "ingredients": [
+      "Pumpernickel bread",
+      "Lentils (cooked, drained)",
+      "Feta cheese",
+      "Spring onion",
+      "Apple cider vinegar",
+      "Olive oil",
+      "Parsley",
+      "Salt, pepper"
+    ],
+    "instructions": [
+      "Toast both slices of pumpernickel in the toaster on a medium setting until lightly crisp.",
+      "Toss the drained cooked lentils with finely sliced spring onion, chopped parsley, apple cider vinegar, olive oil, salt and pepper.",
+      "Spoon the marinated lentil salad onto the toasted pumpernickel and crumble the feta freshly over the top."
+    ]
+  },
+  {
+    "id": "rec_11325",
+    "title": "Balkan wholemeal toast with ajvar, feta, black olives and arugula",
+    "ingredients": [
+      "Wholemeal toast",
+      "Ajvar",
+      "Feta cheese",
+      "Black olives (pitted)",
+      "Arugula",
+      "Salt, pepper"
+    ],
+    "instructions": [
+      "Toast both slices of wholemeal toast in the toaster until crisp and golden brown.",
+      "Slice the black olives into rings and wash and dry the arugula.",
+      "Spread the warm toast slices generously with ajvar, layer with arugula and top with crumbled feta, olive rings and freshly ground pepper."
+    ]
+  },
+  {
+    "id": "rec_11326",
+    "title": "Toasted English muffin with creamy cream cheese egg salad and cucumber",
+    "ingredients": [
+      "English muffin",
+      "Hard-boiled eggs (peeled)",
+      "Cream cheese",
+      "Medium-hot mustard",
+      "Cucumber",
+      "Fresh dill",
+      "Salt, pepper"
+    ],
+    "instructions": [
+      "Split the English muffin horizontally and toast both halves in the toaster until golden brown.",
+      "Finely dice the peeled hard-boiled eggs and stir with cream cheese, mustard, chopped dill, salt and pepper into a creamy egg salad. Slice the cucumber.",
+      "Layer both toasted muffin halves with cucumber slices and spoon the cream cheese egg salad generously on top."
+    ]
+  },
+  {
+    "id": "rec_11327",
+    "title": "Gluten-free hummus avocado tartine with baby spinach, radishes and hemp seeds",
+    "ingredients": [
+      "Gluten-free bread",
+      "Hummus",
+      "Avocado",
+      "Baby spinach",
+      "Radishes",
+      "Hemp seeds",
+      "Lemon juice",
+      "Salt, pepper"
+    ],
+    "instructions": [
+      "Toast both slices of gluten-free bread in the toaster until golden brown and crisp.",
+      "Thinly slice the avocado and drizzle with lemon juice. Thinly slice the radishes and wash the baby spinach.",
+      "Spread the toasted bread slices with hummus, arrange baby spinach, avocado slices and radishes on top and sprinkle with hemp seeds, salt and pepper."
+    ]
+  },
+  {
+    "id": "rec_11328",
+    "title": "Sourdough toast with lemon ricotta, chickpeas, cherry tomatoes and mint",
+    "ingredients": [
+      "Sourdough bread",
+      "Ricotta",
+      "Chickpeas (drained)",
+      "Cherry tomatoes",
+      "Lemon juice",
+      "Fresh mint",
+      "Salt, pepper"
+    ],
+    "instructions": [
+      "Toast both slices of sourdough bread in the toaster until crisp and golden brown.",
+      "Stir the ricotta smoothly with half the lemon juice, salt and pepper. Halve the cherry tomatoes and toss with the drained chickpeas, the remaining lemon juice and chopped mint.",
+      "Spread the warm bread slices with lemon ricotta and spoon the chickpea and tomato topping over them."
+    ]
+  },
+  {
+    "id": "rec_11329",
+    "title": "Savory rye toast with cheddar, egg, gherkins and mustard",
+    "ingredients": [
+      "Rye sourdough bread",
+      "Cheddar cheese",
+      "Hard-boiled eggs (peeled)",
+      "Gherkins",
+      "Red onion",
+      "Medium-hot mustard",
+      "Chives",
+      "Salt, pepper"
+    ],
+    "instructions": [
+      "Toast both slices of rye sourdough bread in the toaster until golden brown and crisp.",
+      "Thinly slice the cheddar, peeled hard-boiled egg and gherkins. Cut the red onion into thin rings.",
+      "Spread the warm bread with mustard, layer with cheddar, egg slices, gherkins and red onion rings and sprinkle with chives and pepper."
+    ]
   }
 ]
