@@ -820352,5 +820352,3422 @@
     "appliances": [
       "airfryer"
     ]
+  },
+  {
+    "id": "rec_11230",
+    "title": "Airfryer-Lachsfilet mit Macadamia-Kruste und Knoblauchöl-Zucchini",
+    "calories": 785,
+    "protein": 36,
+    "carbs": 5,
+    "fiber": 4,
+    "fat": 69,
+    "servingSizeGrams": 380,
+    "prepTimeMinutes": 18,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_11230_p200_009_airfryer_lachs_macadamia_zucchini.jpg",
+    "ingredients": [
+      {
+        "name": "Lachsfilet",
+        "amount": "160 g"
+      },
+      {
+        "name": "Macadamianüsse (gehackt)",
+        "amount": "30 g"
+      },
+      {
+        "name": "Zucchini",
+        "amount": "150 g"
+      },
+      {
+        "name": "Knoblauchöl",
+        "amount": "25 ml"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "10 ml"
+      },
+      {
+        "name": "Frischer Dill",
+        "amount": "5 g"
+      },
+      {
+        "name": "Salz und Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Zucchini in Scheiben schneiden, mit 15 ml Knoblauchöl, Salz und Pfeffer mischen und in den Korb des Airfryers geben.",
+      "Lachsfilet mit dem restlichen Knoblauchöl und Zitronensaft bestreichen, würzen und die gehackten Macadamianüsse mit fein gehacktem Dill als Kruste aufdrücken.",
+      "Lachsfilet neben die Zucchini in den Airfryer legen und bei 185 °C 12 Minuten garen, bis der Fisch saftig und die Nusskruste goldbraun ist.",
+      "Auf einem Teller anrichten und sofort servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "keto",
+      "low-carb",
+      "pescetarisch",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "fisch",
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "airfryer"
+    ]
+  },
+  {
+    "id": "rec_11231",
+    "title": "Airfryer-Kabeljau mit Oliven-Kapern-Butter und grünen Bohnen",
+    "calories": 585,
+    "protein": 33,
+    "carbs": 9,
+    "fiber": 6,
+    "fat": 47,
+    "servingSizeGrams": 405,
+    "prepTimeMinutes": 20,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_11231_p200_009_airfryer_kabeljau_oliven_bohnen.jpg",
+    "ingredients": [
+      {
+        "name": "Kabeljaufilet",
+        "amount": "160 g"
+      },
+      {
+        "name": "Grüne Bohnen",
+        "amount": "130 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "25 ml"
+      },
+      {
+        "name": "Butter",
+        "amount": "18 g"
+      },
+      {
+        "name": "Schwarze Oliven (entsteint)",
+        "amount": "40 g"
+      },
+      {
+        "name": "Kapern",
+        "amount": "15 g"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "10 ml"
+      },
+      {
+        "name": "Frische Petersilie",
+        "amount": "5 g"
+      },
+      {
+        "name": "Salz und Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Grüne Bohnen putzen, mit 15 ml Olivenöl, Salz und Pfeffer mischen und im Airfryer bei 190 °C 6 Minuten vorgaren.",
+      "Kabeljaufilet mit dem restlichen Olivenöl und Zitronensaft einreiben, würzen und auf die Bohnen in den Airfryer legen.",
+      "Halbierte schwarze Oliven, Kapern und Butterflöckchen auf dem Fisch verteilen und im Airfryer weitere 9 Minuten bei 185 °C garen.",
+      "Mit frisch gehackter Petersilie bestreuen und heiß servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "high-protein",
+      "keto",
+      "low-carb",
+      "pescetarisch",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "milch",
+      "fisch",
+      "sulfite"
+    ],
+    "appliances": [
+      "airfryer"
+    ]
+  },
+  {
+    "id": "rec_11232",
+    "title": "Airfryer-Forellenfilet mit Pekannuss-Thymian-Öl und Fenchel",
+    "calories": 625,
+    "protein": 35,
+    "carbs": 4,
+    "fiber": 4,
+    "fat": 52,
+    "servingSizeGrams": 350,
+    "prepTimeMinutes": 18,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_11232_p200_009_airfryer_forelle_pekannuss_fenchel.jpg",
+    "ingredients": [
+      {
+        "name": "Forellenfilet",
+        "amount": "160 g"
+      },
+      {
+        "name": "Fenchel",
+        "amount": "45 g"
+      },
+      {
+        "name": "Zucchini",
+        "amount": "80 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "30 ml"
+      },
+      {
+        "name": "Pekannüsse (gehackt)",
+        "amount": "20 g"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "10 ml"
+      },
+      {
+        "name": "Frischer Thymian",
+        "amount": "5 g"
+      },
+      {
+        "name": "Salz und Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Fenchel und Zucchini in dünne Scheiben schneiden, mit 15 ml Olivenöl, Salz und Pfeffer mischen und im Airfryer bei 190 °C 5 Minuten anrösten.",
+      "Forellenfilet mit dem restlichen Olivenöl, Zitronensaft, Thymian, Salz und Pfeffer bestreichen und mit gehackten Pekannüssen bestreuen.",
+      "Das Forellenfilet zum Gemüse in den Airfryer legen und bei 185 °C 9 Minuten garen, bis der Fisch zart gegart und die Nüsse geröstet sind.",
+      "Alles zusammen auf einem vorgewärmten Teller anrichten."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "keto",
+      "low-carb",
+      "paleo",
+      "pescetarisch",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "fisch",
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "airfryer"
+    ]
+  },
+  {
+    "id": "rec_11233",
+    "title": "Airfryer-Garnelen in Kokos-Sesamöl mit Pak Choi und Erdnüssen",
+    "calories": 610,
+    "protein": 38,
+    "carbs": 10,
+    "fiber": 4,
+    "fat": 48,
+    "servingSizeGrams": 430,
+    "prepTimeMinutes": 16,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_11233_p200_009_airfryer_garnelen_kokos_pakchoi.jpg",
+    "ingredients": [
+      {
+        "name": "Garnelen (geschält)",
+        "amount": "160 g"
+      },
+      {
+        "name": "Pak Choi",
+        "amount": "100 g"
+      },
+      {
+        "name": "Kokosmilch (vollfett)",
+        "amount": "90 ml"
+      },
+      {
+        "name": "Sesamöl",
+        "amount": "20 ml"
+      },
+      {
+        "name": "Erdnüsse (geröstet, gehackt)",
+        "amount": "20 g"
+      },
+      {
+        "name": "Limettensaft",
+        "amount": "10 ml"
+      },
+      {
+        "name": "Frühlingszwiebel (nur das Grün)",
+        "amount": "15 g"
+      },
+      {
+        "name": "Frischer Koriander",
+        "amount": "5 g"
+      },
+      {
+        "name": "Zitronengras (fein gehackt)",
+        "amount": "8 g"
+      },
+      {
+        "name": "Kurkuma (gemahlen)",
+        "amount": "1 g"
+      },
+      {
+        "name": "Chiliflocken",
+        "amount": "1 g"
+      },
+      {
+        "name": "Salz und Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Garnelen mit Sesamöl, Limettensaft, fein gehacktem Zitronengras, Kurkuma, Chiliflocken, Salz und Pfeffer marinieren.",
+      "Pak Choi längs halbieren und zusammen mit den Garnelen in eine hitzebeständige Airfryer-Schale legen, dann die Kokosmilch darübergießen.",
+      "Im Airfryer bei 190 °C 9 Minuten garen, bis die Garnelen rosa sind und die Kokossauce leicht eindickt.",
+      "Mit gehackten Erdnüssen, dem fein geschnittenen Grün der Frühlingszwiebel und frischem Koriander bestreut servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "keto",
+      "low-carb",
+      "pescetarisch",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "krebstiere",
+      "sesam",
+      "erdnuss",
+      "sulfite"
+    ],
+    "appliances": [
+      "airfryer"
+    ]
+  },
+  {
+    "id": "rec_11234",
+    "title": "Airfryer-Makrelenfilet mit Senf-Dill-Öl, Gurke und Radieschen",
+    "calories": 585,
+    "protein": 33,
+    "carbs": 5,
+    "fiber": 2,
+    "fat": 48,
+    "servingSizeGrams": 385,
+    "prepTimeMinutes": 16,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_11234_p200_009_airfryer_makrele_senf_radieschen.jpg",
+    "ingredients": [
+      {
+        "name": "Makrelenfilet",
+        "amount": "160 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "25 ml"
+      },
+      {
+        "name": "Dijon-Senf",
+        "amount": "10 g"
+      },
+      {
+        "name": "Gurke",
+        "amount": "100 g"
+      },
+      {
+        "name": "Radieschen",
+        "amount": "70 g"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "10 ml"
+      },
+      {
+        "name": "Frischer Dill",
+        "amount": "8 g"
+      },
+      {
+        "name": "Salz und Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Olivenöl mit Dijon-Senf, Zitronensaft, gehacktem Dill, Salz und Pfeffer zu einer würzigen Marinade verrühren.",
+      "Makrelenfilet mit der Hälfte der Marinade bestreichen und im Airfryer bei 190 °C 10 Minuten knusprig garen.",
+      "Währenddessen Gurke und Radieschen in dünne Scheiben schneiden und mit der restlichen Senf-Dill-Marinade mischen.",
+      "Die gegarte Makrele neben dem frischen Gurken-Radieschen-Salat auf einem Teller anrichten."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "keto",
+      "low-carb",
+      "pescetarisch",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "fisch",
+      "senf",
+      "sulfite"
+    ],
+    "appliances": [
+      "airfryer"
+    ]
+  },
+  {
+    "id": "rec_11235",
+    "title": "Airfryer-Doradenfilet mit Feta, Kirschtomaten und Aubergine",
+    "calories": 575,
+    "protein": 38,
+    "carbs": 7,
+    "fiber": 5,
+    "fat": 43,
+    "servingSizeGrams": 440,
+    "prepTimeMinutes": 20,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_11235_p200_009_airfryer_dorade_feta_aubergine.jpg",
+    "ingredients": [
+      {
+        "name": "Doradenfilet",
+        "amount": "160 g"
+      },
+      {
+        "name": "Aubergine",
+        "amount": "130 g"
+      },
+      {
+        "name": "Kirschtomaten",
+        "amount": "70 g"
+      },
+      {
+        "name": "Feta",
+        "amount": "40 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "30 ml"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "10 ml"
+      },
+      {
+        "name": "Salz, Pfeffer und Oregano",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Aubergine würfeln, mit 20 ml Olivenöl, Salz, Pfeffer und Oregano mischen und im Airfryer bei 195 °C 7 Minuten vorrösten.",
+      "Doradenfilet mit dem restlichen Olivenöl und Zitronensaft einreiben, würzen und zusammen mit den Kirschtomaten auf die Aubergine legen.",
+      "Feta grob darüberbröckeln und alles im Airfryer bei 185 °C weitere 9 Minuten garen, bis der Fisch gar und der Feta leicht gebräunt ist.",
+      "Sofort heiß auf einem Teller anrichten."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "high-protein",
+      "keto",
+      "low-carb",
+      "pescetarisch",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "milch",
+      "fisch"
+    ],
+    "appliances": [
+      "airfryer"
+    ]
+  },
+  {
+    "id": "rec_11236",
+    "title": "Airfryer-Seelachs unter Cheddar-Walnuss-Haube mit Brokkoli",
+    "calories": 700,
+    "protein": 44,
+    "carbs": 6,
+    "fiber": 4,
+    "fat": 56,
+    "servingSizeGrams": 330,
+    "prepTimeMinutes": 18,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_11236_p200_009_airfryer_seelachs_cheddar_brokkoli.jpg",
+    "ingredients": [
+      {
+        "name": "Seelachsfilet",
+        "amount": "160 g"
+      },
+      {
+        "name": "Brokkoli",
+        "amount": "75 g"
+      },
+      {
+        "name": "Cheddar (gerieben)",
+        "amount": "40 g"
+      },
+      {
+        "name": "Walnüsse (gehackt)",
+        "amount": "25 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "25 ml"
+      },
+      {
+        "name": "Frischer Schnittlauch",
+        "amount": "5 g"
+      },
+      {
+        "name": "Salz und Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Brokkoli in kleine Röschen teilen, mit 15 ml Olivenöl, Salz und Pfeffer mischen und im Airfryer bei 190 °C 5 Minuten vorgaren.",
+      "Geriebenen Cheddar, gehackte Walnüsse und fein geschnittenen Schnittlauch mischen.",
+      "Seelachsfilet mit dem restlichen Olivenöl einreiben, würzen, auf den Brokkoli legen und die Cheddar-Walnuss-Mischung darauf verteilen.",
+      "Im Airfryer bei 185 °C 10 Minuten garen, bis der Käse geschmolzen und goldbraun überbacken ist."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "high-protein",
+      "keto",
+      "low-carb",
+      "pescetarisch",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "milch",
+      "fisch",
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "airfryer"
+    ]
+  },
+  {
+    "id": "rec_11237",
+    "title": "Airfryer-Rotbarschfilet mit Tahini-Zitronen-Öl, Grünkohl und Sesam",
+    "calories": 620,
+    "protein": 39,
+    "carbs": 7,
+    "fiber": 7,
+    "fat": 49,
+    "servingSizeGrams": 305,
+    "prepTimeMinutes": 18,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_11237_p200_009_airfryer_rotbarsch_tahini_gruenkohl.jpg",
+    "ingredients": [
+      {
+        "name": "Rotbarschfilet",
+        "amount": "160 g"
+      },
+      {
+        "name": "Grünkohl",
+        "amount": "75 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "25 ml"
+      },
+      {
+        "name": "Tahini",
+        "amount": "20 g"
+      },
+      {
+        "name": "Sesam",
+        "amount": "15 g"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "10 ml"
+      },
+      {
+        "name": "Salz und Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Tahini mit 15 ml Olivenöl, Zitronensaft, Salz und Pfeffer cremig verrühren.",
+      "Grünkohl grob zupfen, mit dem restlichen Olivenöl mischen und in eine Airfryer-Form geben.",
+      "Rotbarschfilet würzen, auf den Grünkohl legen, mit der Hälfte der Tahini-Sauce bestreichen und mit Sesam bestreuen.",
+      "Im Airfryer bei 185 °C 10 Minuten garen und mit der übrigen Tahini-Sauce beträufelt servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "laktosefrei",
+      "high-protein",
+      "keto",
+      "low-carb",
+      "paleo",
+      "pescetarisch",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "fisch",
+      "sesam"
+    ],
+    "appliances": [
+      "airfryer"
+    ]
+  },
+  {
+    "id": "rec_11238",
+    "title": "Airfryer-Heilbutt mit Ghee-Limetten-Butter, Austernpilzen und Spinat",
+    "calories": 665,
+    "protein": 41,
+    "carbs": 6,
+    "fiber": 5,
+    "fat": 52,
+    "servingSizeGrams": 390,
+    "prepTimeMinutes": 18,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_11238_p200_009_airfryer_heilbutt_ghee_austernpilze.jpg",
+    "ingredients": [
+      {
+        "name": "Heilbuttfilet",
+        "amount": "160 g"
+      },
+      {
+        "name": "Austernpilze",
+        "amount": "75 g"
+      },
+      {
+        "name": "Babyspinat",
+        "amount": "100 g"
+      },
+      {
+        "name": "Ghee",
+        "amount": "20 g"
+      },
+      {
+        "name": "Avocadoöl",
+        "amount": "20 ml"
+      },
+      {
+        "name": "Kürbiskerne",
+        "amount": "20 g"
+      },
+      {
+        "name": "Limettensaft",
+        "amount": "10 ml"
+      },
+      {
+        "name": "Salz und Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Austernpilze in Streifen zupfen, mit Avocadoöl, Salz und Pfeffer mischen und im Airfryer bei 195 °C 6 Minuten goldbraun rösten.",
+      "Heilbuttfilet mit weichem Ghee, Limettensaft, Salz und Pfeffer einreiben.",
+      "Babyspinat zu den Pilzen in den Airfryer geben, das Heilbuttfilet darauflegen, Kürbiskerne darüberstreuen und bei 185 °C 9 Minuten garen.",
+      "Sofort anrichten und servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "high-protein",
+      "keto",
+      "low-carb",
+      "pescetarisch",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "milch",
+      "fisch"
+    ],
+    "appliances": [
+      "airfryer"
+    ]
+  },
+  {
+    "id": "rec_11239",
+    "title": "Airfryer-Zanderfilet mit Bergkäse-Kruste, Kohlrabi und Rucola",
+    "calories": 600,
+    "protein": 44,
+    "carbs": 4,
+    "fiber": 4,
+    "fat": 45,
+    "servingSizeGrams": 365,
+    "prepTimeMinutes": 20,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_11239_p200_009_airfryer_zander_bergkaese_kohlrabi.jpg",
+    "ingredients": [
+      {
+        "name": "Zanderfilet",
+        "amount": "160 g"
+      },
+      {
+        "name": "Kohlrabi",
+        "amount": "75 g"
+      },
+      {
+        "name": "Rucola",
+        "amount": "50 g"
+      },
+      {
+        "name": "Bergkäse (gerieben)",
+        "amount": "40 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "30 ml"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "10 ml"
+      },
+      {
+        "name": "Salz, Pfeffer und Rosmarin",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Kohlrabi schälen, in dünne Stifte schneiden, mit 15 ml Olivenöl, Salz, Pfeffer und Rosmarin mischen und im Airfryer bei 195 °C 8 Minuten vorgaren.",
+      "Zanderfilet mit 10 ml Olivenöl einreiben, würzen, auf den Kohlrabi legen und gleichmäßig mit geriebenem Bergkäse bestreuen.",
+      "Im Airfryer bei 185 °C 9 Minuten garen, bis der Fisch gar und der Bergkäse goldbraun geschmolzen ist.",
+      "Rucola mit dem restlichen Olivenöl und Zitronensaft anmachen und neben dem Zander und Kohlrabi servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "high-protein",
+      "keto",
+      "low-carb",
+      "pescetarisch",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "milch",
+      "fisch"
+    ],
+    "appliances": [
+      "airfryer"
+    ]
+  },
+  {
+    "id": "rec_11240",
+    "title": "Airfryer-Sardinen mit grünen Oliven, roter Paprika und Manchego",
+    "calories": 710,
+    "protein": 42,
+    "carbs": 7,
+    "fiber": 3,
+    "fat": 56,
+    "servingSizeGrams": 365,
+    "prepTimeMinutes": 16,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_11240_p200_009_airfryer_sardinen_oliven_manchego.jpg",
+    "ingredients": [
+      {
+        "name": "Sardinenfilets (frisch)",
+        "amount": "160 g"
+      },
+      {
+        "name": "Rote Paprika",
+        "amount": "90 g"
+      },
+      {
+        "name": "Grüne Oliven (entsteint)",
+        "amount": "40 g"
+      },
+      {
+        "name": "Manchego (gehobelt)",
+        "amount": "35 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "25 ml"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "10 ml"
+      },
+      {
+        "name": "Frische Petersilie",
+        "amount": "5 g"
+      },
+      {
+        "name": "Salz und Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Rote Paprika in Streifen schneiden, mit 15 ml Olivenöl, Salz und Pfeffer mischen und im Airfryer bei 195 °C 5 Minuten anrösten.",
+      "Sardinenfilets mit dem restlichen Olivenöl und Zitronensaft beträufeln, würzen und mit den grünen Oliven zur Paprika in den Airfryer legen.",
+      "Bei 190 °C 7 Minuten garen, bis die Sardinen knusprig und durchgegart sind.",
+      "Auf einem Teller anrichten und mit gehobeltem Manchego sowie frischer Petersilie bestreuen."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "high-protein",
+      "keto",
+      "low-carb",
+      "pescetarisch",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "milch",
+      "fisch"
+    ],
+    "appliances": [
+      "airfryer"
+    ]
+  },
+  {
+    "id": "rec_11241",
+    "title": "Airfryer-Hähnchenschenkel mit Knoblauch-Kräuterbutter und Blumenkohl",
+    "calories": 865,
+    "protein": 42,
+    "carbs": 5,
+    "fiber": 4,
+    "fat": 74,
+    "servingSizeGrams": 395,
+    "prepTimeMinutes": 24,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_11241_p200_009_airfryer_haehnchenschenkel_blumenkohl.jpg",
+    "ingredients": [
+      {
+        "name": "Hähnchenschenkel (mit Haut)",
+        "amount": "180 g"
+      },
+      {
+        "name": "Blumenkohl",
+        "amount": "140 g"
+      },
+      {
+        "name": "Butter",
+        "amount": "20 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "20 ml"
+      },
+      {
+        "name": "Parmesan (gerieben)",
+        "amount": "25 g"
+      },
+      {
+        "name": "Knoblauch",
+        "amount": "1 Zehe"
+      },
+      {
+        "name": "Frische Petersilie",
+        "amount": "5 g"
+      },
+      {
+        "name": "Salz, Pfeffer und Paprikapulver",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Knoblauch fein hacken und mit weicher Butter, gehackter Petersilie, Salz, Pfeffer und Paprikapulver verrühren.",
+      "Hähnchenschenkel mit der Knoblauch-Kräuterbutter einreiben und im Airfryer bei 195 °C 12 Minuten vorgaren.",
+      "Blumenkohl in Röschen teilen, mit Olivenöl, Salz und Pfeffer mischen, neben die Hähnchenschenkel in den Airfryer geben und weitere 10 Minuten bei 190 °C knusprig garen.",
+      "Mit geriebenem Parmesan bestreuen und heiß servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "high-protein",
+      "keto",
+      "low-carb"
+    ],
+    "allergens": [
+      "milch"
+    ],
+    "appliances": [
+      "airfryer"
+    ]
+  },
+  {
+    "id": "rec_11242",
+    "title": "Airfryer-Lammfilet mit Champignons, Zwiebel und Avocado-Feta-Creme",
+    "calories": 800,
+    "protein": 47,
+    "carbs": 7,
+    "fiber": 9,
+    "fat": 64,
+    "servingSizeGrams": 455,
+    "prepTimeMinutes": 20,
+    "suitableMealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "timeOfDay": [
+      "noon",
+      "evening"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_11242_p200_009_airfryer_lammfilet_avocado_champignons.jpg",
+    "ingredients": [
+      {
+        "name": "Lammfilet",
+        "amount": "160 g"
+      },
+      {
+        "name": "Champignons",
+        "amount": "120 g"
+      },
+      {
+        "name": "Zwiebel",
+        "amount": "40 g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": "25 ml"
+      },
+      {
+        "name": "Avocado",
+        "amount": "70 g"
+      },
+      {
+        "name": "Feta",
+        "amount": "40 g"
+      },
+      {
+        "name": "Walnüsse (gehackt)",
+        "amount": "15 g"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "10 ml"
+      },
+      {
+        "name": "Salz, Pfeffer und Rosmarin",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Champignons vierteln, Zwiebel in Spalten schneiden, mit 15 ml Olivenöl, Salz und Pfeffer mischen und im Airfryer bei 195 °C 6 Minuten vorrösten.",
+      "Lammfilet mit dem restlichen Olivenöl, Rosmarin, Salz und Pfeffer einreiben, zum Gemüse in den Airfryer legen und bei 190 °C 9 Minuten rosa garen.",
+      "Währenddessen Avocado mit einer Gabel zerdrücken und mit zerbröckeltem Feta, Zitronensaft, Salz und Pfeffer zu einer Creme verrühren.",
+      "Das Lammfilet in Scheiben schneiden und mit den gerösteten Champignons, Zwiebeln, der Avocado-Feta-Creme und gehackten Walnüssen anrichten."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "high-protein",
+      "keto",
+      "low-carb"
+    ],
+    "allergens": [
+      "milch",
+      "schalenfruechte"
+    ],
+    "appliances": [
+      "airfryer"
+    ]
+  },
+  {
+    "id": "rec_11243",
+    "title": "Knuspriger Vollkorntoast mit Hüttenkäse, Radieschen und Kresse",
+    "calories": 215,
+    "protein": 20,
+    "carbs": 26,
+    "fiber": 4,
+    "fat": 4,
+    "servingSizeGrams": 230,
+    "prepTimeMinutes": 6,
+    "suitableMealTypes": [
+      "breakfast",
+      "snack"
+    ],
+    "timeOfDay": [
+      "morning",
+      "afternoon"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_11243_p200_009_toaster_vollkorntoast_huettenkaese_radieschen.jpg",
+    "ingredients": [
+      {
+        "name": "Vollkorntoast",
+        "amount": "50 g"
+      },
+      {
+        "name": "Hüttenkäse",
+        "amount": "110 g"
+      },
+      {
+        "name": "Radieschen",
+        "amount": "50 g"
+      },
+      {
+        "name": "Kresse",
+        "amount": "15 g"
+      },
+      {
+        "name": "Frischer Schnittlauch",
+        "amount": "5 g"
+      },
+      {
+        "name": "Salz und Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Vollkorntoast im Toaster goldbraun und knusprig toasten.",
+      "Radieschen in dünne Scheiben schneiden und Schnittlauch fein hacken.",
+      "Den warmen Toast großzügig mit Hüttenkäse bestreichen, mit Radieschenscheiben, Kresse und Schnittlauch belegen und mit Salz und Pfeffer würzen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "kalorienarm"
+    ],
+    "allergens": [
+      "gluten",
+      "milch"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_11244",
+    "title": "Dinkel-Sauerteigtoast mit Frischkäse light, Räucherlachs und Gurke",
+    "calories": 265,
+    "protein": 21,
+    "carbs": 25,
+    "fiber": 3,
+    "fat": 8,
+    "servingSizeGrams": 210,
+    "prepTimeMinutes": 6,
+    "suitableMealTypes": [
+      "breakfast",
+      "snack"
+    ],
+    "timeOfDay": [
+      "morning",
+      "afternoon"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_11244_p200_009_toaster_dinkel_lachs_gurke.jpg",
+    "ingredients": [
+      {
+        "name": "Dinkel-Sauerteigbrot",
+        "amount": "50 g"
+      },
+      {
+        "name": "Frischkäse light",
+        "amount": "35 g"
+      },
+      {
+        "name": "Räucherlachs",
+        "amount": "55 g"
+      },
+      {
+        "name": "Gurke",
+        "amount": "60 g"
+      },
+      {
+        "name": "Frischer Dill",
+        "amount": "5 g"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "5 ml"
+      },
+      {
+        "name": "Salz und Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Dinkel-Sauerteigbrot im Toaster knusprig rösten.",
+      "Die Scheibe mit Frischkäse light bestreichen und mit dünnen Gurkenscheiben belegen.",
+      "Räucherlachs locker darauf falten, mit Zitronensaft beträufeln und mit frischem Dill, Salz und Pfeffer abschmecken."
+    ],
+    "dietTags": [
+      "kalorienarm",
+      "pescetarisch",
+      "low-fodmap"
+    ],
+    "allergens": [
+      "gluten",
+      "milch",
+      "fisch"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_11245",
+    "title": "Vollkornbrot-Toast mit Putenbrust, Dijon-Senf, Tomate und Rucola",
+    "calories": 245,
+    "protein": 25,
+    "carbs": 27,
+    "fiber": 6,
+    "fat": 4,
+    "servingSizeGrams": 260,
+    "prepTimeMinutes": 7,
+    "suitableMealTypes": [
+      "breakfast",
+      "snack"
+    ],
+    "timeOfDay": [
+      "morning",
+      "afternoon"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_11245_p200_009_toaster_vollkornbrot_pute_senf.jpg",
+    "ingredients": [
+      {
+        "name": "Vollkornbrot",
+        "amount": "60 g"
+      },
+      {
+        "name": "Putenbrust (gegart)",
+        "amount": "70 g"
+      },
+      {
+        "name": "Frischkäse light",
+        "amount": "25 g"
+      },
+      {
+        "name": "Dijon-Senf",
+        "amount": "8 g"
+      },
+      {
+        "name": "Tomate",
+        "amount": "70 g"
+      },
+      {
+        "name": "Rucola",
+        "amount": "25 g"
+      },
+      {
+        "name": "Salz und Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Vollkornbrot im Toaster knusprig toasten.",
+      "Frischkäse light mit Dijon-Senf verrühren und auf das warme Brot streichen.",
+      "Rucola, in Scheiben geschnittene gegarte Putenbrust und Tomatenscheiben schichten, dann mit Salz und Pfeffer würzen."
+    ],
+    "dietTags": [
+      "kalorienarm"
+    ],
+    "allergens": [
+      "gluten",
+      "milch",
+      "senf",
+      "sulfite"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_11246",
+    "title": "Sauerteigtoast mit hartgekochtem Ei, Hüttenkäse und Schnittlauch",
+    "calories": 260,
+    "protein": 20,
+    "carbs": 27,
+    "fiber": 3,
+    "fat": 7,
+    "servingSizeGrams": 245,
+    "prepTimeMinutes": 6,
+    "suitableMealTypes": [
+      "breakfast",
+      "snack"
+    ],
+    "timeOfDay": [
+      "morning",
+      "afternoon"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_11246_p200_009_toaster_sauerteig_ei_huettenkaese.jpg",
+    "ingredients": [
+      {
+        "name": "Sauerteigbrot",
+        "amount": "50 g"
+      },
+      {
+        "name": "Ei (hartgekocht)",
+        "amount": "1 Stück"
+      },
+      {
+        "name": "Hüttenkäse",
+        "amount": "70 g"
+      },
+      {
+        "name": "Kirschtomaten",
+        "amount": "60 g"
+      },
+      {
+        "name": "Frischer Schnittlauch",
+        "amount": "8 g"
+      },
+      {
+        "name": "Salz, Pfeffer und Paprikapulver",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Sauerteigbrot im Toaster goldbraun toasten.",
+      "Das hartgekochte Ei schälen und in Scheiben schneiden, Kirschtomaten halbieren.",
+      "Den Toast mit Hüttenkäse bestreichen, mit Eischeiben und Kirschtomaten belegen und mit Schnittlauch, Salz, Pfeffer und Paprikapulver bestreuen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "kalorienarm"
+    ],
+    "allergens": [
+      "gluten",
+      "milch",
+      "ei"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_11247",
+    "title": "Vollkorntoast mit Hummus, Gurke, roter Paprika und Sesam",
+    "calories": 285,
+    "protein": 10,
+    "carbs": 32,
+    "fiber": 8,
+    "fat": 12,
+    "servingSizeGrams": 225,
+    "prepTimeMinutes": 6,
+    "suitableMealTypes": [
+      "breakfast",
+      "snack"
+    ],
+    "timeOfDay": [
+      "morning",
+      "afternoon"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_11247_p200_009_toaster_vollkorntoast_hummus_paprika.jpg",
+    "ingredients": [
+      {
+        "name": "Vollkorntoast",
+        "amount": "50 g"
+      },
+      {
+        "name": "Hummus",
+        "amount": "45 g"
+      },
+      {
+        "name": "Gurke",
+        "amount": "60 g"
+      },
+      {
+        "name": "Rote Paprika",
+        "amount": "60 g"
+      },
+      {
+        "name": "Sesam",
+        "amount": "5 g"
+      },
+      {
+        "name": "Frische Petersilie",
+        "amount": "5 g"
+      },
+      {
+        "name": "Salz und Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Vollkorntoast im Toaster knusprig rösten.",
+      "Gurke in dünne Scheiben und rote Paprika in feine Streifen schneiden.",
+      "Hummus gleichmäßig auf den Toast streichen, mit Gurke, Paprika, Sesam und gehackter Petersilie belegen und mit Salz und Pfeffer würzen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "laktosefrei",
+      "kalorienarm"
+    ],
+    "allergens": [
+      "gluten",
+      "sesam"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_11248",
+    "title": "Dinkel-Sauerteigtoast mit Feta light, Kirschtomaten, Oliven und Oregano",
+    "calories": 250,
+    "protein": 14,
+    "carbs": 25,
+    "fiber": 4,
+    "fat": 10,
+    "servingSizeGrams": 205,
+    "prepTimeMinutes": 7,
+    "suitableMealTypes": [
+      "breakfast",
+      "snack"
+    ],
+    "timeOfDay": [
+      "morning",
+      "afternoon"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_11248_p200_009_toaster_dinkel_feta_oliven.jpg",
+    "ingredients": [
+      {
+        "name": "Dinkel-Sauerteigbrot",
+        "amount": "50 g"
+      },
+      {
+        "name": "Feta light",
+        "amount": "50 g"
+      },
+      {
+        "name": "Kirschtomaten",
+        "amount": "80 g"
+      },
+      {
+        "name": "Schwarze Oliven (entsteint)",
+        "amount": "20 g"
+      },
+      {
+        "name": "Frisches Basilikum",
+        "amount": "5 g"
+      },
+      {
+        "name": "Salz, Pfeffer und Oregano",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Dinkel-Sauerteigbrot im Toaster knusprig toasten.",
+      "Kirschtomaten vierteln, Oliven in Ringe schneiden und beides mit zerbröckeltem Feta light, Salz, Pfeffer und Oregano mischen.",
+      "Die Mischung auf den warmen Toast häufen und mit frischem Basilikum garnieren."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "kalorienarm"
+    ],
+    "allergens": [
+      "gluten",
+      "milch"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_11249",
+    "title": "Vollkornbrot-Toast mit Räucherforelle, Meerrettich-Quark und Kresse",
+    "calories": 260,
+    "protein": 26,
+    "carbs": 26,
+    "fiber": 5,
+    "fat": 5,
+    "servingSizeGrams": 215,
+    "prepTimeMinutes": 6,
+    "suitableMealTypes": [
+      "breakfast",
+      "snack"
+    ],
+    "timeOfDay": [
+      "morning",
+      "afternoon"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_11249_p200_009_toaster_vollkornbrot_forelle_meerrettich.jpg",
+    "ingredients": [
+      {
+        "name": "Vollkornbrot",
+        "amount": "60 g"
+      },
+      {
+        "name": "Räucherforelle",
+        "amount": "65 g"
+      },
+      {
+        "name": "Magerquark",
+        "amount": "60 g"
+      },
+      {
+        "name": "Meerrettich",
+        "amount": "10 g"
+      },
+      {
+        "name": "Kresse",
+        "amount": "15 g"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "5 ml"
+      },
+      {
+        "name": "Salz und Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Vollkornbrot im Toaster knusprig toasten.",
+      "Magerquark mit Meerrettich, Zitronensaft, Salz und Pfeffer glatt rühren.",
+      "Die Creme auf das warme Brot streichen, die Räucherforelle in Stücke zupfen und zusammen mit frischer Kresse darauf anrichten."
+    ],
+    "dietTags": [
+      "kalorienarm",
+      "pescetarisch"
+    ],
+    "allergens": [
+      "gluten",
+      "milch",
+      "fisch",
+      "sulfite"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_11250",
+    "title": "Sauerteigtoast mit Ricotta, Tomate, Basilikum und schwarzem Pfeffer",
+    "calories": 245,
+    "protein": 13,
+    "carbs": 31,
+    "fiber": 3,
+    "fat": 7,
+    "servingSizeGrams": 220,
+    "prepTimeMinutes": 6,
+    "suitableMealTypes": [
+      "breakfast",
+      "snack"
+    ],
+    "timeOfDay": [
+      "morning",
+      "afternoon"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_11250_p200_009_toaster_sauerteig_ricotta_tomate.jpg",
+    "ingredients": [
+      {
+        "name": "Sauerteigbrot",
+        "amount": "55 g"
+      },
+      {
+        "name": "Ricotta",
+        "amount": "65 g"
+      },
+      {
+        "name": "Tomate",
+        "amount": "90 g"
+      },
+      {
+        "name": "Frisches Basilikum",
+        "amount": "8 g"
+      },
+      {
+        "name": "Salz und Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Sauerteigbrot im Toaster goldbraun und knusprig toasten.",
+      "Tomate in dünne Scheiben schneiden.",
+      "Den warmen Toast mit Ricotta bestreichen, mit Tomatenscheiben belegen, mit Salz und Pfeffer würzen und mit frischem Basilikum toppen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "kalorienarm"
+    ],
+    "allergens": [
+      "gluten",
+      "milch"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_11251",
+    "title": "Vollkorntoast mit Thunfisch, Hüttenkäse, Kapern und Frühlingszwiebel",
+    "calories": 255,
+    "protein": 31,
+    "carbs": 25,
+    "fiber": 4,
+    "fat": 4,
+    "servingSizeGrams": 220,
+    "prepTimeMinutes": 7,
+    "suitableMealTypes": [
+      "breakfast",
+      "snack"
+    ],
+    "timeOfDay": [
+      "morning",
+      "afternoon"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_11251_p200_009_toaster_vollkorntoast_thunfisch_kapern.jpg",
+    "ingredients": [
+      {
+        "name": "Vollkorntoast",
+        "amount": "50 g"
+      },
+      {
+        "name": "Thunfisch (im eigenen Saft, abgetropft)",
+        "amount": "65 g"
+      },
+      {
+        "name": "Hüttenkäse",
+        "amount": "70 g"
+      },
+      {
+        "name": "Kapern",
+        "amount": "10 g"
+      },
+      {
+        "name": "Frühlingszwiebel",
+        "amount": "20 g"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "5 ml"
+      },
+      {
+        "name": "Salz und Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Vollkorntoast im Toaster knusprig rösten.",
+      "Thunfisch mit Hüttenkäse, Kapern, fein geschnittener Frühlingszwiebel, Zitronensaft, Salz und Pfeffer zu einer cremigen Masse verrühren.",
+      "Die Thunfisch-Hüttenkäse-Masse gleichmäßig auf den warmen Toast streichen und sofort servieren."
+    ],
+    "dietTags": [
+      "high-protein",
+      "kalorienarm",
+      "pescetarisch"
+    ],
+    "allergens": [
+      "gluten",
+      "milch",
+      "fisch",
+      "sulfite"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_11252",
+    "title": "Dinkel-Sauerteigtoast mit Roastbeef, Meerrettich-Frischkäse und Essiggurken",
+    "calories": 240,
+    "protein": 21,
+    "carbs": 25,
+    "fiber": 3,
+    "fat": 6,
+    "servingSizeGrams": 200,
+    "prepTimeMinutes": 6,
+    "suitableMealTypes": [
+      "breakfast",
+      "snack"
+    ],
+    "timeOfDay": [
+      "morning",
+      "afternoon"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_11252_p200_009_toaster_dinkel_roastbeef_meerrettich.jpg",
+    "ingredients": [
+      {
+        "name": "Dinkel-Sauerteigbrot",
+        "amount": "50 g"
+      },
+      {
+        "name": "Roastbeef (Aufschnitt)",
+        "amount": "60 g"
+      },
+      {
+        "name": "Frischkäse light",
+        "amount": "35 g"
+      },
+      {
+        "name": "Meerrettich",
+        "amount": "10 g"
+      },
+      {
+        "name": "Essiggurken",
+        "amount": "40 g"
+      },
+      {
+        "name": "Frischer Schnittlauch",
+        "amount": "5 g"
+      },
+      {
+        "name": "Salz und Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Dinkel-Sauerteigbrot im Toaster goldbraun toasten.",
+      "Frischkäse light mit Meerrettich, Salz und Pfeffer verrühren und auf das warme Brot streichen.",
+      "Roastbeef-Scheiben locker darauflegen, mit dünn geschnittenen Essiggurken und Schnittlauch garnieren."
+    ],
+    "dietTags": [
+      "kalorienarm"
+    ],
+    "allergens": [
+      "gluten",
+      "milch",
+      "sulfite"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_11253",
+    "title": "Vollkornbrot-Toast mit Avocado, hartgekochtem Ei und Radieschen",
+    "calories": 260,
+    "protein": 12,
+    "carbs": 21,
+    "fiber": 7,
+    "fat": 13,
+    "servingSizeGrams": 195,
+    "prepTimeMinutes": 6,
+    "suitableMealTypes": [
+      "breakfast",
+      "snack"
+    ],
+    "timeOfDay": [
+      "morning",
+      "afternoon"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_11253_p200_009_toaster_vollkornbrot_avocado_ei.jpg",
+    "ingredients": [
+      {
+        "name": "Vollkornbrot",
+        "amount": "50 g"
+      },
+      {
+        "name": "Avocado",
+        "amount": "45 g"
+      },
+      {
+        "name": "Ei (hartgekocht)",
+        "amount": "1 Stück"
+      },
+      {
+        "name": "Radieschen",
+        "amount": "40 g"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "5 ml"
+      },
+      {
+        "name": "Salz und Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Vollkornbrot im Toaster knusprig rösten.",
+      "Avocado mit einer Gabel zerdrücken, mit Zitronensaft, Salz und Pfeffer würzen und auf den Toast streichen.",
+      "Das geschälte hartgekochte Ei und die Radieschen in Scheiben schneiden und auf der Avocado anrichten."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "laktosefrei",
+      "kalorienarm"
+    ],
+    "allergens": [
+      "gluten",
+      "ei"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_11254",
+    "title": "Sauerteigtoast mit Hähnchenbrust, Hummus, Gurke und Petersilie",
+    "calories": 280,
+    "protein": 22,
+    "carbs": 29,
+    "fiber": 4,
+    "fat": 8,
+    "servingSizeGrams": 215,
+    "prepTimeMinutes": 6,
+    "suitableMealTypes": [
+      "breakfast",
+      "snack"
+    ],
+    "timeOfDay": [
+      "morning",
+      "afternoon"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_11254_p200_009_toaster_sauerteig_haehnchen_hummus.jpg",
+    "ingredients": [
+      {
+        "name": "Sauerteigbrot",
+        "amount": "50 g"
+      },
+      {
+        "name": "Hähnchenbrust (gegart)",
+        "amount": "65 g"
+      },
+      {
+        "name": "Hummus",
+        "amount": "35 g"
+      },
+      {
+        "name": "Gurke",
+        "amount": "60 g"
+      },
+      {
+        "name": "Frische Petersilie",
+        "amount": "5 g"
+      },
+      {
+        "name": "Salz, Pfeffer und Paprikapulver",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Sauerteigbrot im Toaster goldbraun toasten.",
+      "Den warmen Toast gleichmäßig mit Hummus bestreichen.",
+      "Gegarte Hähnchenbrust und Gurke in Scheiben schneiden, auf dem Hummus schichten und mit Petersilie, Salz, Pfeffer und Paprikapulver bestreuen."
+    ],
+    "dietTags": [
+      "laktosefrei",
+      "kalorienarm"
+    ],
+    "allergens": [
+      "gluten",
+      "sesam"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_11255",
+    "title": "Vollkorntoast mit Magerquark, Rucola, Tomate und Dijon-Senf",
+    "calories": 215,
+    "protein": 18,
+    "carbs": 29,
+    "fiber": 5,
+    "fat": 3,
+    "servingSizeGrams": 265,
+    "prepTimeMinutes": 6,
+    "suitableMealTypes": [
+      "breakfast",
+      "snack"
+    ],
+    "timeOfDay": [
+      "morning",
+      "afternoon"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_11255_p200_009_toaster_vollkorntoast_quark_rucola.jpg",
+    "ingredients": [
+      {
+        "name": "Vollkorntoast",
+        "amount": "50 g"
+      },
+      {
+        "name": "Magerquark",
+        "amount": "90 g"
+      },
+      {
+        "name": "Dijon-Senf",
+        "amount": "8 g"
+      },
+      {
+        "name": "Tomate",
+        "amount": "80 g"
+      },
+      {
+        "name": "Rucola",
+        "amount": "30 g"
+      },
+      {
+        "name": "Frischer Schnittlauch",
+        "amount": "5 g"
+      },
+      {
+        "name": "Salz und Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Vollkorntoast im Toaster knusprig toasten.",
+      "Magerquark mit Dijon-Senf, fein gehacktem Schnittlauch, Salz und Pfeffer cremig verrühren.",
+      "Die Quarkcreme auf den warmen Toast streichen und mit Rucola sowie dünnen Tomatenscheiben belegen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "kalorienarm",
+      "quick-win"
+    ],
+    "allergens": [
+      "gluten",
+      "milch",
+      "senf",
+      "sulfite"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_11256",
+    "title": "Geröstetes Roggenbrot mit Hüttenkäse, Nordseekrabben und Dill",
+    "calories": 250,
+    "protein": 27,
+    "carbs": 28,
+    "fiber": 4,
+    "fat": 3,
+    "servingSizeGrams": 275,
+    "prepTimeMinutes": 6,
+    "suitableMealTypes": [
+      "breakfast",
+      "snack"
+    ],
+    "timeOfDay": [
+      "morning",
+      "afternoon"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_11256_p200_009_toaster_roggenbrot_krabben_dill.jpg",
+    "ingredients": [
+      {
+        "name": "Roggenbrot",
+        "amount": "60 g"
+      },
+      {
+        "name": "Hüttenkäse",
+        "amount": "70 g"
+      },
+      {
+        "name": "Nordseekrabben",
+        "amount": "75 g"
+      },
+      {
+        "name": "Gurke",
+        "amount": "60 g"
+      },
+      {
+        "name": "Frischer Dill",
+        "amount": "6 g"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "5 ml"
+      },
+      {
+        "name": "Salz und Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Roggenbrot im Toaster knusprig toasten.",
+      "Gurke in dünne Scheiben schneiden und den warmen Toast mit Hüttenkäse bestreichen.",
+      "Gurkenscheiben und Nordseekrabben darauf verteilen, mit Zitronensaft beträufeln und mit frischem Dill, Salz und Pfeffer abschmecken."
+    ],
+    "dietTags": [
+      "kalorienarm",
+      "pescetarisch"
+    ],
+    "allergens": [
+      "gluten",
+      "milch",
+      "krebstiere",
+      "sulfite"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_11257",
+    "title": "Knusprige Vollkorn-Pita mit Hummus, Feta light, Tomate und Petersilie",
+    "calories": 275,
+    "protein": 14,
+    "carbs": 30,
+    "fiber": 6,
+    "fat": 11,
+    "servingSizeGrams": 205,
+    "prepTimeMinutes": 7,
+    "suitableMealTypes": [
+      "breakfast",
+      "snack"
+    ],
+    "timeOfDay": [
+      "morning",
+      "afternoon"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_11257_p200_009_toaster_pita_hummus_feta.jpg",
+    "ingredients": [
+      {
+        "name": "Vollkorn-Pita",
+        "amount": "50 g"
+      },
+      {
+        "name": "Hummus",
+        "amount": "30 g"
+      },
+      {
+        "name": "Feta light",
+        "amount": "35 g"
+      },
+      {
+        "name": "Tomate",
+        "amount": "80 g"
+      },
+      {
+        "name": "Frische Petersilie",
+        "amount": "8 g"
+      },
+      {
+        "name": "Salz, Pfeffer und Kreuzkümmel",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Vollkorn-Pita im Toaster knusprig aufbacken und anschließend wie eine Tasche aufschneiden oder halbieren.",
+      "Die warme Pita innen mit Hummus bestreichen.",
+      "Tomate würfeln, mit zerbröckeltem Feta light, gehackter Petersilie, Salz, Pfeffer und Kreuzkümmel mischen und in die Pita füllen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "kalorienarm",
+      "low-gi"
+    ],
+    "allergens": [
+      "gluten",
+      "milch",
+      "sesam"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_11258",
+    "title": "Gerösteter Pumpernickel mit Räucherlachs, Skyr-Meerrettich und Kapern",
+    "calories": 265,
+    "protein": 23,
+    "carbs": 27,
+    "fiber": 6,
+    "fat": 6,
+    "servingSizeGrams": 205,
+    "prepTimeMinutes": 6,
+    "suitableMealTypes": [
+      "breakfast",
+      "snack"
+    ],
+    "timeOfDay": [
+      "morning",
+      "afternoon"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_11258_p200_009_toaster_pumpernickel_lachs_skyr.jpg",
+    "ingredients": [
+      {
+        "name": "Pumpernickel",
+        "amount": "60 g"
+      },
+      {
+        "name": "Skyr",
+        "amount": "65 g"
+      },
+      {
+        "name": "Meerrettich",
+        "amount": "10 g"
+      },
+      {
+        "name": "Räucherlachs",
+        "amount": "55 g"
+      },
+      {
+        "name": "Kapern",
+        "amount": "10 g"
+      },
+      {
+        "name": "Frischer Schnittlauch",
+        "amount": "5 g"
+      },
+      {
+        "name": "Salz und Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Pumpernickel im Toaster kurz knusprig anrösten.",
+      "Skyr mit Meerrettich, Salz und Pfeffer glatt verrühren und auf den warmen Pumpernickel streichen.",
+      "Räucherlachs darauf anrichten und mit Kapern sowie fein geschnittenem Schnittlauch bestreuen."
+    ],
+    "dietTags": [
+      "kalorienarm",
+      "pescetarisch",
+      "low-gi"
+    ],
+    "allergens": [
+      "gluten",
+      "milch",
+      "fisch",
+      "sulfite"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_11259",
+    "title": "Knusprige Ciabatta mit Bresaola, Frischkäse light, Rucola und Kirschtomaten",
+    "calories": 270,
+    "protein": 26,
+    "carbs": 30,
+    "fiber": 2,
+    "fat": 5,
+    "servingSizeGrams": 230,
+    "prepTimeMinutes": 6,
+    "suitableMealTypes": [
+      "breakfast",
+      "snack"
+    ],
+    "timeOfDay": [
+      "morning",
+      "afternoon"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_11259_p200_009_toaster_ciabatta_bresaola_rucola.jpg",
+    "ingredients": [
+      {
+        "name": "Ciabatta",
+        "amount": "50 g"
+      },
+      {
+        "name": "Frischkäse light",
+        "amount": "35 g"
+      },
+      {
+        "name": "Bresaola",
+        "amount": "50 g"
+      },
+      {
+        "name": "Rucola",
+        "amount": "30 g"
+      },
+      {
+        "name": "Kirschtomaten",
+        "amount": "60 g"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "5 ml"
+      },
+      {
+        "name": "Salz und Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Ciabatta aufschneiden und im Toaster goldbraun und knusprig rösten.",
+      "Die warme Ciabatta mit Frischkäse light bestreichen und mit Rucola belegen.",
+      "Bresaola-Scheiben und halbierte Kirschtomaten darauf verteilen, mit Zitronensaft beträufeln und mit Salz und Pfeffer würzen."
+    ],
+    "dietTags": [
+      "kalorienarm"
+    ],
+    "allergens": [
+      "gluten",
+      "milch"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_11260",
+    "title": "Roggenbrot-Toast mit Putenaufschnitt, Ajvar, Gurke und Kresse",
+    "calories": 235,
+    "protein": 19,
+    "carbs": 30,
+    "fiber": 5,
+    "fat": 4,
+    "servingSizeGrams": 245,
+    "prepTimeMinutes": 6,
+    "suitableMealTypes": [
+      "breakfast",
+      "snack"
+    ],
+    "timeOfDay": [
+      "morning",
+      "afternoon"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_11260_p200_009_toaster_roggenbrot_pute_ajvar.jpg",
+    "ingredients": [
+      {
+        "name": "Roggenbrot",
+        "amount": "60 g"
+      },
+      {
+        "name": "Ajvar",
+        "amount": "35 g"
+      },
+      {
+        "name": "Putenaufschnitt",
+        "amount": "75 g"
+      },
+      {
+        "name": "Gurke",
+        "amount": "60 g"
+      },
+      {
+        "name": "Kresse",
+        "amount": "15 g"
+      },
+      {
+        "name": "Salz und Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Roggenbrot im Toaster knusprig toasten.",
+      "Die warme Scheibe gleichmäßig mit Ajvar bestreichen.",
+      "Putenaufschnitt und dünne Gurkenscheiben darauf schichten, mit frischer Kresse toppen und mit Salz und Pfeffer würzen."
+    ],
+    "dietTags": [
+      "laktosefrei",
+      "kalorienarm"
+    ],
+    "allergens": [
+      "gluten",
+      "sulfite"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_11261",
+    "title": "Vollkorn-Pita aus dem Toaster mit Garnelen, Skyr-Dill-Creme und Babyspinat",
+    "calories": 265,
+    "protein": 29,
+    "carbs": 30,
+    "fiber": 5,
+    "fat": 3,
+    "servingSizeGrams": 255,
+    "prepTimeMinutes": 7,
+    "suitableMealTypes": [
+      "breakfast",
+      "snack"
+    ],
+    "timeOfDay": [
+      "morning",
+      "afternoon"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_11261_p200_009_toaster_pita_garnelen_skyr.jpg",
+    "ingredients": [
+      {
+        "name": "Vollkorn-Pita",
+        "amount": "55 g"
+      },
+      {
+        "name": "Garnelen (gegart)",
+        "amount": "85 g"
+      },
+      {
+        "name": "Skyr",
+        "amount": "65 g"
+      },
+      {
+        "name": "Babyspinat",
+        "amount": "40 g"
+      },
+      {
+        "name": "Frischer Dill",
+        "amount": "6 g"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "5 ml"
+      },
+      {
+        "name": "Salz und Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Vollkorn-Pita im Toaster knusprig aufbacken und aufschneiden.",
+      "Skyr mit fein gehacktem Dill, Zitronensaft, Salz und Pfeffer verrühren.",
+      "Babyspinat, gegarte Garnelen und die Skyr-Dill-Creme abwechselnd in die warme Pita füllen und sofort genießen."
+    ],
+    "dietTags": [
+      "kalorienarm",
+      "pescetarisch",
+      "low-gi"
+    ],
+    "allergens": [
+      "gluten",
+      "milch",
+      "krebstiere",
+      "sulfite"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_11262",
+    "title": "Gerösteter Pumpernickel mit hartgekochtem Ei, Dijon-Senf und Radieschen",
+    "calories": 250,
+    "protein": 19,
+    "carbs": 28,
+    "fiber": 7,
+    "fat": 6,
+    "servingSizeGrams": 245,
+    "prepTimeMinutes": 6,
+    "suitableMealTypes": [
+      "breakfast",
+      "snack"
+    ],
+    "timeOfDay": [
+      "morning",
+      "afternoon"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_11262_p200_009_toaster_pumpernickel_ei_senf.jpg",
+    "ingredients": [
+      {
+        "name": "Pumpernickel",
+        "amount": "60 g"
+      },
+      {
+        "name": "Ei (hartgekocht)",
+        "amount": "1 Stück"
+      },
+      {
+        "name": "Magerquark",
+        "amount": "65 g"
+      },
+      {
+        "name": "Dijon-Senf",
+        "amount": "8 g"
+      },
+      {
+        "name": "Radieschen",
+        "amount": "50 g"
+      },
+      {
+        "name": "Frischer Schnittlauch",
+        "amount": "6 g"
+      },
+      {
+        "name": "Salz und Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Pumpernickel im Toaster kurz knusprig toasten.",
+      "Magerquark mit Dijon-Senf, Salz und Pfeffer glatt rühren und auf den Pumpernickel streichen.",
+      "Geschältes hartgekochtes Ei und Radieschen in Scheiben schneiden, darauf anrichten und mit Schnittlauch bestreuen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "kalorienarm",
+      "low-gi"
+    ],
+    "allergens": [
+      "gluten",
+      "milch",
+      "ei",
+      "senf",
+      "sulfite"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_11263",
+    "title": "Ciabatta-Toast mit Ricotta, grünen Oliven, roter Paprika und Basilikum",
+    "calories": 275,
+    "protein": 12,
+    "carbs": 32,
+    "fiber": 3,
+    "fat": 10,
+    "servingSizeGrams": 205,
+    "prepTimeMinutes": 6,
+    "suitableMealTypes": [
+      "breakfast",
+      "snack"
+    ],
+    "timeOfDay": [
+      "morning",
+      "afternoon"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_11263_p200_009_toaster_ciabatta_ricotta_oliven.jpg",
+    "ingredients": [
+      {
+        "name": "Ciabatta",
+        "amount": "50 g"
+      },
+      {
+        "name": "Ricotta",
+        "amount": "60 g"
+      },
+      {
+        "name": "Rote Paprika",
+        "amount": "70 g"
+      },
+      {
+        "name": "Grüne Oliven (entsteint)",
+        "amount": "20 g"
+      },
+      {
+        "name": "Frisches Basilikum",
+        "amount": "6 g"
+      },
+      {
+        "name": "Salz, Pfeffer und Oregano",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Ciabatta aufschneiden und im Toaster goldbraun toasten.",
+      "Rote Paprika fein würfeln und grüne Oliven in Scheiben schneiden.",
+      "Die warme Ciabatta mit Ricotta bestreichen, mit Paprikawürfeln, Oliven, Oregano, Salz, Pfeffer und frischem Basilikum belegen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "kalorienarm"
+    ],
+    "allergens": [
+      "gluten",
+      "milch"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_11264",
+    "title": "Roggenbrot-Toast mit Sardinen, Zitronensaft, roter Zwiebel und Petersilie",
+    "calories": 250,
+    "protein": 18,
+    "carbs": 29,
+    "fiber": 5,
+    "fat": 7,
+    "servingSizeGrams": 230,
+    "prepTimeMinutes": 6,
+    "suitableMealTypes": [
+      "breakfast",
+      "snack"
+    ],
+    "timeOfDay": [
+      "morning",
+      "afternoon"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_11264_p200_009_toaster_roggenbrot_sardinen_zwiebel.jpg",
+    "ingredients": [
+      {
+        "name": "Roggenbrot",
+        "amount": "60 g"
+      },
+      {
+        "name": "Sardinen (in Öl, abgetropft)",
+        "amount": "65 g"
+      },
+      {
+        "name": "Rote Zwiebel",
+        "amount": "20 g"
+      },
+      {
+        "name": "Tomate",
+        "amount": "70 g"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "10 ml"
+      },
+      {
+        "name": "Frische Petersilie",
+        "amount": "6 g"
+      },
+      {
+        "name": "Salz und Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Roggenbrot im Toaster knusprig rösten.",
+      "Tomate in Scheiben und rote Zwiebel in sehr feine Ringe schneiden.",
+      "Tomatenscheiben und abgetropfte Sardinen auf das warme Brot legen, mit Zitronensaft beträufeln und mit roter Zwiebel, Petersilie, Salz und Pfeffer abschmecken."
+    ],
+    "dietTags": [
+      "laktosefrei",
+      "kalorienarm",
+      "pescetarisch",
+      "quick-win"
+    ],
+    "allergens": [
+      "gluten",
+      "fisch"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_11265",
+    "title": "Vollkorn-Pita aus dem Toaster mit Hähnchenaufschnitt, Frischkäse light und Essiggurken",
+    "calories": 265,
+    "protein": 26,
+    "carbs": 29,
+    "fiber": 5,
+    "fat": 5,
+    "servingSizeGrams": 245,
+    "prepTimeMinutes": 6,
+    "suitableMealTypes": [
+      "breakfast",
+      "snack"
+    ],
+    "timeOfDay": [
+      "morning",
+      "afternoon"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_11265_p200_009_toaster_pita_haehnchen_gurken.jpg",
+    "ingredients": [
+      {
+        "name": "Vollkorn-Pita",
+        "amount": "55 g"
+      },
+      {
+        "name": "Hähnchenaufschnitt",
+        "amount": "75 g"
+      },
+      {
+        "name": "Frischkäse light",
+        "amount": "35 g"
+      },
+      {
+        "name": "Essiggurken",
+        "amount": "40 g"
+      },
+      {
+        "name": "Rucola",
+        "amount": "25 g"
+      },
+      {
+        "name": "Frühlingszwiebel",
+        "amount": "15 g"
+      },
+      {
+        "name": "Salz und Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Vollkorn-Pita im Toaster knusprig rösten und vorsichtig aufschneiden.",
+      "Frischkäse light mit fein geschnittener Frühlingszwiebel, Salz und Pfeffer mischen und in die Pita streichen.",
+      "Rucola, Hähnchenaufschnitt und dünn geschnittene Essiggurken einfüllen und direkt servieren."
+    ],
+    "dietTags": [
+      "kalorienarm",
+      "low-gi"
+    ],
+    "allergens": [
+      "gluten",
+      "milch",
+      "sulfite"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_11266",
+    "title": "Pumpernickel-Toast mit Hüttenkäse, Kürbiskernen, Gurke und Schnittlauch",
+    "calories": 265,
+    "protein": 20,
+    "carbs": 28,
+    "fiber": 7,
+    "fat": 8,
+    "servingSizeGrams": 240,
+    "prepTimeMinutes": 6,
+    "suitableMealTypes": [
+      "breakfast",
+      "snack"
+    ],
+    "timeOfDay": [
+      "morning",
+      "afternoon"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_11266_p200_009_toaster_pumpernickel_huettenkaese_kuerbiskerne.jpg",
+    "ingredients": [
+      {
+        "name": "Pumpernickel",
+        "amount": "60 g"
+      },
+      {
+        "name": "Hüttenkäse",
+        "amount": "100 g"
+      },
+      {
+        "name": "Kürbiskerne",
+        "amount": "12 g"
+      },
+      {
+        "name": "Gurke",
+        "amount": "60 g"
+      },
+      {
+        "name": "Frischer Schnittlauch",
+        "amount": "6 g"
+      },
+      {
+        "name": "Salz und Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Pumpernickel im Toaster kurz knusprig toasten.",
+      "Gurke in dünne Halbmonde schneiden und den warmen Pumpernickel dick mit Hüttenkäse bestreichen.",
+      "Mit Gurke, Kürbiskernen, Schnittlauch, Salz und Pfeffer toppen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "kalorienarm",
+      "low-gi"
+    ],
+    "allergens": [
+      "gluten",
+      "milch"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_11267",
+    "title": "Ciabatta-Toast mit Hummus, Kirschtomaten, Babyspinat und Kresse",
+    "calories": 265,
+    "protein": 10,
+    "carbs": 34,
+    "fiber": 5,
+    "fat": 9,
+    "servingSizeGrams": 225,
+    "prepTimeMinutes": 6,
+    "suitableMealTypes": [
+      "breakfast",
+      "snack"
+    ],
+    "timeOfDay": [
+      "morning",
+      "afternoon"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_11267_p200_009_toaster_ciabatta_hummus_spinat.jpg",
+    "ingredients": [
+      {
+        "name": "Ciabatta",
+        "amount": "50 g"
+      },
+      {
+        "name": "Hummus",
+        "amount": "45 g"
+      },
+      {
+        "name": "Kirschtomaten",
+        "amount": "80 g"
+      },
+      {
+        "name": "Babyspinat",
+        "amount": "35 g"
+      },
+      {
+        "name": "Kresse",
+        "amount": "15 g"
+      },
+      {
+        "name": "Salz, Pfeffer und Kreuzkümmel",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Ciabatta aufschneiden und im Toaster knusprig goldbraun toasten.",
+      "Die warme Ciabatta großzügig mit Hummus bestreichen und mit Babyspinat belegen.",
+      "Halbierte Kirschtomaten und frische Kresse darauf verteilen und mit Salz, Pfeffer und Kreuzkümmel würzen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "laktosefrei",
+      "kalorienarm"
+    ],
+    "allergens": [
+      "gluten",
+      "sesam"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_11268",
+    "title": "Knuspriges Knäckebrot mit Hüttenkäse, Tomate, Basilikum und Pfeffer",
+    "calories": 230,
+    "protein": 20,
+    "carbs": 31,
+    "fiber": 7,
+    "fat": 3,
+    "servingSizeGrams": 260,
+    "prepTimeMinutes": 5,
+    "suitableMealTypes": [
+      "breakfast",
+      "snack"
+    ],
+    "timeOfDay": [
+      "morning",
+      "afternoon"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_11268_p200_009_toaster_knaeckebrot_huettenkaese_tomate.jpg",
+    "ingredients": [
+      {
+        "name": "Knäckebrot",
+        "amount": "40 g"
+      },
+      {
+        "name": "Hüttenkäse",
+        "amount": "120 g"
+      },
+      {
+        "name": "Tomate",
+        "amount": "90 g"
+      },
+      {
+        "name": "Frisches Basilikum",
+        "amount": "8 g"
+      },
+      {
+        "name": "Salz und Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Knäckebrot im Toaster auf kleiner Stufe kurz anrösten, damit es besonders knusprig und leicht warm wird.",
+      "Tomate in dünne Scheiben schneiden.",
+      "Das Knäckebrot mit Hüttenkäse bestreichen, mit Tomatenscheiben und frischem Basilikum belegen und mit Salz und Pfeffer würzen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "kalorienarm"
+    ],
+    "allergens": [
+      "gluten",
+      "milch"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_11269",
+    "title": "Geröstetes Knäckebrot mit Räucherlachs, Frischkäse light, Kapern und Dill",
+    "calories": 255,
+    "protein": 20,
+    "carbs": 23,
+    "fiber": 5,
+    "fat": 9,
+    "servingSizeGrams": 150,
+    "prepTimeMinutes": 5,
+    "suitableMealTypes": [
+      "breakfast",
+      "snack"
+    ],
+    "timeOfDay": [
+      "morning",
+      "afternoon"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_11269_p200_009_toaster_knaeckebrot_lachs_kapern.jpg",
+    "ingredients": [
+      {
+        "name": "Knäckebrot",
+        "amount": "35 g"
+      },
+      {
+        "name": "Frischkäse light",
+        "amount": "40 g"
+      },
+      {
+        "name": "Räucherlachs",
+        "amount": "55 g"
+      },
+      {
+        "name": "Kapern",
+        "amount": "10 g"
+      },
+      {
+        "name": "Frischer Dill",
+        "amount": "5 g"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "5 ml"
+      },
+      {
+        "name": "Salz und Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Knäckebrot im Toaster auf niedriger Stufe kurz knusprig erwärmen.",
+      "Frischkäse light gleichmäßig auf die Knäckebrotscheiben streichen.",
+      "Räucherlachs darauf verteilen, mit Zitronensaft beträufeln und mit Kapern, frischem Dill, Salz und Pfeffer garnieren."
+    ],
+    "dietTags": [
+      "kalorienarm",
+      "pescetarisch"
+    ],
+    "allergens": [
+      "gluten",
+      "milch",
+      "fisch",
+      "sulfite"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_11270",
+    "title": "Knäckebrot-Snack mit Putenbrust, Dijon-Senf-Quark und Radieschen",
+    "calories": 260,
+    "protein": 30,
+    "carbs": 29,
+    "fiber": 7,
+    "fat": 2,
+    "servingSizeGrams": 255,
+    "prepTimeMinutes": 5,
+    "suitableMealTypes": [
+      "breakfast",
+      "snack"
+    ],
+    "timeOfDay": [
+      "morning",
+      "afternoon"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_11270_p200_009_toaster_knaeckebrot_pute_radieschen.jpg",
+    "ingredients": [
+      {
+        "name": "Knäckebrot",
+        "amount": "40 g"
+      },
+      {
+        "name": "Magerquark",
+        "amount": "75 g"
+      },
+      {
+        "name": "Dijon-Senf",
+        "amount": "8 g"
+      },
+      {
+        "name": "Putenbrust (gegart)",
+        "amount": "65 g"
+      },
+      {
+        "name": "Radieschen",
+        "amount": "50 g"
+      },
+      {
+        "name": "Kresse",
+        "amount": "15 g"
+      },
+      {
+        "name": "Salz und Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Knäckebrot im Toaster auf niedriger Stufe kurz anrösten.",
+      "Magerquark mit Dijon-Senf, Salz und Pfeffer cremig verrühren und auf das Knäckebrot streichen.",
+      "Gegarte Putenbrust in dünne Scheiben schneiden, mit Radieschenscheiben und frischer Kresse darauf anrichten."
+    ],
+    "dietTags": [
+      "high-protein",
+      "kalorienarm"
+    ],
+    "allergens": [
+      "gluten",
+      "milch",
+      "senf",
+      "sulfite"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_11271",
+    "title": "Knäckebrot mit Hummus, Gurke, roter Paprika und Schnittlauch",
+    "calories": 255,
+    "protein": 8,
+    "carbs": 34,
+    "fiber": 10,
+    "fat": 9,
+    "servingSizeGrams": 210,
+    "prepTimeMinutes": 5,
+    "suitableMealTypes": [
+      "breakfast",
+      "snack"
+    ],
+    "timeOfDay": [
+      "morning",
+      "afternoon"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_11271_p200_009_toaster_knaeckebrot_hummus_gurke.jpg",
+    "ingredients": [
+      {
+        "name": "Knäckebrot",
+        "amount": "40 g"
+      },
+      {
+        "name": "Hummus",
+        "amount": "45 g"
+      },
+      {
+        "name": "Gurke",
+        "amount": "60 g"
+      },
+      {
+        "name": "Rote Paprika",
+        "amount": "60 g"
+      },
+      {
+        "name": "Frischer Schnittlauch",
+        "amount": "6 g"
+      },
+      {
+        "name": "Salz, Pfeffer und Paprikapulver",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Knäckebrot im Toaster auf kleiner Stufe kurz anrösten.",
+      "Gurke in dünne Scheiben und rote Paprika in feine Würfel schneiden.",
+      "Hummus auf das Knäckebrot streichen, mit Gurke, Paprika, Schnittlauch, Salz, Pfeffer und Paprikapulver belegen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "vegan",
+      "laktosefrei",
+      "kalorienarm",
+      "ballaststoffreich"
+    ],
+    "allergens": [
+      "gluten",
+      "sesam"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_11272",
+    "title": "Gerösteter Vollkorn-Bagel mit Frischkäse light, Räucherforelle und roter Zwiebel",
+    "calories": 275,
+    "protein": 22,
+    "carbs": 32,
+    "fiber": 2,
+    "fat": 6,
+    "servingSizeGrams": 190,
+    "prepTimeMinutes": 6,
+    "suitableMealTypes": [
+      "breakfast",
+      "snack"
+    ],
+    "timeOfDay": [
+      "morning",
+      "afternoon"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_11272_p200_009_toaster_bagel_forelle_zwiebel.jpg",
+    "ingredients": [
+      {
+        "name": "Vollkorn-Bagel",
+        "amount": "55 g"
+      },
+      {
+        "name": "Frischkäse light",
+        "amount": "35 g"
+      },
+      {
+        "name": "Räucherforelle",
+        "amount": "55 g"
+      },
+      {
+        "name": "Rote Zwiebel",
+        "amount": "15 g"
+      },
+      {
+        "name": "Rucola",
+        "amount": "25 g"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "5 ml"
+      },
+      {
+        "name": "Salz und Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Vollkorn-Bagel quer halbieren und im Toaster goldbraun und knusprig toasten.",
+      "Die warmen Bagelhälften mit Frischkäse light bestreichen und mit Rucola belegen.",
+      "Räucherforelle in Stücken und sehr feine rote Zwiebelringe darauf verteilen, mit Zitronensaft beträufeln und mit Salz und Pfeffer würzen."
+    ],
+    "dietTags": [
+      "kalorienarm",
+      "pescetarisch"
+    ],
+    "allergens": [
+      "gluten",
+      "milch",
+      "fisch"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_11273",
+    "title": "Vollkorn-Bagel aus dem Toaster mit Ei, Feta light, Tomate und Schnittlauch",
+    "calories": 295,
+    "protein": 18,
+    "carbs": 33,
+    "fiber": 2,
+    "fat": 10,
+    "servingSizeGrams": 215,
+    "prepTimeMinutes": 6,
+    "suitableMealTypes": [
+      "breakfast",
+      "snack"
+    ],
+    "timeOfDay": [
+      "morning",
+      "afternoon"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_11273_p200_009_toaster_bagel_ei_feta.jpg",
+    "ingredients": [
+      {
+        "name": "Vollkorn-Bagel",
+        "amount": "55 g"
+      },
+      {
+        "name": "Ei (hartgekocht)",
+        "amount": "1 Stück"
+      },
+      {
+        "name": "Feta light",
+        "amount": "30 g"
+      },
+      {
+        "name": "Tomate",
+        "amount": "70 g"
+      },
+      {
+        "name": "Frischer Schnittlauch",
+        "amount": "6 g"
+      },
+      {
+        "name": "Salz und Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Vollkorn-Bagel halbieren und im Toaster knusprig rösten.",
+      "Geschältes hartgekochtes Ei und Tomate in dünne Scheiben schneiden.",
+      "Die Bagelhälften mit Tomatenscheiben, Eischeiben und zerbröckeltem Feta light belegen und mit Schnittlauch, Salz und Pfeffer bestreuen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "kalorienarm"
+    ],
+    "allergens": [
+      "gluten",
+      "milch",
+      "ei"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_11274",
+    "title": "Glutenfreier Toast mit Hüttenkäse, Thunfisch, Essiggurken und Dill",
+    "calories": 255,
+    "protein": 28,
+    "carbs": 24,
+    "fiber": 4,
+    "fat": 5,
+    "servingSizeGrams": 235,
+    "prepTimeMinutes": 6,
+    "suitableMealTypes": [
+      "breakfast",
+      "snack"
+    ],
+    "timeOfDay": [
+      "morning",
+      "afternoon"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_11274_p200_009_toaster_gf_thunfisch_gurken.jpg",
+    "ingredients": [
+      {
+        "name": "Glutenfreies Brot",
+        "amount": "50 g"
+      },
+      {
+        "name": "Thunfisch (im eigenen Saft, abgetropft)",
+        "amount": "65 g"
+      },
+      {
+        "name": "Hüttenkäse",
+        "amount": "75 g"
+      },
+      {
+        "name": "Essiggurken",
+        "amount": "35 g"
+      },
+      {
+        "name": "Frischer Dill",
+        "amount": "6 g"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "5 ml"
+      },
+      {
+        "name": "Salz und Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Glutenfreies Brot im Toaster goldbraun und knusprig toasten.",
+      "Essiggurken fein würfeln und mit abgetropftem Thunfisch, Hüttenkäse, gehacktem Dill, Zitronensaft, Salz und Pfeffer verrühren.",
+      "Die cremige Thunfischmasse auf den warmen Toast streichen und sofort servieren."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "kalorienarm",
+      "pescetarisch"
+    ],
+    "allergens": [
+      "milch",
+      "fisch",
+      "sulfite"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_11275",
+    "title": "Glutenfreier Toast mit Avocado, Kirschtomaten, Feta light und Kresse",
+    "calories": 270,
+    "protein": 10,
+    "carbs": 24,
+    "fiber": 7,
+    "fat": 14,
+    "servingSizeGrams": 220,
+    "prepTimeMinutes": 6,
+    "suitableMealTypes": [
+      "breakfast",
+      "snack"
+    ],
+    "timeOfDay": [
+      "morning",
+      "afternoon"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_11275_p200_009_toaster_gf_avocado_feta.jpg",
+    "ingredients": [
+      {
+        "name": "Glutenfreies Brot",
+        "amount": "50 g"
+      },
+      {
+        "name": "Avocado",
+        "amount": "45 g"
+      },
+      {
+        "name": "Feta light",
+        "amount": "35 g"
+      },
+      {
+        "name": "Kirschtomaten",
+        "amount": "70 g"
+      },
+      {
+        "name": "Kresse",
+        "amount": "15 g"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "5 ml"
+      },
+      {
+        "name": "Salz und Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Glutenfreies Brot im Toaster knusprig toasten.",
+      "Avocado mit Zitronensaft, Salz und Pfeffer zerdrücken und auf den warmen Toast streichen.",
+      "Halbierte Kirschtomaten, zerbröckelten Feta light und frische Kresse darauf anrichten."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "glutenfrei",
+      "kalorienarm"
+    ],
+    "allergens": [
+      "milch"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_11276",
+    "title": "Geröstetes Keto-Saatenbrot mit Hüttenkäse, Räucherlachs und Gurke",
+    "calories": 275,
+    "protein": 27,
+    "carbs": 5,
+    "fiber": 5,
+    "fat": 15,
+    "servingSizeGrams": 235,
+    "prepTimeMinutes": 6,
+    "suitableMealTypes": [
+      "breakfast",
+      "snack"
+    ],
+    "timeOfDay": [
+      "morning",
+      "afternoon"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_11276_p200_009_toaster_keto_saatenbrot_lachs.jpg",
+    "ingredients": [
+      {
+        "name": "Keto-Saatenbrot (glutenfrei)",
+        "amount": "40 g"
+      },
+      {
+        "name": "Hüttenkäse",
+        "amount": "70 g"
+      },
+      {
+        "name": "Räucherlachs",
+        "amount": "55 g"
+      },
+      {
+        "name": "Gurke",
+        "amount": "60 g"
+      },
+      {
+        "name": "Frischer Dill",
+        "amount": "5 g"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": "5 ml"
+      },
+      {
+        "name": "Salz und Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Keto-Saatenbrot im Toaster knusprig rösten.",
+      "Die warme Scheibe mit Hüttenkäse bestreichen und dünne Gurkenscheiben darauflegen.",
+      "Räucherlachs darauf anrichten, mit Zitronensaft beträufeln und mit frischem Dill, Salz und Pfeffer abschmecken."
+    ],
+    "dietTags": [
+      "glutenfrei",
+      "kalorienarm",
+      "low-carb",
+      "pescetarisch"
+    ],
+    "allergens": [
+      "milch",
+      "fisch"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_11277",
+    "title": "Keto-Saatenbrot aus dem Toaster mit Ei, Skyr-Meerrettich und Radieschen",
+    "calories": 240,
+    "protein": 20,
+    "carbs": 6,
+    "fiber": 5,
+    "fat": 14,
+    "servingSizeGrams": 220,
+    "prepTimeMinutes": 6,
+    "suitableMealTypes": [
+      "breakfast",
+      "snack"
+    ],
+    "timeOfDay": [
+      "morning",
+      "afternoon"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_11277_p200_009_toaster_keto_saatenbrot_ei.jpg",
+    "ingredients": [
+      {
+        "name": "Keto-Saatenbrot (glutenfrei)",
+        "amount": "40 g"
+      },
+      {
+        "name": "Ei (hartgekocht)",
+        "amount": "1 Stück"
+      },
+      {
+        "name": "Skyr",
+        "amount": "60 g"
+      },
+      {
+        "name": "Meerrettich",
+        "amount": "8 g"
+      },
+      {
+        "name": "Radieschen",
+        "amount": "50 g"
+      },
+      {
+        "name": "Frischer Schnittlauch",
+        "amount": "5 g"
+      },
+      {
+        "name": "Salz und Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Keto-Saatenbrot im Toaster knusprig toasten.",
+      "Skyr mit Meerrettich, Salz und Pfeffer glatt rühren und auf das warme Brot streichen.",
+      "Geschältes hartgekochtes Ei und Radieschen in Scheiben schneiden, darauf anrichten und mit Schnittlauch bestreuen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "glutenfrei",
+      "kalorienarm",
+      "low-carb"
+    ],
+    "allergens": [
+      "milch",
+      "ei",
+      "sulfite"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_11278",
+    "title": "Geröstetes Vollkornbrötchen mit Hähnchenbrust, Senf-Quark, Tomate und Gurke",
+    "calories": 270,
+    "protein": 29,
+    "carbs": 31,
+    "fiber": 5,
+    "fat": 3,
+    "servingSizeGrams": 300,
+    "prepTimeMinutes": 7,
+    "suitableMealTypes": [
+      "breakfast",
+      "snack"
+    ],
+    "timeOfDay": [
+      "morning",
+      "afternoon"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_11278_p200_009_toaster_broetchen_haehnchen_senf.jpg",
+    "ingredients": [
+      {
+        "name": "Vollkornbrötchen",
+        "amount": "55 g"
+      },
+      {
+        "name": "Hähnchenbrust (gegart)",
+        "amount": "70 g"
+      },
+      {
+        "name": "Magerquark",
+        "amount": "55 g"
+      },
+      {
+        "name": "Dijon-Senf",
+        "amount": "8 g"
+      },
+      {
+        "name": "Tomate",
+        "amount": "60 g"
+      },
+      {
+        "name": "Gurke",
+        "amount": "50 g"
+      },
+      {
+        "name": "Salz und Pfeffer",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Vollkornbrötchen halbieren und im Toaster goldbraun und knusprig toasten.",
+      "Magerquark mit Dijon-Senf, Salz und Pfeffer verrühren und auf beide Brötchenhälften streichen.",
+      "Gegarte Hähnchenbrust, Tomate und Gurke in Scheiben schneiden und auf den knusprigen Hälften anrichten."
+    ],
+    "dietTags": [
+      "kalorienarm",
+      "quick-win"
+    ],
+    "allergens": [
+      "gluten",
+      "milch",
+      "senf",
+      "sulfite"
+    ],
+    "appliances": [
+      "toaster"
+    ]
+  },
+  {
+    "id": "rec_11279",
+    "title": "Knuspriges Fladenbrot aus dem Toaster mit Feta light, Oliven, Paprika und Oregano",
+    "calories": 290,
+    "protein": 14,
+    "carbs": 30,
+    "fiber": 4,
+    "fat": 12,
+    "servingSizeGrams": 195,
+    "prepTimeMinutes": 6,
+    "suitableMealTypes": [
+      "breakfast",
+      "snack"
+    ],
+    "timeOfDay": [
+      "morning",
+      "afternoon"
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/HealthUp1123/healthup-recipes/main/images/rec_11279_p200_009_toaster_fladenbrot_feta_paprika.jpg",
+    "ingredients": [
+      {
+        "name": "Fladenbrot",
+        "amount": "50 g"
+      },
+      {
+        "name": "Feta light",
+        "amount": "45 g"
+      },
+      {
+        "name": "Schwarze Oliven (entsteint)",
+        "amount": "20 g"
+      },
+      {
+        "name": "Rote Paprika",
+        "amount": "70 g"
+      },
+      {
+        "name": "Frische Petersilie",
+        "amount": "6 g"
+      },
+      {
+        "name": "Sesam",
+        "amount": "5 g"
+      },
+      {
+        "name": "Salz, Pfeffer und Oregano",
+        "amount": "nach Geschmack"
+      }
+    ],
+    "instructions": [
+      "Fladenbrot in toastergerechte Stücke schneiden, aufschneiden und im Toaster knusprig rösten.",
+      "Rote Paprika in feine Streifen und schwarze Oliven in Ringe schneiden.",
+      "Zerbröckelten Feta light, Paprika, Oliven, Petersilie, Sesam, Oregano, Salz und Pfeffer auf dem warmen Fladenbrot verteilen."
+    ],
+    "dietTags": [
+      "vegetarisch",
+      "kalorienarm"
+    ],
+    "allergens": [
+      "gluten",
+      "milch",
+      "sesam"
+    ],
+    "appliances": [
+      "toaster"
+    ]
   }
 ]
