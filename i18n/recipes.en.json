@@ -53869,14 +53869,14 @@
       "Prawns (raw, peeled)",
       "Mint, coriander",
       "Napa cabbage",
-      "Beef stock",
+      "Vegetable stock",
       "Soybean sprouts",
       "Fish sauce",
       "Lime juice",
       "Spring onion"
     ],
     "instructions": [
-      "Bring 350 ml meat stock to the boil with 6 ml fish sauce.",
+      "Bring 350 ml vegetable stock to the boil with 6 ml fish sauce.",
       "Pour boiling water over 55 g rice noodles, leave for 6 minutes, drain and put into a bowl.",
       "Cook 120 g prawns and 60 g Chinese cabbage in strips in the stock for 3 minutes.",
       "Pour the stock with the prawns and cabbage over the noodles.",
@@ -54951,7 +54951,7 @@
       "Bamboo shoots",
       "Tomato",
       "Jasmine rice (uncooked)",
-      "Beef stock",
+      "Vegetable stock",
       "Coriander",
       "Fish sauce",
       "Spring onion",
@@ -54959,7 +54959,7 @@
     ],
     "instructions": [
       "Cook 50 g jasmine rice in boiling water for 12 minutes and drain.",
-      "Bring 300 ml meat stock to the boil with 6 ml fish sauce, add 80 g bamboo shoots in strips and 80 g tomato in wedges and simmer for 5 minutes.",
+      "Bring 300 ml vegetable stock to the boil with 6 ml fish sauce, add 80 g bamboo shoots in strips and 80 g tomato in wedges and simmer for 5 minutes.",
       "Cut 140 g pollock into pieces, add to the soup and cook gently for 5 minutes.",
       "Season with 6 ml lime juice and sprinkle with 8 g coriander and 10 g sliced spring onion.",
       "Serve with the rice."
@@ -111395,7 +111395,7 @@
   },
   {
     "id": "rec_5583",
-    "title": "Grape walnut buckwheat porridge with soy protein",
+    "title": "Whole-grain buckwheat porridge with grapes, walnuts and soy protein",
     "ingredients": [
       "Buckwheat (whole groats)",
       "Unsweetened soy protein",
@@ -226276,38 +226276,14 @@
     "id": "rec_11432",
     "title": "Toasted Walnut Bread with Beef Pastrami, Alpine Cheese, Figs & Mustard Cream",
     "ingredients": [
-      {
-        "name": "Walnut bread",
-        "amount": "110 g"
-      },
-      {
-        "name": "Beef pastrami",
-        "amount": "110 g"
-      },
-      {
-        "name": "Aged Alpine cheese",
-        "amount": "65 g"
-      },
-      {
-        "name": "Fresh figs",
-        "amount": "60 g"
-      },
-      {
-        "name": "Crème fraîche",
-        "amount": "25 g"
-      },
-      {
-        "name": "Wholegrain mustard",
-        "amount": "12 g"
-      },
-      {
-        "name": "Lamb's lettuce",
-        "amount": "20 g"
-      },
-      {
-        "name": "Black pepper",
-        "amount": "to taste"
-      }
+      "Walnut bread",
+      "Beef pastrami",
+      "Aged Alpine cheese",
+      "Fresh figs",
+      "Crème fraîche",
+      "Wholegrain mustard",
+      "Lamb's lettuce",
+      "Black pepper"
     ],
     "instructions": [
       "Toast the walnut bread slices in the toaster until crisp and fragrant.",
@@ -258724,7 +258700,10 @@
       "Apple cider vinegar",
       "Walnuts (chopped)",
       "Sea salt",
-      "Black pepper"
+      "Black pepper",
+      "Ground fennel seeds",
+      "Organic lemon zest",
+      "Dried tarragon"
     ],
     "instructions": [
       "Preheat the contact grill to high heat. Slice the fennel thinly, brush with a little olive oil and season lightly with salt.",
@@ -259059,7 +259038,10 @@
       "Lemon juice",
       "Za'atar",
       "Fresh parsley",
-      "Sea salt"
+      "Sea salt",
+      "Sumac",
+      "Ground cumin",
+      "Dried mint"
     ],
     "instructions": [
       "Preheat the contact grill. Slice the eggplant into 1 cm thick rounds and cut the red onion into thick rings.",
@@ -259700,7 +259682,10 @@
       "Olive oil",
       "Lemon juice",
       "Fresh basil",
-      "Salt and pepper"
+      "Salt and pepper",
+      "Dried oregano",
+      "Organic lemon zest",
+      "Chili flakes"
     ],
     "instructions": [
       "Preheat the contact grill. Slice the eggplant into 1 cm thick rounds and brush with half the olive oil and salt.",
@@ -261708,7 +261693,10 @@
       "Sesame seeds",
       "Fresh ginger",
       "Garlic",
-      "Salt and pepper"
+      "Salt and pepper",
+      "Chili flakes",
+      "Organic lime zest",
+      "Five-spice powder"
     ],
     "instructions": [
       "Preheat the contact grill to high heat. Whisk coconut aminos, sesame oil, finely grated ginger and minced garlic in a bowl.",
@@ -265876,7 +265864,10 @@
       "fresh mint (chopped)",
       "lemon juice",
       "olive oil",
-      "salt and pepper"
+      "salt and pepper",
+      "organic lemon zest",
+      "ground cumin",
+      "ground coriander"
     ],
     "instructions": [
       "Preheat the contact grill to medium-high. Coarsely mash the cooked green peas in a bowl with a fork.",
@@ -268601,7 +268592,10 @@
       "Vegetable broth",
       "Lemon juice",
       "Fresh parsley",
-      "Salt and pepper"
+      "Salt and pepper",
+      "Bay leaf",
+      "Dried thyme",
+      "Fennel seeds"
     ],
     "instructions": [
       "Drain and quarter the artichoke hearts. Dice the fennel and peeled potatoes, halve the cherry tomatoes and olives, and finely chop the garlic.",
@@ -269751,7 +269745,10 @@
       "Vegetable broth",
       "Caraway seeds",
       "Fresh dill",
-      "Salt and pepper"
+      "Salt and pepper",
+      "Bay leaf",
+      "Ground allspice",
+      "Dried marjoram"
     ],
     "instructions": [
       "Dice the lean leg of lamb and peel and cut the beetroot and carrots into even cubes.",
@@ -269979,7 +269976,10 @@
       "Soy sauce",
       "Sesame oil",
       "Spring onions",
-      "Vegetable broth"
+      "Vegetable broth",
+      "Whole star anise",
+      "White pepper",
+      "Ground coriander seeds"
     ],
     "instructions": [
       "Shred the napa cabbage into thin strips, thinly slice the carrot, cube the firm tofu, julienne the fresh ginger, and slice the spring onions into rings.",
@@ -270000,7 +270000,11 @@
       "Lime juice",
       "Tamari",
       "Fresh coriander",
-      "Vegetable broth"
+      "Vegetable broth",
+      "Dried kaffir lime leaves",
+      "Ground galangal",
+      "Chili flakes",
+      "Organic lime zest"
     ],
     "instructions": [
       "Bruise and coarsely cut the lemongrass, slice the fresh ginger, quarter the button mushrooms, and cube the firm tofu.",
@@ -270593,7 +270597,11 @@
       "Olive oil",
       "Fresh mint",
       "Water",
-      "Salt and pepper"
+      "Salt and pepper",
+      "Fennel seeds",
+      "Organic lemon zest",
+      "Sumac",
+      "Dried dill"
     ],
     "instructions": [
       "Trim the fennel, reserve the tender fronds, and cut the bulbs into wedges.",
@@ -271751,7 +271759,10 @@
       "Tamari",
       "Lime juice",
       "Sesame oil",
-      "Salt and pepper"
+      "Salt and pepper",
+      "Organic lime zest",
+      "Whole star anise",
+      "White pepper"
     ],
     "instructions": [
       "Rinse the jasmine rice thoroughly, grate the ginger, slice the spring onion into rings, halve the pak choi and cube the wild salmon fillet.",
@@ -273825,7 +273836,10 @@
       "Cumin",
       "Fresh mint",
       "Lemon juice",
-      "Salt and pepper"
+      "Salt and pepper",
+      "Sumac",
+      "Ground cinnamon",
+      "Ground allspice"
     ],
     "instructions": [
       "Heat the open pressure cooker and sauté onion, garlic, and diced Swiss chard stems in olive oil with cumin.",
@@ -278565,7 +278579,11 @@
       "Cumin",
       "Lime juice",
       "Fresh cilantro",
-      "Salt and pepper"
+      "Salt and pepper",
+      "Smoked paprika",
+      "Dried oregano",
+      "Chili flakes",
+      "Bay leaf"
     ],
     "instructions": [
       "Rinse the quinoa under hot water, dice the tomatoes and red bell pepper, finely chop the red onion and garlic, and slice the avocado.",
@@ -314266,7 +314284,10 @@
       "Burrata cheese",
       "Cherry tomatoes",
       "Pine nuts",
-      "Fresh basil"
+      "Fresh basil",
+      "Grated lemon zest",
+      "Dried oregano",
+      "Black pepper"
     ],
     "instructions": [
       "Place the short-grain rice, halved cherry tomatoes, and vegetable broth into the rice cooker and start the cook cycle.",
@@ -315854,7 +315875,10 @@
       "Rapeseed oil",
       "Fresh thyme",
       "Fresh parsley",
-      "Low-sodium vegetable broth"
+      "Low-sodium vegetable broth",
+      "Ground nutmeg",
+      "Bay leaf",
+      "Black pepper"
     ],
     "instructions": [
       "Rinse the spelt grains and beluga lentils thoroughly, peel and finely dice the parsnip and slice the porcini mushrooms.",
@@ -316977,7 +317001,11 @@
       "Soy sauce",
       "Sesame oil",
       "Fresh ginger",
-      "Spring onion"
+      "Spring onion",
+      "White pepper",
+      "Yuzu zest",
+      "Mitsuba herb",
+      "Dried kombu seaweed"
     ],
     "instructions": [
       "Thinly slice the shiitake mushrooms, finely grate the ginger, and thinly slice the spring onion.",
@@ -317107,7 +317135,10 @@
       "Sesame oil",
       "Sesame seeds",
       "Water",
-      "Black pepper"
+      "Black pepper",
+      "Garlic powder",
+      "Chives",
+      "Chili flakes"
     ],
     "instructions": [
       "Very finely dice the carrot and thinly slice the spring onion.",
@@ -317410,7 +317441,10 @@
       "Olive oil",
       "Oregano",
       "Fresh parsley",
-      "Salt"
+      "Salt",
+      "Ground cumin",
+      "Sweet paprika",
+      "Fresh mint"
     ],
     "instructions": [
       "Cut the eggplant into small cubes, finely dice the onion, mince the garlic, and crumble the feta.",
@@ -317651,7 +317685,10 @@
       "Fresh ginger",
       "Lime juice",
       "Sesame oil",
-      "Fresh cilantro"
+      "Fresh cilantro",
+      "Kaffir lime leaves",
+      "White pepper",
+      "Thai basil"
     ],
     "instructions": [
       "Rinse the short-grain rice, bruise the lemongrass, thinly slice the ginger, and slice the bok choy into strips.",
@@ -320451,7 +320488,13 @@
       "Macadamia nuts",
       "Shredded coconut",
       "Lime juice",
-      "Salt"
+      "Salt",
+      "Ground cardamom",
+      "Vanilla bean seeds",
+      "Grated lime zest",
+      "Fresh mint",
+      "Ground cinnamon",
+      "Ground ginger"
     ],
     "instructions": [
       "Rinse the amaranth grain and stir it in the rice cooker with light coconut milk, water, and a pinch of salt.",
@@ -322023,7 +322066,13 @@
       "Water",
       "Lemon juice",
       "Dill",
-      "Salt and pepper"
+      "Salt and pepper",
+      "Chives",
+      "Grated lemon zest",
+      "Fresh tarragon",
+      "Cayenne pepper",
+      "Fresh chervil",
+      "Ground coriander seeds"
     ],
     "instructions": [
       "Whisk 60 g eggs with 60 ml water, 10 ml canola oil, and 2 g salt and pepper and steam in the rice cooker for 8 minutes into a silky savory custard.",
@@ -323713,7 +323762,10 @@
       "Lemon juice",
       "Fresh oregano",
       "Salt",
-      "Black pepper"
+      "Black pepper",
+      "Grated lemon zest",
+      "Fresh rosemary",
+      "Fresh basil"
     ],
     "instructions": [
       "Cube the firm plain tofu, slice the zucchini into half-moons, halve the black olives, and roughly chop the walnuts.",
@@ -325490,7 +325542,12 @@
       "Olive oil",
       "Fresh thyme",
       "Water",
-      "Salt"
+      "Salt",
+      "Black pepper",
+      "Fresh dill",
+      "Ground coriander seeds",
+      "Whole caraway seeds",
+      "Grated orange zest"
     ],
     "instructions": [
       "Finely dice the parsnip, beetroot, and apple, then place them in the rice cooker with water, apple cider vinegar, olive oil, thyme, and salt.",
@@ -326418,7 +326475,10 @@
       "Macadamia nuts",
       "Fresh cilantro",
       "Water",
-      "Salt"
+      "Salt",
+      "Ground turmeric",
+      "Grated lime zest",
+      "Kaffir lime leaves"
     ],
     "instructions": [
       "Finely dice the butternut squash and cook in the rice cooker with coconut milk, water, coconut oil, grated ginger, and salt for 12 minutes until creamy.",
@@ -330860,7 +330920,13 @@
       "Apple cider vinegar",
       "Ground cumin",
       "Chili flakes",
-      "Salt"
+      "Salt",
+      "Ground coriander seeds",
+      "Bay leaves",
+      "Ground cinnamon",
+      "Ground allspice",
+      "Black pepper",
+      "Fresh parsley"
     ],
     "instructions": [
       "Rinse the basmati rice and brown lentils, slice the onion into thin rings and finely mince the garlic.",
@@ -330952,7 +331018,12 @@
       "Olive oil",
       "Lemon juice",
       "Fresh cilantro",
-      "Salt"
+      "Salt",
+      "Seven-spice blend (baharat)",
+      "Sumac",
+      "Ground allspice",
+      "Fresh mint",
+      "Black pepper"
     ],
     "instructions": [
       "Wash the basmati rice, carefully trim the stem ends off the okra pods, dice the onion and finely chop the garlic.",
@@ -343753,18 +343824,9 @@
       "Sesame oil",
       "Spring onion",
       "Sesame seeds",
-      {
-        "name": "Garlic powder",
-        "amount": "1 g"
-      },
-      {
-        "name": "Ginger powder",
-        "amount": "1 g"
-      },
-      {
-        "name": "Chili flakes",
-        "amount": "1 g"
-      }
+      "Garlic powder",
+      "Ginger powder",
+      "Chili flakes"
     ],
     "instructions": [
       "Toss the cooked beef strips with 10 ml soy sauce, 5 ml sesame oil and 5 g sesame seeds; squeeze the kimchi lightly and chop coarsely.",
@@ -345786,14 +345848,8 @@
       "Cumin",
       "Fresh cilantro",
       "Salt",
-      {
-        "name": "Smoked paprika",
-        "amount": "2 g"
-      },
-      {
-        "name": "Dried oregano",
-        "amount": "1 g"
-      }
+      "Smoked paprika",
+      "Dried oregano"
     ],
     "instructions": [
       "Coarsely mash the drained black beans with a fork and mix with sweet corn, cumin, salt, lime juice, and chopped cilantro.",
@@ -349952,18 +350008,9 @@
       "Chives",
       "Smoked paprika",
       "Salt",
-      {
-        "name": "Fresh thyme",
-        "amount": "2 g"
-      },
-      {
-        "name": "Black pepper",
-        "amount": "1 g"
-      },
-      {
-        "name": "Cumin",
-        "amount": "1 g"
-      }
+      "Fresh thyme",
+      "Black pepper",
+      "Cumin"
     ],
     "instructions": [
       "Finely grate the zucchini, squeeze out the excess moisture by hand, and slice the chives into thin rings.",
@@ -350223,18 +350270,9 @@
       "Sesame oil",
       "Fresh ginger",
       "Salt",
-      {
-        "name": "Fresh cilantro",
-        "amount": "4 g"
-      },
-      {
-        "name": "Chili flakes",
-        "amount": "1 g"
-      },
-      {
-        "name": "White pepper",
-        "amount": "1 g"
-      }
+      "Fresh cilantro",
+      "Chili flakes",
+      "White pepper"
     ],
     "instructions": [
       "Slice the bok choy into very thin ribbons, slice the scallion greens into rings, and finely grate the fresh ginger.",
@@ -351411,18 +351449,9 @@
       "Lemon juice",
       "Salt",
       "Black pepper",
-      {
-        "name": "Lemon zest",
-        "amount": "2 g"
-      },
-      {
-        "name": "Fresh thyme",
-        "amount": "2 g"
-      },
-      {
-        "name": "Fennel seeds",
-        "amount": "1 g"
-      }
+      "Lemon zest",
+      "Fresh thyme",
+      "Fennel seeds"
     ],
     "instructions": [
       "Finely dice the sea bass fillet and chop the black olives.",
@@ -366003,7 +366032,7 @@
       "Pre-cooked jasmine rice",
       "Coconut milk",
       "Unsweetened peanut butter",
-      "Soy sauce",
+      "Gluten-free soy sauce (tamari)",
       "Olive oil",
       "Lime juice",
       "Curry powder",
@@ -366013,7 +366042,7 @@
       "Preheat the oven to 205 °C fan and line a baking tray with parchment paper.",
       "Toss the diced sweet potato and drained chickpeas with olive oil and curry powder, then roast in the oven for 22 minutes until crispy.",
       "Warm the pre-cooked jasmine rice stirred with coconut milk in a small ovenproof bowl inside the oven for the final 8 minutes.",
-      "Whisk peanut butter with soy sauce and lime juice until smooth, drizzle over the roasted sweet potato and chickpeas, and serve with coconut rice and fresh coriander."
+      "Whisk peanut butter with gluten-free soy sauce (tamari) and lime juice until smooth, drizzle over the roasted sweet potato and chickpeas, and serve with coconut rice and fresh coriander."
     ]
   },
   {
@@ -368348,7 +368377,7 @@
   },
   {
     "id": "rec_18080",
-    "title": "Oven-Roasted Rosemary Chicken Thighs with Potatoes and Green Beans",
+    "title": "Oven-Roasted Rosemary Chicken Thighs with Potatoes, Green Beans and Red Pepper",
     "ingredients": [
       "Chicken thighs (skinless)",
       "Potatoes",
@@ -369829,26 +369858,10 @@
       "Sweet paprika",
       "Fresh coriander (chopped)",
       "Salt",
-      {
-        "name": "Ground turmeric",
-        "amount": "0.5",
-        "unit": "tsp"
-      },
-      {
-        "name": "Fresh grated ginger",
-        "amount": "1",
-        "unit": "tsp"
-      },
-      {
-        "name": "Ground cumin",
-        "amount": "0.5",
-        "unit": "tsp"
-      },
-      {
-        "name": "Mild chili flakes",
-        "amount": "0.25",
-        "unit": "tsp"
-      }
+      "Ground turmeric",
+      "Fresh grated ginger",
+      "Ground cumin",
+      "Mild chili flakes"
     ],
     "instructions": [
       "Preheat the oven to 195 °C. Place the parboiled rice with hot low-sodium vegetable broth in a covered baking dish and bake in the oven for 14 minutes.",
@@ -370538,7 +370551,7 @@
   },
   {
     "id": "rec_18182",
-    "title": "Oven-Roasted Rosemary Chicken Thighs with Potatoes and Green Beans",
+    "title": "Oven-Roasted Garlic Rosemary Chicken Thighs with Potatoes and Green Beans",
     "ingredients": [
       "Chicken thighs (skinless)",
       "Waxy potatoes (diced)",
@@ -371871,21 +371884,9 @@
       "Garlic",
       "Salt",
       "Black pepper",
-      {
-        "name": "Fresh finely chopped rosemary",
-        "amount": "1",
-        "unit": "tsp"
-      },
-      {
-        "name": "Fresh thyme",
-        "amount": "1",
-        "unit": "tsp"
-      },
-      {
-        "name": "Organic lemon zest",
-        "amount": "0.5",
-        "unit": "tsp"
-      }
+      "Fresh finely chopped rosemary",
+      "Fresh thyme",
+      "Organic lemon zest"
     ],
     "instructions": [
       "Preheat the oven to 200 °C fan and line a baking tray with parchment paper.",
@@ -372436,21 +372437,9 @@
       "Ras el hanout",
       "Fresh cilantro",
       "Salt",
-      {
-        "name": "Ground turmeric",
-        "amount": "0.5",
-        "unit": "tsp"
-      },
-      {
-        "name": "Ground cinnamon",
-        "amount": "0.25",
-        "unit": "tsp"
-      },
-      {
-        "name": "Fresh chopped mint",
-        "amount": "1",
-        "unit": "tbsp"
-      }
+      "Ground turmeric",
+      "Ground cinnamon",
+      "Fresh chopped mint"
     ],
     "instructions": [
       "Preheat the oven to 195 °C fan and brush a baking dish with a little olive oil.",
@@ -372719,26 +372708,10 @@
       "Apple cider vinegar",
       "Cinnamon",
       "Salt and pepper",
-      {
-        "name": "Crushed juniper berries",
-        "amount": "4",
-        "unit": "pcs"
-      },
-      {
-        "name": "Bay leaf",
-        "amount": "1",
-        "unit": "pc"
-      },
-      {
-        "name": "Dried marjoram",
-        "amount": "1",
-        "unit": "tsp"
-      },
-      {
-        "name": "Ground cloves",
-        "amount": "0.25",
-        "unit": "tsp"
-      }
+      "Crushed juniper berries",
+      "Bay leaf",
+      "Dried marjoram",
+      "Ground cloves"
     ],
     "instructions": [
       "Preheat the oven to 195°C. Toss the shredded red cabbage, apple wedges, red onion, halved chestnuts, orange juice, apple cider vinegar, a pinch of cinnamon, salt, and pepper in a baking dish.",
@@ -373013,21 +372986,9 @@
       "Cumin",
       "Fresh parsley",
       "Salt and pepper",
-      {
-        "name": "Sumac",
-        "amount": "1",
-        "unit": "tsp"
-      },
-      {
-        "name": "Ground coriander",
-        "amount": "0.5",
-        "unit": "tsp"
-      },
-      {
-        "name": "Fresh finely chopped mint",
-        "amount": "1",
-        "unit": "tbsp"
-      }
+      "Sumac",
+      "Ground coriander",
+      "Fresh finely chopped mint"
     ],
     "instructions": [
       "Preheat the oven to 200°C. Toss the diced eggplant and sliced red bell pepper on a baking sheet with olive oil, cumin, salt, and pepper, and roast for 18 minutes.",
@@ -373339,31 +373300,11 @@
       "Lime juice",
       "Sesame seeds",
       "Salt and pepper",
-      {
-        "name": "Fresh chopped cilantro",
-        "amount": "1",
-        "unit": "tbsp"
-      },
-      {
-        "name": "Organic lime zest",
-        "amount": "0.5",
-        "unit": "tsp"
-      },
-      {
-        "name": "Chili flakes",
-        "amount": "0.25",
-        "unit": "tsp"
-      },
-      {
-        "name": "Finely chopped lemongrass",
-        "amount": "1",
-        "unit": "tsp"
-      },
-      {
-        "name": "Chinese five-spice powder",
-        "amount": "0.25",
-        "unit": "tsp"
-      }
+      "Fresh chopped cilantro",
+      "Organic lime zest",
+      "Chili flakes",
+      "Finely chopped lemongrass",
+      "Chinese five-spice powder"
     ],
     "instructions": [
       "Preheat the oven to 200°C. Whisk the coconut aminos, grated ginger, sesame oil, and lime juice together in a bowl.",
@@ -373477,21 +373418,9 @@
       "Dried oregano",
       "Fresh cilantro",
       "Salt and pepper",
-      {
-        "name": "Ground coriander",
-        "amount": "0.5",
-        "unit": "tsp"
-      },
-      {
-        "name": "Organic lime zest",
-        "amount": "0.5",
-        "unit": "tsp"
-      },
-      {
-        "name": "Garlic powder",
-        "amount": "0.5",
-        "unit": "tsp"
-      }
+      "Ground coriander",
+      "Organic lime zest",
+      "Garlic powder"
     ],
     "instructions": [
       "Preheat the oven to 200°C. Combine the smoked paprika, cumin, dried oregano, salt, and pepper in a small bowl.",
@@ -374730,21 +374659,9 @@
       "Cumin",
       "Water",
       "Salt",
-      {
-        "name": "Sumac",
-        "amount": "1",
-        "unit": "tsp"
-      },
-      {
-        "name": "Ground coriander",
-        "amount": "0.5",
-        "unit": "tsp"
-      },
-      {
-        "name": "Fresh finely chopped mint",
-        "amount": "1",
-        "unit": "tbsp"
-      }
+      "Sumac",
+      "Ground coriander",
+      "Fresh finely chopped mint"
     ],
     "instructions": [
       "Cut the precooked chicken breast and cucumber into small cubes; finely chop the parsley.",
@@ -375944,21 +375861,9 @@
       "Lemon juice",
       "Cold water",
       "Black pepper",
-      {
-        "name": "Fresh finely chopped dill",
-        "amount": "1",
-        "unit": "tbsp"
-      },
-      {
-        "name": "Organic lemon zest",
-        "amount": "0.5",
-        "unit": "tsp"
-      },
-      {
-        "name": "Ground fennel seeds",
-        "amount": "0.25",
-        "unit": "tsp"
-      }
+      "Fresh finely chopped dill",
+      "Organic lemon zest",
+      "Ground fennel seeds"
     ],
     "instructions": [
       "Flake a portion of the smoked trout, thinly slice the radishes, and coarsely chop a few walnuts; roughly dice the cucumber.",
@@ -377182,21 +377087,9 @@
       "Lemon juice",
       "Cold vegetable broth",
       "Black pepper",
-      {
-        "name": "Dried oregano",
-        "amount": "0.5",
-        "unit": "tsp"
-      },
-      {
-        "name": "Fresh chopped mint",
-        "amount": "1",
-        "unit": "tbsp"
-      },
-      {
-        "name": "Organic lemon zest",
-        "amount": "0.5",
-        "unit": "tsp"
-      }
+      "Dried oregano",
+      "Fresh chopped mint",
+      "Organic lemon zest"
     ],
     "instructions": [
       "Roughly crumble the feta cheese, reserving a small piece for garnish, and cut the cucumber into chunks.",
@@ -377240,26 +377133,10 @@
       "Cold water",
       "Sea salt",
       "Black pepper",
-      {
-        "name": "Dried oregano",
-        "amount": "0.5",
-        "unit": "tsp"
-      },
-      {
-        "name": "Fresh thyme",
-        "amount": "1",
-        "unit": "tsp"
-      },
-      {
-        "name": "Organic lemon zest",
-        "amount": "0.5",
-        "unit": "tsp"
-      },
-      {
-        "name": "Mild chili flakes",
-        "amount": "0.25",
-        "unit": "tsp"
-      }
+      "Dried oregano",
+      "Fresh thyme",
+      "Organic lemon zest",
+      "Mild chili flakes"
     ],
     "instructions": [
       "Halve the cherry tomatoes and set aside for fresh garnish; pluck the basil leaves.",
@@ -379329,26 +379206,10 @@
       "Cold water",
       "Salt",
       "Black pepper",
-      {
-        "name": "Fresh chervil",
-        "amount": 2,
-        "unit": "g"
-      },
-      {
-        "name": "Untreated lemon zest",
-        "amount": 1,
-        "unit": "tsp"
-      },
-      {
-        "name": "Pink peppercorns",
-        "amount": 0.5,
-        "unit": "tsp"
-      },
-      {
-        "name": "Fresh tarragon",
-        "amount": 2,
-        "unit": "g"
-      }
+      "Fresh chervil",
+      "Untreated lemon zest",
+      "Pink peppercorns",
+      "Fresh tarragon"
     ],
     "instructions": [
       "Coarsely dice the cucumber, scoop out the avocado flesh, and set aside a few strips of smoked salmon and dill sprigs for garnish.",
@@ -381824,21 +381685,9 @@
       "Fresh lemon juice",
       "Rapeseed oil",
       "Cold water",
-      {
-        "name": "Fresh chives",
-        "amount": 5,
-        "unit": "g"
-      },
-      {
-        "name": "White pepper",
-        "amount": 0.5,
-        "unit": "tsp"
-      },
-      {
-        "name": "Ground nutmeg",
-        "amount": 0.25,
-        "unit": "tsp"
-      }
+      "Fresh chives",
+      "White pepper",
+      "Ground nutmeg"
     ],
     "instructions": [
       "Place the cucumber, half of the chilled potatoes, lactose-free plain yogurt, lactose-free cream, cold water, lemon juice, rapeseed oil, and two-thirds of the dill into the high-speed blender.",
@@ -381961,21 +381810,9 @@
       "Cold water",
       "Spring onion greens (sliced)",
       "Fresh coriander",
-      {
-        "name": "Finely chopped lemongrass",
-        "amount": 1,
-        "unit": "tsp"
-      },
-      {
-        "name": "Ground turmeric",
-        "amount": 0.5,
-        "unit": "tsp"
-      },
-      {
-        "name": "Fresh Thai basil",
-        "amount": 3,
-        "unit": "g"
-      }
+      "Finely chopped lemongrass",
+      "Ground turmeric",
+      "Fresh Thai basil"
     ],
     "instructions": [
       "Place the peanut butter, half of the carrots, peeled fresh ginger, tamari, lime juice, and cold water into the high-speed blender.",
@@ -382078,21 +381915,9 @@
       "Tamari (gluten-free soy sauce)",
       "Cold water",
       "Spring onion greens (sliced)",
-      {
-        "name": "Finely chopped kaffir lime leaves",
-        "amount": 2,
-        "unit": "g"
-      },
-      {
-        "name": "Ground coriander seeds",
-        "amount": 0.5,
-        "unit": "tsp"
-      },
-      {
-        "name": "Chili flakes",
-        "amount": 0.25,
-        "unit": "tsp"
-      }
+      "Finely chopped kaffir lime leaves",
+      "Ground coriander seeds",
+      "Chili flakes"
     ],
     "instructions": [
       "Place the peanut butter, half of the carrots, peeled ginger, lime juice, tamari, and cold water into the blender.",
@@ -382353,21 +382178,9 @@
       "Unsweetened almond drink",
       "Matcha powder",
       "Fresh lime juice",
-      {
-        "name": "Fresh lemon balm",
-        "amount": 3,
-        "unit": "g"
-      },
-      {
-        "name": "Ceylon cinnamon",
-        "amount": 0.5,
-        "unit": "tsp"
-      },
-      {
-        "name": "Ground vanilla",
-        "amount": 0.25,
-        "unit": "tsp"
-      }
+      "Fresh lemon balm",
+      "Ceylon cinnamon",
+      "Ground vanilla"
     ],
     "instructions": [
       "Put the baby spinach, two-thirds of the peeled kiwi, gluten-free rolled oats, unflavored pea protein, two-thirds of the hemp seeds, almond drink, matcha powder, and lime juice into the high-speed blender.",
@@ -382470,21 +382283,9 @@
       "Fresh lime juice",
       "Tamari (gluten-free soy sauce)",
       "Cold water",
-      {
-        "name": "Ground cumin",
-        "amount": 0.5,
-        "unit": "tsp"
-      },
-      {
-        "name": "Fresh parsley",
-        "amount": 4,
-        "unit": "g"
-      },
-      {
-        "name": "Sweet paprika",
-        "amount": 0.5,
-        "unit": "tsp"
-      }
+      "Ground cumin",
+      "Fresh parsley",
+      "Sweet paprika"
     ],
     "instructions": [
       "Place the peanut butter, two-thirds of the coriander, peeled ginger, lime juice, tamari, and cold water into the blender.",
@@ -382505,21 +382306,9 @@
       "Unsweetened almond drink",
       "Fresh mint",
       "Fresh lime juice",
-      {
-        "name": "Fresh basil",
-        "amount": 3,
-        "unit": "g"
-      },
-      {
-        "name": "Ground cardamom",
-        "amount": 0.25,
-        "unit": "tsp"
-      },
-      {
-        "name": "Ground ginger",
-        "amount": 0.25,
-        "unit": "tsp"
-      }
+      "Fresh basil",
+      "Ground cardamom",
+      "Ground ginger"
     ],
     "instructions": [
       "Add the baby spinach, cucumber, two-thirds of the peeled kiwi, gluten-free rolled oats, white almond butter, two-thirds of the hemp seeds, almond drink, fresh mint, and lime juice to the high-speed blender.",
@@ -382735,21 +382524,9 @@
       "Cold water",
       "Ground cumin",
       "Freshly ground black pepper",
-      {
-        "name": "Fresh oregano",
-        "amount": 2,
-        "unit": "g"
-      },
-      {
-        "name": "Untreated lemon zest",
-        "amount": 1,
-        "unit": "tsp"
-      },
-      {
-        "name": "Fresh thyme",
-        "amount": 2,
-        "unit": "g"
-      }
+      "Fresh oregano",
+      "Untreated lemon zest",
+      "Fresh thyme"
     ],
     "instructions": [
       "Place the young raw diced zucchini, two-thirds of the feta, extra virgin olive oil, lemon juice, basil, ground cumin, and cold water into the blender.",
@@ -386067,21 +385844,9 @@
       "Fresh mint",
       "Water",
       "Salt and pepper",
-      {
-        "name": "Fresh rosemary",
-        "amount": 2,
-        "unit": "g"
-      },
-      {
-        "name": "Fresh tarragon",
-        "amount": 2,
-        "unit": "g"
-      },
-      {
-        "name": "Herbes de Provence",
-        "amount": 0.5,
-        "unit": "tsp"
-      }
+      "Fresh rosemary",
+      "Fresh tarragon",
+      "Herbes de Provence"
     ],
     "instructions": [
       "Wash and roughly dice the zucchini, halve the cherry tomatoes, and slice the pre-cooked chicken breast.",
@@ -386388,21 +386153,9 @@
       "Cumin",
       "Salt and pepper",
       "Rapeseed oil (frying oil absorption)",
-      {
-        "name": "Ground coriander seeds",
-        "amount": 0.5,
-        "unit": "tsp"
-      },
-      {
-        "name": "Fresh cilantro",
-        "amount": 4,
-        "unit": "g"
-      },
-      {
-        "name": "Sumac",
-        "amount": 0.5,
-        "unit": "tsp"
-      }
+      "Ground coriander seeds",
+      "Fresh cilantro",
+      "Sumac"
     ],
     "instructions": [
       "Preheat the deep fryer with rapeseed oil to 175 °C.",
@@ -386416,7 +386169,7 @@
     "title": "Golden Halloumi Sticks from the Deep Fryer with Sesame Crust and Mint",
     "ingredients": [
       "Halloumi",
-      "Rice flour",
+      "Coconut flour",
       "Egg white",
       "Sesame seeds",
       "Fresh mint",
@@ -386424,7 +386177,7 @@
     ],
     "instructions": [
       "Preheat the deep fryer with rapeseed oil to 180 °C.",
-      "Cut the halloumi into 4 slender sticks, dip in egg white, and coat in a mixture of rice flour and sesame seeds.",
+      "Cut the halloumi into 4 slender sticks, dip in egg white, and coat in a mixture of coconut flour and sesame seeds.",
       "Deep-fry the halloumi sticks in the deep fryer for 2 minutes until crisp and golden brown.",
       "Remove the halloumi sticks from the deep fryer, drain briefly, and serve sprinkled with finely chopped fresh mint."
     ]
@@ -386898,18 +386651,9 @@
       "White sesame seeds",
       "Salt",
       "Rapeseed oil (frying oil absorption)",
-      {
-        "name": "ground ginger",
-        "amount": "0.25 tsp"
-      },
-      {
-        "name": "turmeric",
-        "amount": "0.25 tsp"
-      },
-      {
-        "name": "ground coriander seed",
-        "amount": "0.25 tsp"
-      }
+      "ground ginger",
+      "turmeric",
+      "ground coriander seed"
     ],
     "instructions": [
       "Preheat the deep fryer with rapeseed oil to 180 °C.",
@@ -387048,22 +386792,10 @@
       "Salt",
       "Water",
       "Rapeseed oil (frying oil absorption)",
-      {
-        "name": "ground fennel seeds",
-        "amount": "0.25 tsp"
-      },
-      {
-        "name": "dried fenugreek leaves",
-        "amount": "0.25 tsp"
-      },
-      {
-        "name": "ground cardamom",
-        "amount": "1 pinch"
-      },
-      {
-        "name": "mild chili powder",
-        "amount": "1 pinch"
-      }
+      "ground fennel seeds",
+      "dried fenugreek leaves",
+      "ground cardamom",
+      "mild chili powder"
     ],
     "instructions": [
       "Preheat the deep fryer with rapeseed oil to 175 °C.",
@@ -387264,18 +386996,9 @@
       "Salt",
       "Ice-cold water",
       "Rapeseed oil (frying oil absorption)",
-      {
-        "name": "ground ginger",
-        "amount": "0.25 tsp"
-      },
-      {
-        "name": "fresh cilantro leaves",
-        "amount": "1 tsp"
-      },
-      {
-        "name": "lime zest",
-        "amount": "0.5 tsp"
-      }
+      "ground ginger",
+      "fresh cilantro leaves",
+      "lime zest"
     ],
     "instructions": [
       "Preheat the deep fryer with rapeseed oil to 180 °C.",
@@ -387492,18 +387215,9 @@
       "White sesame seeds",
       "Fresh mint",
       "Rapeseed oil (frying oil absorption)",
-      {
-        "name": "sumac",
-        "amount": "0.25 tsp"
-      },
-      {
-        "name": "dried oregano",
-        "amount": "0.25 tsp"
-      },
-      {
-        "name": "lemon zest",
-        "amount": "0.5 tsp"
-      }
+      "sumac",
+      "dried oregano",
+      "lemon zest"
     ],
     "instructions": [
       "Preheat the deep fryer with rapeseed oil to 180 °C.",
@@ -387660,18 +387374,9 @@
       "Salt",
       "Ice-cold water",
       "Rapeseed oil (frying oil absorption)",
-      {
-        "name": "ground ginger",
-        "amount": "0.25 tsp"
-      },
-      {
-        "name": "fresh cilantro leaves",
-        "amount": "1 tsp"
-      },
-      {
-        "name": "mild chili flakes",
-        "amount": "1 pinch"
-      }
+      "ground ginger",
+      "fresh cilantro leaves",
+      "mild chili flakes"
     ],
     "instructions": [
       "Preheat the deep fryer with rapeseed oil to 180 °C.",
@@ -387745,22 +387450,10 @@
       "Fresh rosemary (finely chopped)",
       "Sea salt",
       "Rapeseed oil (frying oil absorption)",
-      {
-        "name": "dried thyme",
-        "amount": "0.25 tsp"
-      },
-      {
-        "name": "dried marjoram",
-        "amount": "0.25 tsp"
-      },
-      {
-        "name": "dried sage",
-        "amount": "1 pinch"
-      },
-      {
-        "name": "freshly grated nutmeg",
-        "amount": "1 pinch"
-      }
+      "dried thyme",
+      "dried marjoram",
+      "dried sage",
+      "freshly grated nutmeg"
     ],
     "instructions": [
       "Preheat the deep fryer with rapeseed oil to 170 °C.",
@@ -387948,22 +387641,10 @@
       "Rapeseed oil (frying oil absorbed)",
       "Cinnamon",
       "Baking powder",
-      {
-        "name": "vanilla bean seeds",
-        "amount": "1 pinch"
-      },
-      {
-        "name": "ground cardamom",
-        "amount": "1 pinch"
-      },
-      {
-        "name": "lemon zest",
-        "amount": "0.5 tsp"
-      },
-      {
-        "name": "ground mace",
-        "amount": "1 pinch"
-      }
+      "vanilla bean seeds",
+      "ground cardamom",
+      "lemon zest",
+      "ground mace"
     ],
     "instructions": [
       "Preheat the deep fryer with rapeseed oil to 175°C. Whisk the spelt flour, baking powder, cinnamon, buttermilk, and egg white in a bowl into a smooth batter.",
@@ -388136,22 +387817,10 @@
       "Rapeseed oil (frying oil absorbed)",
       "Ground cardamom",
       "Cinnamon",
-      {
-        "name": "orange zest",
-        "amount": "0.5 tsp"
-      },
-      {
-        "name": "ground anise",
-        "amount": "1 pinch"
-      },
-      {
-        "name": "vanilla bean seeds",
-        "amount": "1 pinch"
-      },
-      {
-        "name": "ground cloves",
-        "amount": "1 pinch"
-      }
+      "orange zest",
+      "ground anise",
+      "vanilla bean seeds",
+      "ground cloves"
     ],
     "instructions": [
       "Preheat the deep fryer with rapeseed oil to 175°C. Combine the finely chopped dates, chopped walnuts, cardamom, and cinnamon in a bowl.",
@@ -388400,18 +388069,9 @@
       "Rapeseed oil (frying oil absorbed)",
       "Cinnamon",
       "Salt",
-      {
-        "name": "vanilla bean seeds",
-        "amount": "1 pinch"
-      },
-      {
-        "name": "orange zest",
-        "amount": "0.5 tsp"
-      },
-      {
-        "name": "ground cardamom",
-        "amount": "1 pinch"
-      }
+      "vanilla bean seeds",
+      "orange zest",
+      "ground cardamom"
     ],
     "instructions": [
       "Stir the softened butter with hot water in a bowl, add a pinch of salt, and stir in the spelt flour briskly until a smooth, pipeable dough forms.",
@@ -388796,18 +388456,9 @@
       "Rapeseed oil (frying oil absorbed)",
       "Ground cardamom",
       "Baking powder",
-      {
-        "name": "orange zest",
-        "amount": "0.5 tsp"
-      },
-      {
-        "name": "vanilla bean seeds",
-        "amount": "1 pinch"
-      },
-      {
-        "name": "ground cinnamon",
-        "amount": "0.25 tsp"
-      }
+      "orange zest",
+      "vanilla bean seeds",
+      "ground cinnamon"
     ],
     "instructions": [
       "Preheat the deep fryer with rapeseed oil to 170°C. Stir the skyr, honey, and ground cardamom in a bowl until smooth.",
@@ -389606,22 +389257,10 @@
       "Egg white",
       "Rapeseed oil (frying absorption)",
       "Salt and pepper",
-      {
-        "name": "ground caraway",
-        "amount": "0.25 tsp"
-      },
-      {
-        "name": "dried marjoram",
-        "amount": "0.25 tsp"
-      },
-      {
-        "name": "freshly grated nutmeg",
-        "amount": "1 pinch"
-      },
-      {
-        "name": "finely chopped parsley",
-        "amount": "1 tsp"
-      }
+      "ground caraway",
+      "dried marjoram",
+      "freshly grated nutmeg",
+      "finely chopped parsley"
     ],
     "instructions": [
       "Combine the thoroughly squeezed grated potato with snipped chives, cornstarch, egg white, salt, and pepper into a compact rosti mixture.",
@@ -389818,18 +389457,9 @@
       "Fresh thyme",
       "Rapeseed oil (frying absorption)",
       "Sea salt",
-      {
-        "name": "dried savory",
-        "amount": "0.25 tsp"
-      },
-      {
-        "name": "dried sage",
-        "amount": "1 pinch"
-      },
-      {
-        "name": "lemon zest",
-        "amount": "0.5 tsp"
-      }
+      "dried savory",
+      "dried sage",
+      "lemon zest"
     ],
     "instructions": [
       "Pat the thin parsnip rings thoroughly dry and toss lightly in rice flour.",
@@ -390068,18 +389698,9 @@
       "Lemon zest",
       "Honey",
       "Rapeseed oil (frying oil absorption)",
-      {
-        "name": "vanilla bean seeds",
-        "amount": "1 pinch"
-      },
-      {
-        "name": "ground cardamom",
-        "amount": "1 pinch"
-      },
-      {
-        "name": "ground cinnamon",
-        "amount": "0.25 tsp"
-      }
+      "vanilla bean seeds",
+      "ground cardamom",
+      "ground cinnamon"
     ],
     "instructions": [
       "Heat the rapeseed oil in the deep fryer to 170°C. Whisk the skyr, spelt flour, egg, honey, and lemon zest in a bowl into a smooth, thick batter.",
@@ -390115,18 +389736,9 @@
       "Chili flakes",
       "Salt",
       "Rapeseed oil (frying oil absorption)",
-      {
-        "name": "ground cumin",
-        "amount": "0.25 tsp"
-      },
-      {
-        "name": "dried oregano",
-        "amount": "0.25 tsp"
-      },
-      {
-        "name": "fresh cilantro leaves",
-        "amount": "1 tsp"
-      }
+      "ground cumin",
+      "dried oregano",
+      "fresh cilantro leaves"
     ],
     "instructions": [
       "Heat the rapeseed oil in the deep fryer to 175°C. Pat the plantain slices dry.",
@@ -390991,18 +390603,9 @@
       "Spring onion",
       "Salt and pepper",
       "Rapeseed oil (frying oil absorption)",
-      {
-        "name": "fresh cilantro leaves",
-        "amount": "1 tsp"
-      },
-      {
-        "name": "lime zest",
-        "amount": "0.5 tsp"
-      },
-      {
-        "name": "mild chili flakes",
-        "amount": "1 pinch"
-      }
+      "fresh cilantro leaves",
+      "lime zest",
+      "mild chili flakes"
     ],
     "instructions": [
       "Preheat the deep fryer with rapeseed oil to 180 °C.",
@@ -391514,22 +391117,10 @@
       "Sesame seeds",
       "Salt and pepper",
       "Rapeseed oil (frying oil absorption)",
-      {
-        "name": "five-spice powder",
-        "amount": "0.25 tsp"
-      },
-      {
-        "name": "fresh cilantro leaves",
-        "amount": "1 tsp"
-      },
-      {
-        "name": "lime zest",
-        "amount": "0.5 tsp"
-      },
-      {
-        "name": "mild chili flakes",
-        "amount": "1 pinch"
-      }
+      "five-spice powder",
+      "fresh cilantro leaves",
+      "lime zest",
+      "mild chili flakes"
     ],
     "instructions": [
       "Preheat the deep fryer with rapeseed oil to 180 °C.",
@@ -391599,18 +391190,9 @@
       "Fresh ginger",
       "Salt and pepper",
       "Rapeseed oil (frying oil absorption)",
-      {
-        "name": "fresh cilantro leaves",
-        "amount": "1 tsp"
-      },
-      {
-        "name": "lime zest",
-        "amount": "0.5 tsp"
-      },
-      {
-        "name": "turmeric",
-        "amount": "0.25 tsp"
-      }
+      "fresh cilantro leaves",
+      "lime zest",
+      "turmeric"
     ],
     "instructions": [
       "Preheat the deep fryer with rapeseed oil to 180 °C.",
@@ -392753,18 +392335,9 @@
       "Fresh mint (chopped)",
       "Lime juice",
       "Black pepper",
-      {
-        "name": "sumac",
-        "amount": "0.25 tsp"
-      },
-      {
-        "name": "dried oregano",
-        "amount": "0.25 tsp"
-      },
-      {
-        "name": "lime zest",
-        "amount": "0.5 tsp"
-      }
+      "sumac",
+      "dried oregano",
+      "lime zest"
     ],
     "instructions": [
       "Preheat the deep fryer with the frying oil to 180 °C.",
@@ -393960,18 +393533,9 @@
       "Lime juice",
       "Salt and pepper",
       "Rapeseed oil (frying oil absorption)",
-      {
-        "name": "dried oregano",
-        "amount": "0.25 tsp"
-      },
-      {
-        "name": "sweet paprika",
-        "amount": "0.25 tsp"
-      },
-      {
-        "name": "lime zest",
-        "amount": "0.5 tsp"
-      }
+      "dried oregano",
+      "sweet paprika",
+      "lime zest"
     ],
     "instructions": [
       "Preheat the deep fryer with rapeseed oil to 180 °C.",
@@ -395367,22 +394931,10 @@
       "Lime juice",
       "Canola oil (frying oil absorption)",
       "Salt and pepper",
-      {
-        "name": "sumac",
-        "amount": "0.25 tsp"
-      },
-      {
-        "name": "dried oregano",
-        "amount": "0.25 tsp"
-      },
-      {
-        "name": "lemon zest",
-        "amount": "0.5 tsp"
-      },
-      {
-        "name": "mild chili flakes",
-        "amount": "1 pinch"
-      }
+      "sumac",
+      "dried oregano",
+      "lemon zest",
+      "mild chili flakes"
     ],
     "instructions": [
       "Preheat the deep fryer to 180°C. Mix the crumbled light feta with half the white sesame seeds, a third of the chopped mint, and black pepper.",
@@ -396060,22 +395612,10 @@
       "Sesame seeds",
       "Spring onions (sliced)",
       "Salt and pepper",
-      {
-        "name": "dried tarragon",
-        "amount": "0.5 tsp"
-      },
-      {
-        "name": "dried savory",
-        "amount": "0.5 tsp"
-      },
-      {
-        "name": "dried marjoram",
-        "amount": "0.5 tsp"
-      },
-      {
-        "name": "ground cardamom",
-        "amount": "0.25 tsp"
-      }
+      "dried tarragon",
+      "dried savory",
+      "dried marjoram",
+      "ground cardamom"
     ],
     "instructions": [
       "Preheat the deep fryer with rapeseed oil to 180 °C. Whisk the rice flour, cornstarch, cold water, and a pinch of salt into a light tempura batter.",
@@ -397301,22 +396841,10 @@
       "Plain yogurt",
       "Lemon juice",
       "Salt and pepper",
-      {
-        "name": "ground fennel seeds",
-        "amount": "0.5 tsp"
-      },
-      {
-        "name": "dried lemongrass",
-        "amount": "0.5 tsp"
-      },
-      {
-        "name": "ground kaffir lime leaf",
-        "amount": "0.25 tsp"
-      },
-      {
-        "name": "dried chervil",
-        "amount": "0.5 tsp"
-      }
+      "ground fennel seeds",
+      "dried lemongrass",
+      "ground kaffir lime leaf",
+      "dried chervil"
     ],
     "instructions": [
       "Preheat the deep fryer to 175°C. Knead lean ground beef with pre-cooked bulgur, chopped walnuts, tomato paste, cumin, salt, and pepper, and shape into four flat patties.",
@@ -397772,22 +397300,10 @@
       "Balsamic vinegar",
       "Olive oil",
       "Salt and pepper",
-      {
-        "name": "ground allspice",
-        "amount": "0.25 tsp"
-      },
-      {
-        "name": "ground mace",
-        "amount": "0.25 tsp"
-      },
-      {
-        "name": "nigella seeds",
-        "amount": "0.5 tsp"
-      },
-      {
-        "name": "dried lovage",
-        "amount": "0.5 tsp"
-      }
+      "ground allspice",
+      "ground mace",
+      "nigella seeds",
+      "dried lovage"
     ],
     "instructions": [
       "Preheat the deep fryer to 175°C. Mix pre-cooked rice with tomato paste, pre-cooked peas, finely chopped basil, salt, and pepper.",
@@ -398099,22 +397615,10 @@
       "Fresh parsley",
       "Salt and pepper",
       "Rapeseed oil (frying oil absorption)",
-      {
-        "name": "dried tarragon",
-        "amount": "0.5 tsp"
-      },
-      {
-        "name": "dried savory",
-        "amount": "0.5 tsp"
-      },
-      {
-        "name": "dried marjoram",
-        "amount": "0.5 tsp"
-      },
-      {
-        "name": "ground cardamom",
-        "amount": "0.25 tsp"
-      }
+      "dried tarragon",
+      "dried savory",
+      "dried marjoram",
+      "ground cardamom"
     ],
     "instructions": [
       "Preheat the deep fryer with rapeseed oil to 175 °C.",
@@ -398462,22 +397966,10 @@
       "Lemon juice",
       "Salt and pepper",
       "Rapeseed oil (frying oil absorption)",
-      {
-        "name": "ground fennel seeds",
-        "amount": "0.5 tsp"
-      },
-      {
-        "name": "dried lemongrass",
-        "amount": "0.5 tsp"
-      },
-      {
-        "name": "ground kaffir lime leaf",
-        "amount": "0.25 tsp"
-      },
-      {
-        "name": "dried chervil",
-        "amount": "0.5 tsp"
-      }
+      "ground fennel seeds",
+      "dried lemongrass",
+      "ground kaffir lime leaf",
+      "dried chervil"
     ],
     "instructions": [
       "Preheat the deep fryer with rapeseed oil to 180 °C.",
@@ -399238,30 +398730,12 @@
       "Lemon juice",
       "Salt and pepper",
       "Rapeseed oil (frying oil absorption)",
-      {
-        "name": "ground allspice",
-        "amount": "0.25 tsp"
-      },
-      {
-        "name": "ground mace",
-        "amount": "0.25 tsp"
-      },
-      {
-        "name": "nigella seeds",
-        "amount": "0.5 tsp"
-      },
-      {
-        "name": "dried lovage",
-        "amount": "0.5 tsp"
-      },
-      {
-        "name": "dried tarragon",
-        "amount": "0.5 tsp"
-      },
-      {
-        "name": "dried savory",
-        "amount": "0.5 tsp"
-      }
+      "ground allspice",
+      "ground mace",
+      "nigella seeds",
+      "dried lovage",
+      "dried tarragon",
+      "dried savory"
     ],
     "instructions": [
       "Preheat the deep fryer with rapeseed oil to 175 °C.",
@@ -399693,22 +399167,10 @@
       "Arugula",
       "Salt and pepper",
       "Rapeseed oil (frying oil absorption)",
-      {
-        "name": "dried marjoram",
-        "amount": "0.5 tsp"
-      },
-      {
-        "name": "ground cardamom",
-        "amount": "0.25 tsp"
-      },
-      {
-        "name": "ground fennel seeds",
-        "amount": "0.5 tsp"
-      },
-      {
-        "name": "dried lemongrass",
-        "amount": "0.5 tsp"
-      }
+      "dried marjoram",
+      "ground cardamom",
+      "ground fennel seeds",
+      "dried lemongrass"
     ],
     "instructions": [
       "Preheat the deep fryer with rapeseed oil to 180 °C.",
@@ -399819,22 +399281,10 @@
       "Fresh dill",
       "Lemon juice",
       "Rapeseed oil (frying oil absorption)",
-      {
-        "name": "ground kaffir lime leaf",
-        "amount": "0.25 tsp"
-      },
-      {
-        "name": "dried chervil",
-        "amount": "0.5 tsp"
-      },
-      {
-        "name": "ground allspice",
-        "amount": "0.25 tsp"
-      },
-      {
-        "name": "ground mace",
-        "amount": "0.25 tsp"
-      }
+      "ground kaffir lime leaf",
+      "dried chervil",
+      "ground allspice",
+      "ground mace"
     ],
     "instructions": [
       "Preheat the deep fryer with rapeseed oil to 175 °C.",
@@ -400328,22 +399778,10 @@
       "Olive oil",
       "Lemon juice",
       "Rapeseed oil (frying oil absorption)",
-      {
-        "name": "nigella seeds",
-        "amount": "0.5 tsp"
-      },
-      {
-        "name": "dried lovage",
-        "amount": "0.5 tsp"
-      },
-      {
-        "name": "dried tarragon",
-        "amount": "0.5 tsp"
-      },
-      {
-        "name": "dried savory",
-        "amount": "0.5 tsp"
-      }
+      "nigella seeds",
+      "dried lovage",
+      "dried tarragon",
+      "dried savory"
     ],
     "instructions": [
       "Preheat the deep fryer with rapeseed oil to 175 °C.",
@@ -401120,22 +400558,10 @@
       "Fresh mint",
       "Lemon juice",
       "Salt and pepper",
-      {
-        "name": "dried tarragon",
-        "amount": "0.5 tsp"
-      },
-      {
-        "name": "dried savory",
-        "amount": "0.5 tsp"
-      },
-      {
-        "name": "dried marjoram",
-        "amount": "0.5 tsp"
-      },
-      {
-        "name": "ground cardamom",
-        "amount": "0.25 tsp"
-      }
+      "dried tarragon",
+      "dried savory",
+      "dried marjoram",
+      "ground cardamom"
     ],
     "instructions": [
       "Preheat the deep fryer with frying oil to 175°C. Cut the paneer into large cubes, season with salt and pepper, and coat all over with garam masala, turmeric, and chickpea flour.",
@@ -401234,22 +400660,10 @@
       "Fresh cilantro",
       "Chili flakes",
       "Salt and pepper",
-      {
-        "name": "ground fennel seeds",
-        "amount": "0.5 tsp"
-      },
-      {
-        "name": "dried lemongrass",
-        "amount": "0.5 tsp"
-      },
-      {
-        "name": "dried chervil",
-        "amount": "0.5 tsp"
-      },
-      {
-        "name": "ground allspice",
-        "amount": "0.25 tsp"
-      }
+      "ground fennel seeds",
+      "dried lemongrass",
+      "dried chervil",
+      "ground allspice"
     ],
     "instructions": [
       "Preheat the deep fryer with frying oil to 175°C. Pat the sweet potato fries dry, deep-fry for 6 minutes until golden brown, and season with salt.",
@@ -402233,22 +401647,10 @@
       "Lemon juice",
       "Canola oil (deep-frying absorption)",
       "Salt and pepper",
-      {
-        "name": "ground mace",
-        "amount": "0.25 tsp"
-      },
-      {
-        "name": "dried lovage",
-        "amount": "0.5 tsp"
-      },
-      {
-        "name": "dried tarragon",
-        "amount": "0.5 tsp"
-      },
-      {
-        "name": "dried savory",
-        "amount": "0.5 tsp"
-      }
+      "ground mace",
+      "dried lovage",
+      "dried tarragon",
+      "dried savory"
     ],
     "instructions": [
       "Mash the drained chickpeas coarsely with a fork and mix with chickpea flour, parsley, cumin, salt, and pepper to shape 5 firm falafel balls.",
@@ -403649,22 +403051,10 @@
       "Fresh coriander",
       "Salt",
       "Rapeseed oil (frying oil absorption)",
-      {
-        "name": "dried marjoram",
-        "amount": "0.5 tsp"
-      },
-      {
-        "name": "ground cardamom",
-        "amount": "0.25 tsp"
-      },
-      {
-        "name": "ground fennel seeds",
-        "amount": "0.5 tsp"
-      },
-      {
-        "name": "dried lemongrass",
-        "amount": "0.5 tsp"
-      }
+      "dried marjoram",
+      "ground cardamom",
+      "ground fennel seeds",
+      "dried lemongrass"
     ],
     "instructions": [
       "Preheat the deep fryer with rapeseed oil to 180 °C.",
@@ -404011,22 +403401,10 @@
       "Fresh chives",
       "Salt",
       "Rapeseed oil (frying oil absorption)",
-      {
-        "name": "dried chervil",
-        "amount": "0.5 tsp"
-      },
-      {
-        "name": "ground allspice",
-        "amount": "0.25 tsp"
-      },
-      {
-        "name": "ground mace",
-        "amount": "0.25 tsp"
-      },
-      {
-        "name": "dried lovage",
-        "amount": "0.5 tsp"
-      }
+      "dried chervil",
+      "ground allspice",
+      "ground mace",
+      "dried lovage"
     ],
     "instructions": [
       "Preheat the deep fryer with rapeseed oil to 175 °C.",
@@ -405301,22 +404679,10 @@
       "Lime juice",
       "Salt and pepper",
       "Avocado oil (frying oil absorption)",
-      {
-        "name": "dried tarragon",
-        "amount": "0.5 tsp"
-      },
-      {
-        "name": "dried savory",
-        "amount": "0.5 tsp"
-      },
-      {
-        "name": "dried marjoram",
-        "amount": "0.5 tsp"
-      },
-      {
-        "name": "ground cardamom",
-        "amount": "0.25 tsp"
-      }
+      "dried tarragon",
+      "dried savory",
+      "dried marjoram",
+      "ground cardamom"
     ],
     "instructions": [
       "Preheat the deep fryer with avocado oil to 175 °C.",
@@ -407076,22 +406442,10 @@
       "Apple cider vinegar",
       "Fresh thyme leaves",
       "Salt and pepper",
-      {
-        "name": "dried lemongrass",
-        "amount": "0.5 tsp"
-      },
-      {
-        "name": "dried chervil",
-        "amount": "0.5 tsp"
-      },
-      {
-        "name": "ground allspice",
-        "amount": "0.25 tsp"
-      },
-      {
-        "name": "ground mace",
-        "amount": "0.25 tsp"
-      }
+      "dried lemongrass",
+      "dried chervil",
+      "ground allspice",
+      "ground mace"
     ],
     "instructions": [
       "Mix the almond flour, finely chopped walnuts, aged hard cheese, fresh thyme, salt, and pepper on a shallow plate.",
@@ -407659,22 +407013,10 @@
       "Lime juice",
       "Fresh cilantro (chopped)",
       "Salt and pepper",
-      {
-        "name": "dried lovage",
-        "amount": "0.5 tsp"
-      },
-      {
-        "name": "dried tarragon",
-        "amount": "0.5 tsp"
-      },
-      {
-        "name": "dried savory",
-        "amount": "0.5 tsp"
-      },
-      {
-        "name": "dried marjoram",
-        "amount": "0.5 tsp"
-      }
+      "dried lovage",
+      "dried tarragon",
+      "dried savory",
+      "dried marjoram"
     ],
     "instructions": [
       "Knead the pressed crumbled tofu with finely chopped pak choi, one egg, almond flour, two-thirds of the spring onion greens, salt, and pepper into a shapeable mixture.",
@@ -410217,31 +409559,11 @@
       "Lime juice",
       "Avocado oil (frying oil absorption)",
       "Salt and pepper",
-      {
-        "name": "Fresh cilantro (chopped)",
-        "amount": 1,
-        "unit": "tbsp"
-      },
-      {
-        "name": "Chili flakes",
-        "amount": 0.5,
-        "unit": "tsp"
-      },
-      {
-        "name": "Fresh mint (chopped)",
-        "amount": 1,
-        "unit": "tbsp"
-      },
-      {
-        "name": "Lemongrass (finely chopped)",
-        "amount": 1,
-        "unit": "tsp"
-      },
-      {
-        "name": "Turmeric (ground)",
-        "amount": 0.5,
-        "unit": "tsp"
-      }
+      "Fresh cilantro (chopped)",
+      "Chili flakes",
+      "Fresh mint (chopped)",
+      "Lemongrass (finely chopped)",
+      "Turmeric (ground)"
     ],
     "instructions": [
       "Marinate the tuna cubes with coconut aminos and grated ginger for 5 minutes. Meanwhile toss the cucumber, diced avocado, and spring onion with lime juice, salt, and pepper.",
@@ -410983,16 +410305,8 @@
       "Lemon juice",
       "Olive oil (frying oil absorption)",
       "Salt and pepper",
-      {
-        "name": "Fresh thyme (chopped)",
-        "amount": 1,
-        "unit": "tsp"
-      },
-      {
-        "name": "Garlic powder",
-        "amount": 0.5,
-        "unit": "tsp"
-      }
+      "Fresh thyme (chopped)",
+      "Garlic powder"
     ],
     "instructions": [
       "Toss the halved cherry tomatoes, cucumber slices, and pitted olives with lemon juice, salt, and pepper into a Mediterranean salad.",
@@ -413218,16 +412532,8 @@
       "Fresh lime juice",
       "Avocado oil (frying oil absorption)",
       "Sea salt",
-      {
-        "name": "Smoked paprika",
-        "amount": 0.5,
-        "unit": "tsp"
-      },
-      {
-        "name": "Black pepper (freshly ground)",
-        "amount": 0.5,
-        "unit": "tsp"
-      }
+      "Smoked paprika",
+      "Black pepper (freshly ground)"
     ],
     "instructions": [
       "Preheat the deep fryer with avocado oil to 175 °C.",
