@@ -6621,7 +6621,6 @@
     ],
     "allergens": [
       "gluten",
-      "milch",
       "schalenfruechte"
     ],
     "appliances": [
@@ -34194,7 +34193,8 @@
       "milch",
       "ei",
       "fisch",
-      "sesam"
+      "sesam",
+      "senf"
     ],
     "appliances": [
       "stove"
@@ -129610,7 +129610,8 @@
     ],
     "allergens": [
       "milch",
-      "ei"
+      "ei",
+      "senf"
     ],
     "appliances": [
       "stove"
@@ -131444,7 +131445,8 @@
     "allergens": [
       "milch",
       "ei",
-      "fisch"
+      "fisch",
+      "senf"
     ],
     "appliances": [
       "oven",
@@ -198732,7 +198734,8 @@
       "ei",
       "fisch",
       "weichtiere",
-      "soja"
+      "soja",
+      "senf"
     ],
     "appliances": [
       "oven",
@@ -199173,7 +199176,7 @@
         "amount": "60g"
       },
       {
-        "name": "Fleischbrühe",
+        "name": "Gemüsebrühe",
         "amount": "350ml"
       },
       {
@@ -199194,7 +199197,7 @@
       }
     ],
     "instructions": [
-      "350 ml Fleischbrühe mit 6 ml Fischsauce aufkochen.",
+      "350 ml Gemüsebrühe mit 6 ml Fischsauce aufkochen.",
       "55 g Reisnudeln mit kochendem Wasser übergießen, 6 Minuten ziehen lassen, abgießen und in eine Schale geben.",
       "120 g Garnelen und 60 g Chinakohl in Streifen in der Brühe 3 Minuten garen.",
       "Die Brühe mit Garnelen und Kohl über die Nudeln gießen.",
@@ -203042,7 +203045,7 @@
         "amount": "50g"
       },
       {
-        "name": "Fleischbrühe",
+        "name": "Gemüsebrühe",
         "amount": "300ml"
       },
       {
@@ -203064,7 +203067,7 @@
     ],
     "instructions": [
       "50 g Jasminreis in kochendem Wasser 12 Minuten garen und abgießen.",
-      "300 ml Fleischbrühe mit 6 ml Fischsauce aufkochen, 80 g Bambussprossen in Streifen und 80 g Tomate in Spalten zugeben und 5 Minuten köcheln.",
+      "300 ml Gemüsebrühe mit 6 ml Fischsauce aufkochen, 80 g Bambussprossen in Streifen und 80 g Tomate in Spalten zugeben und 5 Minuten köcheln.",
       "140 g Seelachs in Stücke schneiden, in die Suppe geben und 5 Minuten leise garen.",
       "Mit 6 ml Limettensaft abschmecken und mit 8 g Koriander und 10 g Frühlingszwiebel in Ringen bestreuen.",
       "Mit dem Reis servieren."
@@ -213768,7 +213771,8 @@
     ],
     "allergens": [
       "milch",
-      "ei"
+      "ei",
+      "senf"
     ],
     "appliances": [
       "stove"
@@ -252085,7 +252089,8 @@
     ],
     "allergens": [
       "ei",
-      "fisch"
+      "fisch",
+      "senf"
     ],
     "appliances": [
       "stove"
@@ -274217,7 +274222,8 @@
       "gluten",
       "ei",
       "soja",
-      "sulfite"
+      "sulfite",
+      "senf"
     ],
     "appliances": [
       "stove",
@@ -287515,7 +287521,8 @@
       "milch",
       "ei",
       "soja",
-      "sulfite"
+      "sulfite",
+      "senf"
     ],
     "appliances": [
       "stove"
@@ -287602,7 +287609,8 @@
       "milch",
       "ei",
       "sellerie",
-      "sulfite"
+      "sulfite",
+      "senf"
     ],
     "appliances": [
       "stove"
@@ -288403,7 +288411,8 @@
     ],
     "allergens": [
       "milch",
-      "ei"
+      "ei",
+      "senf"
     ],
     "appliances": [
       "stove"
@@ -289644,7 +289653,8 @@
     "allergens": [
       "milch",
       "ei",
-      "sellerie"
+      "sellerie",
+      "senf"
     ],
     "appliances": [
       "oven",
@@ -289895,7 +289905,8 @@
       "ei",
       "fisch",
       "schalenfruechte",
-      "sulfite"
+      "sulfite",
+      "senf"
     ],
     "appliances": [
       "stove"
@@ -290273,7 +290284,8 @@
     ],
     "allergens": [
       "milch",
-      "ei"
+      "ei",
+      "senf"
     ],
     "appliances": [
       "stove"
@@ -360281,7 +360293,8 @@
     "allergens": [
       "ei",
       "fisch",
-      "sulfite"
+      "sulfite",
+      "senf"
     ],
     "appliances": []
   },
@@ -369413,7 +369426,7 @@
     "carbs": 29,
     "fiber": 7,
     "fat": 7,
-    "servingSizeGrams": 50,
+    "servingSizeGrams": 60,
     "prepTimeMinutes": 10,
     "suitableMealTypes": [
       "snack"
@@ -375322,7 +375335,8 @@
     "allergens": [
       "ei",
       "sesam",
-      "soja"
+      "soja",
+      "senf"
     ],
     "appliances": [
       "stove"
@@ -441894,7 +441908,8 @@
       "milch",
       "ei",
       "fisch",
-      "sulfite"
+      "sulfite",
+      "senf"
     ],
     "appliances": []
   },
@@ -448080,7 +448095,8 @@
       "ei",
       "krebstiere",
       "sesam",
-      "sulfite"
+      "sulfite",
+      "senf"
     ],
     "appliances": [
       "stove"
@@ -459645,7 +459661,8 @@
     ],
     "allergens": [
       "ei",
-      "fisch"
+      "fisch",
+      "senf"
     ],
     "appliances": [
       "stove"
@@ -489302,7 +489319,8 @@
     ],
     "allergens": [
       "ei",
-      "fisch"
+      "fisch",
+      "senf"
     ],
     "appliances": []
   },
@@ -493412,7 +493430,8 @@
       "milch",
       "ei",
       "fisch",
-      "sulfite"
+      "sulfite",
+      "senf"
     ],
     "appliances": []
   },
@@ -519616,7 +519635,8 @@
     "allergens": [
       "ei",
       "fisch",
-      "sulfite"
+      "sulfite",
+      "senf"
     ],
     "appliances": [
       "stove"
@@ -529479,7 +529499,8 @@
     "allergens": [
       "milch",
       "ei",
-      "fisch"
+      "fisch",
+      "senf"
     ],
     "appliances": []
   },
@@ -532746,7 +532767,8 @@
     "allergens": [
       "ei",
       "krebstiere",
-      "sulfite"
+      "sulfite",
+      "senf"
     ],
     "appliances": []
   },
@@ -532808,7 +532830,8 @@
     ],
     "allergens": [
       "ei",
-      "fisch"
+      "fisch",
+      "senf"
     ],
     "appliances": [
       "stove"
@@ -590367,7 +590390,8 @@
       "gluten",
       "milch",
       "ei",
-      "sulfite"
+      "sulfite",
+      "senf"
     ],
     "appliances": []
   },
@@ -590519,7 +590543,8 @@
     ],
     "allergens": [
       "ei",
-      "fisch"
+      "fisch",
+      "senf"
     ],
     "appliances": []
   },
@@ -590661,7 +590686,8 @@
     "allergens": [
       "ei",
       "fisch",
-      "sulfite"
+      "sulfite",
+      "senf"
     ],
     "appliances": []
   },
@@ -590811,7 +590837,8 @@
     ],
     "allergens": [
       "ei",
-      "sulfite"
+      "sulfite",
+      "senf"
     ],
     "appliances": []
   },
@@ -590885,7 +590912,8 @@
     "allergens": [
       "ei",
       "krebstiere",
-      "sulfite"
+      "sulfite",
+      "senf"
     ],
     "appliances": []
   },
@@ -590959,7 +590987,8 @@
     "allergens": [
       "ei",
       "fisch",
-      "sulfite"
+      "sulfite",
+      "senf"
     ],
     "appliances": []
   },
@@ -592035,7 +592064,8 @@
     "allergens": [
       "milch",
       "ei",
-      "fisch"
+      "fisch",
+      "senf"
     ],
     "appliances": []
   },
@@ -592172,7 +592202,8 @@
     "allergens": [
       "ei",
       "krebstiere",
-      "sulfite"
+      "sulfite",
+      "senf"
     ],
     "appliances": []
   },
@@ -721575,7 +721606,8 @@
     "allergens": [
       "gluten",
       "milch",
-      "schalenfruechte"
+      "schalenfruechte",
+      "ei"
     ],
     "appliances": [
       "airfryer"
@@ -745617,7 +745649,8 @@
       "pescetarisch"
     ],
     "allergens": [
-      "weichtiere"
+      "weichtiere",
+      "sulfite"
     ],
     "appliances": [
       "airfryer"
@@ -745829,7 +745862,8 @@
     ],
     "allergens": [
       "fisch",
-      "schalenfruechte"
+      "schalenfruechte",
+      "sulfite"
     ],
     "appliances": [
       "airfryer"
@@ -746047,7 +746081,8 @@
       "pescetarisch"
     ],
     "allergens": [
-      "krebstiere"
+      "krebstiere",
+      "sulfite"
     ],
     "appliances": [
       "airfryer"
@@ -746326,7 +746361,8 @@
       "low-gi"
     ],
     "allergens": [
-      "schalenfruechte"
+      "schalenfruechte",
+      "sulfite"
     ],
     "appliances": [
       "airfryer"
@@ -746471,7 +746507,8 @@
       "low-gi"
     ],
     "allergens": [
-      "schalenfruechte"
+      "schalenfruechte",
+      "sulfite"
     ],
     "appliances": [
       "airfryer"
@@ -746798,7 +746835,9 @@
       "high-protein",
       "paleo"
     ],
-    "allergens": [],
+    "allergens": [
+      "sulfite"
+    ],
     "appliances": [
       "airfryer"
     ]
@@ -748862,7 +748901,8 @@
     ],
     "allergens": [
       "fisch",
-      "schalenfruechte"
+      "schalenfruechte",
+      "sulfite"
     ],
     "appliances": [
       "airfryer"
@@ -749147,7 +749187,8 @@
     ],
     "allergens": [
       "krebstiere",
-      "schalenfruechte"
+      "schalenfruechte",
+      "sulfite"
     ],
     "appliances": [
       "airfryer"
@@ -749286,7 +749327,9 @@
       "high-protein",
       "paleo"
     ],
-    "allergens": [],
+    "allergens": [
+      "sulfite"
+    ],
     "appliances": [
       "airfryer"
     ]
@@ -751276,7 +751319,8 @@
     ],
     "allergens": [
       "ei",
-      "schalenfruechte"
+      "schalenfruechte",
+      "sulfite"
     ],
     "appliances": [
       "airfryer"
@@ -751623,7 +751667,8 @@
       "pescetarisch"
     ],
     "allergens": [
-      "fisch"
+      "fisch",
+      "sulfite"
     ],
     "appliances": [
       "airfryer"
@@ -752791,7 +752836,8 @@
     ],
     "allergens": [
       "soja",
-      "senf"
+      "senf",
+      "sulfite"
     ],
     "appliances": [
       "airfryer"
@@ -753357,7 +753403,8 @@
       "low-gi"
     ],
     "allergens": [
-      "lupinen"
+      "lupinen",
+      "sulfite"
     ],
     "appliances": [
       "airfryer"
@@ -754699,7 +754746,9 @@
       "ballaststoffreich",
       "mediterran"
     ],
-    "allergens": [],
+    "allergens": [
+      "sulfite"
+    ],
     "appliances": [
       "airfryer"
     ]
@@ -755735,7 +755784,8 @@
     "allergens": [
       "gluten",
       "milch",
-      "fisch"
+      "fisch",
+      "sulfite"
     ],
     "appliances": [
       "toaster"
@@ -767304,7 +767354,8 @@
       "milch",
       "ei",
       "schalenfruechte",
-      "sellerie"
+      "sellerie",
+      "senf"
     ],
     "appliances": [
       "toaster"
@@ -791416,7 +791467,7 @@
       "low-gi"
     ],
     "allergens": [
-      "gluten"
+      "soja"
     ],
     "appliances": [
       "stove"
@@ -810256,7 +810307,6 @@
       "pescetarisch"
     ],
     "allergens": [
-      "gluten",
       "fisch",
       "soja",
       "sesam"
@@ -811087,7 +811137,6 @@
       "ballaststoffreich"
     ],
     "allergens": [
-      "gluten",
       "soja",
       "erdnuss",
       "lupinen"
@@ -823897,7 +823946,8 @@
     "allergens": [
       "gluten",
       "milch",
-      "schalenfruechte"
+      "schalenfruechte",
+      "ei"
     ],
     "appliances": [
       "toaster"
@@ -832987,7 +833037,8 @@
     "allergens": [
       "gluten",
       "ei",
-      "fisch"
+      "fisch",
+      "senf"
     ],
     "appliances": [
       "toaster"
@@ -833066,7 +833117,8 @@
       "gluten",
       "ei",
       "krebstiere",
-      "sulfite"
+      "sulfite",
+      "senf"
     ],
     "appliances": [
       "toaster"
@@ -833140,7 +833192,8 @@
       "gluten",
       "ei",
       "krebstiere",
-      "sulfite"
+      "sulfite",
+      "senf"
     ],
     "appliances": [
       "toaster"
@@ -834180,7 +834233,8 @@
     "allergens": [
       "gluten",
       "milch",
-      "ei"
+      "ei",
+      "senf"
     ],
     "appliances": [
       "toaster"
@@ -834984,7 +835038,8 @@
       "gluten",
       "milch",
       "schalenfruechte",
-      "senf"
+      "senf",
+      "sulfite"
     ],
     "appliances": [
       "toaster"
@@ -839703,7 +839758,8 @@
       "low-fodmap"
     ],
     "allergens": [
-      "milch"
+      "milch",
+      "schalenfruechte"
     ],
     "appliances": [
       "toaster"
@@ -839861,7 +839917,8 @@
       "low-fodmap"
     ],
     "allergens": [
-      "milch"
+      "milch",
+      "schalenfruechte"
     ],
     "appliances": [
       "toaster"
@@ -840472,7 +840529,8 @@
     ],
     "allergens": [
       "milch",
-      "sulfite"
+      "sulfite",
+      "schalenfruechte"
     ],
     "appliances": [
       "toaster"
@@ -840775,7 +840833,9 @@
       "low-carb",
       "low-fodmap"
     ],
-    "allergens": [],
+    "allergens": [
+      "schalenfruechte"
+    ],
     "appliances": [
       "toaster"
     ]
@@ -840921,7 +840981,8 @@
       "low-fodmap"
     ],
     "allergens": [
-      "milch"
+      "milch",
+      "schalenfruechte"
     ],
     "appliances": [
       "toaster"
@@ -841395,7 +841456,8 @@
     "allergens": [
       "ei",
       "senf",
-      "sulfite"
+      "sulfite",
+      "schalenfruechte"
     ],
     "appliances": [
       "toaster"
@@ -841622,7 +841684,8 @@
       "low-fodmap"
     ],
     "allergens": [
-      "sesam"
+      "sesam",
+      "schalenfruechte"
     ],
     "appliances": [
       "toaster"
@@ -841925,7 +841988,9 @@
       "low-carb",
       "low-fodmap"
     ],
-    "allergens": [],
+    "allergens": [
+      "schalenfruechte"
+    ],
     "appliances": [
       "toaster"
     ]
@@ -842376,7 +842441,8 @@
       "low-fodmap"
     ],
     "allergens": [
-      "milch"
+      "milch",
+      "schalenfruechte"
     ],
     "appliances": [
       "toaster"
@@ -849982,7 +850048,8 @@
     ],
     "allergens": [
       "ei",
-      "fisch"
+      "fisch",
+      "senf"
     ],
     "appliances": [
       "toaster"
@@ -850063,7 +850130,8 @@
     "allergens": [
       "ei",
       "fisch",
-      "sulfite"
+      "sulfite",
+      "senf"
     ],
     "appliances": [
       "toaster"
@@ -850145,7 +850213,8 @@
       "ei",
       "krebstiere",
       "schalenfruechte",
-      "sulfite"
+      "sulfite",
+      "senf"
     ],
     "appliances": [
       "toaster"
@@ -850219,7 +850288,8 @@
     ],
     "allergens": [
       "milch",
-      "ei"
+      "ei",
+      "senf"
     ],
     "appliances": [
       "toaster"
@@ -850302,7 +850372,8 @@
     ],
     "allergens": [
       "ei",
-      "schalenfruechte"
+      "schalenfruechte",
+      "senf"
     ],
     "appliances": [
       "toaster"
@@ -850377,7 +850448,8 @@
     ],
     "allergens": [
       "ei",
-      "schalenfruechte"
+      "schalenfruechte",
+      "senf"
     ],
     "appliances": [
       "toaster"
@@ -854929,7 +855001,8 @@
       "low-fodmap"
     ],
     "allergens": [
-      "sulfite"
+      "sulfite",
+      "schalenfruechte"
     ],
     "appliances": [
       "toaster"
@@ -855354,7 +855427,8 @@
       "quick-win"
     ],
     "allergens": [
-      "sesam"
+      "sesam",
+      "schalenfruechte"
     ],
     "appliances": [
       "toaster"
@@ -855635,7 +855709,8 @@
     ],
     "allergens": [
       "ei",
-      "sulfite"
+      "sulfite",
+      "schalenfruechte"
     ],
     "appliances": [
       "toaster"
@@ -856283,7 +856358,8 @@
       "low-fodmap"
     ],
     "allergens": [
-      "sulfite"
+      "sulfite",
+      "schalenfruechte"
     ],
     "appliances": [
       "toaster"
@@ -858053,7 +858129,9 @@
       "paleo",
       "quick-win"
     ],
-    "allergens": [],
+    "allergens": [
+      "schalenfruechte"
+    ],
     "appliances": [
       "toaster"
     ]
@@ -858498,7 +858576,9 @@
       "laktosefrei",
       "paleo"
     ],
-    "allergens": [],
+    "allergens": [
+      "schalenfruechte"
+    ],
     "appliances": [
       "toaster"
     ]
@@ -859692,7 +859772,9 @@
       "laktosefrei",
       "paleo"
     ],
-    "allergens": [],
+    "allergens": [
+      "schalenfruechte"
+    ],
     "appliances": [
       "toaster"
     ]
@@ -860523,7 +860605,8 @@
     ],
     "allergens": [
       "sesam",
-      "sulfite"
+      "sulfite",
+      "schalenfruechte"
     ],
     "appliances": [
       "toaster"
@@ -861587,7 +861670,9 @@
       "laktosefrei",
       "paleo"
     ],
-    "allergens": [],
+    "allergens": [
+      "schalenfruechte"
+    ],
     "appliances": [
       "toaster"
     ]
@@ -862208,7 +862293,6 @@
     ],
     "allergens": [
       "ei",
-      "schalenfruechte",
       "sesam"
     ],
     "appliances": [
@@ -863498,7 +863582,6 @@
     ],
     "allergens": [
       "ei",
-      "schalenfruechte",
       "sulfite"
     ],
     "appliances": [
@@ -877916,7 +877999,8 @@
     "allergens": [
       "gluten",
       "milch",
-      "fisch"
+      "fisch",
+      "sulfite"
     ],
     "appliances": [
       "grill"
@@ -910719,9 +910803,10 @@
       "pescetarisch"
     ],
     "allergens": [
-      "eier",
+      "ei",
       "fisch",
-      "schalenfruechte"
+      "schalenfruechte",
+      "senf"
     ],
     "appliances": [
       "grill"
@@ -911054,10 +911139,11 @@
       "pescetarisch"
     ],
     "allergens": [
-      "eier",
+      "ei",
       "fisch",
       "gluten",
-      "schalenfruechte"
+      "schalenfruechte",
+      "senf"
     ],
     "appliances": [
       "grill"
@@ -911686,9 +911772,10 @@
       "pescetarisch"
     ],
     "allergens": [
-      "eier",
+      "ei",
       "fisch",
-      "schalenfruechte"
+      "schalenfruechte",
+      "senf"
     ],
     "appliances": [
       "grill"
@@ -912331,8 +912418,9 @@
       "pescetarisch"
     ],
     "allergens": [
-      "eier",
-      "weichtiere"
+      "ei",
+      "weichtiere",
+      "senf"
     ],
     "appliances": [
       "grill"
@@ -914362,9 +914450,10 @@
       "low-gi"
     ],
     "allergens": [
-      "eier",
+      "ei",
       "gluten",
-      "milch"
+      "milch",
+      "senf"
     ],
     "appliances": [
       "grill"
@@ -918900,7 +918989,8 @@
       "gluten",
       "milch",
       "ei",
-      "schalenfruechte"
+      "schalenfruechte",
+      "senf"
     ],
     "appliances": [
       "grill"
@@ -919207,18 +919297,15 @@
       },
       {
         "name": "Zitronenabrieb",
-        "amount": "0.5",
-        "unit": "TL"
+        "amount": "0.5 TL"
       },
       {
         "name": "Schnittlauch",
-        "amount": "1",
-        "unit": "TL"
+        "amount": "1 TL"
       },
       {
         "name": "Rosa Pfefferbeeren",
-        "amount": "1",
-        "unit": "Prise"
+        "amount": "1 Prise"
       }
     ],
     "instructions": [
@@ -919319,7 +919406,8 @@
       "ei",
       "fisch",
       "schalenfruechte",
-      "sulfite"
+      "sulfite",
+      "senf"
     ],
     "appliances": [
       "grill"
@@ -919539,18 +919627,15 @@
       },
       {
         "name": "Frischer Thymian",
-        "amount": "1",
-        "unit": "TL"
+        "amount": "1 TL"
       },
       {
         "name": "Rosmarin",
-        "amount": "0.5",
-        "unit": "TL"
+        "amount": "0.5 TL"
       },
       {
         "name": "Orangenabrieb",
-        "amount": "0.5",
-        "unit": "TL"
+        "amount": "0.5 TL"
       }
     ],
     "instructions": [
@@ -924212,13 +924297,11 @@
       },
       {
         "name": "Zitronenabrieb",
-        "amount": "0.5",
-        "unit": "TL"
+        "amount": "0.5 TL"
       },
       {
         "name": "Schnittlauch",
-        "amount": "1",
-        "unit": "TL"
+        "amount": "1 TL"
       }
     ],
     "instructions": [
@@ -926304,7 +926387,8 @@
     "allergens": [
       "gluten",
       "milch",
-      "schalenfruechte"
+      "schalenfruechte",
+      "ei"
     ],
     "appliances": [
       "grill"
@@ -926561,7 +926645,8 @@
     "allergens": [
       "gluten",
       "milch",
-      "schalenfruechte"
+      "schalenfruechte",
+      "ei"
     ],
     "appliances": [
       "grill"
@@ -926880,7 +926965,8 @@
     "allergens": [
       "gluten",
       "milch",
-      "schalenfruechte"
+      "schalenfruechte",
+      "ei"
     ],
     "appliances": [
       "grill"
@@ -944045,12 +944131,12 @@
   {
     "id": "rec_12880",
     "title": "Rumpsteak vom Kontaktgrill mit Rosmarin-Butter, gegrillter Zucchini und Rucola",
-    "calories": 515,
+    "calories": 590,
     "protein": 46,
     "carbs": 5,
     "fiber": 3,
-    "fat": 34,
-    "servingSizeGrams": 451,
+    "fat": 43,
+    "servingSizeGrams": 461,
     "prepTimeMinutes": 18,
     "suitableMealTypes": [
       "lunch",
@@ -944072,7 +944158,7 @@
       },
       {
         "name": "Olivenöl (nativ extra)",
-        "amount": "10 ml"
+        "amount": "20 ml"
       },
       {
         "name": "Zucchini",
@@ -944123,12 +944209,12 @@
   {
     "id": "rec_12881",
     "title": "Entrecôte vom Kontaktgrill mit Zitronen-Thymian-Olivenöl, grünen Bohnen und Walnüssen",
-    "calories": 585,
+    "calories": 590,
     "protein": 44,
     "carbs": 7,
     "fiber": 4,
-    "fat": 42,
-    "servingSizeGrams": 401,
+    "fat": 43,
+    "servingSizeGrams": 402,
     "prepTimeMinutes": 20,
     "suitableMealTypes": [
       "lunch",
@@ -944146,7 +944232,7 @@
       },
       {
         "name": "Olivenöl (nativ extra)",
-        "amount": "20 ml"
+        "amount": "21 ml"
       },
       {
         "name": "Grüne Bohnen (geputzt)",
@@ -944201,12 +944287,12 @@
   {
     "id": "rec_12882",
     "title": "Flanksteak vom Kontaktgrill mit Limetten-Koriander-Chili-Öl, roter Paprika und Gurkensalat",
-    "calories": 475,
+    "calories": 615,
     "protein": 45,
     "carbs": 8,
     "fiber": 3,
-    "fat": 29,
-    "servingSizeGrams": 494,
+    "fat": 45,
+    "servingSizeGrams": 511,
     "prepTimeMinutes": 18,
     "suitableMealTypes": [
       "lunch",
@@ -944224,7 +944310,7 @@
       },
       {
         "name": "Olivenöl (nativ extra)",
-        "amount": "25 ml"
+        "amount": "42 ml"
       },
       {
         "name": "Rote Paprika (in breiten Streifen)",
@@ -944278,12 +944364,12 @@
   {
     "id": "rec_12883",
     "title": "Rinderfilet-Medaillons vom Kontaktgrill mit Kräuter-Ghee, Auberginenscheiben und Pinienkernen",
-    "calories": 515,
+    "calories": 590,
     "protein": 44,
     "carbs": 7,
     "fiber": 4,
-    "fat": 34,
-    "servingSizeGrams": 402,
+    "fat": 43,
+    "servingSizeGrams": 411,
     "prepTimeMinutes": 18,
     "suitableMealTypes": [
       "lunch",
@@ -944301,7 +944387,7 @@
       },
       {
         "name": "Ghee",
-        "amount": "22 g"
+        "amount": "31 g"
       },
       {
         "name": "Aubergine (in Scheiben)",
@@ -944358,12 +944444,12 @@
   {
     "id": "rec_12884",
     "title": "Rinder-Köfte vom Kontaktgrill mit Kreuzkümmel, Minze, gegrillter grüner Paprika und Feta",
-    "calories": 510,
+    "calories": 585,
     "protein": 44,
     "carbs": 6,
     "fiber": 3,
-    "fat": 34,
-    "servingSizeGrams": 407,
+    "fat": 43,
+    "servingSizeGrams": 417,
     "prepTimeMinutes": 18,
     "suitableMealTypes": [
       "lunch",
@@ -944389,7 +944475,7 @@
       },
       {
         "name": "Olivenöl (nativ extra)",
-        "amount": "15 ml"
+        "amount": "25 ml"
       },
       {
         "name": "Minze (frisch, fein gehackt)",
@@ -944436,12 +944522,12 @@
   {
     "id": "rec_12885",
     "title": "Rinder-Spieße vom Kontaktgrill mit Oregano, schwarzen Oliven, gelber Paprika und Kirschtomaten",
-    "calories": 475,
+    "calories": 590,
     "protein": 42,
     "carbs": 9,
     "fiber": 3,
-    "fat": 30,
-    "servingSizeGrams": 464,
+    "fat": 43,
+    "servingSizeGrams": 478,
     "prepTimeMinutes": 20,
     "suitableMealTypes": [
       "lunch",
@@ -944471,7 +944557,7 @@
       },
       {
         "name": "Olivenöl (nativ extra)",
-        "amount": "22 ml"
+        "amount": "36 ml"
       },
       {
         "name": "Oregano (frisch, gehackt)",
@@ -944514,12 +944600,12 @@
   {
     "id": "rec_12886",
     "title": "Rinder-Hacksteaks vom Kontaktgrill mit gereiftem Cheddar, Dijonsenf, Radieschen und Babyspinat",
-    "calories": 555,
+    "calories": 615,
     "protein": 48,
     "carbs": 5,
     "fiber": 3,
-    "fat": 38,
-    "servingSizeGrams": 416,
+    "fat": 45,
+    "servingSizeGrams": 424,
     "prepTimeMinutes": 16,
     "suitableMealTypes": [
       "lunch",
@@ -944549,7 +944635,7 @@
       },
       {
         "name": "Olivenöl (nativ extra)",
-        "amount": "12 ml"
+        "amount": "20 ml"
       },
       {
         "name": "Dijonsenf",
@@ -944594,12 +944680,12 @@
   {
     "id": "rec_12887",
     "title": "Rumpsteak vom Kontaktgrill mit Estragon-Butter, Pak Choi und gerösteten Kürbiskernen",
-    "calories": 550,
+    "calories": 615,
     "protein": 48,
     "carbs": 5,
     "fiber": 3,
-    "fat": 37,
-    "servingSizeGrams": 420,
+    "fat": 45,
+    "servingSizeGrams": 429,
     "prepTimeMinutes": 18,
     "suitableMealTypes": [
       "lunch",
@@ -944629,7 +944715,7 @@
       },
       {
         "name": "Olivenöl (nativ extra)",
-        "amount": "10 ml"
+        "amount": "19 ml"
       },
       {
         "name": "Estragon (frisch, gehackt)",
@@ -944751,12 +944837,12 @@
   {
     "id": "rec_12889",
     "title": "Flanksteak vom Kontaktgrill mit Ingwer-Sesam-Tamari-Glasur, Pak Choi und Sesamsamen",
-    "calories": 475,
+    "calories": 615,
     "protein": 46,
     "carbs": 7,
     "fiber": 3,
-    "fat": 29,
-    "servingSizeGrams": 441,
+    "fat": 45,
+    "servingSizeGrams": 458,
     "prepTimeMinutes": 18,
     "suitableMealTypes": [
       "lunch",
@@ -944782,7 +944868,7 @@
       },
       {
         "name": "Olivenöl (nativ extra)",
-        "amount": "10 ml"
+        "amount": "27 ml"
       },
       {
         "name": "Tamari (glutenfrei)",
@@ -944831,12 +944917,12 @@
   {
     "id": "rec_12890",
     "title": "Rinderfilet-Medaillons vom Kontaktgrill mit Salbei-Butter, grünen Bohnen und Macadamianüssen",
-    "calories": 580,
+    "calories": 590,
     "protein": 44,
     "carbs": 7,
     "fiber": 5,
-    "fat": 41,
-    "servingSizeGrams": 402,
+    "fat": 43,
+    "servingSizeGrams": 404,
     "prepTimeMinutes": 18,
     "suitableMealTypes": [
       "lunch",
@@ -944858,7 +944944,7 @@
       },
       {
         "name": "Olivenöl (nativ extra)",
-        "amount": "10 ml"
+        "amount": "12 ml"
       },
       {
         "name": "Grüne Bohnen (geputzt)",
@@ -944910,12 +944996,12 @@
   {
     "id": "rec_12891",
     "title": "Rinder-Köfte vom Kontaktgrill mit Sumach, Petersilie, Gurkenscheiben und Ziegenkäse",
-    "calories": 505,
+    "calories": 575,
     "protein": 44,
     "carbs": 5,
     "fiber": 2,
-    "fat": 34,
-    "servingSizeGrams": 420,
+    "fat": 42,
+    "servingSizeGrams": 429,
     "prepTimeMinutes": 18,
     "suitableMealTypes": [
       "lunch",
@@ -944941,7 +945027,7 @@
       },
       {
         "name": "Olivenöl (nativ extra)",
-        "amount": "15 ml"
+        "amount": "24 ml"
       },
       {
         "name": "Sumach",
@@ -944988,12 +945074,12 @@
   {
     "id": "rec_12892",
     "title": "Rinder-Spieße vom Kontaktgrill mit Thymian, Zucchini, roten Kirschtomaten und Kapern-Olivenöl",
-    "calories": 470,
+    "calories": 575,
     "protein": 42,
     "carbs": 7,
     "fiber": 3,
-    "fat": 30,
-    "servingSizeGrams": 469,
+    "fat": 42,
+    "servingSizeGrams": 482,
     "prepTimeMinutes": 20,
     "suitableMealTypes": [
       "lunch",
@@ -945023,7 +945109,7 @@
       },
       {
         "name": "Olivenöl (nativ extra)",
-        "amount": "22 ml"
+        "amount": "35 ml"
       },
       {
         "name": "Thymian (frisch, gezupft)",
@@ -945066,12 +945152,12 @@
   {
     "id": "rec_12893",
     "title": "Rinder-Hacksteaks vom Kontaktgrill mit Bergkäse, eingelegten Kapern, Rucola und Walnussöl",
-    "calories": 565,
+    "calories": 590,
     "protein": 48,
     "carbs": 3,
     "fiber": 2,
-    "fat": 40,
-    "servingSizeGrams": 345,
+    "fat": 43,
+    "servingSizeGrams": 348,
     "prepTimeMinutes": 16,
     "suitableMealTypes": [
       "lunch",
@@ -945101,7 +945187,7 @@
       },
       {
         "name": "Walnussöl",
-        "amount": "15 ml"
+        "amount": "18 ml"
       },
       {
         "name": "Apfelessig",
@@ -945146,12 +945232,12 @@
   {
     "id": "rec_12894",
     "title": "Rumpsteak vom Kontaktgrill mit Basilikum-Pinienkern-Öl, gelber Paprika und Mozzarella",
-    "calories": 545,
+    "calories": 685,
     "protein": 52,
     "carbs": 7,
     "fiber": 3,
-    "fat": 34,
-    "servingSizeGrams": 403,
+    "fat": 50,
+    "servingSizeGrams": 420,
     "prepTimeMinutes": 18,
     "suitableMealTypes": [
       "lunch",
@@ -945177,7 +945263,7 @@
       },
       {
         "name": "Olivenöl (nativ extra)",
-        "amount": "18 ml"
+        "amount": "35 ml"
       },
       {
         "name": "Pinienkerne",
@@ -945302,12 +945388,12 @@
   {
     "id": "rec_12896",
     "title": "Flanksteak vom Kontaktgrill mit Kurkuma-Limetten-Öl, Babyspinat und gerösteten Sonnenblumenkernen",
-    "calories": 520,
+    "calories": 615,
     "protein": 48,
     "carbs": 5,
     "fiber": 3,
-    "fat": 34,
-    "servingSizeGrams": 372,
+    "fat": 45,
+    "servingSizeGrams": 384,
     "prepTimeMinutes": 16,
     "suitableMealTypes": [
       "lunch",
@@ -945333,7 +945419,7 @@
       },
       {
         "name": "Olivenöl (nativ extra)",
-        "amount": "22 ml"
+        "amount": "34 ml"
       },
       {
         "name": "Kurkuma (gemahlen)",
@@ -945379,12 +945465,12 @@
   {
     "id": "rec_12897",
     "title": "Rinderfilet-Medaillons vom Kontaktgrill mit Pfeffer-Ghee, Radieschen, Gurke und Dill",
-    "calories": 475,
+    "calories": 560,
     "protein": 43,
     "carbs": 5,
     "fiber": 2,
-    "fat": 31,
-    "servingSizeGrams": 434,
+    "fat": 41,
+    "servingSizeGrams": 445,
     "prepTimeMinutes": 16,
     "suitableMealTypes": [
       "lunch",
@@ -945422,7 +945508,7 @@
       },
       {
         "name": "Olivenöl (nativ extra)",
-        "amount": "8 ml"
+        "amount": "19 ml"
       },
       {
         "name": "Schwarzer Pfeffer (grob geschrotet)",
@@ -945458,12 +945544,12 @@
   {
     "id": "rec_12898",
     "title": "Rinder-Spieße vom Kontaktgrill mit Koriandersaat, Aubergine, roter Paprika und Kokosöl",
-    "calories": 470,
+    "calories": 590,
     "protein": 42,
     "carbs": 9,
     "fiber": 5,
-    "fat": 29,
-    "servingSizeGrams": 448,
+    "fat": 43,
+    "servingSizeGrams": 462,
     "prepTimeMinutes": 20,
     "suitableMealTypes": [
       "lunch",
@@ -945489,7 +945575,7 @@
       },
       {
         "name": "Kokosöl (geschmolzen)",
-        "amount": "22 g"
+        "amount": "36 g"
       },
       {
         "name": "Koriandersamen (gemahlen)",
@@ -945534,12 +945620,12 @@
   {
     "id": "rec_12899",
     "title": "Rinder-Hacksteaks vom Kontaktgrill mit Halloumi-Scheiben, Oregano, Kirschtomaten und Rucola",
-    "calories": 565,
+    "calories": 670,
     "protein": 52,
     "carbs": 5,
     "fiber": 2,
-    "fat": 37,
-    "servingSizeGrams": 414,
+    "fat": 49,
+    "servingSizeGrams": 427,
     "prepTimeMinutes": 18,
     "suitableMealTypes": [
       "lunch",
@@ -945569,7 +945655,7 @@
       },
       {
         "name": "Olivenöl (nativ extra)",
-        "amount": "12 ml"
+        "amount": "25 ml"
       },
       {
         "name": "Oregano (frisch, gehackt)",
@@ -945612,12 +945698,12 @@
   {
     "id": "rec_12900",
     "title": "Kalbssteak vom Kontaktgrill mit Salbei-Zitronen-Butter, gegrillter Zucchini und Pinienkernen",
-    "calories": 505,
+    "calories": 575,
     "protein": 44,
     "carbs": 5,
     "fiber": 3,
-    "fat": 34,
-    "servingSizeGrams": 430,
+    "fat": 42,
+    "servingSizeGrams": 439,
     "prepTimeMinutes": 16,
     "suitableMealTypes": [
       "lunch",
@@ -945639,7 +945725,7 @@
       },
       {
         "name": "Olivenöl (nativ extra)",
-        "amount": "10 ml"
+        "amount": "19 ml"
       },
       {
         "name": "Zucchini (längs in Scheiben)",
@@ -945691,12 +945777,12 @@
   {
     "id": "rec_12901",
     "title": "Kalbsmedaillons vom Kontaktgrill mit Estragon-Olivenöl, grünen Bohnen und Ziegenkäse",
-    "calories": 500,
+    "calories": 630,
     "protein": 48,
     "carbs": 6,
     "fiber": 4,
-    "fat": 31,
-    "servingSizeGrams": 402,
+    "fat": 46,
+    "servingSizeGrams": 418,
     "prepTimeMinutes": 18,
     "suitableMealTypes": [
       "lunch",
@@ -945722,7 +945808,7 @@
       },
       {
         "name": "Olivenöl (nativ extra)",
-        "amount": "20 ml"
+        "amount": "36 ml"
       },
       {
         "name": "Estragon (frisch, gehackt)",
@@ -945766,12 +945852,12 @@
   {
     "id": "rec_12902",
     "title": "Kalbsschnitzel natur vom Kontaktgrill mit Kapern-Zitronen-Butter, Babyspinat und Radieschen",
-    "calories": 465,
+    "calories": 560,
     "protein": 44,
     "carbs": 4,
     "fiber": 3,
-    "fat": 30,
-    "servingSizeGrams": 434,
+    "fat": 41,
+    "servingSizeGrams": 446,
     "prepTimeMinutes": 14,
     "suitableMealTypes": [
       "lunch",
@@ -945805,7 +945891,7 @@
       },
       {
         "name": "Olivenöl (nativ extra)",
-        "amount": "10 ml"
+        "amount": "22 ml"
       },
       {
         "name": "Zitronensaft (frisch)",
@@ -945845,12 +945931,12 @@
   {
     "id": "rec_12903",
     "title": "Kalbs-Involtini vom Kontaktgrill mit Mozzarella, Basilikum, gegrillter roter Paprika und Olivenöl",
-    "calories": 500,
+    "calories": 685,
     "protein": 52,
     "carbs": 7,
     "fiber": 3,
-    "fat": 29,
-    "servingSizeGrams": 412,
+    "fat": 50,
+    "servingSizeGrams": 435,
     "prepTimeMinutes": 20,
     "suitableMealTypes": [
       "lunch",
@@ -945880,7 +945966,7 @@
       },
       {
         "name": "Olivenöl (nativ extra)",
-        "amount": "18 ml"
+        "amount": "41 ml"
       },
       {
         "name": "Rotweinessig",
@@ -945919,12 +946005,12 @@
   {
     "id": "rec_12904",
     "title": "Kalbs-Spieße vom Kontaktgrill mit Rosmarin, gelber Paprika, grünen Oliven und Walnüssen",
-    "calories": 515,
+    "calories": 615,
     "protein": 44,
     "carbs": 8,
     "fiber": 3,
-    "fat": 34,
-    "servingSizeGrams": 397,
+    "fat": 45,
+    "servingSizeGrams": 409,
     "prepTimeMinutes": 20,
     "suitableMealTypes": [
       "lunch",
@@ -945954,7 +946040,7 @@
       },
       {
         "name": "Olivenöl (nativ extra)",
-        "amount": "18 ml"
+        "amount": "30 ml"
       },
       {
         "name": "Rosmarin (frisch, fein gehackt)",
@@ -945997,12 +946083,12 @@
   {
     "id": "rec_12905",
     "title": "Kalbssteak vom Kontaktgrill mit Thymian-Ghee, gegrillter Aubergine und Macadamianüssen",
-    "calories": 545,
+    "calories": 575,
     "protein": 42,
     "carbs": 7,
     "fiber": 5,
-    "fat": 38,
-    "servingSizeGrams": 409,
+    "fat": 42,
+    "servingSizeGrams": 413,
     "prepTimeMinutes": 18,
     "suitableMealTypes": [
       "lunch",
@@ -946020,7 +946106,7 @@
       },
       {
         "name": "Ghee",
-        "amount": "22 g"
+        "amount": "26 g"
       },
       {
         "name": "Aubergine (in Scheiben)",
@@ -946073,12 +946159,12 @@
   {
     "id": "rec_12906",
     "title": "Kalbsmedaillons vom Kontaktgrill mit Dijonsenf-Kräuter-Öl, Rucola und Kirschtomaten",
-    "calories": 480,
+    "calories": 560,
     "protein": 43,
     "carbs": 5,
     "fiber": 2,
-    "fat": 32,
-    "servingSizeGrams": 431,
+    "fat": 41,
+    "servingSizeGrams": 441,
     "prepTimeMinutes": 16,
     "suitableMealTypes": [
       "lunch",
@@ -946104,7 +946190,7 @@
       },
       {
         "name": "Olivenöl (nativ extra)",
-        "amount": "28 ml"
+        "amount": "38 ml"
       },
       {
         "name": "Dijonsenf",
@@ -946153,12 +946239,12 @@
   {
     "id": "rec_12907",
     "title": "Kalbsschnitzel natur vom Kontaktgrill mit Ingwer-Limetten-Sesamöl, Pak Choi und Sesam",
-    "calories": 460,
+    "calories": 590,
     "protein": 45,
     "carbs": 6,
     "fiber": 3,
-    "fat": 28,
-    "servingSizeGrams": 444,
+    "fat": 43,
+    "servingSizeGrams": 460,
     "prepTimeMinutes": 15,
     "suitableMealTypes": [
       "lunch",
@@ -946184,7 +946270,7 @@
       },
       {
         "name": "Olivenöl (nativ extra)",
-        "amount": "10 ml"
+        "amount": "26 ml"
       },
       {
         "name": "Ingwer (frisch, fein gerieben)",
@@ -946232,12 +946318,12 @@
   {
     "id": "rec_12908",
     "title": "Kalbs-Involtini vom Kontaktgrill mit Feta, Babyspinat, Oregano und gegrillter Zucchini",
-    "calories": 495,
+    "calories": 615,
     "protein": 48,
     "carbs": 5,
     "fiber": 3,
-    "fat": 31,
-    "servingSizeGrams": 465,
+    "fat": 45,
+    "servingSizeGrams": 480,
     "prepTimeMinutes": 20,
     "suitableMealTypes": [
       "lunch",
@@ -946267,7 +946353,7 @@
       },
       {
         "name": "Olivenöl (nativ extra)",
-        "amount": "18 ml"
+        "amount": "33 ml"
       },
       {
         "name": "Oregano (frisch, gehackt)",
@@ -946309,12 +946395,12 @@
   {
     "id": "rec_12909",
     "title": "Kalbs-Spieße vom Kontaktgrill mit Salbei, Auberginenwürfeln, Kirschtomaten und Pekannüssen",
-    "calories": 520,
+    "calories": 615,
     "protein": 43,
     "carbs": 9,
     "fiber": 5,
-    "fat": 34,
-    "servingSizeGrams": 443,
+    "fat": 45,
+    "servingSizeGrams": 455,
     "prepTimeMinutes": 20,
     "suitableMealTypes": [
       "lunch",
@@ -946344,7 +946430,7 @@
       },
       {
         "name": "Olivenöl (nativ extra)",
-        "amount": "18 ml"
+        "amount": "30 ml"
       },
       {
         "name": "Salbei (frisch, fein gehackt)",
@@ -946388,12 +946474,12 @@
   {
     "id": "rec_12910",
     "title": "Kalbssteak vom Kontaktgrill mit Bergkäse-Kräuter-Kruste, grünen Bohnen und Kürbiskernen",
-    "calories": 560,
+    "calories": 740,
     "protein": 56,
     "carbs": 7,
     "fiber": 4,
-    "fat": 34,
-    "servingSizeGrams": 416,
+    "fat": 54,
+    "servingSizeGrams": 438,
     "prepTimeMinutes": 18,
     "suitableMealTypes": [
       "lunch",
@@ -946423,7 +946509,7 @@
       },
       {
         "name": "Olivenöl (nativ extra)",
-        "amount": "12 ml"
+        "amount": "34 ml"
       },
       {
         "name": "Thymian (frisch, gehackt)",
@@ -946466,12 +946552,12 @@
   {
     "id": "rec_12911",
     "title": "Kalbsmedaillons vom Kontaktgrill mit Petersilien-Walnussöl, Gurkenscheiben und Dill",
-    "calories": 490,
+    "calories": 535,
     "protein": 42,
     "carbs": 4,
     "fiber": 2,
-    "fat": 34,
-    "servingSizeGrams": 408,
+    "fat": 39,
+    "servingSizeGrams": 413,
     "prepTimeMinutes": 15,
     "suitableMealTypes": [
       "lunch",
@@ -946497,7 +946583,7 @@
       },
       {
         "name": "Olivenöl (nativ extra)",
-        "amount": "8 ml"
+        "amount": "13 ml"
       },
       {
         "name": "Petersilie (glatt, fein gehackt)",
@@ -946546,12 +946632,12 @@
   {
     "id": "rec_12912",
     "title": "Kalbsschnitzel natur vom Kontaktgrill mit Manchego-Spänen, Rucola, Zitrone und schwarzen Oliven",
-    "calories": 530,
+    "calories": 645,
     "protein": 52,
     "carbs": 4,
     "fiber": 2,
-    "fat": 34,
-    "servingSizeGrams": 379,
+    "fat": 47,
+    "servingSizeGrams": 393,
     "prepTimeMinutes": 15,
     "suitableMealTypes": [
       "lunch",
@@ -946581,7 +946667,7 @@
       },
       {
         "name": "Olivenöl (nativ extra)",
-        "amount": "15 ml"
+        "amount": "29 ml"
       },
       {
         "name": "Zitronensaft (frisch)",
@@ -946620,12 +946706,12 @@
   {
     "id": "rec_12913",
     "title": "Kalbs-Involtini vom Kontaktgrill mit Ziegenkäse, Thymian, grüner Paprika und Sonnenblumenkernen",
-    "calories": 535,
+    "calories": 670,
     "protein": 51,
     "carbs": 6,
     "fiber": 3,
-    "fat": 34,
-    "servingSizeGrams": 417,
+    "fat": 49,
+    "servingSizeGrams": 433,
     "prepTimeMinutes": 20,
     "suitableMealTypes": [
       "lunch",
@@ -946655,7 +946741,7 @@
       },
       {
         "name": "Olivenöl (nativ extra)",
-        "amount": "15 ml"
+        "amount": "31 ml"
       },
       {
         "name": "Thymian (frisch, gezupft)",
@@ -946697,12 +946783,12 @@
   {
     "id": "rec_12914",
     "title": "Kalbs-Spieße vom Kontaktgrill mit Kurkuma, Koriander, Pak Choi und Kokosöl",
-    "calories": 495,
+    "calories": 575,
     "protein": 44,
     "carbs": 5,
     "fiber": 3,
-    "fat": 33,
-    "servingSizeGrams": 428,
+    "fat": 42,
+    "servingSizeGrams": 437,
     "prepTimeMinutes": 18,
     "suitableMealTypes": [
       "lunch",
@@ -946724,7 +946810,7 @@
       },
       {
         "name": "Kokosöl (geschmolzen)",
-        "amount": "28 g"
+        "amount": "37 g"
       },
       {
         "name": "Kurkuma (gemahlen)",
@@ -946770,12 +946856,12 @@
   {
     "id": "rec_12915",
     "title": "Lammkoteletts vom Kontaktgrill mit Rosmarin-Olivenöl, gegrillter Aubergine und Feta",
-    "calories": 585,
+    "calories": 590,
     "protein": 44,
     "carbs": 7,
     "fiber": 4,
-    "fat": 42,
-    "servingSizeGrams": 411,
+    "fat": 43,
+    "servingSizeGrams": 412,
     "prepTimeMinutes": 18,
     "suitableMealTypes": [
       "lunch",
@@ -946801,7 +946887,7 @@
       },
       {
         "name": "Olivenöl (nativ extra)",
-        "amount": "15 ml"
+        "amount": "16 ml"
       },
       {
         "name": "Rosmarin (frisch, fein gehackt)",
@@ -946844,12 +946930,12 @@
   {
     "id": "rec_12916",
     "title": "Lammfilet vom Kontaktgrill mit Minze-Zitronen-Öl, Zucchini und gerösteten Pinienkernen",
-    "calories": 500,
+    "calories": 585,
     "protein": 44,
     "carbs": 6,
     "fiber": 3,
-    "fat": 33,
-    "servingSizeGrams": 417,
+    "fat": 43,
+    "servingSizeGrams": 428,
     "prepTimeMinutes": 16,
     "suitableMealTypes": [
       "lunch",
@@ -946875,7 +946961,7 @@
       },
       {
         "name": "Olivenöl (nativ extra)",
-        "amount": "18 ml"
+        "amount": "29 ml"
       },
       {
         "name": "Minze (frisch, fein gehackt)",
@@ -947000,12 +947086,12 @@
   {
     "id": "rec_12918",
     "title": "Lamm-Souvlaki vom Kontaktgrill mit Oregano, Zitrone, schwarzen Oliven und Kirschtomaten",
-    "calories": 495,
+    "calories": 555,
     "protein": 40,
     "carbs": 7,
     "fiber": 3,
-    "fat": 34,
-    "servingSizeGrams": 392,
+    "fat": 41,
+    "servingSizeGrams": 400,
     "prepTimeMinutes": 20,
     "suitableMealTypes": [
       "lunch",
@@ -947031,7 +947117,7 @@
       },
       {
         "name": "Olivenöl (nativ extra)",
-        "amount": "18 ml"
+        "amount": "26 ml"
       },
       {
         "name": "Oregano (frisch, gehackt)",
@@ -947076,12 +947162,12 @@
   {
     "id": "rec_12919",
     "title": "Lamm-Medaillons vom Kontaktgrill mit Thymian-Ghee, grünen Bohnen und Walnüssen",
-    "calories": 570,
+    "calories": 590,
     "protein": 44,
     "carbs": 7,
     "fiber": 4,
-    "fat": 40,
-    "servingSizeGrams": 385,
+    "fat": 43,
+    "servingSizeGrams": 388,
     "prepTimeMinutes": 18,
     "suitableMealTypes": [
       "lunch",
@@ -947099,7 +947185,7 @@
       },
       {
         "name": "Ghee",
-        "amount": "20 g"
+        "amount": "23 g"
       },
       {
         "name": "Grüne Bohnen (geputzt)",
@@ -947152,12 +947238,12 @@
   {
     "id": "rec_12920",
     "title": "Lammkoteletts vom Kontaktgrill mit Koriandersaat, gegrillter roter Paprika und Ziegenkäse",
-    "calories": 575,
+    "calories": 590,
     "protein": 44,
     "carbs": 7,
     "fiber": 3,
-    "fat": 41,
-    "servingSizeGrams": 392,
+    "fat": 43,
+    "servingSizeGrams": 394,
     "prepTimeMinutes": 18,
     "suitableMealTypes": [
       "lunch",
@@ -947183,7 +947269,7 @@
       },
       {
         "name": "Olivenöl (nativ extra)",
-        "amount": "12 ml"
+        "amount": "14 ml"
       },
       {
         "name": "Koriandersamen (grob zerstoßen)",
@@ -947385,12 +947471,12 @@
   {
     "id": "rec_12923",
     "title": "Lamm-Souvlaki vom Kontaktgrill mit Halloumi, Minze, Zucchini und Kapern-Zitronen-Öl",
-    "calories": 575,
+    "calories": 670,
     "protein": 51,
     "carbs": 6,
     "fiber": 3,
-    "fat": 38,
-    "servingSizeGrams": 420,
+    "fat": 49,
+    "servingSizeGrams": 432,
     "prepTimeMinutes": 20,
     "suitableMealTypes": [
       "lunch",
@@ -947420,7 +947506,7 @@
       },
       {
         "name": "Olivenöl (nativ extra)",
-        "amount": "15 ml"
+        "amount": "27 ml"
       },
       {
         "name": "Minze (frisch, gehackt)",
@@ -947463,12 +947549,12 @@
   {
     "id": "rec_12924",
     "title": "Lamm-Medaillons vom Kontaktgrill mit Fenchelsaat, Rucola, Radieschen und Pekannüssen",
-    "calories": 530,
+    "calories": 535,
     "protein": 42,
     "carbs": 4,
     "fiber": 3,
-    "fat": 38,
-    "servingSizeGrams": 391,
+    "fat": 39,
+    "servingSizeGrams": 392,
     "prepTimeMinutes": 16,
     "suitableMealTypes": [
       "lunch",
@@ -947498,7 +947584,7 @@
       },
       {
         "name": "Olivenöl (nativ extra)",
-        "amount": "16 ml"
+        "amount": "17 ml"
       },
       {
         "name": "Fenchelsamen (grob zerstoßen)",
@@ -947543,12 +947629,12 @@
   {
     "id": "rec_12925",
     "title": "Lammkoteletts vom Kontaktgrill mit Ingwer-Koriander-Öl, Pak Choi und Kürbiskernen",
-    "calories": 560,
+    "calories": 575,
     "protein": 44,
     "carbs": 5,
     "fiber": 3,
-    "fat": 40,
-    "servingSizeGrams": 403,
+    "fat": 42,
+    "servingSizeGrams": 405,
     "prepTimeMinutes": 18,
     "suitableMealTypes": [
       "lunch",
@@ -947574,7 +947660,7 @@
       },
       {
         "name": "Olivenöl (nativ extra)",
-        "amount": "15 ml"
+        "amount": "17 ml"
       },
       {
         "name": "Ingwer (frisch, fein gerieben)",
@@ -947616,12 +947702,12 @@
   {
     "id": "rec_12926",
     "title": "Lammfilet vom Kontaktgrill mit Basilikum-Olivenöl, Aubergine, Mozzarella und grünen Oliven",
-    "calories": 575,
+    "calories": 670,
     "protein": 50,
     "carbs": 7,
     "fiber": 4,
-    "fat": 38,
-    "servingSizeGrams": 438,
+    "fat": 49,
+    "servingSizeGrams": 450,
     "prepTimeMinutes": 18,
     "suitableMealTypes": [
       "lunch",
@@ -947651,7 +947737,7 @@
       },
       {
         "name": "Olivenöl (nativ extra)",
-        "amount": "15 ml"
+        "amount": "27 ml"
       },
       {
         "name": "Basilikum (frisch, fein geschnitten)",
@@ -947775,12 +947861,12 @@
   {
     "id": "rec_12928",
     "title": "Lamm-Souvlaki vom Kontaktgrill mit Thymian, roter Paprika, Gurke und Dill",
-    "calories": 470,
+    "calories": 555,
     "protein": 40,
     "carbs": 7,
     "fiber": 3,
-    "fat": 31,
-    "servingSizeGrams": 484,
+    "fat": 41,
+    "servingSizeGrams": 495,
     "prepTimeMinutes": 20,
     "suitableMealTypes": [
       "lunch",
@@ -947806,7 +947892,7 @@
       },
       {
         "name": "Olivenöl (nativ extra)",
-        "amount": "18 ml"
+        "amount": "29 ml"
       },
       {
         "name": "Thymian (frisch, gezupft)",
@@ -947851,12 +947937,12 @@
   {
     "id": "rec_12929",
     "title": "Lamm-Medaillons vom Kontaktgrill mit Estragon-Butter, grünen Bohnen, Kapern und Sonnenblumenkernen",
-    "calories": 585,
+    "calories": 590,
     "protein": 44,
     "carbs": 7,
     "fiber": 4,
-    "fat": 42,
-    "servingSizeGrams": 407,
+    "fat": 43,
+    "servingSizeGrams": 408,
     "prepTimeMinutes": 18,
     "suitableMealTypes": [
       "lunch",
@@ -947890,7 +947976,7 @@
       },
       {
         "name": "Olivenöl (nativ extra)",
-        "amount": "8 ml"
+        "amount": "9 ml"
       },
       {
         "name": "Estragon (frisch, gehackt)",
@@ -954602,18 +954688,15 @@
       },
       {
         "name": "Fenchelsamen (gemahlen)",
-        "amount": 0.5,
-        "unit": "TL"
+        "amount": "0.5 TL"
       },
       {
         "name": "Zitronenabrieb (Bio)",
-        "amount": 0.5,
-        "unit": "TL"
+        "amount": "0.5 TL"
       },
       {
         "name": "Getrockneter Estragon",
-        "amount": 0.5,
-        "unit": "TL"
+        "amount": "0.5 TL"
       }
     ],
     "instructions": [
@@ -955888,18 +955971,15 @@
       },
       {
         "name": "Sumach",
-        "amount": 0.5,
-        "unit": "TL"
+        "amount": "0.5 TL"
       },
       {
         "name": "Kreuzkümmel (gemahlen)",
-        "amount": 0.5,
-        "unit": "TL"
+        "amount": "0.5 TL"
       },
       {
         "name": "Getrocknete Minze",
-        "amount": 0.5,
-        "unit": "TL"
+        "amount": "0.5 TL"
       }
     ],
     "instructions": [
@@ -958267,18 +958347,15 @@
       },
       {
         "name": "Getrockneter Oregano",
-        "amount": 0.5,
-        "unit": "TL"
+        "amount": "0.5 TL"
       },
       {
         "name": "Zitronenabrieb (Bio)",
-        "amount": 0.5,
-        "unit": "TL"
+        "amount": "0.5 TL"
       },
       {
         "name": "Chiliflocken",
-        "amount": 1,
-        "unit": "Prise"
+        "amount": "1 Prise"
       }
     ],
     "instructions": [
@@ -965715,18 +965792,15 @@
       },
       {
         "name": "Chiliflocken",
-        "amount": 0.5,
-        "unit": "TL"
+        "amount": "0.5 TL"
       },
       {
         "name": "Limettenabrieb (Bio)",
-        "amount": 0.5,
-        "unit": "TL"
+        "amount": "0.5 TL"
       },
       {
         "name": "Fünf-Gewürze-Pulver",
-        "amount": 0.5,
-        "unit": "TL"
+        "amount": "0.5 TL"
       }
     ],
     "instructions": [
@@ -981402,18 +981476,15 @@
       },
       {
         "name": "Zitronenabrieb (Bio)",
-        "amount": 0.5,
-        "unit": "TL"
+        "amount": "0.5 TL"
       },
       {
         "name": "Kreuzkümmel (gemahlen)",
-        "amount": 0.5,
-        "unit": "TL"
+        "amount": "0.5 TL"
       },
       {
         "name": "Koriander (gemahlen)",
-        "amount": 0.5,
-        "unit": "TL"
+        "amount": "0.5 TL"
       }
     ],
     "instructions": [
@@ -991743,18 +991814,15 @@
       },
       {
         "name": "Lorbeerblatt",
-        "amount": 1,
-        "unit": "Stück"
+        "amount": "1 Stück"
       },
       {
         "name": "Getrockneter Thymian",
-        "amount": 0.5,
-        "unit": "TL"
+        "amount": "0.5 TL"
       },
       {
         "name": "Fenchelsamen",
-        "amount": 0.5,
-        "unit": "TL"
+        "amount": "0.5 TL"
       }
     ],
     "instructions": [
@@ -995995,18 +996063,15 @@
       },
       {
         "name": "Lorbeerblatt",
-        "amount": 1,
-        "unit": "Stück"
+        "amount": "1 Stück"
       },
       {
         "name": "Piment (gemahlen)",
-        "amount": 0.25,
-        "unit": "TL"
+        "amount": "0.25 TL"
       },
       {
         "name": "Getrockneter Majoran",
-        "amount": 0.5,
-        "unit": "TL"
+        "amount": "0.5 TL"
       }
     ],
     "instructions": [
@@ -996864,18 +996929,15 @@
       },
       {
         "name": "Sternanis (ganz)",
-        "amount": 1,
-        "unit": "Stück"
+        "amount": "1 Stück"
       },
       {
         "name": "Weißer Pfeffer",
-        "amount": 0.25,
-        "unit": "TL"
+        "amount": "0.25 TL"
       },
       {
         "name": "Koriandersamen (gemahlen)",
-        "amount": 0.25,
-        "unit": "TL"
+        "amount": "0.25 TL"
       }
     ],
     "instructions": [
@@ -996957,23 +997019,19 @@
       },
       {
         "name": "Kaffir-Limettenblätter (getrocknet)",
-        "amount": 2,
-        "unit": "Stück"
+        "amount": "2 Stück"
       },
       {
         "name": "Galgant (gemahlen)",
-        "amount": 0.5,
-        "unit": "TL"
+        "amount": "0.5 TL"
       },
       {
         "name": "Chiliflocken",
-        "amount": 0.25,
-        "unit": "TL"
+        "amount": "0.25 TL"
       },
       {
         "name": "Limettenabrieb (Bio)",
-        "amount": 0.5,
-        "unit": "TL"
+        "amount": "0.5 TL"
       }
     ],
     "instructions": [
@@ -999190,23 +999248,19 @@
       },
       {
         "name": "Fenchelsamen",
-        "amount": 0.5,
-        "unit": "TL"
+        "amount": "0.5 TL"
       },
       {
         "name": "Zitronenabrieb (Bio)",
-        "amount": 0.5,
-        "unit": "TL"
+        "amount": "0.5 TL"
       },
       {
         "name": "Sumach",
-        "amount": 0.5,
-        "unit": "TL"
+        "amount": "0.5 TL"
       },
       {
         "name": "Getrockneter Dill",
-        "amount": 0.5,
-        "unit": "TL"
+        "amount": "0.5 TL"
       }
     ],
     "instructions": [
@@ -1003466,18 +1003520,15 @@
       },
       {
         "name": "Limettenabrieb (Bio)",
-        "amount": 0.5,
-        "unit": "TL"
+        "amount": "0.5 TL"
       },
       {
         "name": "Sternanis (ganz)",
-        "amount": 1,
-        "unit": "Stück"
+        "amount": "1 Stück"
       },
       {
         "name": "Weißer Pfeffer",
-        "amount": 0.25,
-        "unit": "TL"
+        "amount": "0.25 TL"
       }
     ],
     "instructions": [
@@ -1011134,18 +1011185,15 @@
       },
       {
         "name": "Sumach",
-        "amount": 0.5,
-        "unit": "TL"
+        "amount": "0.5 TL"
       },
       {
         "name": "Zimt (gemahlen)",
-        "amount": 0.25,
-        "unit": "TL"
+        "amount": "0.25 TL"
       },
       {
         "name": "Piment (gemahlen)",
-        "amount": 0.25,
-        "unit": "TL"
+        "amount": "0.25 TL"
       }
     ],
     "instructions": [
@@ -1028738,23 +1028786,19 @@
       },
       {
         "name": "Geräuchertes Paprikapulver",
-        "amount": 1,
-        "unit": "TL"
+        "amount": "1 TL"
       },
       {
         "name": "Getrockneter Oregano",
-        "amount": 0.5,
-        "unit": "TL"
+        "amount": "0.5 TL"
       },
       {
         "name": "Chiliflocken",
-        "amount": 0.25,
-        "unit": "TL"
+        "amount": "0.25 TL"
       },
       {
         "name": "Lorbeerblatt",
-        "amount": 1,
-        "unit": "Stück"
+        "amount": "1 Stück"
       }
     ],
     "instructions": [
@@ -1141632,7 +1141676,8 @@
     "allergens": [
       "gluten",
       "soja",
-      "sesam"
+      "sesam",
+      "weichtiere"
     ],
     "appliances": [
       "rice_cooker"
@@ -1160781,18 +1160826,15 @@
       },
       {
         "name": "Zitronenschale (abgerieben)",
-        "amount": "1",
-        "unit": "TL"
+        "amount": "1 TL"
       },
       {
         "name": "Getrockneter Oregano",
-        "amount": "0.5",
-        "unit": "TL"
+        "amount": "0.5 TL"
       },
       {
         "name": "Schwarzer Pfeffer",
-        "amount": "0.5",
-        "unit": "TL"
+        "amount": "0.5 TL"
       }
     ],
     "instructions": [
@@ -1166717,18 +1166759,15 @@
       },
       {
         "name": "Muskatnuss (gemahlen)",
-        "amount": "1",
-        "unit": "Prise"
+        "amount": "1 Prise"
       },
       {
         "name": "Lorbeerblatt",
-        "amount": "1",
-        "unit": "Stück"
+        "amount": "1 Stück"
       },
       {
         "name": "Schwarzer Pfeffer",
-        "amount": "0.5",
-        "unit": "TL"
+        "amount": "0.5 TL"
       }
     ],
     "instructions": [
@@ -1166990,7 +1167029,7 @@
     "dietTags": [
       "glutenfrei",
       "laktosefrei",
-      "proteinreich"
+      "high-protein"
     ],
     "allergens": [
       "sulfite"
@@ -1167073,10 +1167112,10 @@
     "dietTags": [
       "glutenfrei",
       "laktosefrei",
-      "proteinreich"
+      "high-protein"
     ],
     "allergens": [
-      "erdnuesse"
+      "erdnuss"
     ],
     "appliances": [
       "rice_cooker"
@@ -1167156,7 +1167195,7 @@
     "dietTags": [
       "glutenfrei",
       "laktosefrei",
-      "proteinreich"
+      "high-protein"
     ],
     "allergens": [
       "krebstiere",
@@ -1167242,7 +1167281,7 @@
       "glutenfrei",
       "laktosefrei",
       "pescetarisch",
-      "proteinreich",
+      "high-protein",
       "mediterran"
     ],
     "allergens": [
@@ -1167322,11 +1167361,11 @@
     ],
     "dietTags": [
       "glutenfrei",
-      "proteinreich"
+      "high-protein"
     ],
     "allergens": [
       "milch",
-      "nuesse"
+      "schalenfruechte"
     ],
     "appliances": [
       "rice_cooker"
@@ -1167402,10 +1167441,10 @@
     "dietTags": [
       "glutenfrei",
       "laktosefrei",
-      "proteinreich"
+      "high-protein"
     ],
     "allergens": [
-      "erdnuesse"
+      "erdnuss"
     ],
     "appliances": [
       "rice_cooker"
@@ -1167481,10 +1167520,10 @@
     "dietTags": [
       "glutenfrei",
       "laktosefrei",
-      "proteinreich"
+      "high-protein"
     ],
     "allergens": [
-      "nuesse",
+      "schalenfruechte",
       "sulfite"
     ],
     "appliances": [
@@ -1167560,11 +1167599,11 @@
     ],
     "dietTags": [
       "glutenfrei",
-      "proteinreich"
+      "high-protein"
     ],
     "allergens": [
       "milch",
-      "nuesse"
+      "schalenfruechte"
     ],
     "appliances": [
       "rice_cooker"
@@ -1167644,7 +1167683,7 @@
     "dietTags": [
       "glutenfrei",
       "laktosefrei",
-      "proteinreich"
+      "high-protein"
     ],
     "allergens": [],
     "appliances": [
@@ -1167721,7 +1167760,7 @@
     "dietTags": [
       "glutenfrei",
       "laktosefrei",
-      "proteinreich"
+      "high-protein"
     ],
     "allergens": [],
     "appliances": [
@@ -1167798,10 +1167837,10 @@
     "dietTags": [
       "glutenfrei",
       "laktosefrei",
-      "proteinreich"
+      "high-protein"
     ],
     "allergens": [
-      "nuesse"
+      "schalenfruechte"
     ],
     "appliances": [
       "rice_cooker"
@@ -1167880,11 +1167919,11 @@
     ],
     "dietTags": [
       "glutenfrei",
-      "proteinreich"
+      "high-protein"
     ],
     "allergens": [
       "milch",
-      "nuesse"
+      "schalenfruechte"
     ],
     "appliances": [
       "rice_cooker"
@@ -1168043,11 +1168082,11 @@
     ],
     "dietTags": [
       "glutenfrei",
-      "proteinreich"
+      "high-protein"
     ],
     "allergens": [
       "milch",
-      "nuesse",
+      "schalenfruechte",
       "sulfite"
     ],
     "appliances": [
@@ -1168124,10 +1168163,10 @@
     "dietTags": [
       "glutenfrei",
       "laktosefrei",
-      "proteinreich"
+      "high-protein"
     ],
     "allergens": [
-      "nuesse"
+      "schalenfruechte"
     ],
     "appliances": [
       "rice_cooker"
@@ -1168207,7 +1168246,7 @@
     "dietTags": [
       "glutenfrei",
       "laktosefrei",
-      "proteinreich"
+      "high-protein"
     ],
     "allergens": [],
     "appliances": [
@@ -1168283,7 +1168322,7 @@
     ],
     "dietTags": [
       "laktosefrei",
-      "proteinreich"
+      "high-protein"
     ],
     "allergens": [
       "gluten",
@@ -1168364,7 +1168403,7 @@
     "dietTags": [
       "laktosefrei",
       "pescetarisch",
-      "proteinreich"
+      "high-protein"
     ],
     "allergens": [
       "fisch",
@@ -1168453,10 +1168492,10 @@
     ],
     "dietTags": [
       "laktosefrei",
-      "proteinreich"
+      "high-protein"
     ],
     "allergens": [
-      "eier",
+      "ei",
       "gluten",
       "sesam",
       "soja"
@@ -1168536,12 +1168575,12 @@
       "glutenfrei",
       "laktosefrei",
       "pescetarisch",
-      "proteinreich"
+      "high-protein"
     ],
     "allergens": [
       "fisch",
       "krebstiere",
-      "nuesse",
+      "schalenfruechte",
       "sulfite"
     ],
     "appliances": [
@@ -1168617,7 +1168656,7 @@
     ],
     "dietTags": [
       "glutenfrei",
-      "proteinreich"
+      "high-protein"
     ],
     "allergens": [
       "milch"
@@ -1168695,12 +1168734,12 @@
     ],
     "dietTags": [
       "glutenfrei",
-      "proteinreich",
+      "high-protein",
       "mediterran"
     ],
     "allergens": [
       "milch",
-      "nuesse"
+      "schalenfruechte"
     ],
     "appliances": [
       "rice_cooker"
@@ -1168775,7 +1168814,7 @@
     ],
     "dietTags": [
       "glutenfrei",
-      "proteinreich",
+      "high-protein",
       "mediterran"
     ],
     "allergens": [
@@ -1168855,11 +1168894,11 @@
     "dietTags": [
       "vegetarisch",
       "glutenfrei",
-      "proteinreich"
+      "high-protein"
     ],
     "allergens": [
       "milch",
-      "nuesse"
+      "schalenfruechte"
     ],
     "appliances": [
       "rice_cooker"
@@ -1168940,10 +1168979,10 @@
       "glutenfrei",
       "laktosefrei",
       "pescetarisch",
-      "proteinreich"
+      "high-protein"
     ],
     "allergens": [
-      "erdnuesse",
+      "erdnuss",
       "fisch"
     ],
     "appliances": [
@@ -1169009,7 +1169048,7 @@
     ],
     "allergens": [
       "milch",
-      "nuesse",
+      "schalenfruechte",
       "sulfite"
     ],
     "appliances": [
@@ -1169209,7 +1169248,7 @@
     ],
     "allergens": [
       "milch",
-      "nuesse"
+      "schalenfruechte"
     ],
     "appliances": [
       "rice_cooker"
@@ -1169274,7 +1169313,7 @@
       "laktosefrei"
     ],
     "allergens": [
-      "erdnuesse",
+      "erdnuss",
       "gluten"
     ],
     "appliances": [
@@ -1169341,7 +1169380,7 @@
       "laktosefrei"
     ],
     "allergens": [
-      "nuesse"
+      "schalenfruechte"
     ],
     "appliances": [
       "rice_cooker"
@@ -1169468,7 +1169507,7 @@
     ],
     "allergens": [
       "gluten",
-      "nuesse"
+      "schalenfruechte"
     ],
     "appliances": [
       "rice_cooker"
@@ -1169597,7 +1169636,7 @@
     ],
     "allergens": [
       "milch",
-      "nuesse"
+      "schalenfruechte"
     ],
     "appliances": [
       "rice_cooker"
@@ -1169662,7 +1169701,7 @@
     "allergens": [
       "gluten",
       "milch",
-      "nuesse"
+      "schalenfruechte"
     ],
     "appliances": [
       "rice_cooker"
@@ -1169728,7 +1169767,7 @@
       "laktosefrei"
     ],
     "allergens": [
-      "nuesse",
+      "schalenfruechte",
       "sulfite"
     ],
     "appliances": [
@@ -1169794,7 +1169833,7 @@
     ],
     "allergens": [
       "milch",
-      "nuesse"
+      "schalenfruechte"
     ],
     "appliances": [
       "rice_cooker"
@@ -1169863,7 +1169902,7 @@
     "allergens": [
       "gluten",
       "milch",
-      "nuesse",
+      "schalenfruechte",
       "sulfite"
     ],
     "appliances": [
@@ -1169995,7 +1170034,7 @@
       "laktosefrei"
     ],
     "allergens": [
-      "nuesse",
+      "schalenfruechte",
       "soja"
     ],
     "appliances": [
@@ -1170062,7 +1170101,7 @@
       "laktosefrei"
     ],
     "allergens": [
-      "nuesse"
+      "schalenfruechte"
     ],
     "appliances": [
       "rice_cooker"
@@ -1170128,7 +1170167,7 @@
       "laktosefrei"
     ],
     "allergens": [
-      "nuesse"
+      "schalenfruechte"
     ],
     "appliances": [
       "rice_cooker"
@@ -1170194,7 +1170233,7 @@
     ],
     "allergens": [
       "gluten",
-      "nuesse",
+      "schalenfruechte",
       "soja"
     ],
     "appliances": [
@@ -1170389,7 +1170428,7 @@
     ],
     "allergens": [
       "milch",
-      "nuesse"
+      "schalenfruechte"
     ],
     "appliances": [
       "rice_cooker"
@@ -1170454,7 +1170493,7 @@
     ],
     "allergens": [
       "milch",
-      "nuesse"
+      "schalenfruechte"
     ],
     "appliances": [
       "rice_cooker"
@@ -1170725,23 +1170764,19 @@
       },
       {
         "name": "Weißer Pfeffer",
-        "amount": "1",
-        "unit": "Prise"
+        "amount": "1 Prise"
       },
       {
         "name": "Yuzu-Abrieb",
-        "amount": "0.5",
-        "unit": "TL"
+        "amount": "0.5 TL"
       },
       {
         "name": "Mitsuba-Kraut",
-        "amount": "5",
-        "unit": "g"
+        "amount": "5 g"
       },
       {
         "name": "Kombu-Alge (getrocknet)",
-        "amount": "2",
-        "unit": "g"
+        "amount": "2 g"
       }
     ],
     "instructions": [
@@ -1171217,18 +1171252,15 @@
       },
       {
         "name": "Knoblauchpulver",
-        "amount": "0.5",
-        "unit": "TL"
+        "amount": "0.5 TL"
       },
       {
         "name": "Schnittlauch",
-        "amount": "1",
-        "unit": "EL"
+        "amount": "1 EL"
       },
       {
         "name": "Chiliflocken",
-        "amount": "1",
-        "unit": "Prise"
+        "amount": "1 Prise"
       }
     ],
     "instructions": [
@@ -1172329,18 +1172361,15 @@
       },
       {
         "name": "Kreuzkümmel (gemahlen)",
-        "amount": "0.5",
-        "unit": "TL"
+        "amount": "0.5 TL"
       },
       {
         "name": "Edelsüßes Paprikapulver",
-        "amount": "0.5",
-        "unit": "TL"
+        "amount": "0.5 TL"
       },
       {
         "name": "Frische Minze",
-        "amount": "1",
-        "unit": "EL"
+        "amount": "1 EL"
       }
     ],
     "instructions": [
@@ -1173212,18 +1173241,15 @@
       },
       {
         "name": "Kaffir-Limettenblätter",
-        "amount": "2",
-        "unit": "Stück"
+        "amount": "2 Stück"
       },
       {
         "name": "Weißer Pfeffer",
-        "amount": "0.5",
-        "unit": "TL"
+        "amount": "0.5 TL"
       },
       {
         "name": "Thai-Basilikum",
-        "amount": "5",
-        "unit": "g"
+        "amount": "5 g"
       }
     ],
     "instructions": [
@@ -1183297,33 +1183323,27 @@
       },
       {
         "name": "Kardamom (gemahlen)",
-        "amount": "0.5",
-        "unit": "TL"
+        "amount": "0.5 TL"
       },
       {
         "name": "Vanillemark",
-        "amount": "0.5",
-        "unit": "TL"
+        "amount": "0.5 TL"
       },
       {
         "name": "Limettenschale (abgerieben)",
-        "amount": "1",
-        "unit": "TL"
+        "amount": "1 TL"
       },
       {
         "name": "Frische Minze",
-        "amount": "1",
-        "unit": "EL"
+        "amount": "1 EL"
       },
       {
         "name": "Zimt (gemahlen)",
-        "amount": "0.5",
-        "unit": "TL"
+        "amount": "0.5 TL"
       },
       {
         "name": "Ingwer (gemahlen)",
-        "amount": "0.25",
-        "unit": "TL"
+        "amount": "0.25 TL"
       }
     ],
     "instructions": [
@@ -1189253,33 +1189273,27 @@
       },
       {
         "name": "Schnittlauch",
-        "amount": "1",
-        "unit": "EL"
+        "amount": "1 EL"
       },
       {
         "name": "Zitronenschale (abgerieben)",
-        "amount": "1",
-        "unit": "TL"
+        "amount": "1 TL"
       },
       {
         "name": "Estragon (frisch)",
-        "amount": "1",
-        "unit": "TL"
+        "amount": "1 TL"
       },
       {
         "name": "Cayennepfeffer",
-        "amount": "1",
-        "unit": "Prise"
+        "amount": "1 Prise"
       },
       {
         "name": "Kerbel (frisch)",
-        "amount": "1",
-        "unit": "EL"
+        "amount": "1 EL"
       },
       {
         "name": "Koriandersamen (gemahlen)",
-        "amount": "0.5",
-        "unit": "TL"
+        "amount": "0.5 TL"
       }
     ],
     "instructions": [
@@ -1189550,7 +1189564,8 @@
       "low-fodmap"
     ],
     "allergens": [
-      "milch"
+      "milch",
+      "schalenfruechte"
     ],
     "appliances": [
       "rice_cooker"
@@ -1189891,7 +1189906,7 @@
       "low-fodmap"
     ],
     "allergens": [
-      "erdnuesse",
+      "erdnuss",
       "soja"
     ],
     "appliances": [
@@ -1190051,7 +1190066,7 @@
     ],
     "allergens": [
       "milch",
-      "nuesse"
+      "schalenfruechte"
     ],
     "appliances": [
       "rice_cooker"
@@ -1190128,7 +1190143,8 @@
       "low-fodmap"
     ],
     "allergens": [
-      "milch"
+      "milch",
+      "schalenfruechte"
     ],
     "appliances": [
       "rice_cooker"
@@ -1190209,7 +1190225,6 @@
       "low-fodmap"
     ],
     "allergens": [
-      "eier",
       "milch"
     ],
     "appliances": [
@@ -1190718,7 +1190733,7 @@
       "low-fodmap"
     ],
     "allergens": [
-      "nuesse"
+      "schalenfruechte"
     ],
     "appliances": [
       "rice_cooker"
@@ -1191436,7 +1191451,7 @@
       "low-fodmap"
     ],
     "allergens": [
-      "nuesse"
+      "schalenfruechte"
     ],
     "appliances": [
       "rice_cooker"
@@ -1191667,7 +1191682,7 @@
       "low-fodmap"
     ],
     "allergens": [
-      "eier",
+      "ei",
       "milch",
       "sulfite"
     ],
@@ -1191678,12 +1191693,12 @@
   {
     "id": "rec_15958",
     "title": "Reiskocher-Kalbsröllchen gefüllt mit Feta und Spinat auf Kirschtomaten-Bett",
-    "calories": 585,
+    "calories": 590,
     "protein": 44,
     "carbs": 7,
     "fiber": 3,
-    "fat": 42,
-    "servingSizeGrams": 415,
+    "fat": 43,
+    "servingSizeGrams": 416,
     "prepTimeMinutes": 28,
     "suitableMealTypes": [
       "lunch",
@@ -1191713,7 +1191728,7 @@
       },
       {
         "name": "Olivenöl extra vergine",
-        "amount": "22 ml"
+        "amount": "23 ml"
       },
       {
         "name": "Kalbsbrühe (Low-FODMAP)",
@@ -1191901,7 +1191916,8 @@
       "low-fodmap"
     ],
     "allergens": [
-      "milch"
+      "milch",
+      "schalenfruechte"
     ],
     "appliances": [
       "rice_cooker"
@@ -1192059,7 +1192075,7 @@
     ],
     "allergens": [
       "milch",
-      "nuesse"
+      "schalenfruechte"
     ],
     "appliances": [
       "rice_cooker"
@@ -1192299,7 +1192315,7 @@
     ],
     "allergens": [
       "milch",
-      "nuesse"
+      "schalenfruechte"
     ],
     "appliances": [
       "rice_cooker"
@@ -1192534,7 +1192550,9 @@
       "low-carb",
       "low-fodmap"
     ],
-    "allergens": [],
+    "allergens": [
+      "schalenfruechte"
+    ],
     "appliances": [
       "rice_cooker"
     ]
@@ -1192614,7 +1192632,6 @@
       "low-fodmap"
     ],
     "allergens": [
-      "eier",
       "milch"
     ],
     "appliances": [
@@ -1192769,7 +1192786,9 @@
       "low-carb",
       "low-fodmap"
     ],
-    "allergens": [],
+    "allergens": [
+      "schalenfruechte"
+    ],
     "appliances": [
       "rice_cooker"
     ]
@@ -1193400,7 +1193419,7 @@
     ],
     "allergens": [
       "milch",
-      "nuesse"
+      "schalenfruechte"
     ],
     "appliances": [
       "rice_cooker"
@@ -1195613,18 +1195632,15 @@
       },
       {
         "name": "Zitronenschale (abgerieben)",
-        "amount": "1",
-        "unit": "TL"
+        "amount": "1 TL"
       },
       {
         "name": "Frischer Rosmarin",
-        "amount": "1",
-        "unit": "TL"
+        "amount": "1 TL"
       },
       {
         "name": "Frisches Basilikum",
-        "amount": "1",
-        "unit": "EL"
+        "amount": "1 EL"
       }
     ],
     "instructions": [
@@ -1202385,28 +1202401,23 @@
       },
       {
         "name": "Schwarzer Pfeffer",
-        "amount": "0.5",
-        "unit": "TL"
+        "amount": "0.5 TL"
       },
       {
         "name": "Frischer Dill",
-        "amount": "1",
-        "unit": "EL"
+        "amount": "1 EL"
       },
       {
         "name": "Koriandersamen (gemahlen)",
-        "amount": "0.5",
-        "unit": "TL"
+        "amount": "0.5 TL"
       },
       {
         "name": "Kümmel (ganz)",
-        "amount": "0.5",
-        "unit": "TL"
+        "amount": "0.5 TL"
       },
       {
         "name": "Orangenschale (abgerieben)",
-        "amount": "1",
-        "unit": "TL"
+        "amount": "1 TL"
       }
     ],
     "instructions": [
@@ -1205972,18 +1205983,15 @@
       },
       {
         "name": "Kurkuma (gemahlen)",
-        "amount": "0.5",
-        "unit": "TL"
+        "amount": "0.5 TL"
       },
       {
         "name": "Limettenschale (abgerieben)",
-        "amount": "1",
-        "unit": "TL"
+        "amount": "1 TL"
       },
       {
         "name": "Kaffir-Limettenblätter",
-        "amount": "2",
-        "unit": "Stück"
+        "amount": "2 Stück"
       }
     ],
     "instructions": [
@@ -1222636,33 +1222644,27 @@
       },
       {
         "name": "Koriandersamen (gemahlen)",
-        "amount": "1",
-        "unit": "TL"
+        "amount": "1 TL"
       },
       {
         "name": "Lorbeerblätter",
-        "amount": "2",
-        "unit": "Stück"
+        "amount": "2 Stück"
       },
       {
         "name": "Zimt (gemahlen)",
-        "amount": "0.25",
-        "unit": "TL"
+        "amount": "0.25 TL"
       },
       {
         "name": "Piment (gemahlen)",
-        "amount": "0.5",
-        "unit": "TL"
+        "amount": "0.5 TL"
       },
       {
         "name": "Schwarzer Pfeffer",
-        "amount": "0.5",
-        "unit": "TL"
+        "amount": "0.5 TL"
       },
       {
         "name": "Frische Petersilie",
-        "amount": "1",
-        "unit": "EL"
+        "amount": "1 EL"
       }
     ],
     "instructions": [
@@ -1223011,28 +1223013,23 @@
       },
       {
         "name": "Sieben-Gewürze-Mischung (Baharat)",
-        "amount": "1",
-        "unit": "TL"
+        "amount": "1 TL"
       },
       {
         "name": "Sumach",
-        "amount": "1",
-        "unit": "TL"
+        "amount": "1 TL"
       },
       {
         "name": "Piment (gemahlen)",
-        "amount": "0.5",
-        "unit": "TL"
+        "amount": "0.5 TL"
       },
       {
         "name": "Frische Minze",
-        "amount": "1",
-        "unit": "EL"
+        "amount": "1 EL"
       },
       {
         "name": "Schwarzer Pfeffer",
-        "amount": "0.5",
-        "unit": "TL"
+        "amount": "0.5 TL"
       }
     ],
     "instructions": [
@@ -1257827,7 +1257824,8 @@
     "allergens": [
       "gluten",
       "milch",
-      "sulfite"
+      "sulfite",
+      "ei"
     ],
     "appliances": [
       "waffle_maker"
@@ -1259868,7 +1259866,8 @@
       "milch",
       "ei",
       "fisch",
-      "sulfite"
+      "sulfite",
+      "senf"
     ],
     "appliances": [
       "waffle_maker"
@@ -1260616,7 +1260615,8 @@
     "allergens": [
       "gluten",
       "milch",
-      "weichtiere"
+      "weichtiere",
+      "ei"
     ],
     "appliances": [
       "waffle_maker"
@@ -1262898,7 +1262898,8 @@
     ],
     "allergens": [
       "gluten",
-      "milch"
+      "milch",
+      "ei"
     ],
     "appliances": [
       "waffle_maker"
@@ -1266409,7 +1266410,8 @@
       "gluten",
       "sesam",
       "soja",
-      "sulfite"
+      "sulfite",
+      "ei"
     ],
     "appliances": [
       "waffle_maker"
@@ -1267183,7 +1267185,8 @@
       "gluten",
       "milch",
       "ei",
-      "sulfite"
+      "sulfite",
+      "senf"
     ],
     "appliances": [
       "waffle_maker"
@@ -1269906,8 +1269909,7 @@
     ],
     "allergens": [
       "gluten",
-      "milch",
-      "sesam"
+      "milch"
     ],
     "appliances": [
       "waffle_maker"
@@ -1270145,8 +1270147,7 @@
     ],
     "allergens": [
       "gluten",
-      "milch",
-      "sesam"
+      "milch"
     ],
     "appliances": [
       "waffle_maker"
@@ -1270765,8 +1270766,7 @@
     "allergens": [
       "gluten",
       "milch",
-      "schalenfruechte",
-      "sesam"
+      "schalenfruechte"
     ],
     "appliances": [
       "waffle_maker"
@@ -1273657,7 +1273657,7 @@
       "gluten",
       "ei",
       "milch",
-      "erdnuesse",
+      "erdnuss",
       "soja",
       "sesam"
     ],
@@ -1273965,7 +1273965,8 @@
       "high-protein"
     ],
     "allergens": [
-      "ei"
+      "ei",
+      "senf"
     ],
     "appliances": [
       "waffle_maker"
@@ -1274660,8 +1274661,7 @@
     "allergens": [
       "ei",
       "milch",
-      "schalenfruechte",
-      "sulfite"
+      "schalenfruechte"
     ],
     "appliances": [
       "waffle_maker"
@@ -1274981,8 +1274981,7 @@
     "allergens": [
       "ei",
       "milch",
-      "senf",
-      "sulfite"
+      "senf"
     ],
     "appliances": [
       "waffle_maker"
@@ -1275216,8 +1275215,7 @@
       "milch",
       "ei",
       "sesam",
-      "senf",
-      "sulfite"
+      "senf"
     ],
     "appliances": [
       "waffle_maker"
@@ -1275380,8 +1275378,7 @@
       "gluten",
       "milch",
       "ei",
-      "senf",
-      "sulfite"
+      "senf"
     ],
     "appliances": [
       "waffle_maker"
@@ -1275956,8 +1275953,7 @@
       "ei",
       "milch",
       "fisch",
-      "senf",
-      "sulfite"
+      "senf"
     ],
     "appliances": [
       "waffle_maker"
@@ -1276604,7 +1276600,8 @@
     "allergens": [
       "ei",
       "milch",
-      "fisch"
+      "fisch",
+      "senf"
     ],
     "appliances": [
       "waffle_maker"
@@ -1276848,8 +1276845,7 @@
       "krebstiere",
       "milch",
       "ei",
-      "senf",
-      "sulfite"
+      "senf"
     ],
     "appliances": [
       "waffle_maker"
@@ -1277079,7 +1277075,7 @@
     "allergens": [
       "gluten",
       "krebstiere",
-      "erdnuesse",
+      "erdnuss",
       "milch",
       "sesam",
       "sulfite"
@@ -1277822,7 +1277818,8 @@
       "gluten",
       "milch",
       "schalenfruechte",
-      "sulfite"
+      "sulfite",
+      "ei"
     ],
     "appliances": [
       "waffle_maker"
@@ -1279545,7 +1279542,8 @@
       "gluten",
       "milch",
       "schalenfruechte",
-      "sesam"
+      "sesam",
+      "ei"
     ],
     "appliances": [
       "waffle_maker"
@@ -1281907,7 +1281905,8 @@
       "gluten",
       "milch",
       "soja",
-      "sesam"
+      "sesam",
+      "ei"
     ],
     "appliances": [
       "waffle_maker"
@@ -1282601,7 +1282600,8 @@
     "allergens": [
       "gluten",
       "milch",
-      "ei"
+      "ei",
+      "senf"
     ],
     "appliances": [
       "waffle_maker"
@@ -1283069,7 +1283069,8 @@
     "allergens": [
       "gluten",
       "milch",
-      "schalenfruechte"
+      "schalenfruechte",
+      "ei"
     ],
     "appliances": [
       "waffle_maker"
@@ -1284268,7 +1284269,8 @@
     "allergens": [
       "gluten",
       "milch",
-      "sulfite"
+      "sulfite",
+      "ei"
     ],
     "appliances": [
       "waffle_maker"
@@ -1285065,7 +1285067,8 @@
       "milch",
       "ei",
       "sesam",
-      "sulfite"
+      "sulfite",
+      "senf"
     ],
     "appliances": [
       "waffle_maker"
@@ -1285290,7 +1285293,8 @@
     ],
     "allergens": [
       "gluten",
-      "milch"
+      "milch",
+      "ei"
     ],
     "appliances": [
       "waffle_maker"
@@ -1285610,7 +1285614,8 @@
       "gluten",
       "milch",
       "ei",
-      "sulfite"
+      "sulfite",
+      "senf"
     ],
     "appliances": [
       "waffle_maker"
@@ -1287137,7 +1287142,8 @@
       "ei",
       "fisch",
       "soja",
-      "sesam"
+      "sesam",
+      "senf"
     ],
     "appliances": [
       "waffle_maker"
@@ -1312609,12 +1312615,12 @@
   {
     "id": "rec_17453",
     "title": "Blumenkohl-Tapioka-Waffeln mit Kalbshack, grünem Spargel und Schnittlauch-Avocado",
-    "calories": 595,
+    "calories": 570,
     "protein": 39,
-    "carbs": 29,
+    "carbs": 23,
     "fiber": 8,
     "fat": 35,
-    "servingSizeGrams": 495,
+    "servingSizeGrams": 488,
     "prepTimeMinutes": 20,
     "suitableMealTypes": [
       "lunch",
@@ -1312636,7 +1312642,7 @@
       },
       {
         "name": "Tapiokastärke",
-        "amount": "25 g"
+        "amount": "18 g"
       },
       {
         "name": "Ei",
@@ -1312690,12 +1312696,12 @@
   {
     "id": "rec_17454",
     "title": "Pastinaken-Kokosmehl-Waffeln mit Rinderfiletstreifen, Pfifferlingen und Thymian",
-    "calories": 665,
+    "calories": 650,
     "protein": 56,
-    "carbs": 27,
-    "fiber": 17,
+    "carbs": 23,
+    "fiber": 16,
     "fat": 35,
-    "servingSizeGrams": 480,
+    "servingSizeGrams": 455,
     "prepTimeMinutes": 18,
     "suitableMealTypes": [
       "lunch",
@@ -1312709,7 +1312715,7 @@
     "ingredients": [
       {
         "name": "Pastinake (fein geraspelt)",
-        "amount": "120 g"
+        "amount": "95 g"
       },
       {
         "name": "Kokosmehl",
@@ -1313335,12 +1313341,12 @@
   {
     "id": "rec_17462",
     "title": "Zucchini-Koriander-Waffeln mit Lammhack, Harissa-Avocado und Radieschen",
-    "calories": 610,
+    "calories": 595,
     "protein": 36,
-    "carbs": 27,
+    "carbs": 23,
     "fiber": 7,
     "fat": 39,
-    "servingSizeGrams": 460,
+    "servingSizeGrams": 455,
     "prepTimeMinutes": 20,
     "suitableMealTypes": [
       "lunch",
@@ -1313362,7 +1313368,7 @@
       },
       {
         "name": "Maniokmehl",
-        "amount": "25 g"
+        "amount": "20 g"
       },
       {
         "name": "Ei",
@@ -1315015,18 +1315021,15 @@
       },
       {
         "name": "Frische Minze",
-        "amount": 4,
-        "unit": "g"
+        "amount": "4 g"
       },
       {
         "name": "Gemahlener Koriander",
-        "amount": 2,
-        "unit": "g"
+        "amount": "2 g"
       },
       {
         "name": "Schwarzer Pfeffer",
-        "amount": 1,
-        "unit": "g"
+        "amount": "1 g"
       }
     ],
     "instructions": [
@@ -1318918,12 +1318921,12 @@
   {
     "id": "rec_17530",
     "title": "Nordische Rote-Bete-Süßkartoffel-Waffeln mit Räucherforelle und Meerrettich aus dem Waffeleisen",
-    "calories": 660,
+    "calories": 640,
     "protein": 41,
-    "carbs": 29,
-    "fiber": 9,
+    "carbs": 24,
+    "fiber": 8,
     "fat": 41,
-    "servingSizeGrams": 425,
+    "servingSizeGrams": 400,
     "prepTimeMinutes": 18,
     "suitableMealTypes": [
       "lunch",
@@ -1318941,7 +1318944,7 @@
       },
       {
         "name": "Süßkartoffel",
-        "amount": "90 g"
+        "amount": "65 g"
       },
       {
         "name": "Eier",
@@ -1319657,23 +1319660,19 @@
       },
       {
         "name": "Frischer Kerbel",
-        "amount": 3,
-        "unit": "g"
+        "amount": "3 g"
       },
       {
         "name": "Fenchelsamen",
-        "amount": 2,
-        "unit": "g"
+        "amount": "2 g"
       },
       {
         "name": "Zitronenschale",
-        "amount": 2,
-        "unit": "g"
+        "amount": "2 g"
       },
       {
         "name": "Weißer Pfeffer",
-        "amount": 1,
-        "unit": "g"
+        "amount": "1 g"
       }
     ],
     "instructions": [
@@ -1323251,18 +1323250,15 @@
       },
       {
         "name": "Thymian",
-        "amount": 2,
-        "unit": "g"
+        "amount": "2 g"
       },
       {
         "name": "Oregano",
-        "amount": 2,
-        "unit": "g"
+        "amount": "2 g"
       },
       {
         "name": "Bohnenkraut",
-        "amount": 1,
-        "unit": "g"
+        "amount": "1 g"
       }
     ],
     "instructions": [
@@ -1323359,28 +1323355,23 @@
       },
       {
         "name": "Sumach",
-        "amount": 3,
-        "unit": "g"
+        "amount": "3 g"
       },
       {
         "name": "Gemahlener Koriander",
-        "amount": 2,
-        "unit": "g"
+        "amount": "2 g"
       },
       {
         "name": "Frische Minze",
-        "amount": 4,
-        "unit": "g"
+        "amount": "4 g"
       },
       {
         "name": "Piment",
-        "amount": 1,
-        "unit": "g"
+        "amount": "1 g"
       },
       {
         "name": "Kardamom",
-        "amount": 1,
-        "unit": "g"
+        "amount": "1 g"
       }
     ],
     "instructions": [
@@ -1325604,18 +1325595,15 @@
       },
       {
         "name": "Reisessig",
-        "amount": 5,
-        "unit": "ml"
+        "amount": "5 ml"
       },
       {
         "name": "Chiliflocken",
-        "amount": 1,
-        "unit": "g"
+        "amount": "1 g"
       },
       {
         "name": "Koriandergrün",
-        "amount": 4,
-        "unit": "g"
+        "amount": "4 g"
       }
     ],
     "instructions": [
@@ -1325634,7 +1325622,8 @@
     ],
     "allergens": [
       "soja",
-      "sesam"
+      "sesam",
+      "sulfite"
     ],
     "appliances": [
       "waffle_maker"
@@ -1329895,18 +1329884,15 @@
       },
       {
         "name": "Majoran",
-        "amount": 2,
-        "unit": "g"
+        "amount": "2 g"
       },
       {
         "name": "Kümmel (gemahlen)",
-        "amount": 2,
-        "unit": "g"
+        "amount": "2 g"
       },
       {
         "name": "Frische Petersilie",
-        "amount": 4,
-        "unit": "g"
+        "amount": "4 g"
       }
     ],
     "instructions": [
@@ -1339116,23 +1339102,19 @@
       },
       {
         "name": "Getrockneter Majoran",
-        "amount": 0.5,
-        "unit": "TL"
+        "amount": "0.5 TL"
       },
       {
         "name": "Getrocknetes Bohnenkraut",
-        "amount": 0.5,
-        "unit": "TL"
+        "amount": "0.5 TL"
       },
       {
         "name": "Geräuchertes Paprikapulver",
-        "amount": 0.5,
-        "unit": "TL"
+        "amount": "0.5 TL"
       },
       {
         "name": "Schwarzer Pfeffer",
-        "amount": 0.25,
-        "unit": "TL"
+        "amount": "0.25 TL"
       }
     ],
     "instructions": [
@@ -1341611,7 +1341593,8 @@
       "low-carb"
     ],
     "allergens": [
-      "milch"
+      "milch",
+      "schalenfruechte"
     ],
     "appliances": [
       "oven"
@@ -1346005,18 +1345988,15 @@
       },
       {
         "name": "Getrockneter Oregano",
-        "amount": 1,
-        "unit": "TL"
+        "amount": "1 TL"
       },
       {
         "name": "Fenchelsamen",
-        "amount": 0.5,
-        "unit": "TL"
+        "amount": "0.5 TL"
       },
       {
         "name": "Zitronenabrieb (unbehandelt)",
-        "amount": 1,
-        "unit": "TL"
+        "amount": "1 TL"
       }
     ],
     "instructions": [
@@ -1354848,7 +1354828,7 @@
         "amount": "35 g"
       },
       {
-        "name": "Sojasauce",
+        "name": "Glutenfreie Sojasauce (Tamari)",
         "amount": "15 ml"
       },
       {
@@ -1354872,7 +1354852,7 @@
       "Den Backofen auf 205 °C Umluft vorheizen und ein Backblech mit Backpapier auslegen.",
       "Süßkartoffelwürfel und abgetropfte Kichererbsen mit Olivenöl und Currypulver mischen und 22 Minuten im Backofen knusprig rösten.",
       "Vorgegarten Jasminreis mit Kokosmilch in einer kleinen ofenfesten Schale in den letzten 8 Minuten im Backofen cremig erwärmen.",
-      "Erdnussmus mit Sojasauce und Limettensaft glatt verrühren, über das geröstete Süßkartoffel-Kichererbsen-Blech träufeln und mit Kokosreis und frischem Koriander servieren."
+      "Erdnussmus mit glutenfreier Sojasauce (Tamari) und Limettensaft glatt verrühren, über das geröstete Süßkartoffel-Kichererbsen-Blech träufeln und mit Kokosreis und frischem Koriander servieren."
     ],
     "dietTags": [
       "vegan",
@@ -1355463,12 +1355443,12 @@
   {
     "id": "rec_17976",
     "title": "Keto-Hähnchenbrust-Spinat-Auflauf mit Frischkäse, Mozzarella und Pinienkernen aus dem Backofen",
-    "calories": 595,
+    "calories": 725,
     "protein": 55,
     "carbs": 7,
     "fiber": 3,
-    "fat": 38,
-    "servingSizeGrams": 455,
+    "fat": 53,
+    "servingSizeGrams": 471,
     "prepTimeMinutes": 30,
     "suitableMealTypes": [
       "lunch",
@@ -1355502,7 +1355482,7 @@
       },
       {
         "name": "Olivenöl",
-        "amount": "8 ml"
+        "amount": "24 ml"
       },
       {
         "name": "Knoblauchzehe (gehackt)",
@@ -1355539,12 +1355519,12 @@
   {
     "id": "rec_17977",
     "title": "Keto-Rinderhack-Blumenkohl-Gratin mit Cheddar, Zucchini und Knoblauch aus dem Backofen",
-    "calories": 635,
-    "protein": 48,
-    "carbs": 11,
-    "fiber": 5,
-    "fat": 44,
-    "servingSizeGrams": 554,
+    "calories": 685,
+    "protein": 47,
+    "carbs": 9,
+    "fiber": 4,
+    "fat": 51,
+    "servingSizeGrams": 512,
     "prepTimeMinutes": 35,
     "suitableMealTypes": [
       "lunch",
@@ -1355562,11 +1355542,11 @@
       },
       {
         "name": "Blumenkohlröschen (klein)",
-        "amount": "170 g"
+        "amount": "140 g"
       },
       {
         "name": "Zucchini (gewürfelt)",
-        "amount": "100 g"
+        "amount": "80 g"
       },
       {
         "name": "Cheddar (gerieben)",
@@ -1355578,7 +1355558,7 @@
       },
       {
         "name": "Olivenöl",
-        "amount": "10 ml"
+        "amount": "18 ml"
       },
       {
         "name": "Knoblauchzehe (gehackt)",
@@ -1355615,12 +1355595,12 @@
   {
     "id": "rec_17978",
     "title": "Keto-Garnelen-Avocado-Ofenblech mit grünem Spargel, Zitronenbutter und Kürbiskernen aus dem Backofen",
-    "calories": 580,
+    "calories": 615,
     "protein": 44,
     "carbs": 9,
     "fiber": 7,
-    "fat": 41,
-    "servingSizeGrams": 523,
+    "fat": 45,
+    "servingSizeGrams": 528,
     "prepTimeMinutes": 25,
     "suitableMealTypes": [
       "lunch",
@@ -1355646,7 +1355626,7 @@
       },
       {
         "name": "Butter (geschmolzen)",
-        "amount": "22 g"
+        "amount": "27 g"
       },
       {
         "name": "Kürbiskerne",
@@ -1355691,12 +1355671,12 @@
   {
     "id": "rec_17979",
     "title": "Keto-Lammhack-Auberginen-Schiffchen mit Feta, Oliven und Oregano aus dem Backofen",
-    "calories": 620,
-    "protein": 42,
-    "carbs": 12,
-    "fiber": 8,
-    "fat": 45,
-    "servingSizeGrams": 508,
+    "calories": 625,
+    "protein": 41,
+    "carbs": 9,
+    "fiber": 6,
+    "fat": 47,
+    "servingSizeGrams": 450,
     "prepTimeMinutes": 40,
     "suitableMealTypes": [
       "lunch",
@@ -1355710,7 +1355690,7 @@
     "ingredients": [
       {
         "name": "Aubergine (halbiert, leicht ausgehöhlt)",
-        "amount": "240 g"
+        "amount": "180 g"
       },
       {
         "name": "Lammhackfleisch (mager)",
@@ -1355726,7 +1355706,7 @@
       },
       {
         "name": "Olivenöl",
-        "amount": "14 ml"
+        "amount": "16 ml"
       },
       {
         "name": "Knoblauchzehe (gehackt)",
@@ -1359645,18 +1359625,15 @@
       },
       {
         "name": "Weißer Pfeffer",
-        "amount": 0.25,
-        "unit": "TL"
+        "amount": "0.25 TL"
       },
       {
         "name": "Chiliflocken",
-        "amount": 0.25,
-        "unit": "TL"
+        "amount": "0.25 TL"
       },
       {
         "name": "Limettenabrieb (unbehandelt)",
-        "amount": 0.5,
-        "unit": "TL"
+        "amount": "0.5 TL"
       }
     ],
     "instructions": [
@@ -1360991,18 +1360968,15 @@
       },
       {
         "name": "Getrockneter Thymian",
-        "amount": 0.5,
-        "unit": "TL"
+        "amount": "0.5 TL"
       },
       {
         "name": "Geriebene Muskatnuss",
-        "amount": 0.25,
-        "unit": "TL"
+        "amount": "0.25 TL"
       },
       {
         "name": "Schwarzer Pfeffer",
-        "amount": 0.25,
-        "unit": "TL"
+        "amount": "0.25 TL"
       }
     ],
     "instructions": [
@@ -1366186,7 +1366160,9 @@
       "high-protein",
       "low-fodmap"
     ],
-    "allergens": [],
+    "allergens": [
+      "schalenfruechte"
+    ],
     "appliances": [
       "oven"
     ]
@@ -1366488,7 +1366464,9 @@
       "ballaststoffreich",
       "low-fodmap"
     ],
-    "allergens": [],
+    "allergens": [
+      "schalenfruechte"
+    ],
     "appliances": [
       "oven"
     ]
@@ -1366721,7 +1366699,9 @@
       "laktosefrei",
       "low-fodmap"
     ],
-    "allergens": [],
+    "allergens": [
+      "schalenfruechte"
+    ],
     "appliances": [
       "oven"
     ]
@@ -1368982,23 +1368962,19 @@
       },
       {
         "name": "Kurkuma (gemahlen)",
-        "amount": "0.5",
-        "unit": "TL"
+        "amount": "0.5 TL"
       },
       {
         "name": "Ingwer (frisch, gerieben)",
-        "amount": "1",
-        "unit": "TL"
+        "amount": "1 TL"
       },
       {
         "name": "Kreuzkümmel (gemahlen)",
-        "amount": "0.5",
-        "unit": "TL"
+        "amount": "0.5 TL"
       },
       {
         "name": "Chiliflocken (mild)",
-        "amount": "0.25",
-        "unit": "TL"
+        "amount": "0.25 TL"
       }
     ],
     "instructions": [
@@ -1371612,7 +1371588,6 @@
       "low-fodmap"
     ],
     "allergens": [
-      "gluten",
       "sesam",
       "soja"
     ],
@@ -1372462,7 +1372437,6 @@
       "low-fodmap"
     ],
     "allergens": [
-      "gluten",
       "soja",
       "sesam"
     ],
@@ -1372693,7 +1372667,6 @@
       "low-fodmap"
     ],
     "allergens": [
-      "gluten",
       "soja",
       "sesam"
     ],
@@ -1375684,7 +1375657,9 @@
       "high-protein",
       "ballaststoffreich"
     ],
-    "allergens": [],
+    "allergens": [
+      "schalenfruechte"
+    ],
     "appliances": [
       "oven"
     ]
@@ -1376712,18 +1376687,15 @@
       },
       {
         "name": "Rosmarin (frisch, fein gehackt)",
-        "amount": "1",
-        "unit": "TL"
+        "amount": "1 TL"
       },
       {
         "name": "Thymian (frisch)",
-        "amount": "1",
-        "unit": "TL"
+        "amount": "1 TL"
       },
       {
         "name": "Zitronenabrieb (Bio)",
-        "amount": "0.5",
-        "unit": "TL"
+        "amount": "0.5 TL"
       }
     ],
     "instructions": [
@@ -1376820,7 +1376792,9 @@
       "ballaststoffreich",
       "low-carb"
     ],
-    "allergens": [],
+    "allergens": [
+      "schalenfruechte"
+    ],
     "appliances": [
       "oven"
     ]
@@ -1377468,7 +1377442,8 @@
       "ballaststoffreich"
     ],
     "allergens": [
-      "ei"
+      "ei",
+      "schalenfruechte"
     ],
     "appliances": [
       "oven"
@@ -1378777,18 +1378752,15 @@
       },
       {
         "name": "Kurkuma (gemahlen)",
-        "amount": "0.5",
-        "unit": "TL"
+        "amount": "0.5 TL"
       },
       {
         "name": "Zimt (gemahlen)",
-        "amount": "0.25",
-        "unit": "TL"
+        "amount": "0.25 TL"
       },
       {
         "name": "Frische Minze (gehackt)",
-        "amount": "1",
-        "unit": "EL"
+        "amount": "1 EL"
       }
     ],
     "instructions": [
@@ -1379139,7 +1379111,9 @@
       "ballaststoffreich",
       "low-carb"
     ],
-    "allergens": [],
+    "allergens": [
+      "schalenfruechte"
+    ],
     "appliances": [
       "oven"
     ]
@@ -1379797,23 +1379771,19 @@
       },
       {
         "name": "Wacholderbeeren (zerdrückt)",
-        "amount": "4",
-        "unit": "Stück"
+        "amount": "4 Stück"
       },
       {
         "name": "Lorbeerblatt",
-        "amount": "1",
-        "unit": "Stück"
+        "amount": "1 Stück"
       },
       {
         "name": "Majoran (getrocknet)",
-        "amount": "1",
-        "unit": "TL"
+        "amount": "1 TL"
       },
       {
         "name": "Nelkenpulver",
-        "amount": "0.25",
-        "unit": "TL"
+        "amount": "0.25 TL"
       }
     ],
     "instructions": [
@@ -1380840,18 +1380810,15 @@
       },
       {
         "name": "Sumach",
-        "amount": "1",
-        "unit": "TL"
+        "amount": "1 TL"
       },
       {
         "name": "Koriandersamen (gemahlen)",
-        "amount": "0.5",
-        "unit": "TL"
+        "amount": "0.5 TL"
       },
       {
         "name": "Frische Minze (fein gehackt)",
-        "amount": "1",
-        "unit": "EL"
+        "amount": "1 EL"
       }
     ],
     "instructions": [
@@ -1382027,28 +1381994,23 @@
       },
       {
         "name": "Koriander (frisch, gehackt)",
-        "amount": "1",
-        "unit": "EL"
+        "amount": "1 EL"
       },
       {
         "name": "Limettenabrieb (Bio)",
-        "amount": "0.5",
-        "unit": "TL"
+        "amount": "0.5 TL"
       },
       {
         "name": "Chiliflocken",
-        "amount": "0.25",
-        "unit": "TL"
+        "amount": "0.25 TL"
       },
       {
         "name": "Zitronengras (fein gehackt)",
-        "amount": "1",
-        "unit": "TL"
+        "amount": "1 TL"
       },
       {
         "name": "Chinesisches Fünf-Gewürze-Pulver",
-        "amount": "0.25",
-        "unit": "TL"
+        "amount": "0.25 TL"
       }
     ],
     "instructions": [
@@ -1382472,18 +1382434,15 @@
       },
       {
         "name": "Koriandersamen (gemahlen)",
-        "amount": "0.5",
-        "unit": "TL"
+        "amount": "0.5 TL"
       },
       {
         "name": "Limettenabrieb (Bio)",
-        "amount": "0.5",
-        "unit": "TL"
+        "amount": "0.5 TL"
       },
       {
         "name": "Knoblauchpulver",
-        "amount": "0.5",
-        "unit": "TL"
+        "amount": "0.5 TL"
       }
     ],
     "instructions": [
@@ -1384553,7 +1384512,8 @@
       "ballaststoffreich"
     ],
     "allergens": [
-      "sulfite"
+      "sulfite",
+      "schalenfruechte"
     ],
     "appliances": [
       "blender"
@@ -1385277,7 +1385237,8 @@
     ],
     "allergens": [
       "milch",
-      "sulfite"
+      "sulfite",
+      "schalenfruechte"
     ],
     "appliances": [
       "blender"
@@ -1387088,18 +1387049,15 @@
       },
       {
         "name": "Sumach",
-        "amount": "1",
-        "unit": "TL"
+        "amount": "1 TL"
       },
       {
         "name": "Koriandersamen (gemahlen)",
-        "amount": "0.5",
-        "unit": "TL"
+        "amount": "0.5 TL"
       },
       {
         "name": "Frische Minze (fein gehackt)",
-        "amount": "1",
-        "unit": "EL"
+        "amount": "1 EL"
       }
     ],
     "instructions": [
@@ -1391561,18 +1391519,15 @@
       },
       {
         "name": "Frischer Dill (fein gehackt)",
-        "amount": "1",
-        "unit": "EL"
+        "amount": "1 EL"
       },
       {
         "name": "Zitronenabrieb (Bio)",
-        "amount": "0.5",
-        "unit": "TL"
+        "amount": "0.5 TL"
       },
       {
         "name": "Fenchelsamen (gemahlen)",
-        "amount": "0.25",
-        "unit": "TL"
+        "amount": "0.25 TL"
       }
     ],
     "instructions": [
@@ -1392171,7 +1392126,8 @@
       "ei",
       "fisch",
       "sellerie",
-      "sulfite"
+      "sulfite",
+      "senf"
     ],
     "appliances": [
       "blender"
@@ -1396293,18 +1396249,15 @@
       },
       {
         "name": "Oregano (getrocknet)",
-        "amount": "0.5",
-        "unit": "TL"
+        "amount": "0.5 TL"
       },
       {
         "name": "Frische Minze (gehackt)",
-        "amount": "1",
-        "unit": "EL"
+        "amount": "1 EL"
       },
       {
         "name": "Zitronenabrieb (Bio)",
-        "amount": "0.5",
-        "unit": "TL"
+        "amount": "0.5 TL"
       }
     ],
     "instructions": [
@@ -1396465,23 +1396418,19 @@
       },
       {
         "name": "Oregano (getrocknet)",
-        "amount": "0.5",
-        "unit": "TL"
+        "amount": "0.5 TL"
       },
       {
         "name": "Thymian (frisch)",
-        "amount": "1",
-        "unit": "TL"
+        "amount": "1 TL"
       },
       {
         "name": "Zitronenabrieb (Bio)",
-        "amount": "0.5",
-        "unit": "TL"
+        "amount": "0.5 TL"
       },
       {
         "name": "Chiliflocken (mild)",
-        "amount": "0.25",
-        "unit": "TL"
+        "amount": "0.25 TL"
       }
     ],
     "instructions": [
@@ -1400255,7 +1400204,8 @@
       "low-carb"
     ],
     "allergens": [
-      "ei"
+      "ei",
+      "senf"
     ],
     "appliances": [
       "blender"
@@ -1401361,7 +1401311,8 @@
     "allergens": [
       "milch",
       "ei",
-      "sellerie"
+      "sellerie",
+      "senf"
     ],
     "appliances": [
       "blender"
@@ -1401968,7 +1401919,8 @@
     ],
     "allergens": [
       "ei",
-      "schalenfruechte"
+      "schalenfruechte",
+      "senf"
     ],
     "appliances": [
       "blender"
@@ -1402924,7 +1402876,8 @@
       "ei",
       "krebstiere",
       "sellerie",
-      "sulfite"
+      "sulfite",
+      "senf"
     ],
     "appliances": [
       "blender"
@@ -1404217,23 +1404170,19 @@
       },
       {
         "name": "Frischer Kerbel",
-        "amount": 2,
-        "unit": "g"
+        "amount": "2 g"
       },
       {
         "name": "Zitronenzeste (unbehandelt)",
-        "amount": 1,
-        "unit": "TL"
+        "amount": "1 TL"
       },
       {
         "name": "Rosa Pfefferbeeren",
-        "amount": 0.5,
-        "unit": "TL"
+        "amount": "0.5 TL"
       },
       {
         "name": "Frischer Estragon",
-        "amount": 2,
-        "unit": "g"
+        "amount": "2 g"
       }
     ],
     "instructions": [
@@ -1411717,7 +1411666,8 @@
       "low-fodmap"
     ],
     "allergens": [
-      "soja"
+      "soja",
+      "schalenfruechte"
     ],
     "appliances": [
       "blender"
@@ -1413693,18 +1413643,15 @@
       },
       {
         "name": "Frischer Schnittlauch",
-        "amount": 5,
-        "unit": "g"
+        "amount": "5 g"
       },
       {
         "name": "Weißer Pfeffer",
-        "amount": 0.5,
-        "unit": "TL"
+        "amount": "0.5 TL"
       },
       {
         "name": "Muskatnuss (gemahlen)",
-        "amount": 0.25,
-        "unit": "TL"
+        "amount": "0.25 TL"
       }
     ],
     "instructions": [
@@ -1414174,18 +1414121,15 @@
       },
       {
         "name": "Zitronengras (fein gehackt)",
-        "amount": 1,
-        "unit": "TL"
+        "amount": "1 TL"
       },
       {
         "name": "Kurkuma (gemahlen)",
-        "amount": 0.5,
-        "unit": "TL"
+        "amount": "0.5 TL"
       },
       {
         "name": "Frisches Thai-Basilikum",
-        "amount": 3,
-        "unit": "g"
+        "amount": "3 g"
       }
     ],
     "instructions": [
@@ -1414573,18 +1414517,15 @@
       },
       {
         "name": "Kaffir-Limettenblätter (fein gehackt)",
-        "amount": 2,
-        "unit": "g"
+        "amount": "2 g"
       },
       {
         "name": "Koriandersamen (gemahlen)",
-        "amount": 0.5,
-        "unit": "TL"
+        "amount": "0.5 TL"
       },
       {
         "name": "Chiliflocken",
-        "amount": 0.25,
-        "unit": "TL"
+        "amount": "0.25 TL"
       }
     ],
     "instructions": [
@@ -1415580,18 +1415521,15 @@
       },
       {
         "name": "Frische Zitronenmelisse",
-        "amount": 3,
-        "unit": "g"
+        "amount": "3 g"
       },
       {
         "name": "Ceylon-Zimt",
-        "amount": 0.5,
-        "unit": "TL"
+        "amount": "0.5 TL"
       },
       {
         "name": "Gemahlene Vanille",
-        "amount": 0.25,
-        "unit": "TL"
+        "amount": "0.25 TL"
       }
     ],
     "instructions": [
@@ -1415990,18 +1415928,15 @@
       },
       {
         "name": "Kreuzkümmel (gemahlen)",
-        "amount": 0.5,
-        "unit": "TL"
+        "amount": "0.5 TL"
       },
       {
         "name": "Frische Petersilie",
-        "amount": 4,
-        "unit": "g"
+        "amount": "4 g"
       },
       {
         "name": "Paprikapulver (edelsüß)",
-        "amount": 0.5,
-        "unit": "TL"
+        "amount": "0.5 TL"
       }
     ],
     "instructions": [
@@ -1416084,18 +1416019,15 @@
       },
       {
         "name": "Frisches Basilikum",
-        "amount": 3,
-        "unit": "g"
+        "amount": "3 g"
       },
       {
         "name": "Kardamom (gemahlen)",
-        "amount": 0.25,
-        "unit": "TL"
+        "amount": "0.25 TL"
       },
       {
         "name": "Ingwerpulver",
-        "amount": 0.25,
-        "unit": "TL"
+        "amount": "0.25 TL"
       }
     ],
     "instructions": [
@@ -1416929,18 +1416861,15 @@
       },
       {
         "name": "Frischer Oregano",
-        "amount": 2,
-        "unit": "g"
+        "amount": "2 g"
       },
       {
         "name": "Zitronenzeste (unbehandelt)",
-        "amount": 1,
-        "unit": "TL"
+        "amount": "1 TL"
       },
       {
         "name": "Frischer Thymian",
-        "amount": 2,
-        "unit": "g"
+        "amount": "2 g"
       }
     ],
     "instructions": [
@@ -1429571,18 +1429500,15 @@
       },
       {
         "name": "Frischer Rosmarin",
-        "amount": 2,
-        "unit": "g"
+        "amount": "2 g"
       },
       {
         "name": "Frischer Estragon",
-        "amount": 2,
-        "unit": "g"
+        "amount": "2 g"
       },
       {
         "name": "Kräuter der Provence",
-        "amount": 0.5,
-        "unit": "TL"
+        "amount": "0.5 TL"
       }
     ],
     "instructions": [
@@ -1430706,18 +1430632,15 @@
       },
       {
         "name": "Koriandersamen (gemahlen)",
-        "amount": 0.5,
-        "unit": "TL"
+        "amount": "0.5 TL"
       },
       {
         "name": "Frischer Koriander",
-        "amount": 4,
-        "unit": "g"
+        "amount": "4 g"
       },
       {
         "name": "Sumach",
-        "amount": 0.5,
-        "unit": "TL"
+        "amount": "0.5 TL"
       }
     ],
     "instructions": [
@@ -1430742,11 +1430665,11 @@
   {
     "id": "rec_18904",
     "title": "Goldbraune Halloumi-Sticks aus der Fritteuse mit Sesamkruste und Minze",
-    "calories": 275,
-    "protein": 13,
-    "carbs": 10,
-    "fiber": 1,
-    "fat": 20,
+    "calories": 265,
+    "protein": 14,
+    "carbs": 4,
+    "fiber": 5,
+    "fat": 21,
     "servingSizeGrams": 85,
     "prepTimeMinutes": 12,
     "suitableMealTypes": [
@@ -1430764,7 +1430687,7 @@
         "amount": "45 g"
       },
       {
-        "name": "Reismehl",
+        "name": "Kokosmehl",
         "amount": "10 g"
       },
       {
@@ -1430786,7 +1430709,7 @@
     ],
     "instructions": [
       "Die Fritteuse mit Rapsöl auf 180 °C vorheizen.",
-      "Den Halloumi in 4 schmale Sticks schneiden, zuerst in Eiklar tauchen und dann in einer Mischung aus Reismehl und Sesam wenden.",
+      "Den Halloumi in 4 schmale Sticks schneiden, zuerst in Eiklar tauchen und dann in einer Mischung aus Kokosmehl und Sesam wenden.",
       "Die Halloumi-Sticks in der Fritteuse im heißen Rapsöl 2 Minuten knusprig goldbraun frittieren.",
       "Die Halloumi-Sticks aus der Fritteuse nehmen, kurz abtropfen lassen und mit fein gehackter frischer Minze bestreut servieren."
     ],
@@ -1463378,7 +1463301,8 @@
       "fisch",
       "gluten",
       "milch",
-      "sulfite"
+      "sulfite",
+      "senf"
     ],
     "appliances": [
       "deep_fryer"
@@ -1463726,7 +1463650,8 @@
       "gluten",
       "milch",
       "sellerie",
-      "sulfite"
+      "sulfite",
+      "senf"
     ],
     "appliances": [
       "deep_fryer"
@@ -1464328,7 +1464253,8 @@
       "ei",
       "gluten",
       "milch",
-      "weichtiere"
+      "weichtiere",
+      "senf"
     ],
     "appliances": [
       "deep_fryer"
@@ -1465039,7 +1464965,8 @@
       "ei",
       "fisch",
       "gluten",
-      "milch"
+      "milch",
+      "senf"
     ],
     "appliances": [
       "deep_fryer"
@@ -1471452,7 +1471379,8 @@
     "allergens": [
       "ei",
       "milch",
-      "sulfite"
+      "sulfite",
+      "senf"
     ],
     "appliances": [
       "deep_fryer"
@@ -1472609,7 +1472537,8 @@
     ],
     "allergens": [
       "gluten",
-      "ei"
+      "ei",
+      "senf"
     ],
     "appliances": [
       "deep_fryer"
@@ -1475417,7 +1475346,8 @@
       "gluten",
       "milch",
       "ei",
-      "sulfite"
+      "sulfite",
+      "senf"
     ],
     "appliances": [
       "deep_fryer"
@@ -1475852,7 +1475782,8 @@
       "gluten",
       "ei",
       "krebstiere",
-      "sulfite"
+      "sulfite",
+      "senf"
     ],
     "appliances": [
       "deep_fryer"
@@ -1477963,7 +1477894,8 @@
       "milch",
       "ei",
       "fisch",
-      "sulfite"
+      "sulfite",
+      "senf"
     ],
     "appliances": [
       "deep_fryer"
@@ -1478136,7 +1478068,8 @@
       "ei",
       "soja",
       "sesam",
-      "sulfite"
+      "sulfite",
+      "senf"
     ],
     "appliances": [
       "deep_fryer"
@@ -1478239,7 +1478172,8 @@
       "ei",
       "krebstiere",
       "weichtiere",
-      "sulfite"
+      "sulfite",
+      "senf"
     ],
     "appliances": [
       "deep_fryer"
@@ -1478319,7 +1478253,8 @@
     "allergens": [
       "gluten",
       "ei",
-      "soja"
+      "soja",
+      "senf"
     ],
     "appliances": [
       "deep_fryer"
@@ -1478657,7 +1478592,8 @@
       "gluten",
       "milch",
       "ei",
-      "fisch"
+      "fisch",
+      "senf"
     ],
     "appliances": [
       "deep_fryer"
@@ -1478821,7 +1478757,8 @@
       "gluten",
       "ei",
       "krebstiere",
-      "sulfite"
+      "sulfite",
+      "senf"
     ],
     "appliances": [
       "deep_fryer"
@@ -1479305,7 +1479242,8 @@
       "gluten",
       "milch",
       "ei",
-      "fisch"
+      "fisch",
+      "senf"
     ],
     "appliances": [
       "deep_fryer"
@@ -1480380,7 +1480318,8 @@
     "allergens": [
       "gluten",
       "milch",
-      "ei"
+      "ei",
+      "senf"
     ],
     "appliances": [
       "deep_fryer"
@@ -1480802,7 +1480741,8 @@
       "ei",
       "fisch",
       "gluten",
-      "sesam"
+      "sesam",
+      "senf"
     ],
     "appliances": [
       "deep_fryer"
@@ -1480975,7 +1480915,8 @@
       "ei",
       "fisch",
       "gluten",
-      "weichtiere"
+      "weichtiere",
+      "senf"
     ],
     "appliances": [
       "deep_fryer"
@@ -1481420,7 +1481361,8 @@
     "allergens": [
       "ei",
       "fisch",
-      "gluten"
+      "gluten",
+      "senf"
     ],
     "appliances": [
       "deep_fryer"
@@ -1481855,7 +1481797,8 @@
     "allergens": [
       "ei",
       "fisch",
-      "gluten"
+      "gluten",
+      "senf"
     ],
     "appliances": [
       "deep_fryer"
@@ -1482117,7 +1482060,8 @@
     "allergens": [
       "ei",
       "gluten",
-      "weichtiere"
+      "weichtiere",
+      "senf"
     ],
     "appliances": [
       "deep_fryer"
@@ -1482639,7 +1482583,8 @@
     "allergens": [
       "ei",
       "fisch",
-      "gluten"
+      "gluten",
+      "senf"
     ],
     "appliances": [
       "deep_fryer"
@@ -1482910,7 +1482855,8 @@
       "gluten",
       "krebstiere",
       "sulfite",
-      "weichtiere"
+      "weichtiere",
+      "senf"
     ],
     "appliances": [
       "deep_fryer"
@@ -1483004,7 +1482950,8 @@
       "erdnuss",
       "gluten",
       "sesam",
-      "soja"
+      "soja",
+      "senf"
     ],
     "appliances": [
       "deep_fryer"
@@ -1484226,7 +1484173,8 @@
       "gluten",
       "krebstiere",
       "soja",
-      "sulfite"
+      "sulfite",
+      "senf"
     ],
     "appliances": [
       "deep_fryer"
@@ -1485035,7 +1484983,8 @@
       "gluten",
       "sesam",
       "soja",
-      "sulfite"
+      "sulfite",
+      "senf"
     ],
     "appliances": [
       "deep_fryer"
@@ -1485383,7 +1485332,8 @@
     "allergens": [
       "ei",
       "gluten",
-      "milch"
+      "milch",
+      "senf"
     ],
     "appliances": [
       "deep_fryer"
@@ -1486042,7 +1485992,8 @@
       "laktosefrei"
     ],
     "allergens": [
-      "ei"
+      "ei",
+      "senf"
     ],
     "appliances": [
       "deep_fryer"
@@ -1486635,7 +1486586,8 @@
       "ei",
       "gluten",
       "milch",
-      "sulfite"
+      "sulfite",
+      "senf"
     ],
     "appliances": [
       "deep_fryer"
@@ -1487744,7 +1487696,8 @@
     ],
     "allergens": [
       "ei",
-      "gluten"
+      "gluten",
+      "senf"
     ],
     "appliances": [
       "deep_fryer"
@@ -1488431,7 +1488384,8 @@
     ],
     "allergens": [
       "ei",
-      "gluten"
+      "gluten",
+      "senf"
     ],
     "appliances": [
       "deep_fryer"
@@ -1489097,7 +1489051,8 @@
     ],
     "allergens": [
       "ei",
-      "gluten"
+      "gluten",
+      "senf"
     ],
     "appliances": [
       "deep_fryer"
@@ -1492138,7 +1492093,8 @@
     "allergens": [
       "ei",
       "gluten",
-      "sulfite"
+      "sulfite",
+      "senf"
     ],
     "appliances": [
       "deep_fryer"
@@ -1493120,7 +1493076,8 @@
       "ei",
       "gluten",
       "milch",
-      "sulfite"
+      "sulfite",
+      "senf"
     ],
     "appliances": [
       "deep_fryer"
@@ -1493287,7 +1493244,8 @@
     "allergens": [
       "ei",
       "gluten",
-      "milch"
+      "milch",
+      "senf"
     ],
     "appliances": [
       "deep_fryer"
@@ -1495160,7 +1495118,8 @@
       "ei",
       "fisch",
       "gluten",
-      "milch"
+      "milch",
+      "senf"
     ],
     "appliances": [
       "deep_fryer"
@@ -1503267,7 +1503226,8 @@
     "allergens": [
       "ei",
       "milch",
-      "sulfite"
+      "sulfite",
+      "schalenfruechte"
     ],
     "appliances": [
       "deep_fryer"
@@ -1517079,28 +1517039,23 @@
       },
       {
         "name": "Koriander (frisch, gehackt)",
-        "amount": 1,
-        "unit": "EL"
+        "amount": "1 EL"
       },
       {
         "name": "Chiliflocken",
-        "amount": 0.5,
-        "unit": "TL"
+        "amount": "0.5 TL"
       },
       {
         "name": "Minze (frisch, gehackt)",
-        "amount": 1,
-        "unit": "EL"
+        "amount": "1 EL"
       },
       {
         "name": "Zitronengras (fein gehackt)",
-        "amount": 1,
-        "unit": "TL"
+        "amount": "1 TL"
       },
       {
         "name": "Kurkuma (gemahlen)",
-        "amount": 0.5,
-        "unit": "TL"
+        "amount": "0.5 TL"
       }
     ],
     "instructions": [
@@ -1519878,13 +1519833,11 @@
       },
       {
         "name": "Thymian (frisch, gehackt)",
-        "amount": 1,
-        "unit": "TL"
+        "amount": "1 TL"
       },
       {
         "name": "Knoblauchpulver",
-        "amount": 0.5,
-        "unit": "TL"
+        "amount": "0.5 TL"
       }
     ],
     "instructions": [
@@ -1525208,7 +1525161,6 @@
     "allergens": [
       "ei",
       "fisch",
-      "sellerie",
       "sesam"
     ],
     "appliances": [
@@ -1528190,13 +1528142,11 @@
       },
       {
         "name": "Geräuchertes Paprikapulver",
-        "amount": 0.5,
-        "unit": "TL"
+        "amount": "0.5 TL"
       },
       {
         "name": "Schwarzer Pfeffer (frisch gemahlen)",
-        "amount": 0.5,
-        "unit": "TL"
+        "amount": "0.5 TL"
       }
     ],
     "instructions": [
@@ -1567154,7 +1567104,8 @@
       "gluten",
       "milch",
       "schalenfruechte",
-      "sesam"
+      "sesam",
+      "ei"
     ],
     "appliances": [
       "toaster"
@@ -1567589,7 +1567540,8 @@
     "allergens": [
       "ei",
       "gluten",
-      "soja"
+      "soja",
+      "senf"
     ],
     "appliances": [
       "stove",

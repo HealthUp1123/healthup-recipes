@@ -53869,17 +53869,17 @@
       "Karides (çiğ, ayıklanmış)",
       "Nane, kişniş",
       "Çin lahanası",
-      "Et suyu",
+      "Sebze suyu",
       "Soya filizi",
       "Balık sosu",
       "Misket limonu suyu",
       "Taze soğan"
     ],
     "instructions": [
-      "350 ml et suyunu 6 ml balık sosuyla kaynatın.",
+      "350 ml sebze suyunu 6 ml balık sosuyla kaynatın.",
       "55 g pirinç eriştesinin üzerine kaynar su dökün, 6 dakika bekletip süzün ve kaseye alın.",
-      "120 g karidesi ve şerit halinde 60 g Çin lahanasını et suyunda 3 dakika pişirin.",
-      "Et suyunu karides ve lahanayla birlikte eriştenin üzerine dökün.",
+      "120 g karidesi ve şerit halinde 60 g Çin lahanasını sebze suyunda 3 dakika pişirin.",
+      "Sebze suyunu karides ve lahanayla birlikte eriştenin üzerine dökün.",
       "40 g soya filizi, halka doğranmış 15 g taze soğan ve 12 g nane ve kişniş serpin ve 8 ml misket limonu suyu gezdirin."
     ]
   },
@@ -54951,7 +54951,7 @@
       "Bambu filizi",
       "Domates",
       "Jasmin pirinç (pişmemiş)",
-      "Et suyu",
+      "Sebze suyu",
       "Kişniş",
       "Balık sosu",
       "Taze soğan",
@@ -54959,7 +54959,7 @@
     ],
     "instructions": [
       "50 g yasemin pirincini kaynar suda 12 dakika haşlayıp süzün.",
-      "300 ml et suyunu 6 ml balık sosuyla kaynatın, şerit halinde 80 g bambu filizi ve dilimlenmiş 80 g domatesi ekleyip 5 dakika pişirin.",
+      "300 ml sebze suyunu 6 ml balık sosuyla kaynatın, şerit halinde 80 g bambu filizi ve dilimlenmiş 80 g domatesi ekleyip 5 dakika pişirin.",
       "140 g kömür balığını parçalara kesin, çorbaya ekleyin ve 5 dakika kısık ateşte pişirin.",
       "6 ml misket limonu suyuyla tatlandırın ve 8 g kişniş ve halka doğranmış 10 g taze soğan serpin.",
       "Pirinçle servis edin."
@@ -111395,7 +111395,7 @@
   },
   {
     "id": "rec_5583",
-    "title": "Soya proteinli üzümlü cevizli karabuğday lapası",
+    "title": "Soya proteinli üzümlü cevizli tam tane karabuğday lapası",
     "ingredients": [
       "Karabuğday (bütün taneler)",
       "Şekersiz soya proteini",
@@ -226276,38 +226276,14 @@
     "id": "rec_11432",
     "title": "Kızarmış Cevizli Ekmek Üzerinde Dana Pastrami, Dağ Peyniri, İncir ve Hardal Kreması",
     "ingredients": [
-      {
-        "name": "Cevizli ekmek",
-        "amount": "110 g"
-      },
-      {
-        "name": "Dana pastrami",
-        "amount": "110 g"
-      },
-      {
-        "name": "Olgun dağ peyniri",
-        "amount": "65 g"
-      },
-      {
-        "name": "Taze incir",
-        "amount": "60 g"
-      },
-      {
-        "name": "Crème fraîche",
-        "amount": "25 g"
-      },
-      {
-        "name": "Taneli hardal",
-        "amount": "12 g"
-      },
-      {
-        "name": "Kuzu kulağı",
-        "amount": "20 g"
-      },
-      {
-        "name": "Karabiber",
-        "amount": "damak tadına göre"
-      }
+      "Cevizli ekmek",
+      "Dana pastrami",
+      "Olgun dağ peyniri",
+      "Taze incir",
+      "Crème fraîche",
+      "Taneli hardal",
+      "Kuzu kulağı",
+      "Karabiber"
     ],
     "instructions": [
       "Cevizli ekmek dilimlerini ekmek kızartma makinesinde çıtır ve aromatik olana kadar kızartın.",
@@ -258724,7 +258700,10 @@
       "Elma sirkesi",
       "Ceviz (doğranmış)",
       "Deniz tuzu",
-      "Karabiber"
+      "Karabiber",
+      "Öğütülmüş rezene tohumu",
+      "Organik limon kabuğu rendesi",
+      "Kuru tarhun"
     ],
     "instructions": [
       "Elektrikli ızgarayı yüksek ısıda önceden ısıtın. Rezeneyi ince dilimleyin, biraz zeytinyağı sürüp hafifçe tuzlayın.",
@@ -259059,7 +259038,10 @@
       "Limon suyu",
       "Zahter",
       "Taze maydanoz",
-      "Deniz tuzu"
+      "Deniz tuzu",
+      "Sumak",
+      "Öğütülmüş kimyon",
+      "Kuru nane"
     ],
     "instructions": [
       "Elektrikli ızgarayı önceden ısıtın. Patlıcanı 1 cm kalınlığında dilimleyin ve kırmızı soğanı kalın halkalar halinde doğrayın.",
@@ -259700,7 +259682,10 @@
       "Zeytinyağı",
       "Limon suyu",
       "Taze fesleğen",
-      "Tuz ve karabiber"
+      "Tuz ve karabiber",
+      "Kuru kekik",
+      "Organik limon kabuğu rendesi",
+      "Pul biber"
     ],
     "instructions": [
       "Elektrikli ızgarayı önceden ısıtın. Patlıcanı 1 cm kalınlığında dilimleyip zeytinyağının yarısı ve tuzla fırçalayın.",
@@ -261708,7 +261693,10 @@
       "Susam",
       "Taze zencefil",
       "Sarımsak",
-      "Tuz ve karabiber"
+      "Tuz ve karabiber",
+      "Pul biber",
+      "Organik misket limonu kabuğu rendesi",
+      "Beş baharat karışımı"
     ],
     "instructions": [
       "Elektrikli ızgarayı yüksek ısıda önceden ısıtın. Hindistan cevizi aminosu, susam yağı, rendelenmiş zencefil ve kıyılmış sarımsağı bir kasede karıştırın.",
@@ -265876,7 +265864,10 @@
       "taze nane (doğranmış)",
       "limon suyu",
       "zeytinyağı",
-      "tuz ve karabiber"
+      "tuz ve karabiber",
+      "organik limon kabuğu rendesi",
+      "öğütülmüş kimyon",
+      "öğütülmüş kişniş"
     ],
     "instructions": [
       "Elektrikli ızgarayı orta-yüksek ısıda önceden ısıtın. Pişmiş yeşil bezelyeleri bir kasede çatalla kabaca ezin.",
@@ -268601,7 +268592,10 @@
       "Sebze suyu",
       "Limon suyu",
       "Taze maydanoz",
-      "Tuz ve karabiber"
+      "Tuz ve karabiber",
+      "Defne yaprağı",
+      "Kuru kekik (thymian)",
+      "Rezene tohumu"
     ],
     "instructions": [
       "Enginar kalplerini süzüp dörde bölün. Rezene ve soyulmuş patatesi küp doğrayın, çeri domates ve zeytinleri ikiye bölün, sarımsağı ince kıyın.",
@@ -269751,7 +269745,10 @@
       "Sebze suyu",
       "Kimyon tohumu",
       "Taze dereotu",
-      "Tuz ve karabiber"
+      "Tuz ve karabiber",
+      "Defne yaprağı",
+      "Öğütülmüş yenibahar",
+      "Kuru mercanköşk"
     ],
     "instructions": [
       "Yağsız kuzu budunu küp doğrayın, kırmızı pancar ve havuçları soyup eşit küpler halinde kesin.",
@@ -269979,7 +269976,10 @@
       "Soya sosu",
       "Susam yağı",
       "Taze soğan",
-      "Sebze suyu"
+      "Sebze suyu",
+      "Bütün yıldız anason",
+      "Beyaz biber",
+      "Öğütülmüş kişniş tohumu"
     ],
     "instructions": [
       "Çin lahanasını ince şeritler, havucu ince dilimler, sade tofuyu küpler, taze zencefili kibrit çöpü ve taze soğanları halka şeklinde doğrayın.",
@@ -270000,7 +270000,11 @@
       "Misket limonu suyu",
       "Tamari",
       "Taze kişniş",
-      "Sebze suyu"
+      "Sebze suyu",
+      "Kuru kaffir misket limonu yaprağı",
+      "Öğütülmüş havlıcan",
+      "Pul biber",
+      "Organik misket limonu kabuğu rendesi"
     ],
     "instructions": [
       "Limon otunu ezip iri doğrayın, taze zencefili dilimleyin, kültür mantarlarını dörde bölün ve sade tofuyu küp doğrayın.",
@@ -270593,7 +270597,11 @@
       "Zeytinyağı",
       "Taze nane",
       "Su",
-      "Tuz ve karabiber"
+      "Tuz ve karabiber",
+      "Rezene tohumu",
+      "Organik limon kabuğu rendesi",
+      "Sumak",
+      "Kuru dereotu"
     ],
     "instructions": [
       "Rezeneyi temizleyin, ince yeşil yapraklarını kenara ayırıp yumruları elma dilimi şeklinde kesin.",
@@ -271751,7 +271759,10 @@
       "Tamari",
       "Misket limonu suyu",
       "Susam yağı",
-      "Tuz ve karabiber"
+      "Tuz ve karabiber",
+      "Organik misket limonu kabuğu rendesi",
+      "Bütün yıldız anason",
+      "Beyaz biber"
     ],
     "instructions": [
       "Yasemin pirincini iyice yıkayın, zencefili rendeleyin, taze soğanı halkalar halinde kesin, pak choiyi ikiye bölün ve yabani somon filetosunu küp doğrayın.",
@@ -273825,7 +273836,10 @@
       "Kimyon",
       "Taze nane",
       "Limon suyu",
-      "Tuz ve karabiber"
+      "Tuz ve karabiber",
+      "Sumak",
+      "Toz tarçın",
+      "Öğütülmüş yenibahar"
     ],
     "instructions": [
       "Düdüklü tencereyi kapağı açık şekilde ısıtın ve soğan, sarımsak ile doğranmış pazı saplarını zeytinyağında kimyonla soteleyin.",
@@ -278565,7 +278579,11 @@
       "Kimyon",
       "Misket limonu suyu",
       "Taze kişniş",
-      "Tuz ve karabiber"
+      "Tuz ve karabiber",
+      "İsli toz kırmızı biber",
+      "Kuru kekik",
+      "Pul biber",
+      "Defne yaprağı"
     ],
     "instructions": [
       "Kinoayı sıcak suyla yıkayın, domates ve kırmızı biberi küp doğrayın, kırmızı soğan ve sarımsağı ince kıyın, avokadoyu dilimleyin.",
@@ -314266,7 +314284,10 @@
       "Burrata peyniri",
       "Çeri domates",
       "Çam fıstığı",
-      "Taze fesleğen"
+      "Taze fesleğen",
+      "Rendelenmiş limon kabuğu",
+      "Kuru kekik",
+      "Karabiber"
     ],
     "instructions": [
       "Kısa taneli pirinci ikiye bölünmüş çeri domatesler ve sebze suyuyla pilav makinesine koyup pişirme programını başlatın.",
@@ -315854,7 +315875,10 @@
       "Kanola yağı",
       "Taze kekik",
       "Taze maydanoz",
-      "Az tuzlu sebze suyu"
+      "Az tuzlu sebze suyu",
+      "Öğütülmüş muskat",
+      "Defne yaprağı",
+      "Karabiber"
     ],
     "instructions": [
       "Kılçıksız buğdayı ve beluga mercimeğini iyice yıkayın, yaban havucunu soyup küçük küpler halinde doğrayın, porçini mantarlarını dilimleyin.",
@@ -316977,7 +317001,11 @@
       "Soya sosu",
       "Susam yağı",
       "Taze zencefil",
-      "Taze soğan"
+      "Taze soğan",
+      "Beyaz biber",
+      "Yuzu kabuğu rendesi",
+      "Mitsuba otu",
+      "Kuru kombu yosunu"
     ],
     "instructions": [
       "Şiitake mantarlarını ince dilimleyin, zencefili ince rendeleyin ve taze soğanı halka halka doğrayın.",
@@ -317107,7 +317135,10 @@
       "Susam yağı",
       "Susam",
       "Su",
-      "Karabiber"
+      "Karabiber",
+      "Sarımsak tozu",
+      "Frenk soğanı",
+      "Pul biber"
     ],
     "instructions": [
       "Havucu çok ince küpler halinde doğrayın ve taze soğanı ince halkalar halinde kesin.",
@@ -317410,7 +317441,10 @@
       "Zeytinyağı",
       "Kekik",
       "Taze maydanoz",
-      "Tuz"
+      "Tuz",
+      "Öğütülmüş kimyon",
+      "Tatlı toz kırmızı biber",
+      "Taze nane"
     ],
     "instructions": [
       "Patlıcanı küçük küpler halinde doğrayın, soğanı ince doğrayın, sarımsağı kıyın ve beyaz peyniri ufalayın.",
@@ -317651,7 +317685,10 @@
       "Taze zencefil",
       "Misket limonu suyu",
       "Susam yağı",
-      "Taze kişniş"
+      "Taze kişniş",
+      "Kaffir misket limonu yaprağı",
+      "Beyaz biber",
+      "Tay fesleğeni"
     ],
     "instructions": [
       "Yuvarlak taneli pirinci yıkayın, limon otunu hafifçe ezin, zencefili ince dilimleyin ve pak çoyu şeritler halinde kesin.",
@@ -320451,7 +320488,13 @@
       "Makadamya fındığı",
       "Hindistan cevizi rendesi",
       "Misket limonu suyu",
-      "Tuz"
+      "Tuz",
+      "Öğütülmüş kakule",
+      "Vanilya özü / tohumu",
+      "Rendelenmiş misket limonu kabuğu",
+      "Taze nane",
+      "Toz tarçın",
+      "Toz zencefil"
     ],
     "instructions": [
       "Amarantı yıkayıp az yağlı hindistan cevizi sütü, su ve bir tutam tuz ile pilav makinesinde karıştırın.",
@@ -322023,7 +322066,13 @@
       "Su",
       "Limon suyu",
       "Dereotu",
-      "Tuz ve karabiber"
+      "Tuz ve karabiber",
+      "Frenk soğanı",
+      "Rendelenmiş limon kabuğu",
+      "Taze tarhun",
+      "Acı kırmızı biber (cayenne)",
+      "Taze frenk maydanozu",
+      "Öğütülmüş kişniş tohumu"
     ],
     "instructions": [
       "60 g yumurtayı 60 ml su, 10 ml kanola yağı ve 2 g tuz ve karabiber ile çırpıp pilav makinesinde 8 dakika ipeksi kıvamda pişirin.",
@@ -323713,7 +323762,10 @@
       "Limon suyu",
       "Taze kekik",
       "Tuz",
-      "Karabiber"
+      "Karabiber",
+      "Rendelenmiş limon kabuğu",
+      "Taze biberiye",
+      "Taze fesleğen"
     ],
     "instructions": [
       "Sert sade tofuyu küp doğrayın, kabağı yarım ay dilimleyin, siyah zeytinleri ikiye bölün ve cevizleri iri kıyın.",
@@ -325490,7 +325542,12 @@
       "Zeytinyağı",
       "Taze kekik",
       "Su",
-      "Tuz"
+      "Tuz",
+      "Karabiber",
+      "Taze dereotu",
+      "Öğütülmüş kişniş tohumu",
+      "Tane frenk kimyonu",
+      "Rendelenmiş portakal kabuğu"
     ],
     "instructions": [
       "Yaban havucu, kırmızı pancar ve elmayı küçük küpler halinde doğrayın; su, elma sirkesi, zeytinyağı, kekik ve tuzla pilav makinesine koyun.",
@@ -326418,7 +326475,10 @@
       "Makadamya fıstığı",
       "Taze kişniş",
       "Su",
-      "Tuz"
+      "Tuz",
+      "Toz zerdeçal",
+      "Rendelenmiş misket limonu kabuğu",
+      "Kaffir misket limonu yaprağı"
     ],
     "instructions": [
       "Bal kabağını küçük küp doğrayın; Hindistan cevizi sütü, su, Hindistan cevizi yağı, rendelenmiş zencefil ve tuzla pilav makinesinde 12 dakika kremamsı olana kadar pişirin.",
@@ -330860,7 +330920,13 @@
       "Elma sirkesi",
       "Kimyon",
       "Pul biber",
-      "Tuz"
+      "Tuz",
+      "Öğütülmüş kişniş tohumu",
+      "Defne yaprakları",
+      "Toz tarçın",
+      "Öğütülmüş yenibahar",
+      "Karabiber",
+      "Taze maydanoz"
     ],
     "instructions": [
       "Basmati pirincini ve kuru yeşil mercimeği yıkayın, soğanı ince halkalar halinde doğrayın ve sarımsağı çok ince kıyın.",
@@ -330952,7 +331018,12 @@
       "Zeytinyağı",
       "Limon suyu",
       "Taze kişniş",
-      "Tuz"
+      "Tuz",
+      "Yedi baharat karışımı",
+      "Sumak",
+      "Öğütülmüş yenibahar",
+      "Taze nane",
+      "Karabiber"
     ],
     "instructions": [
       "Basmati pirincini yıkayın, bamyaların sap kısımlarını dikkatlice temizleyin, soğanı doğrayın ve sarımsağı ince kıyın.",
@@ -343753,18 +343824,9 @@
       "Susam yağı",
       "Taze soğan",
       "Susam",
-      {
-        "name": "Sarımsak tozu",
-        "amount": "1 g"
-      },
-      {
-        "name": "Zencefil tozu",
-        "amount": "1 g"
-      },
-      {
-        "name": "Pul biber",
-        "amount": "1 g"
-      }
+      "Sarımsak tozu",
+      "Zencefil tozu",
+      "Pul biber"
     ],
     "instructions": [
       "Pişmiş dana eti şeritlerini 10 ml soya sosu, 5 ml susam yağı ve 5 g susamla harmanlayın; kimchiyi hafifçe sıkıp irice doğrayın.",
@@ -345786,14 +345848,8 @@
       "Kimyon",
       "Taze kişniş",
       "Tuz",
-      {
-        "name": "Füme toz biber",
-        "amount": "2 g"
-      },
-      {
-        "name": "Kuru kekik",
-        "amount": "1 g"
-      }
+      "Füme toz biber",
+      "Kuru kekik"
     ],
     "instructions": [
       "Süzülmüş siyah fasulyeleri çatalla iri ezip mısır, kimyon, tuz, misket limonu suyu ve kıyılmış kişnişle karıştırın.",
@@ -349952,18 +350008,9 @@
       "Frenk soğanı",
       "İsli kırmızı toz biber",
       "Tuz",
-      {
-        "name": "Taze kekik",
-        "amount": "2 g"
-      },
-      {
-        "name": "Karabiber",
-        "amount": "1 g"
-      },
-      {
-        "name": "Kimyon",
-        "amount": "1 g"
-      }
+      "Taze kekik",
+      "Karabiber",
+      "Kimyon"
     ],
     "instructions": [
       "Kabağı ince rendeleyip elinizle suyunu iyice sıkın, frenk soğanını ince halkalar halinde doğrayın.",
@@ -350223,18 +350270,9 @@
       "Susam yağı",
       "Taze zencefil",
       "Tuz",
-      {
-        "name": "Taze kişniş",
-        "amount": "4 g"
-      },
-      {
-        "name": "Pul biber",
-        "amount": "1 g"
-      },
-      {
-        "name": "Beyaz biber",
-        "amount": "1 g"
-      }
+      "Taze kişniş",
+      "Pul biber",
+      "Beyaz biber"
     ],
     "instructions": [
       "Pak çoyu çok ince şeritler halinde doğrayın, taze soğan yeşillerini halka kesin ve taze zencefili ince rendeleyin.",
@@ -351411,18 +351449,9 @@
       "Limon suyu",
       "Tuz",
       "Karabiber",
-      {
-        "name": "Limon kabuğu rendesi",
-        "amount": "2 g"
-      },
-      {
-        "name": "Taze kekik",
-        "amount": "2 g"
-      },
-      {
-        "name": "Rezene tohumu",
-        "amount": "1 g"
-      }
+      "Limon kabuğu rendesi",
+      "Taze kekik",
+      "Rezene tohumu"
     ],
     "instructions": [
       "Levrek filetosunu ince küpler halinde doğrayın ve siyah zeytinleri kıyın.",
@@ -366003,7 +366032,7 @@
       "Pişmiş yasemin pirinci",
       "Hindistan cevizi sütü",
       "Şekersiz yer fıstığı ezmesi",
-      "Soya sosu",
+      "Glutensiz soya sosu (tamari)",
       "Zeytinyağı",
       "Misket limonu suyu",
       "Köri baharatı",
@@ -366013,7 +366042,7 @@
       "Fırını 205 °C fanlı ayarda önceden ısıtın ve tepsiye yağlı kağıt serin.",
       "Küp doğranmış tatlı patates ve süzülmüş nohutu zeytinyağı ve köri baharatıyla harmanlayıp fırında 22 dakika çıtır olana kadar kızartın.",
       "Pişmiş yasemin pirincini Hindistan cevizi sütüyle küçük bir fırın kabında karıştırıp son 8 dakikada fırında ısıtın.",
-      "Yer fıstığı ezmesi, soya sosu ve misket limonu suyunu pürüzsüz çırpıp fırın sebzelerinin üzerine gezdirin, Hindistan cevizli pilav ve taze kişnişle servis edin."
+      "Yer fıstığı ezmesi, glutensiz soya sosu (tamari) ve misket limonu suyunu pürüzsüz çırpıp fırın sebzelerinin üzerine gezdirin, Hindistan cevizli pilav ve taze kişnişle servis edin."
     ]
   },
   {
@@ -369829,26 +369858,10 @@
       "Tatlı kırmızı toz biber",
       "Taze kişniş (doğranmış)",
       "Tuz",
-      {
-        "name": "Toz zerdeçal",
-        "amount": "0.5",
-        "unit": "çay kaşığı"
-      },
-      {
-        "name": "Taze rendelenmiş zencefil",
-        "amount": "1",
-        "unit": "çay kaşığı"
-      },
-      {
-        "name": "Toz kimyon",
-        "amount": "0.5",
-        "unit": "çay kaşığı"
-      },
-      {
-        "name": "Hafif pul biber",
-        "amount": "0.25",
-        "unit": "çay kaşığı"
-      }
+      "Toz zerdeçal",
+      "Taze rendelenmiş zencefil",
+      "Toz kimyon",
+      "Hafif pul biber"
     ],
     "instructions": [
       "Fırını 195 °C'ye önceden ısıtın. Parboiled pirinci sıcak sebze suyuyla kapaklı bir fırın kabında 14 dakika fırında ön pişirme yapın.",
@@ -371871,21 +371884,9 @@
       "Sarımsak",
       "Tuz",
       "Karabiber",
-      {
-        "name": "Taze ince doğranmış biberiye",
-        "amount": "1",
-        "unit": "çay kaşığı"
-      },
-      {
-        "name": "Taze kekik",
-        "amount": "1",
-        "unit": "çay kaşığı"
-      },
-      {
-        "name": "Organik limon kabuğu rendesi",
-        "amount": "0.5",
-        "unit": "çay kaşığı"
-      }
+      "Taze ince doğranmış biberiye",
+      "Taze kekik",
+      "Organik limon kabuğu rendesi"
     ],
     "instructions": [
       "Fırını 200 °C fanlı ayarda ısıtın ve fırın tepsisine yağlı kağıt serin.",
@@ -372436,21 +372437,9 @@
       "Ras el hanout",
       "Taze kişniş",
       "Tuz",
-      {
-        "name": "Toz zerdeçal",
-        "amount": "0.5",
-        "unit": "çay kaşığı"
-      },
-      {
-        "name": "Toz tarçın",
-        "amount": "0.25",
-        "unit": "çay kaşığı"
-      },
-      {
-        "name": "Taze doğranmış nane",
-        "amount": "1",
-        "unit": "yemek kaşığı"
-      }
+      "Toz zerdeçal",
+      "Toz tarçın",
+      "Taze doğranmış nane"
     ],
     "instructions": [
       "Fırını 195 °C fanlı ayarda ısıtın ve fırın kabını az zeytinyağı ile yağlayın.",
@@ -372719,26 +372708,10 @@
       "Elma sirkesi",
       "Tarçın",
       "Tuz ve karabiber",
-      {
-        "name": "Ezilmiş ardıç meyvesi",
-        "amount": "4",
-        "unit": "adet"
-      },
-      {
-        "name": "Defne yaprağı",
-        "amount": "1",
-        "unit": "adet"
-      },
-      {
-        "name": "Kuru mercanköşk",
-        "amount": "1",
-        "unit": "çay kaşığı"
-      },
-      {
-        "name": "Toz karanfil",
-        "amount": "0.25",
-        "unit": "çay kaşığı"
-      }
+      "Ezilmiş ardıç meyvesi",
+      "Defne yaprağı",
+      "Kuru mercanköşk",
+      "Toz karanfil"
     ],
     "instructions": [
       "Fırını 195°C'ye önceden ısıtın. İnce kıyılmış kırmızı lahana, elma dilimleri, kırmızı soğan, ikiye bölünmüş kestane, portakal suyu, elma sirkesi, bir tutam tarçın, tuz ve karabiberi fırın kabında harmanlayın.",
@@ -373013,21 +372986,9 @@
       "Kimyon",
       "Taze maydanoz",
       "Tuz ve karabiber",
-      {
-        "name": "Sumak",
-        "amount": "1",
-        "unit": "çay kaşığı"
-      },
-      {
-        "name": "Toz kişniş",
-        "amount": "0.5",
-        "unit": "çay kaşığı"
-      },
-      {
-        "name": "Taze ince doğranmış nane",
-        "amount": "1",
-        "unit": "yemek kaşığı"
-      }
+      "Sumak",
+      "Toz kişniş",
+      "Taze ince doğranmış nane"
     ],
     "instructions": [
       "Fırını 200°C'ye önceden ısıtın. Küp patlıcan ve şerit kırmızı biberi fırın tepsisinde zeytinyağı, kimyon, tuz ve karabiberle harmanlayıp 18 dakika pişirin.",
@@ -373339,31 +373300,11 @@
       "Misket limonu suyu",
       "Susam",
       "Tuz ve karabiber",
-      {
-        "name": "Taze doğranmış kişniş",
-        "amount": "1",
-        "unit": "yemek kaşığı"
-      },
-      {
-        "name": "Organik misket limonu kabuğu rendesi",
-        "amount": "0.5",
-        "unit": "çay kaşığı"
-      },
-      {
-        "name": "Pul biber",
-        "amount": "0.25",
-        "unit": "çay kaşığı"
-      },
-      {
-        "name": "İnce doğranmış limon otu",
-        "amount": "1",
-        "unit": "çay kaşığı"
-      },
-      {
-        "name": "Çin beş baharatı",
-        "amount": "0.25",
-        "unit": "çay kaşığı"
-      }
+      "Taze doğranmış kişniş",
+      "Organik misket limonu kabuğu rendesi",
+      "Pul biber",
+      "İnce doğranmış limon otu",
+      "Çin beş baharatı"
     ],
     "instructions": [
       "Fırını 200°C'ye önceden ısıtın. Hindistan cevizi aminosu, rendelenmiş taze zencefil, susam yağı ve misket limonu suyunu bir kasede karıştırın.",
@@ -373477,21 +373418,9 @@
       "Kuru kekik",
       "Taze kişniş",
       "Tuz ve karabiber",
-      {
-        "name": "Toz kişniş",
-        "amount": "0.5",
-        "unit": "çay kaşığı"
-      },
-      {
-        "name": "Organik misket limonu kabuğu rendesi",
-        "amount": "0.5",
-        "unit": "çay kaşığı"
-      },
-      {
-        "name": "Sarımsak tozu",
-        "amount": "0.5",
-        "unit": "çay kaşığı"
-      }
+      "Toz kişniş",
+      "Organik misket limonu kabuğu rendesi",
+      "Sarımsak tozu"
     ],
     "instructions": [
       "Fırını 200°C'ye önceden ısıtın. İsli toz kırmızı biber, kimyon, kuru kekik, tuz ve karabiberi bir kasede karıştırın.",
@@ -374730,21 +374659,9 @@
       "Kimyon",
       "Su",
       "Tuz",
-      {
-        "name": "Sumak",
-        "amount": "1",
-        "unit": "çay kaşığı"
-      },
-      {
-        "name": "Toz kişniş",
-        "amount": "0.5",
-        "unit": "çay kaşığı"
-      },
-      {
-        "name": "Taze ince doğranmış nane",
-        "amount": "1",
-        "unit": "yemek kaşığı"
-      }
+      "Sumak",
+      "Toz kişniş",
+      "Taze ince doğranmış nane"
     ],
     "instructions": [
       "Pişmiş tavuk göğsünü ve salatalığı küçük küpler halinde doğrayın; maydanozu ince kıyın.",
@@ -375944,21 +375861,9 @@
       "Limon suyu",
       "Soğuk su",
       "Karabiber",
-      {
-        "name": "Taze ince doğranmış dereotu",
-        "amount": "1",
-        "unit": "yemek kaşığı"
-      },
-      {
-        "name": "Organik limon kabuğu rendesi",
-        "amount": "0.5",
-        "unit": "çay kaşığı"
-      },
-      {
-        "name": "Toz rezene tohumu",
-        "amount": "0.25",
-        "unit": "çay kaşığı"
-      }
+      "Taze ince doğranmış dereotu",
+      "Organik limon kabuğu rendesi",
+      "Toz rezene tohumu"
     ],
     "instructions": [
       "Alabalık fümenin bir kısmını didikleyin, turpları ince dilimleyin ve birkaç cevizi iri kıyın; salatalığı iri doğrayın.",
@@ -377182,21 +377087,9 @@
       "Limon suyu",
       "Soğuk sebze suyu",
       "Karabiber",
-      {
-        "name": "Kuru kekik",
-        "amount": "0.5",
-        "unit": "çay kaşığı"
-      },
-      {
-        "name": "Taze doğranmış nane",
-        "amount": "1",
-        "unit": "yemek kaşığı"
-      },
-      {
-        "name": "Organik limon kabuğu rendesi",
-        "amount": "0.5",
-        "unit": "çay kaşığı"
-      }
+      "Kuru kekik",
+      "Taze doğranmış nane",
+      "Organik limon kabuğu rendesi"
     ],
     "instructions": [
       "Beyaz peyniri iri ufalayıp süsleme için küçük bir parça ayırın ve salatalığı iri doğrayın.",
@@ -377240,26 +377133,10 @@
       "Soğuk su",
       "Deniz tuzu",
       "Karabiber",
-      {
-        "name": "Kuru kekik",
-        "amount": "0.5",
-        "unit": "çay kaşığı"
-      },
-      {
-        "name": "Taze kekik",
-        "amount": "1",
-        "unit": "çay kaşığı"
-      },
-      {
-        "name": "Organik limon kabuğu rendesi",
-        "amount": "0.5",
-        "unit": "çay kaşığı"
-      },
-      {
-        "name": "Hafif pul biber",
-        "amount": "0.25",
-        "unit": "çay kaşığı"
-      }
+      "Kuru kekik",
+      "Taze kekik",
+      "Organik limon kabuğu rendesi",
+      "Hafif pul biber"
     ],
     "instructions": [
       "Çeri domatesleri ikiye bölüp taze süsleme için ayırın ve fesleğen yapraklarını ayıklayın.",
@@ -379329,26 +379206,10 @@
       "Soğuk su",
       "Tuz",
       "Karabiber",
-      {
-        "name": "Taze frenk maydanozu",
-        "amount": 2,
-        "unit": "g"
-      },
-      {
-        "name": "Limon kabuğu rendesi",
-        "amount": 1,
-        "unit": "çay kaşığı"
-      },
-      {
-        "name": "Pembe karabiber",
-        "amount": 0.5,
-        "unit": "çay kaşığı"
-      },
-      {
-        "name": "Taze tarhun",
-        "amount": 2,
-        "unit": "g"
-      }
+      "Taze frenk maydanozu",
+      "Limon kabuğu rendesi",
+      "Pembe karabiber",
+      "Taze tarhun"
     ],
     "instructions": [
       "Salatalığı iri doğrayın, avokadonun içini çıkarın ve süslemek için birkaç şerit füme somon ile dereotu dalı ayırın.",
@@ -381824,21 +381685,9 @@
       "Taze limon suyu",
       "Kanola yağı",
       "Soğuk su",
-      {
-        "name": "Taze frenk soğanı",
-        "amount": 5,
-        "unit": "g"
-      },
-      {
-        "name": "Beyaz biber",
-        "amount": 0.5,
-        "unit": "çay kaşığı"
-      },
-      {
-        "name": "Muskat rendesi",
-        "amount": 0.25,
-        "unit": "çay kaşığı"
-      }
+      "Taze frenk soğanı",
+      "Beyaz biber",
+      "Muskat rendesi"
     ],
     "instructions": [
       "Salatalık, soğumuş patateslerin yarısı, laktozsuz sade yoğurt, laktozsuz krema, soğuk su, limon suyu, kanola yağı ve dereotunun üçte ikisini yüksek hızlı blendera alın.",
@@ -381961,21 +381810,9 @@
       "Soğuk su",
       "Taze soğan yeşili (halka doğranmış)",
       "Taze kişniş",
-      {
-        "name": "İnce kıyılmış limon otu",
-        "amount": 1,
-        "unit": "çay kaşığı"
-      },
-      {
-        "name": "Toz zerdeçal",
-        "amount": 0.5,
-        "unit": "çay kaşığı"
-      },
-      {
-        "name": "Taze Tayland fesleğeni",
-        "amount": 3,
-        "unit": "g"
-      }
+      "İnce kıyılmış limon otu",
+      "Toz zerdeçal",
+      "Taze Tayland fesleğeni"
     ],
     "instructions": [
       "Fıstık ezmesi, havuçların yarısı, soyulmuş taze zencefil, tamari, misket limonu suyu ve soğuk suyu yüksek hızlı blendera alın.",
@@ -382078,21 +381915,9 @@
       "Tamari (glutensiz soya sosu)",
       "Soğuk su",
       "Taze soğan yeşili (halka doğranmış)",
-      {
-        "name": "İnce kıyılmış kaffir misket limonu yaprağı",
-        "amount": 2,
-        "unit": "g"
-      },
-      {
-        "name": "Öğütülmüş kişniş tohumu",
-        "amount": 0.5,
-        "unit": "çay kaşığı"
-      },
-      {
-        "name": "Pul biber",
-        "amount": 0.25,
-        "unit": "çay kaşığı"
-      }
+      "İnce kıyılmış kaffir misket limonu yaprağı",
+      "Öğütülmüş kişniş tohumu",
+      "Pul biber"
     ],
     "instructions": [
       "Fıstık ezmesi, havuçların yarısı, soyulmuş zencefil, misket limonu suyu, tamari ve soğuk suyu blendera koyun.",
@@ -382353,21 +382178,9 @@
       "Şekersiz badem içeceği",
       "Matcha tozu",
       "Taze misket limonu suyu",
-      {
-        "name": "Taze limon otu yaprağı",
-        "amount": 3,
-        "unit": "g"
-      },
-      {
-        "name": "Seylan tarçını",
-        "amount": 0.5,
-        "unit": "çay kaşığı"
-      },
-      {
-        "name": "Öğütülmüş vanilya",
-        "amount": 0.25,
-        "unit": "çay kaşığı"
-      }
+      "Taze limon otu yaprağı",
+      "Seylan tarçını",
+      "Öğütülmüş vanilya"
     ],
     "instructions": [
       "Bebek ıspanak, soyulmuş kivinin üçte ikisi, glutensiz yulaf ezmesi, bezelye proteini, kenevir tohumunun üçte ikisi, badem içeceği, matcha tozu ve misket limonu suyunu yüksek hızlı blendera koyun.",
@@ -382470,21 +382283,9 @@
       "Taze misket limonu suyu",
       "Tamari (glutensiz soya sosu)",
       "Soğuk su",
-      {
-        "name": "Kimyon",
-        "amount": 0.5,
-        "unit": "çay kaşığı"
-      },
-      {
-        "name": "Taze maydanoz",
-        "amount": 4,
-        "unit": "g"
-      },
-      {
-        "name": "Tatlı toz biber",
-        "amount": 0.5,
-        "unit": "çay kaşığı"
-      }
+      "Kimyon",
+      "Taze maydanoz",
+      "Tatlı toz biber"
     ],
     "instructions": [
       "Fıstık ezmesi, taze kişnişin üçte ikisi, soyulmuş zencefil, misket limonu suyu, tamari ve soğuk suyu blendera koyun.",
@@ -382505,21 +382306,9 @@
       "Şekersiz badem içeceği",
       "Taze nane",
       "Taze misket limonu suyu",
-      {
-        "name": "Taze fesleğen",
-        "amount": 3,
-        "unit": "g"
-      },
-      {
-        "name": "Öğütülmüş kakule",
-        "amount": 0.25,
-        "unit": "çay kaşığı"
-      },
-      {
-        "name": "Toz zencefil",
-        "amount": 0.25,
-        "unit": "çay kaşığı"
-      }
+      "Taze fesleğen",
+      "Öğütülmüş kakule",
+      "Toz zencefil"
     ],
     "instructions": [
       "Bebek ıspanak, salatalık, soyulmuş kivinin üçte ikisi, glutensiz yulaf ezmesi, beyaz badem ezmesi, kenevir tohumunun üçte ikisi, badem içeceği, taze nane ve misket limonu suyunu yüksek hızlı blendera alın.",
@@ -382735,21 +382524,9 @@
       "Soğuk su",
       "Toz kimyon",
       "Taze çekilmiş karabiber",
-      {
-        "name": "Taze kekik",
-        "amount": 2,
-        "unit": "g"
-      },
-      {
-        "name": "Limon kabuğu rendesi",
-        "amount": 1,
-        "unit": "çay kaşığı"
-      },
-      {
-        "name": "Taze zahter",
-        "amount": 2,
-        "unit": "g"
-      }
+      "Taze kekik",
+      "Limon kabuğu rendesi",
+      "Taze zahter"
     ],
     "instructions": [
       "Küp doğranmış taze çiğ kabak, beyaz peynirin üçte ikisi, natürel sızma zeytinyağı, limon suyu, fesleğen, toz kimyon ve soğuk suyu blendera koyun.",
@@ -386067,21 +385844,9 @@
       "Taze nane",
       "Su",
       "Tuz ve karabiber",
-      {
-        "name": "Taze biberiye",
-        "amount": 2,
-        "unit": "g"
-      },
-      {
-        "name": "Taze tarhun",
-        "amount": 2,
-        "unit": "g"
-      },
-      {
-        "name": "Provence otları",
-        "amount": 0.5,
-        "unit": "çay kaşığı"
-      }
+      "Taze biberiye",
+      "Taze tarhun",
+      "Provence otları"
     ],
     "instructions": [
       "Kabağı yıkayıp iri doğrayın, çeri domatesleri ikiye bölün ve önceden pişirilmiş tavuk göğsünü dilimleyin.",
@@ -386388,21 +386153,9 @@
       "Kimyon",
       "Tuz ve karabiber",
       "Kanola yağı (kızartma yağı emilimi)",
-      {
-        "name": "Öğütülmüş kişniş tohumu",
-        "amount": 0.5,
-        "unit": "çay kaşığı"
-      },
-      {
-        "name": "Taze kişniş",
-        "amount": 4,
-        "unit": "g"
-      },
-      {
-        "name": "Sumak",
-        "amount": 0.5,
-        "unit": "çay kaşığı"
-      }
+      "Öğütülmüş kişniş tohumu",
+      "Taze kişniş",
+      "Sumak"
     ],
     "instructions": [
       "Fritözü kanola yağı ile 175 °C'ye ısıtın.",
@@ -386416,7 +386169,7 @@
     "title": "Susam Kaplamalı ve Naneli Fritözde Altın Hellim Çubukları",
     "ingredients": [
       "Hellim peyniri",
-      "Pirinç unu",
+      "Hindistan cevizi unu",
       "Yumurta akı",
       "Susam",
       "Taze nane",
@@ -386424,7 +386177,7 @@
     ],
     "instructions": [
       "Fritözü kanola yağı ile 180 °C'ye ısıtın.",
-      "Hellim peynirini 4 ince çubuk halinde kesip önce yumurta akına, ardından pirinç unu ve susam karışımına bulayın.",
+      "Hellim peynirini 4 ince çubuk halinde kesip önce yumurta akına, ardından hindistan cevizi unu ve susam karışımına bulayın.",
       "Hellim çubuklarını fritözde kızgın yağda 2 dakika çıtır ve altın rengi olana kadar kızartın.",
       "Hellim çubuklarını fritözden alıp fazla yağını süzdürün ve ince kıyılmış taze nane serperek servis edin."
     ]
@@ -386898,18 +386651,9 @@
       "Beyaz susam",
       "Tuz",
       "Kanola yağı (kızartma yağı emilimi)",
-      {
-        "name": "toz zencefil",
-        "amount": "0.25 çay kaşığı"
-      },
-      {
-        "name": "zerdeçal",
-        "amount": "0.25 çay kaşığı"
-      },
-      {
-        "name": "öğütülmüş kişniş tohumu",
-        "amount": "0.25 çay kaşığı"
-      }
+      "toz zencefil",
+      "zerdeçal",
+      "öğütülmüş kişniş tohumu"
     ],
     "instructions": [
       "Fritözü kanola yağı ile 180 °C'ye önceden ısıtın.",
@@ -387048,22 +386792,10 @@
       "Tuz",
       "Su",
       "Kanola yağı (kızartma yağı emilimi)",
-      {
-        "name": "öğütülmüş rezene tohumu",
-        "amount": "0.25 çay kaşığı"
-      },
-      {
-        "name": "kuru çemen otu",
-        "amount": "0.25 çay kaşığı"
-      },
-      {
-        "name": "toz kakule",
-        "amount": "1 tutam"
-      },
-      {
-        "name": "hafif pul biber",
-        "amount": "1 tutam"
-      }
+      "öğütülmüş rezene tohumu",
+      "kuru çemen otu",
+      "toz kakule",
+      "hafif pul biber"
     ],
     "instructions": [
       "Fritözü kanola yağı ile 175 °C'ye önceden ısıtın.",
@@ -387264,18 +386996,9 @@
       "Tuz",
       "Buz gibi su",
       "Kanola yağı (kızartma yağı emilimi)",
-      {
-        "name": "toz zencefil",
-        "amount": "0.25 çay kaşığı"
-      },
-      {
-        "name": "taze kişniş yaprağı",
-        "amount": "1 çay kaşığı"
-      },
-      {
-        "name": "misket limonu kabuğu rendesi",
-        "amount": "0.5 çay kaşığı"
-      }
+      "toz zencefil",
+      "taze kişniş yaprağı",
+      "misket limonu kabuğu rendesi"
     ],
     "instructions": [
       "Fritözü kanola yağı ile 180 °C'ye önceden ısıtın.",
@@ -387492,18 +387215,9 @@
       "Beyaz susam",
       "Taze nane",
       "Kanola yağı (kızartma yağı emilimi)",
-      {
-        "name": "sumak",
-        "amount": "0.25 çay kaşığı"
-      },
-      {
-        "name": "kuru kekik",
-        "amount": "0.25 çay kaşığı"
-      },
-      {
-        "name": "limon kabuğu rendesi",
-        "amount": "0.5 çay kaşığı"
-      }
+      "sumak",
+      "kuru kekik",
+      "limon kabuğu rendesi"
     ],
     "instructions": [
       "Fritözü kanola yağı ile 180 °C'ye önceden ısıtın.",
@@ -387660,18 +387374,9 @@
       "Tuz",
       "Buz gibi su",
       "Kanola yağı (kızartma yağı emilimi)",
-      {
-        "name": "toz zencefil",
-        "amount": "0.25 çay kaşığı"
-      },
-      {
-        "name": "taze kişniş yaprağı",
-        "amount": "1 çay kaşığı"
-      },
-      {
-        "name": "hafif pul biber",
-        "amount": "1 tutam"
-      }
+      "toz zencefil",
+      "taze kişniş yaprağı",
+      "hafif pul biber"
     ],
     "instructions": [
       "Fritözü kanola yağı ile 180 °C'ye önceden ısıtın.",
@@ -387745,22 +387450,10 @@
       "Taze biberiye (ince doğranmış)",
       "Deniz tuzu",
       "Kanola yağı (kızartma yağı emilimi)",
-      {
-        "name": "kuru kekik",
-        "amount": "0.25 çay kaşığı"
-      },
-      {
-        "name": "kuru mercanköşk",
-        "amount": "0.25 çay kaşığı"
-      },
-      {
-        "name": "kuru adaçayı",
-        "amount": "1 tutam"
-      },
-      {
-        "name": "taze rendelenmiş muskat",
-        "amount": "1 tutam"
-      }
+      "kuru kekik",
+      "kuru mercanköşk",
+      "kuru adaçayı",
+      "taze rendelenmiş muskat"
     ],
     "instructions": [
       "Fritözü kanola yağı ile 170 °C'ye önceden ısıtın.",
@@ -387948,22 +387641,10 @@
       "Kanola yağı (kızartmada çekilen)",
       "Tarçın",
       "Kabartma tozu",
-      {
-        "name": "vanilya özütü",
-        "amount": "1 tutam"
-      },
-      {
-        "name": "toz kakule",
-        "amount": "1 tutam"
-      },
-      {
-        "name": "limon kabuğu rendesi",
-        "amount": "0.5 çay kaşığı"
-      },
-      {
-        "name": "toz küçük hindistan cevizi kabuğu",
-        "amount": "1 tutam"
-      }
+      "vanilya özütü",
+      "toz kakule",
+      "limon kabuğu rendesi",
+      "toz küçük hindistan cevizi kabuğu"
     ],
     "instructions": [
       "Fritözü kanola yağı ile 175°C'ye önceden ısıtın. Kılçıksız buğday unu, kabartma tozu, tarçın, yayık ayranı ve yumurta akını bir kasede çırpma teliyle pürüzsüz hamur olana kadar karıştırın.",
@@ -388136,22 +387817,10 @@
       "Kanola yağı (kızartmada çekilen)",
       "Öğütülmüş kakule",
       "Tarçın",
-      {
-        "name": "portakal kabuğu rendesi",
-        "amount": "0.5 çay kaşığı"
-      },
-      {
-        "name": "toz anason",
-        "amount": "1 tutam"
-      },
-      {
-        "name": "vanilya özütü",
-        "amount": "1 tutam"
-      },
-      {
-        "name": "toz karanfil",
-        "amount": "1 tutam"
-      }
+      "portakal kabuğu rendesi",
+      "toz anason",
+      "vanilya özütü",
+      "toz karanfil"
     ],
     "instructions": [
       "Fritözü kanola yağı ile 175°C'ye önceden ısıtın. İnce doğranmış hurma, doğranmış ceviz, kakule ve tarçını bir kasede iyice karıştırın.",
@@ -388400,18 +388069,9 @@
       "Kanola yağı (kızartmada çekilen)",
       "Tarçın",
       "Tuz",
-      {
-        "name": "vanilya özütü",
-        "amount": "1 tutam"
-      },
-      {
-        "name": "portakal kabuğu rendesi",
-        "amount": "0.5 çay kaşığı"
-      },
-      {
-        "name": "toz kakule",
-        "amount": "1 tutam"
-      }
+      "vanilya özütü",
+      "portakal kabuğu rendesi",
+      "toz kakule"
     ],
     "instructions": [
       "Yumuşamış tereyağını bir kasede sıcak suyla karıştırın, bir tutam tuz ekleyin ve kılçıksız buğday ununu hızla karıştırarak pürüzsüz, sıkılabilir bir hamur elde edin.",
@@ -388796,18 +388456,9 @@
       "Kanola yağı (kızartmada çekilen)",
       "Öğütülmüş kakule",
       "Kabartma tozu",
-      {
-        "name": "portakal kabuğu rendesi",
-        "amount": "0.5 çay kaşığı"
-      },
-      {
-        "name": "vanilya özütü",
-        "amount": "1 tutam"
-      },
-      {
-        "name": "toz tarçın",
-        "amount": "0.25 çay kaşığı"
-      }
+      "portakal kabuğu rendesi",
+      "vanilya özütü",
+      "toz tarçın"
     ],
     "instructions": [
       "Fritözü kanola yağı ile 170°C'ye önceden ısıtın. Skyr yoğurt, bal ve kakuleyi bir kasede pürüzsüz olana kadar karıştırın.",
@@ -389606,22 +389257,10 @@
       "Yumurta akı",
       "Kanola yağı (kızartma emilimi)",
       "Tuz ve karabiber",
-      {
-        "name": "toz kimyon",
-        "amount": "0.25 çay kaşığı"
-      },
-      {
-        "name": "kuru mercanköşk",
-        "amount": "0.25 çay kaşığı"
-      },
-      {
-        "name": "taze rendelenmiş muskat",
-        "amount": "1 tutam"
-      },
-      {
-        "name": "ince kıyılmış maydanoz",
-        "amount": "1 çay kaşığı"
-      }
+      "toz kimyon",
+      "kuru mercanköşk",
+      "taze rendelenmiş muskat",
+      "ince kıyılmış maydanoz"
     ],
     "instructions": [
       "Suyu iyice sıkılmış rendelenmiş patatesi ince doğranmış frenk soğanı, mısır nişastası, yumurta akı, tuz ve karabiberle sıkı bir rösti harcı yapın.",
@@ -389818,18 +389457,9 @@
       "Taze kekik",
       "Kanola yağı (kızartma emilimi)",
       "Deniz tuzu",
-      {
-        "name": "kuru sater otu",
-        "amount": "0.25 çay kaşığı"
-      },
-      {
-        "name": "kuru adaçayı",
-        "amount": "1 tutam"
-      },
-      {
-        "name": "limon kabuğu rendesi",
-        "amount": "0.5 çay kaşığı"
-      }
+      "kuru sater otu",
+      "kuru adaçayı",
+      "limon kabuğu rendesi"
     ],
     "instructions": [
       "İnce yaban havucu halkalarını iyice kurulayıp hafifçe pirinç ununa bulayın.",
@@ -390068,18 +389698,9 @@
       "Limon kabuğu rendesi",
       "Bal",
       "Kanola yağı (kızartma yağı emilimi)",
-      {
-        "name": "vanilya özütü",
-        "amount": "1 tutam"
-      },
-      {
-        "name": "toz kakule",
-        "amount": "1 tutam"
-      },
-      {
-        "name": "toz tarçın",
-        "amount": "0.25 çay kaşığı"
-      }
+      "vanilya özütü",
+      "toz kakule",
+      "toz tarçın"
     ],
     "instructions": [
       "Fritözdeki kanola yağını 170°C'ye kadar ısıtın. Skyr yoğurt, kılçıksız buğday unu, yumurta, bal ve limon kabuğu rendesini bir kasede pürüzsüz, koyu bir hamur olana dek karıştırın.",
@@ -390115,18 +389736,9 @@
       "Pul biber",
       "Tuz",
       "Kanola yağı (kızartma yağı emilimi)",
-      {
-        "name": "toz kimyon",
-        "amount": "0.25 çay kaşığı"
-      },
-      {
-        "name": "kuru kekik",
-        "amount": "0.25 çay kaşığı"
-      },
-      {
-        "name": "taze kişniş yaprağı",
-        "amount": "1 çay kaşığı"
-      }
+      "toz kimyon",
+      "kuru kekik",
+      "taze kişniş yaprağı"
     ],
     "instructions": [
       "Fritözdeki kanola yağını 175°C'ye kadar ısıtın. Pişirmelik muz dilimlerini kurulayın.",
@@ -390991,18 +390603,9 @@
       "Taze soğan",
       "Tuz ve karabiber",
       "Kanola yağı (kızartma yağı emilimi)",
-      {
-        "name": "taze kişniş yaprağı",
-        "amount": "1 çay kaşığı"
-      },
-      {
-        "name": "misket limonu kabuğu rendesi",
-        "amount": "0.5 çay kaşığı"
-      },
-      {
-        "name": "hafif pul biber",
-        "amount": "1 tutam"
-      }
+      "taze kişniş yaprağı",
+      "misket limonu kabuğu rendesi",
+      "hafif pul biber"
     ],
     "instructions": [
       "Fritözü kanola yağı ile 180 °C'ye ısıtın.",
@@ -391514,22 +391117,10 @@
       "Susam",
       "Tuz ve karabiber",
       "Kanola yağı (kızartma yağı emilimi)",
-      {
-        "name": "beş baharat karışımı",
-        "amount": "0.25 çay kaşığı"
-      },
-      {
-        "name": "taze kişniş yaprağı",
-        "amount": "1 çay kaşığı"
-      },
-      {
-        "name": "misket limonu kabuğu rendesi",
-        "amount": "0.5 çay kaşığı"
-      },
-      {
-        "name": "hafif pul biber",
-        "amount": "1 tutam"
-      }
+      "beş baharat karışımı",
+      "taze kişniş yaprağı",
+      "misket limonu kabuğu rendesi",
+      "hafif pul biber"
     ],
     "instructions": [
       "Fritözü kanola yağı ile 180 °C'ye ısıtın.",
@@ -391599,18 +391190,9 @@
       "Taze zencefil",
       "Tuz ve karabiber",
       "Kanola yağı (kızartma yağı emilimi)",
-      {
-        "name": "taze kişniş yaprağı",
-        "amount": "1 çay kaşığı"
-      },
-      {
-        "name": "misket limonu kabuğu rendesi",
-        "amount": "0.5 çay kaşığı"
-      },
-      {
-        "name": "zerdeçal",
-        "amount": "0.25 çay kaşığı"
-      }
+      "taze kişniş yaprağı",
+      "misket limonu kabuğu rendesi",
+      "zerdeçal"
     ],
     "instructions": [
       "Fritözü kanola yağı ile 180 °C'ye ısıtın.",
@@ -392753,18 +392335,9 @@
       "Taze nane (doğranmış)",
       "Misket limonu suyu",
       "Karabiber",
-      {
-        "name": "sumak",
-        "amount": "0.25 çay kaşığı"
-      },
-      {
-        "name": "kuru kekik",
-        "amount": "0.25 çay kaşığı"
-      },
-      {
-        "name": "misket limonu kabuğu rendesi",
-        "amount": "0.5 çay kaşığı"
-      }
+      "sumak",
+      "kuru kekik",
+      "misket limonu kabuğu rendesi"
     ],
     "instructions": [
       "Fritözü kızartma yağıyla 180 °C dereceye önceden ısıtın.",
@@ -393960,18 +393533,9 @@
       "Misket limonu suyu",
       "Tuz ve karabiber",
       "Kanola yağı (kızartma yağı emilimi)",
-      {
-        "name": "kuru kekik",
-        "amount": "0.25 çay kaşığı"
-      },
-      {
-        "name": "tatlı toz biber",
-        "amount": "0.25 çay kaşığı"
-      },
-      {
-        "name": "misket limonu kabuğu rendesi",
-        "amount": "0.5 çay kaşığı"
-      }
+      "kuru kekik",
+      "tatlı toz biber",
+      "misket limonu kabuğu rendesi"
     ],
     "instructions": [
       "Fritözü kanola yağı ile 180 °C'ye önceden ısıtın.",
@@ -395367,22 +394931,10 @@
       "Misket limonu suyu",
       "Kanola yağı (kızartma yağı emilimi)",
       "Tuz ve karabiber",
-      {
-        "name": "sumak",
-        "amount": "0.25 çay kaşığı"
-      },
-      {
-        "name": "kuru kekik",
-        "amount": "0.25 çay kaşığı"
-      },
-      {
-        "name": "limon kabuğu rendesi",
-        "amount": "0.5 çay kaşığı"
-      },
-      {
-        "name": "hafif pul biber",
-        "amount": "1 tutam"
-      }
+      "sumak",
+      "kuru kekik",
+      "limon kabuğu rendesi",
+      "hafif pul biber"
     ],
     "instructions": [
       "Fritözü 180°C'ye ısıtın. Ufalanmış az yağlı beyaz peyniri beyaz susamın yarısı, nanenin üçte biri ve karabiberle karıştırın.",
@@ -396060,22 +395612,10 @@
       "Susam",
       "Taze soğan (halka doğranmış)",
       "Tuz ve karabiber",
-      {
-        "name": "kuru tarhun",
-        "amount": "0.5 çay kaşığı"
-      },
-      {
-        "name": "kuru zahter otu",
-        "amount": "0.5 çay kaşığı"
-      },
-      {
-        "name": "kuru mercanköşk",
-        "amount": "0.5 çay kaşığı"
-      },
-      {
-        "name": "öğütülmüş kakule",
-        "amount": "0.25 çay kaşığı"
-      }
+      "kuru tarhun",
+      "kuru zahter otu",
+      "kuru mercanköşk",
+      "öğütülmüş kakule"
     ],
     "instructions": [
       "Fritözü kanola yağı ile 180 °C'ye önceden ısıtın. Pirinç unu, mısır nişastası, soğuk su ve bir tutam tuzu hafif bir tempura harcı olacak şekilde çırpın.",
@@ -397301,22 +396841,10 @@
       "Sade yoğurt",
       "Limon suyu",
       "Tuz ve karabiber",
-      {
-        "name": "öğütülmüş rezene tohumu",
-        "amount": "0.5 çay kaşığı"
-      },
-      {
-        "name": "kuru limon otu",
-        "amount": "0.5 çay kaşığı"
-      },
-      {
-        "name": "öğütülmüş kaffir misket limonu yaprağı",
-        "amount": "0.25 çay kaşığı"
-      },
-      {
-        "name": "kuru frenk maydanozu",
-        "amount": "0.5 çay kaşığı"
-      }
+      "öğütülmüş rezene tohumu",
+      "kuru limon otu",
+      "öğütülmüş kaffir misket limonu yaprağı",
+      "kuru frenk maydanozu"
     ],
     "instructions": [
       "Fritözü 175°C'ye önceden ısıtın. Yağsız dana kıymasını haşlanmış bulgur, doğranmış ceviz, domates salçası, kimyon, tuz ve karabiberle yoğurup dört yassı köfte yapın.",
@@ -397772,22 +397300,10 @@
       "Balsamik sirke",
       "Zeytinyağı",
       "Tuz ve karabiber",
-      {
-        "name": "öğütülmüş yenibahar",
-        "amount": "0.25 çay kaşığı"
-      },
-      {
-        "name": "öğütülmüş küçük hindistan cevizi kabuğu",
-        "amount": "0.25 çay kaşığı"
-      },
-      {
-        "name": "çörek otu",
-        "amount": "0.5 çay kaşığı"
-      },
-      {
-        "name": "kuru selam otu",
-        "amount": "0.5 çay kaşığı"
-      }
+      "öğütülmüş yenibahar",
+      "öğütülmüş küçük hindistan cevizi kabuğu",
+      "çörek otu",
+      "kuru selam otu"
     ],
     "instructions": [
       "Fritözü 175°C'ye önceden ısıtın. Haşlanmış pirinci domates salçası, haşlanmış bezelye, ince kıyılmış fesleğen, tuz ve karabiberle karıştırın.",
@@ -398099,22 +397615,10 @@
       "Taze maydanoz",
       "Tuz ve karabiber",
       "Kanola yağı (kızartma yağı emilimi)",
-      {
-        "name": "kuru tarhun",
-        "amount": "0.5 çay kaşığı"
-      },
-      {
-        "name": "kuru zahter otu",
-        "amount": "0.5 çay kaşığı"
-      },
-      {
-        "name": "kuru mercanköşk",
-        "amount": "0.5 çay kaşığı"
-      },
-      {
-        "name": "öğütülmüş kakule",
-        "amount": "0.25 çay kaşığı"
-      }
+      "kuru tarhun",
+      "kuru zahter otu",
+      "kuru mercanköşk",
+      "öğütülmüş kakule"
     ],
     "instructions": [
       "Fritözü kanola yağı ile 175 °C'ye önceden ısıtın.",
@@ -398462,22 +397966,10 @@
       "Limon suyu",
       "Tuz ve karabiber",
       "Kanola yağı (kızartma yağı emilimi)",
-      {
-        "name": "öğütülmüş rezene tohumu",
-        "amount": "0.5 çay kaşığı"
-      },
-      {
-        "name": "kuru limon otu",
-        "amount": "0.5 çay kaşığı"
-      },
-      {
-        "name": "öğütülmüş kaffir misket limonu yaprağı",
-        "amount": "0.25 çay kaşığı"
-      },
-      {
-        "name": "kuru frenk maydanozu",
-        "amount": "0.5 çay kaşığı"
-      }
+      "öğütülmüş rezene tohumu",
+      "kuru limon otu",
+      "öğütülmüş kaffir misket limonu yaprağı",
+      "kuru frenk maydanozu"
     ],
     "instructions": [
       "Fritözü kanola yağı ile 180 °C'ye önceden ısıtın.",
@@ -399238,30 +398730,12 @@
       "Limon suyu",
       "Tuz ve karabiber",
       "Kanola yağı (kızartma yağı emilimi)",
-      {
-        "name": "öğütülmüş yenibahar",
-        "amount": "0.25 çay kaşığı"
-      },
-      {
-        "name": "öğütülmüş küçük hindistan cevizi kabuğu",
-        "amount": "0.25 çay kaşığı"
-      },
-      {
-        "name": "çörek otu",
-        "amount": "0.5 çay kaşığı"
-      },
-      {
-        "name": "kuru selam otu",
-        "amount": "0.5 çay kaşığı"
-      },
-      {
-        "name": "kuru tarhun",
-        "amount": "0.5 çay kaşığı"
-      },
-      {
-        "name": "kuru zahter otu",
-        "amount": "0.5 çay kaşığı"
-      }
+      "öğütülmüş yenibahar",
+      "öğütülmüş küçük hindistan cevizi kabuğu",
+      "çörek otu",
+      "kuru selam otu",
+      "kuru tarhun",
+      "kuru zahter otu"
     ],
     "instructions": [
       "Fritözü kanola yağı ile 175 °C'ye önceden ısıtın.",
@@ -399693,22 +399167,10 @@
       "Roka",
       "Tuz ve karabiber",
       "Kanola yağı (kızartma yağı emilimi)",
-      {
-        "name": "kuru mercanköşk",
-        "amount": "0.5 çay kaşığı"
-      },
-      {
-        "name": "öğütülmüş kakule",
-        "amount": "0.25 çay kaşığı"
-      },
-      {
-        "name": "öğütülmüş rezene tohumu",
-        "amount": "0.5 çay kaşığı"
-      },
-      {
-        "name": "kuru limon otu",
-        "amount": "0.5 çay kaşığı"
-      }
+      "kuru mercanköşk",
+      "öğütülmüş kakule",
+      "öğütülmüş rezene tohumu",
+      "kuru limon otu"
     ],
     "instructions": [
       "Fritözü kanola yağı ile 180 °C'ye önceden ısıtın.",
@@ -399819,22 +399281,10 @@
       "Taze dereotu",
       "Limon suyu",
       "Kanola yağı (kızartma yağı emilimi)",
-      {
-        "name": "öğütülmüş kaffir misket limonu yaprağı",
-        "amount": "0.25 çay kaşığı"
-      },
-      {
-        "name": "kuru frenk maydanozu",
-        "amount": "0.5 çay kaşığı"
-      },
-      {
-        "name": "öğütülmüş yenibahar",
-        "amount": "0.25 çay kaşığı"
-      },
-      {
-        "name": "öğütülmüş küçük hindistan cevizi kabuğu",
-        "amount": "0.25 çay kaşığı"
-      }
+      "öğütülmüş kaffir misket limonu yaprağı",
+      "kuru frenk maydanozu",
+      "öğütülmüş yenibahar",
+      "öğütülmüş küçük hindistan cevizi kabuğu"
     ],
     "instructions": [
       "Fritözü kanola yağı ile 175 °C'ye önceden ısıtın.",
@@ -400328,22 +399778,10 @@
       "Zeytinyağı",
       "Limon suyu",
       "Kanola yağı (kızartma yağı emilimi)",
-      {
-        "name": "çörek otu",
-        "amount": "0.5 çay kaşığı"
-      },
-      {
-        "name": "kuru selam otu",
-        "amount": "0.5 çay kaşığı"
-      },
-      {
-        "name": "kuru tarhun",
-        "amount": "0.5 çay kaşığı"
-      },
-      {
-        "name": "kuru zahter otu",
-        "amount": "0.5 çay kaşığı"
-      }
+      "çörek otu",
+      "kuru selam otu",
+      "kuru tarhun",
+      "kuru zahter otu"
     ],
     "instructions": [
       "Fritözü kanola yağı ile 175 °C'ye önceden ısıtın.",
@@ -401120,22 +400558,10 @@
       "Taze nane",
       "Limon suyu",
       "Tuz ve karabiber",
-      {
-        "name": "kuru tarhun",
-        "amount": "0.5 çay kaşığı"
-      },
-      {
-        "name": "kuru zahter otu",
-        "amount": "0.5 çay kaşığı"
-      },
-      {
-        "name": "kuru mercanköşk",
-        "amount": "0.5 çay kaşığı"
-      },
-      {
-        "name": "öğütülmüş kakule",
-        "amount": "0.25 çay kaşığı"
-      }
+      "kuru tarhun",
+      "kuru zahter otu",
+      "kuru mercanköşk",
+      "öğütülmüş kakule"
     ],
     "instructions": [
       "Fritözü kızartma yağı ile 175°C'ye ısıtın. Paneer peynirini iri küpler halinde doğrayıp tuz, karabiber, garam masala, zerdeçal ve nohut ununa bulayın.",
@@ -401234,22 +400660,10 @@
       "Taze kişniş",
       "Pul biber",
       "Tuz ve karabiber",
-      {
-        "name": "öğütülmüş rezene tohumu",
-        "amount": "0.5 çay kaşığı"
-      },
-      {
-        "name": "kuru limon otu",
-        "amount": "0.5 çay kaşığı"
-      },
-      {
-        "name": "kuru frenk maydanozu",
-        "amount": "0.5 çay kaşığı"
-      },
-      {
-        "name": "öğütülmüş yenibahar",
-        "amount": "0.25 çay kaşığı"
-      }
+      "öğütülmüş rezene tohumu",
+      "kuru limon otu",
+      "kuru frenk maydanozu",
+      "öğütülmüş yenibahar"
     ],
     "instructions": [
       "Fritözü kızartma yağı ile 175°C'ye ısıtın. Tatlı patates dilimlerini kurulayıp fritözde 6 dakika altın rengi olana kadar kızartın ve tuzlayın.",
@@ -402233,22 +401647,10 @@
       "Limon suyu",
       "Kanola yağı (kızartma emilimi)",
       "Tuz ve karabiber",
-      {
-        "name": "öğütülmüş küçük hindistan cevizi kabuğu",
-        "amount": "0.25 çay kaşığı"
-      },
-      {
-        "name": "kuru selam otu",
-        "amount": "0.5 çay kaşığı"
-      },
-      {
-        "name": "kuru tarhun",
-        "amount": "0.5 çay kaşığı"
-      },
-      {
-        "name": "kuru zahter otu",
-        "amount": "0.5 çay kaşığı"
-      }
+      "öğütülmüş küçük hindistan cevizi kabuğu",
+      "kuru selam otu",
+      "kuru tarhun",
+      "kuru zahter otu"
     ],
     "instructions": [
       "Haşlanmış nohutları çatalla iri ezip nohut unu, maydanoz, kimyon, tuz ve karabiberle 5 sıkı falafel topu şekillendirin.",
@@ -403649,22 +403051,10 @@
       "Taze kişniş",
       "Tuz",
       "Kanola yağı (kızartma yağı emilimi)",
-      {
-        "name": "kuru mercanköşk",
-        "amount": "0.5 çay kaşığı"
-      },
-      {
-        "name": "öğütülmüş kakule",
-        "amount": "0.25 çay kaşığı"
-      },
-      {
-        "name": "öğütülmüş rezene tohumu",
-        "amount": "0.5 çay kaşığı"
-      },
-      {
-        "name": "kuru limon otu",
-        "amount": "0.5 çay kaşığı"
-      }
+      "kuru mercanköşk",
+      "öğütülmüş kakule",
+      "öğütülmüş rezene tohumu",
+      "kuru limon otu"
     ],
     "instructions": [
       "Fritözü kanola yağı ile 180 °C'ye önceden ısıtın.",
@@ -404011,22 +403401,10 @@
       "Taze frenk soğanı",
       "Tuz",
       "Kanola yağı (kızartma yağı emilimi)",
-      {
-        "name": "kuru frenk maydanozu",
-        "amount": "0.5 çay kaşığı"
-      },
-      {
-        "name": "öğütülmüş yenibahar",
-        "amount": "0.25 çay kaşığı"
-      },
-      {
-        "name": "öğütülmüş küçük hindistan cevizi kabuğu",
-        "amount": "0.25 çay kaşığı"
-      },
-      {
-        "name": "kuru selam otu",
-        "amount": "0.5 çay kaşığı"
-      }
+      "kuru frenk maydanozu",
+      "öğütülmüş yenibahar",
+      "öğütülmüş küçük hindistan cevizi kabuğu",
+      "kuru selam otu"
     ],
     "instructions": [
       "Fritözü kanola yağı ile 175 °C'ye önceden ısıtın.",
@@ -405301,22 +404679,10 @@
       "Misket limonu suyu",
       "Tuz ve karabiber",
       "Avokado yağı (kızartma yağı emilimi)",
-      {
-        "name": "kuru tarhun",
-        "amount": "0.5 çay kaşığı"
-      },
-      {
-        "name": "kuru zahter otu",
-        "amount": "0.5 çay kaşığı"
-      },
-      {
-        "name": "kuru mercanköşk",
-        "amount": "0.5 çay kaşığı"
-      },
-      {
-        "name": "öğütülmüş kakule",
-        "amount": "0.25 çay kaşığı"
-      }
+      "kuru tarhun",
+      "kuru zahter otu",
+      "kuru mercanköşk",
+      "öğütülmüş kakule"
     ],
     "instructions": [
       "Fritözü avokado yağı ile 175 °C'ye ısıtın.",
@@ -407076,22 +406442,10 @@
       "Elma sirkesi",
       "Taze kekik yaprakları",
       "Tuz ve karabiber",
-      {
-        "name": "kuru limon otu",
-        "amount": "0.5 çay kaşığı"
-      },
-      {
-        "name": "kuru frenk maydanozu",
-        "amount": "0.5 çay kaşığı"
-      },
-      {
-        "name": "öğütülmüş yenibahar",
-        "amount": "0.25 çay kaşığı"
-      },
-      {
-        "name": "öğütülmüş küçük hindistan cevizi kabuğu",
-        "amount": "0.25 çay kaşığı"
-      }
+      "kuru limon otu",
+      "kuru frenk maydanozu",
+      "öğütülmüş yenibahar",
+      "öğütülmüş küçük hindistan cevizi kabuğu"
     ],
     "instructions": [
       "Badem unu, ince doğranmış ceviz, aged hard cheese, taze kekik, tuz ve karabiberi düz bir tabakta karıştırın.",
@@ -407659,22 +407013,10 @@
       "Misket limonu suyu",
       "Taze kişniş (doğranmış)",
       "Tuz ve karabiber",
-      {
-        "name": "kuru selam otu",
-        "amount": "0.5 çay kaşığı"
-      },
-      {
-        "name": "kuru tarhun",
-        "amount": "0.5 çay kaşığı"
-      },
-      {
-        "name": "kuru zahter otu",
-        "amount": "0.5 çay kaşığı"
-      },
-      {
-        "name": "kuru mercanköşk",
-        "amount": "0.5 çay kaşığı"
-      }
+      "kuru selam otu",
+      "kuru tarhun",
+      "kuru zahter otu",
+      "kuru mercanköşk"
     ],
     "instructions": [
       "Suyu sıkılıp ufalanmış tofuyu ince doğranmış pak çoy, bir yumurta, badem unu, taze soğan yeşilinin üçte ikisi, tuz ve karabiberle yoğurun.",
@@ -410217,31 +409559,11 @@
       "Misket limonu suyu",
       "Avokado yağı (kızartma yağı emilimi)",
       "Tuz ve karabiber",
-      {
-        "name": "Taze kişniş (doğranmış)",
-        "amount": 1,
-        "unit": "yemek kaşığı"
-      },
-      {
-        "name": "Pul biber",
-        "amount": 0.5,
-        "unit": "çay kaşığı"
-      },
-      {
-        "name": "Taze nane (doğranmış)",
-        "amount": 1,
-        "unit": "yemek kaşığı"
-      },
-      {
-        "name": "Limon otu (ince doğranmış)",
-        "amount": 1,
-        "unit": "çay kaşığı"
-      },
-      {
-        "name": "Zerdeçal (toz)",
-        "amount": 0.5,
-        "unit": "çay kaşığı"
-      }
+      "Taze kişniş (doğranmış)",
+      "Pul biber",
+      "Taze nane (doğranmış)",
+      "Limon otu (ince doğranmış)",
+      "Zerdeçal (toz)"
     ],
     "instructions": [
       "Ton balığı küplerini hindistan cevizi aminos sosu ve rendelenmiş zencefille 5 dakika marine edin. Bu sırada salatalık, küp avokado ve taze soğanı misket limonu suyu, tuz ve karabiberle harmanlayın.",
@@ -410983,16 +410305,8 @@
       "Limon suyu",
       "Zeytinyağı (kızartma yağı emilimi)",
       "Tuz ve karabiber",
-      {
-        "name": "Taze kekik (doğranmış)",
-        "amount": 1,
-        "unit": "çay kaşığı"
-      },
-      {
-        "name": "Sarımsak tozu",
-        "amount": 0.5,
-        "unit": "çay kaşığı"
-      }
+      "Taze kekik (doğranmış)",
+      "Sarımsak tozu"
     ],
     "instructions": [
       "İkiye bölünmüş çeri domates, salatalık dilimleri ve çekirdeksiz zeytini limon suyu, tuz ve karabiberle harmanlayıp Akdeniz salatası hazırlayın.",
@@ -413218,16 +412532,8 @@
       "Taze misket limonu suyu",
       "Avokado yağı (kızartma yağı emilimi)",
       "Deniz tuzu",
-      {
-        "name": "İsli kırmızı toz biber",
-        "amount": 0.5,
-        "unit": "çay kaşığı"
-      },
-      {
-        "name": "Karabiber (taze çekilmiş)",
-        "amount": 0.5,
-        "unit": "çay kaşığı"
-      }
+      "İsli kırmızı toz biber",
+      "Karabiber (taze çekilmiş)"
     ],
     "instructions": [
       "Fritözü avokado yağı ile 175 °C'ye ısıtın.",
