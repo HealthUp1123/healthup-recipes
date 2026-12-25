@@ -2,7 +2,7 @@
 
 Remote-Datenspeicher für die Rezeptvorschläge der iOS-App **HealthUp+**. Das Repository dient als Content Delivery Network (CDN): Die App lädt `recipes.json` und die Rezeptbilder zur Laufzeit per HTTPS.
 
-Aktueller Stand: **21267 Rezepte** (siehe `meta.json`, Schema-Version 3).
+Aktueller Stand: **22267 Rezepte** (siehe `meta.json`, Schema-Version 3).
 
 ## Struktur
 
@@ -118,7 +118,7 @@ Jedes Rezept hat das Feld `appliances` (Array von Strings, alphabetisch sortiert
 
 ## Changelog
 
-- **2026-12-24** (Lückenplan Block 1): +200 neue Rezepte (`rec_20894`–`rec_22093`), 50 Schnellkochtopf-Snacks, 50 Reiskocher-Snacks, 50 Muskelaufbau-Snacks (>= 700 kcal) und 50 High-Protein-Frühstücke (Airfryer/Grill/Waffeleisen/Schnellkochtopf), Gesamtbestand **21267 Rezepte**.
+- **2026-12-24** (Lückenplan Block 1): +200 neue Rezepte (`rec_20894`–`rec_22293`), 50 Schnellkochtopf-Snacks, 50 Reiskocher-Snacks, 50 Muskelaufbau-Snacks (>= 700 kcal) und 50 High-Protein-Frühstücke (Airfryer/Grill/Waffeleisen/Schnellkochtopf), Gesamtbestand **21267 Rezepte**.
 - **2026-12-24** (Tagesbatch 52): +50 neue Rezepte (`rec_20844`–`rec_20893`), Themen-Mix: Wintergerichte & Suppen, Meal-Prep & Reiskocher, Internationale Küche, Schnelle Airfryer-/Grillgerichte & Frühstück sowie gesunde Snacks & Desserts, Gesamtbestand **20867 Rezepte**.
 
 - **2026-12-22** (P200_014): +50 neue Rezepte (`rec_11480`–`rec_20843`), Gesamtbestand **20817 Rezepte**.
