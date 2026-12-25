@@ -2,7 +2,7 @@
 
 Remote-Datenspeicher für die Rezeptvorschläge der iOS-App **HealthUp+**. Das Repository dient als Content Delivery Network (CDN): Die App lädt `recipes.json` und die Rezeptbilder zur Laufzeit per HTTPS.
 
-Aktueller Stand: **22667 Rezepte** (siehe `meta.json`, Schema-Version 3).
+Aktueller Stand: **22867 Rezepte** (siehe `meta.json`, Schema-Version 3).
 
 ## Struktur
 
